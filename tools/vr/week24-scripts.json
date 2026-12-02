@@ -1,0 +1,24 @@
+{
+ "pre": "g5ela-24-vr",
+ "voice": "1Mx54eW85zYpnx1WfIdU",
+ "folder": "mason",
+ "model": "eleven_v4",
+ "status": "deferred until Bethany says to add clips",
+ "clips": {
+  "brief": {
+   "file": "assets/audio/guide/mason/g5ela-24-vr-brief.mp3",
+   "prompt": "[warmly] Welcome to your last Story Expedition for this book. I’m Mason. At the end, General Pushmataha tells four young Choctaw heroes that he walks with them now: Isaac, Joseph, Naomi and Nita. [thoughtfully] Today you’ll pick an object for each of them and build them side by side. Then tell me what one of your objects shows.",
+   "transcript": "Welcome to your last Story Expedition for this book. I’m Mason. At the end, General Pushmataha tells four young Choctaw heroes that he walks with them now: Isaac, Joseph, Naomi and Nita. Today you’ll pick an object for each of them and build them side by side. Then tell me what one of your objects shows."
+  },
+  "alt": {
+   "file": "assets/audio/guide/mason/g5ela-24-vr-alt.mp3",
+   "prompt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. You finished the book, so let’s look back at all of it. Put seven big moments in order, from the first chapter to the last. Then plan your 2 sentences about one of the Choctaw Four.",
+   "transcript": "No headset today? That’s fine. Field Notes Day works just as well. You finished the book, so let’s look back at all of it. Put seven big moments in order, from the first chapter to the last. Then plan your 2 sentences about one of the Choctaw Four."
+  },
+  "saved": {
+   "file": "assets/audio/guide/mason/g5ela-24-vr-saved.mp3",
+   "prompt": "[pleased] Video submitted! You built the Choctaw Four and explained what one of them means to the story. That is your last river stone for this book. [softly] Keep them all with your field notes.",
+   "transcript": "Video submitted! You built the Choctaw Four and explained what one of them means to the story. That is your last river stone for this book. Keep them all with your field notes."
+  }
+ }
+}

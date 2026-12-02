@@ -1,0 +1,183 @@
+{
+ "week": 24,
+ "day": 2,
+ "bookId": "hbg",
+ "book": "How I Became a Ghost",
+ "chapters": "Chapter 29",
+ "title": "The Choctaw Four",
+ "guide": {
+  "name": "Mason",
+  "initials": "M",
+  "color": "#1F3F7A",
+  "folder": "mason",
+  "photo": "assets/companions/mason-v2.jpg",
+  "voice": "1Mx54eW85zYpnx1WfIdU"
+ },
+ "map": "The Countryside",
+ "mapFilter": "Countryside",
+ "minutes": 15,
+ "banner": "new-wagon",
+ "variety": {
+  "hook": "field journal page",
+  "task": "symbol row",
+  "mechanic": "timeline order"
+ },
+ "token": {
+  "name": "river stone",
+  "art": "stone",
+  "line": "Only Story Expedition travelers earn this one. It is your last river stone for this book, from the river where the story began."
+ },
+ "journal": {
+  "kicker": "From Mason’s field journal",
+  "h": "The last page of the book",
+  "body": [
+   "At the end of the book, Naomi is back with her family at last. That evening she will not sit still. She wants to cook, and she tells them why:",
+   ">Nothing will make me happier than to cook for my family, my bigger family.|Naomi, Chapter 29",
+   "A great Choctaw leader, General Pushmataha, tells four young heroes that he walks with them now: Isaac, Joseph, Naomi and Nita.",
+   "Today’s expedition: build one object for each of the Choctaw Four."
+  ],
+  "sign": "Mason",
+  "word": "<b>General</b>: a leader of an army. Pushmataha was a Choctaw chief and a general in the United States Army."
+ },
+ "mission": {
+  "h": "Build one object for each of the Choctaw Four",
+  "p": "Put four objects in a row, one for each young hero. Then explain what one object shows about that hero."
+ },
+ "job": "Build the Choctaw Four in VR",
+ "groups": [
+  {
+   "k": "four",
+   "h": "The Choctaw Four (one object each)"
+  },
+  {
+   "k": "evening",
+   "h": "The evening"
+  }
+ ],
+ "models": [
+  {
+   "name": "Panther",
+   "is": "Joseph, who can turn into a panther",
+   "group": "four"
+  },
+  {
+   "name": "Large Orange Soup Pot",
+   "is": "Naomi, who cooks for her bigger family",
+   "group": "four"
+  },
+  {
+   "name": "Footprint (Left)",
+   "is": "Nita and her warm blanket shoes",
+   "group": "four"
+  },
+  {
+   "name": "Footprint (Right)",
+   "is": "Nita’s other shoe (put the pair together)",
+   "group": "four"
+  },
+  {
+   "name": "Red Folded Blanket",
+   "is": "Isaac, who cut his own blanket to keep Nita warm",
+   "group": "four"
+  },
+  {
+   "name": "Covered Wagon",
+   "is": "the new wagon the old women get at the end of the day",
+   "group": "evening"
+  }
+ ],
+ "steps": {
+  "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build a row with space between each object:<ol class=\"road-order\"><li><b>The Choctaw Four:</b> the panther, the soup pot, the pair of footprints and the blanket, side by side.</li><li><b>The evening:</b> the new wagon behind your row.</li></ol>",
+  "say": "Stand in front of your row. Pick one object and practice saying these 2 sentences out loud:",
+  "frame": "“The ___ stands for ___ because ___. In the book, ___ shows this.”",
+  "extra": "Put a <b>Corn Stage 4</b> next to the wagon. At the end of the day, the soldiers bring bags of corn to every wagon of walkers. This step earns your river stone.",
+  "extraModels": [
+   "Corn Stage 4"
+  ],
+  "fits": "all four objects and the wagon"
+ },
+ "points": "Your video is 30 seconds or less. It shows your Choctaw Four, and you say 2 sentences: which hero one object stands for and why, and one detail from the book that shows it.",
+ "alt": {
+  "h": "The whole story in order",
+  "job": "Put 7 moments in order",
+  "p": "You finished the book! Look back at all of it. Tap the 7 big moments in the order they happen, from the first chapter to the last.",
+  "game": "order",
+  "clue": "🔎 <b>Clue:</b> follow Isaac’s journey. It starts at home, moves onto the long walk, and ends with a family back together.",
+  "miss": "Not yet. Think about where Isaac is in the story when this happens.",
+  "win": "✓ The whole book, in order! Now plan your 2 sentences.",
+  "tally": "in order",
+  "events": [
+   {
+    "ch": "",
+    "t": "Isaac’s father hears Treaty Talk in town and says the family must move.",
+    "why": "Chapter 1"
+   },
+   {
+    "ch": "",
+    "t": "Isaac’s mother says the river is their home, not the house in town.",
+    "why": "Chapter 3"
+   },
+   {
+    "ch": "",
+    "t": "Isaac cuts pieces from his blanket to make warm shoes for Nita.",
+    "why": "Chapter 9"
+   },
+   {
+    "ch": "",
+    "t": "Joseph wakes Isaac in the moonlight. He knows where Naomi is.",
+    "why": "Chapter 13"
+   },
+   {
+    "ch": "",
+    "t": "Isaac visits his family one last time and says chi pisa lachike.",
+    "why": "Chapter 17"
+   },
+   {
+    "ch": "",
+    "t": "Jumper makes a loud splash in the river, and Naomi gets away.",
+    "why": "Chapter 21"
+   },
+   {
+    "ch": "",
+    "t": "Naomi cooks corn soup for her bigger family.",
+    "why": "Chapter 29"
+   }
+  ]
+ },
+ "write": {
+  "q": "Pick one of the Choctaw Four: Isaac, Joseph, Naomi or Nita. In <b>2 sentences</b>, tell which <b>object</b> stands for that hero and <b>why</b>. Give <b>one detail from the book</b> that shows it.",
+  "chips": [
+   {
+    "k": "hero",
+    "t": "a hero",
+    "rx": "\\b(isaac|joseph|naomi|nita)\\b"
+   },
+   {
+    "k": "detail",
+    "t": "an object or detail",
+    "rx": "\\b(panther|soup|pot|cook\\w*|shoes?|footprints?|blankets?|feet|rope|stone|splash|famil(y|ies))\\b"
+   },
+   {
+    "k": "why",
+    "t": "because",
+    "rx": "\\b(because|since|so|shows?)\\b"
+   }
+  ],
+  "starters": [
+   "The ___ stands for ___ because ___.",
+   "In the book, ___ shows this."
+  ]
+ },
+ "playtestPara": "The panther stands for Joseph because he turns into a panther to protect his friends. In Chapter 21, the panther frees Naomi, which shows this.",
+ "scripts": {
+  "brief": "[warmly] Welcome to your last Story Expedition for this book. I’m Mason. At the end, General Pushmataha tells four young Choctaw heroes that he walks with them now: Isaac, Joseph, Naomi and Nita. [thoughtfully] Today you’ll pick an object for each of them and build them side by side. Then tell me what one of your objects shows.",
+  "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. You finished the book, so let’s look back at all of it. Put seven big moments in order, from the first chapter to the last. Then plan your 2 sentences about one of the Choctaw Four.",
+  "saved": "[pleased] Video submitted! You built the Choctaw Four and explained what one of them means to the story. That is your last river stone for this book. [softly] Keep them all with your field notes."
+ },
+ "labels": {
+  "brief": "Mason · today’s expedition",
+  "alt": "Mason · Field Notes Day",
+  "saved": "Video submitted!"
+ },
+ "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."
+}
