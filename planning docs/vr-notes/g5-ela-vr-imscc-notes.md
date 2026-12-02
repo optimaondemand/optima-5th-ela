@@ -8,5 +8,6 @@ Canvas name is always `<W>.2 VR · <Title>` with a middle dot — the headset's 
 |------|-------------|-------|-------------|-----------------|
 | 18 | 18.2 VR · This River, This Dirt | https://optimaondemand.github.io/optima-5th-ela/vr-18.html | ON | ON |
 | 19 | 19.2 VR · Two Families, One Camp | https://optimaondemand.github.io/optima-5th-ela/vr-19.html | ON | ON |
+| 20 | 20.2 VR · Two Secrets in the Circle | https://optimaondemand.github.io/optima-5th-ela/vr-20.html | ON | ON |
 
 Add a row for every week built.

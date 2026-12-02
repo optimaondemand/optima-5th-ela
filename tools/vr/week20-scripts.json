@@ -1,0 +1,24 @@
+{
+ "pre": "g5ela-20-vr",
+ "voice": "1Mx54eW85zYpnx1WfIdU",
+ "folder": "mason",
+ "model": "eleven_v4",
+ "status": "deferred until Bethany says to add clips",
+ "clips": {
+  "brief": {
+   "file": "assets/audio/guide/mason/g5ela-20-vr-brief.mp3",
+   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mason. Chapter 13 happens in one cold night. Around a circle of blankets, two people share secrets they have kept for a long time. [curious] Then someone wakes Isaac in the moonlight. Today you’ll build that circle. Then tell me what the two secrets are, and why they are so hard to say.",
+   "transcript": "Welcome to your Story Expedition. I’m Mason. Chapter 13 happens in one cold night. Around a circle of blankets, two people share secrets they have kept for a long time. Then someone wakes Isaac in the moonlight. Today you’ll build that circle. Then tell me what the two secrets are, and why they are so hard to say."
+  },
+  "alt": {
+   "file": "assets/audio/guide/mason/g5ela-20-vr-alt.mp3",
+   "prompt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Chapter 13 is full of talking, and the book does not always say who is speaking. Read each line and decide who said it. Think about what each person knows. Then plan your 2 sentences.",
+   "transcript": "No headset today? That’s fine. Field Notes Day works just as well. Chapter 13 is full of talking, and the book does not always say who is speaking. Read each line and decide who said it. Think about what each person knows. Then plan your 2 sentences."
+  },
+  "saved": {
+   "file": "assets/audio/guide/mason/g5ela-20-vr-saved.mp3",
+   "prompt": "[pleased] Video submitted! You built the circle and named both secrets. That takes careful reading. Another river stone for your field notes.",
+   "transcript": "Video submitted! You built the circle and named both secrets. That takes careful reading. Another river stone for your field notes."
+  }
+ }
+}
