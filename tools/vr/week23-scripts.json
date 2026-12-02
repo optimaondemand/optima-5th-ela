@@ -1,0 +1,24 @@
+{
+ "pre": "g5ela-23-vr",
+ "voice": "1Mx54eW85zYpnx1WfIdU",
+ "folder": "mason",
+ "model": "eleven_v4",
+ "status": "deferred until Bethany says to add clips",
+ "clips": {
+  "brief": {
+   "file": "assets/audio/guide/mason/g5ela-23-vr-brief.mp3",
+   "prompt": "[gently] Welcome to your Story Expedition. I’m Mason. Chapter 25 is one of the hardest chapters in the book. But listen to the voices in it. Mister Tibbi speaks in a quiet but strong voice, and so does Isaac. [warmly] Today you’ll build Isaac’s most important word in giant letters. Then tell me what he wants for everyone.",
+   "transcript": "Welcome to your Story Expedition. I’m Mason. Chapter 25 is one of the hardest chapters in the book. But listen to the voices in it. Mister Tibbi speaks in a quiet but strong voice, and so does Isaac. Today you’ll build Isaac’s most important word in giant letters. Then tell me what he wants for everyone."
+  },
+  "alt": {
+   "file": "assets/audio/guide/mason/g5ela-23-vr-alt.mp3",
+   "prompt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Today you’re a word detective. Each riddle starts with one clue. Show more clues if you need them, then pick the word that is spelled right. Then plan your 2 sentences.",
+   "transcript": "No headset today? That’s fine. Field Notes Day works just as well. Today you’re a word detective. Each riddle starts with one clue. Show more clues if you need them, then pick the word that is spelled right. Then plan your 2 sentences."
+  },
+  "saved": {
+   "file": "assets/audio/guide/mason/g5ela-23-vr-saved.mp3",
+   "prompt": "[pleased] Video submitted! You built a word that matters, and you explained it. Another river stone for your field notes. [softly] Well done.",
+   "transcript": "Video submitted! You built a word that matters, and you explained it. Another river stone for your field notes. Well done."
+  }
+ }
+}

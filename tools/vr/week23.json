@@ -1,0 +1,96 @@
+{
+ "week": 23,
+ "day": 2,
+ "bookId": "hbg",
+ "book": "How I Became a Ghost",
+ "chapters": "Chapter 25",
+ "title": "A Quiet, Strong Voice",
+ "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "map": "Medieval Forest",
+ "mapFilter": "Medieval Forest",
+ "minutes": 15,
+ "banner": "ice-voice",
+ "variety": {"hook": "two quotes", "task": "spell a word", "mechanic": "clue reveal"},
+ "token": {
+  "name": "river stone",
+  "art": "stone",
+  "line": "Only Story Expedition travelers earn this one. Even on the hardest day, Isaac finds strong words."
+ },
+ "journal": {
+  "kicker": "Mason’s two quotes",
+  "h": "Two voices, quiet and strong",
+  "body": [
+   "Chapter 25 is one of the hardest chapters in the book. So today I want you to notice two voices. Both are quiet. Both are strong.",
+   ">We did nothing to deserve this.|Mister Tibbi, Chapter 25",
+   ">When the sun sets on this day, we want everyone to be safe.|Isaac, Chapter 25",
+   "Isaac can hardly believe he said it. Today’s expedition: build his most important word in giant letters."
+  ],
+  "sign": "Mason",
+  "word": "<b>Councilman</b>: a man who serves on the Choctaw Council. Mister Tibbi is a councilman, and he speaks for his people."
+ },
+ "mission": {
+  "h": "Build Isaac’s word in giant letters",
+  "p": "Spell SAFE with letter models under a warm yellow cloud. Then explain what Isaac wants for everyone, and what he tells his families to do."
+ },
+ "job": "Build the word in VR",
+ "groups": [
+  {"k": "word", "h": "The word"},
+  {"k": "day", "h": "The day"}
+ ],
+ "models": [
+  {"name": "Capital Letter - S", "is": "the first letter", "group": "word"},
+  {"name": "Capital Letter - A", "is": "the second letter", "group": "word"},
+  {"name": "Capital Letter - F", "is": "the third letter", "group": "word"},
+  {"name": "Capital Letter - E", "is": "the last letter", "group": "word"},
+  {"name": "Fluffy Clouds Effect", "is": "the warm yellow cloud that fills the air", "group": "day"},
+  {"name": "Snowfall Effect", "is": "the cold winter day", "group": "day"}
+ ],
+ "steps": {
+  "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build the word in a row, big enough to read from far away:<ol class=\"road-order\"><li><b>The word:</b> S, A, F, E, in a row. Make each letter big with both palm triggers.</li><li><b>The day:</b> the snow falling, and the cloud above your word.</li></ol>",
+  "say": "Stand back so you can read your word. Practice saying these 2 sentences out loud:",
+  "frame": "“When the sun sets, Isaac wants everyone to be safe. He tells his families to ___ because ___.”",
+  "extra": "Put a <b>Red Folded Blanket</b> in front of your word. Isaac tells his families to let the soldiers have their blankets and say nothing, so that everyone stays safe. This step earns your river stone.",
+  "extraModels": ["Red Folded Blanket"],
+  "fits": "the whole word"
+ },
+ "points": "Your video is 30 seconds or less. It shows your word SAFE under the cloud, and you say 2 sentences: what Isaac wants for everyone, and one thing he tells his families to do.",
+ "alt": {
+  "h": "Word detective",
+  "job": "Solve 6 word riddles",
+  "p": "Every answer is a word from Chapter 25. Each riddle starts with one clue. Show more clues if you need them, then pick the word that is spelled right.",
+  "game": "choice",
+  "mode": "mystery",
+  "clue": "🔎 <b>Clue:</b> the last clue for every riddle is a line from Chapter 25. Watch the spelling: some choices sound the same.",
+  "miss": "Not that word. Show the next clue, or check the spelling.",
+  "win": "✓ All solved! You found every word and picked the right spelling. Now plan your 2 sentences.",
+  "tally": "solved",
+  "cards": [
+   {"ch": "Riddle 1", "clues": ["It sounds a lot like quite and quit.", "It means not loud.", "Mister Tibbi speaks in a ___ but strong voice."], "opts": [{"k": "quite", "t": "quite"}, {"k": "quiet", "t": "quiet"}, {"k": "quit", "t": "quit"}], "ans": "quiet", "why": "Quiet ends with e, t. Mister Tibbi stays calm and still speaks up."},
+   {"ch": "Riddle 2", "clues": ["It sounds just like rains.", "It is the straps a rider holds to steer a horse.", "The soldiers tugged the ___ and moved their horses down the road."], "opts": [{"k": "rains", "t": "rains"}, {"k": "reigns", "t": "reigns"}, {"k": "reins", "t": "reins"}], "ans": "reins", "why": "Reins steer a horse. Rain falls from the sky. A king reigns."},
+   {"ch": "Riddle 3", "clues": ["It is a small piece of something.", "It rhymes with match.", "Leader ignores Mister Tibbi, as if he were nothing more than a ___ of snow on the road."], "opts": [{"k": "patch", "t": "patch"}, {"k": "path", "t": "path"}, {"k": "batch", "t": "batch"}], "ans": "patch", "why": "The comparison shows how Leader treats Mister Tibbi: as if he were not even there."},
+   {"ch": "Riddle 4", "clues": ["It is a compound word, two words joined into one.", "Twenty soldiers ride this way behind Leader.", "One part is an animal. The other part is a part of your body."], "opts": [{"k": "footpath", "t": "footpath"}, {"k": "horseback", "t": "horseback"}, {"k": "nightfall", "t": "nightfall"}], "ans": "horseback", "why": "Horse plus back makes horseback."},
+   {"ch": "Riddle 5", "clues": ["It ends in s, so there is more than one.", "It is where you hide when you do not want to be seen.", "Joseph crouched beside Isaac, watching from the ___."], "opts": [{"k": "shallows", "t": "shallows"}, {"k": "windows", "t": "windows"}, {"k": "shadows", "t": "shadows"}], "ans": "shadows", "why": "Joseph and Isaac watch from the shadows so no one can see them."},
+   {"ch": "Riddle 6", "clues": ["It has 4 letters and ends with a silent e.", "It means out of danger.", "When the sun sets on this day, we want everyone to be ___."], "opts": [{"k": "save", "t": "save"}, {"k": "safe", "t": "safe"}, {"k": "same", "t": "same"}], "ans": "safe", "why": "Isaac says this line twice. It is the word he wants every Choctaw to hear."}
+  ]
+ },
+ "write": {
+  "q": "In <b>2 sentences</b>, explain what Isaac wants for everyone <b>when the sun sets on this day</b>, and <b>one thing he tells his families to do</b>.",
+  "chips": [
+   {"k": "safe", "t": "safe", "rx": "\\bsafe\\w*\\b"},
+   {"k": "do", "t": "what he tells them", "rx": "\\b(blankets?|nothing|quiet\\w*|let them|show them|stay)\\b"},
+   {"k": "why", "t": "because", "rx": "\\b(because|since|so)\\b"}
+  ],
+  "starters": [
+   "When the sun sets, Isaac wants everyone to be ___.",
+   "He tells his families to ___ because ___."
+  ]
+ },
+ "playtestPara": "When the sun sets, Isaac wants everyone to be safe. He tells his families to let the soldiers have their blankets and say nothing, because staying safe matters most.",
+ "scripts": {
+  "brief": "[gently] Welcome to your Story Expedition. I’m Mason. Chapter 25 is one of the hardest chapters in the book. But listen to the voices in it. Mister Tibbi speaks in a quiet but strong voice, and so does Isaac. [warmly] Today you’ll build Isaac’s most important word in giant letters. Then tell me what he wants for everyone.",
+  "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Today you’re a word detective. Each riddle starts with one clue. Show more clues if you need them, then pick the word that is spelled right. Then plan your 2 sentences.",
+  "saved": "[pleased] Video submitted! You built a word that matters, and you explained it. Another river stone for your field notes. [softly] Well done."
+ },
+ "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."
+}

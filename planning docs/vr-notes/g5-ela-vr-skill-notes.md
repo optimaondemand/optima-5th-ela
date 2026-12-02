@@ -86,6 +86,8 @@ Nothing on a VR page is invented. Every quote, every game card, every build deta
 
 HBG has violence (burning, shooting, illness, death). VR builds and banners never re-create fire, burning houses, weapons, sickness or death, and never use human figure models to stand in for Choctaw people. Field Notes games may name what happens in plain, calm words, as the book does.
 
+**When a chapter is sad or frightening (Bethany, 2 Dec 2026):** lean the page toward grammar, spelling, word study and general reading skills, the way the week's word study page does. Week 23 (Ch. 25) is the model: a spelling build (the word SAFE) and a spelling riddle game, built from the chapter's calm lines.
+
 ---
 
 ## Word count and checklist rules
