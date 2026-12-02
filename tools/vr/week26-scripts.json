@@ -1,0 +1,24 @@
+{
+ "pre": "g5ela-26-vr",
+ "voice": "1Mx54eW85zYpnx1WfIdU",
+ "folder": "mason",
+ "model": "eleven_v4",
+ "status": "deferred until Bethany says to add clips",
+ "clips": {
+  "brief": {
+   "file": "assets/audio/guide/mason/g5ela-26-vr-brief.mp3",
+   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 5, the passengers ride out thirty seven days of storms. Everyone thinks they are going around Cape Horn. [curious] But Captain Swain has a secret. Today you’ll build the narrow, stormy shortcut he chose. Then tell me how Praiseworthy keeps everyone calm.",
+   "transcript": "Welcome to your Story Expedition. I’m Mason. In Chapter 5, the passengers ride out thirty seven days of storms. Everyone thinks they are going around Cape Horn. But Captain Swain has a secret. Today you’ll build the narrow, stormy shortcut he chose. Then tell me how Praiseworthy keeps everyone calm."
+  },
+  "alt": {
+   "file": "assets/audio/guide/mason/g5ela-26-vr-alt.mp3",
+   "prompt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 5 is missing one word or name. Some are place names, so watch for capital letters. Pick the right one, then plan your 2 sentences.",
+   "transcript": "No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 5 is missing one word or name. Some are place names, so watch for capital letters. Pick the right one, then plan your 2 sentences."
+  },
+  "saved": {
+   "file": "assets/audio/guide/mason/g5ela-26-vr-saved.mp3",
+   "prompt": "[pleased] Video submitted! You sailed the secret shortcut and explained how Praiseworthy keeps everyone calm. Another horn spoon for your field notes.",
+   "transcript": "Video submitted! You sailed the secret shortcut and explained how Praiseworthy keeps everyone calm. Another horn spoon for your field notes."
+  }
+ }
+}
