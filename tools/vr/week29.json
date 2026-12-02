@@ -1,0 +1,99 @@
+{
+ "week": 29,
+ "day": 2,
+ "bookId": "btghs",
+ "book": "By the Great Horn Spoon!",
+ "chapters": "Chapter 14",
+ "title": "Stubb the Burro",
+ "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "map": "Medieval Forest",
+ "mapFilter": "Medieval Forest",
+ "minutes": 15,
+ "banner": "trail-hills",
+ "variety": {"hook": "two quotes", "task": "pack and go", "mechanic": "two-way sort"},
+ "token": {
+  "name": "horn spoon",
+  "art": "spoon",
+  "line": "Only Story Expedition travelers earn this one. It comes from the saying in the book’s title: By the Great Horn Spoon!"
+ },
+ "journal": {
+  "kicker": "Mason’s two quotes",
+  "h": "A burro with opinions",
+  "body": [
+   "Chapter 14 is about getting ready to leave for the mountains. Jack has to learn to ride a burro named Stubb, and Stubb has his own ideas. Two lines made me laugh out loud:",
+   ">Stubb stood for a moment, as if trying to make up his mind whether to act like a mule or a burro.|Chapter 14",
+   ">The burro flagged his ears and seemed satisfied that he had been shown the proper respect.|Chapter 14",
+   "Today’s expedition: pack up Stubb for the trip into the mountains."
+  ],
+  "sign": "Mason",
+  "word": "<b>Burro</b>: a small donkey. The man who sold Stubb says he is a proud animal. Sometimes he thinks he is a mule."
+ },
+ "mission": {
+  "h": "Pack up Stubb for the mountains",
+  "p": "Load up the burro for the trip, with the tools the partners will need. Then explain Praiseworthy’s plan to win a fight he never asked for."
+ },
+ "job": "Pack up in VR",
+ "groups": [
+  {"k": "stubb", "h": "Stubb"},
+  {"k": "packs", "h": "The packs"}
+ ],
+ "models": [
+  {"name": "Orange Horse - Idle", "is": "Stubb (there is no burro model, so a horse stands in; Stubb would like that, since he thinks he is a mule)", "group": "stubb"},
+  {"name": "Empty Sack", "is": "the packs (use 2, one on each side)", "group": "packs"},
+  {"name": "Rope 1", "is": "the rope that ties the packs on", "group": "packs"},
+  {"name": "Shovel", "is": "a digging tool for the mountains", "group": "packs"},
+  {"name": "Gold Pan", "is": "a pan for finding gold", "group": "packs"}
+ ],
+ "steps": {
+  "build": "Open your menu (top button, right controller) and click <b>Models</b>. Pack up at the edge of the forest:<ol class=\"road-order\"><li><b>Stubb:</b> the horse, standing on the trail.</li><li><b>The packs:</b> 2 sacks on his sides, the rope across them, and the shovel and gold pan on top.</li></ol>",
+  "say": "Stand beside Stubb. Practice saying these 2 sentences out loud:",
+  "frame": "“Praiseworthy plans to beat the Mountain Ox by ___. This shows that Praiseworthy is ___.”",
+  "extra": "Put a <b>HTKAM (Literature Book)</b> on top of the packs. It stands for The Gentleman’s Book of Boxing. Miss Arabella once asked Praiseworthy to destroy it, but he read it instead. This step earns your horn spoon.",
+  "extraModels": ["HTKAM - Literature Book"],
+  "fits": "Stubb and all the packs"
+ },
+ "points": "Your video is 30 seconds or less. It shows Stubb packed up for the mountains, and you say 2 sentences: Praiseworthy’s plan to beat the Mountain Ox, and what that plan shows about him.",
+ "alt": {
+  "h": "Jack or Stubb?",
+  "job": "Sort 6 moments",
+  "p": "In Chapter 14, a boy and a burro try to figure each other out. Sort each moment: is it about Jack or about Stubb?",
+  "game": "choice",
+  "mode": "sort",
+  "clue": "🔎 <b>Clue:</b> one of them is a boy getting ready for the mountains. The other is a proud burro who wants respect.",
+  "miss": "Not quite. Check the clue: does this sound like the boy or the burro?",
+  "win": "✓ All sorted! You can tell the rider from the ride. Now plan your 2 sentences.",
+  "tally": "sorted",
+  "opts": [
+   {"k": "jack", "t": "👦 Jack"},
+   {"k": "stubb", "t": "🐴 Stubb"}
+  ],
+  "cards": [
+   {"ch": "Chapter 14", "t": "He falls off on the first try.", "ans": "jack", "why": "Stubb throws Jack off before letting him ride."},
+   {"ch": "Chapter 14", "t": "Sometimes he thinks he is a mule.", "ans": "stubb", "why": "That is what the man who sold him says."},
+   {"ch": "Chapter 14", "t": "He holds on tight on the second try.", "ans": "jack", "why": "This time Jack stays on."},
+   {"ch": "Chapter 14", "t": "He flags his ears when he feels he has been shown respect.", "ans": "stubb", "why": "Stubb wants to be treated like the proud animal he is."},
+   {"ch": "Chapter 14", "t": "He finds it hard to walk away from Pitch-pine Billy and his friends.", "ans": "jack", "why": "Jack thinks coming back would be even harder."},
+   {"ch": "Chapter 14", "t": "He gives one more little kick, just to get it out of his system.", "ans": "stubb", "why": "Even after he is satisfied, Stubb has one more opinion."}
+  ]
+ },
+ "write": {
+  "q": "In <b>2 sentences</b>, explain how Praiseworthy plans to beat the <b>Mountain Ox</b>, and what that plan shows about him.",
+  "chips": [
+   {"k": "plan", "t": "the plan", "rx": "\\b(book|read\\w*|boxing|study\\w*|learn\\w*|outread)\\b"},
+   {"k": "shows", "t": "what it shows", "rx": "\\b(smart|clever|patient|calm|prepared|wise|brave|careful|thinks?|shows?)\\b"},
+   {"k": "ox", "t": "the Mountain Ox", "rx": "\\b(mountain ox|ox|fight|match)\\b"}
+  ],
+  "starters": [
+   "Praiseworthy plans to beat the Mountain Ox by ___.",
+   "This plan shows that Praiseworthy is ___."
+  ]
+ },
+ "playtestPara": "Praiseworthy plans to beat the Mountain Ox by reading The Gentleman’s Book of Boxing. This shows that Praiseworthy is smart and prepared.",
+ "scripts": {
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 14, the partners get ready to head into the mountains. [amused] Jack has to learn to ride a proud little burro named Stubb, who sometimes thinks he is a mule. Today you’ll pack Stubb up for the trip. Then tell me about Praiseworthy’s plan to win a fight he never asked for.",
+  "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. A boy and a burro spend Chapter 14 figuring each other out. Sort each moment. Is it Jack, or is it Stubb? Then plan your 2 sentences.",
+  "saved": "[pleased] Video submitted! You packed Stubb for the mountains and explained Praiseworthy’s clever plan. Another horn spoon for your field notes."
+ },
+ "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."
+}

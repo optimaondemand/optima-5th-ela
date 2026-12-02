@@ -1,0 +1,24 @@
+{
+ "pre": "g5ela-29-vr",
+ "voice": "1Mx54eW85zYpnx1WfIdU",
+ "folder": "mason",
+ "model": "eleven_v4",
+ "status": "deferred until Bethany says to add clips",
+ "clips": {
+  "brief": {
+   "file": "assets/audio/guide/mason/g5ela-29-vr-brief.mp3",
+   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 14, the partners get ready to head into the mountains. [amused] Jack has to learn to ride a proud little burro named Stubb, who sometimes thinks he is a mule. Today you’ll pack Stubb up for the trip. Then tell me about Praiseworthy’s plan to win a fight he never asked for.",
+   "transcript": "Welcome to your Story Expedition. I’m Mason. In Chapter 14, the partners get ready to head into the mountains. Jack has to learn to ride a proud little burro named Stubb, who sometimes thinks he is a mule. Today you’ll pack Stubb up for the trip. Then tell me about Praiseworthy’s plan to win a fight he never asked for."
+  },
+  "alt": {
+   "file": "assets/audio/guide/mason/g5ela-29-vr-alt.mp3",
+   "prompt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. A boy and a burro spend Chapter 14 figuring each other out. Sort each moment. Is it Jack, or is it Stubb? Then plan your 2 sentences.",
+   "transcript": "No headset today? That’s fine. Field Notes Day works just as well. A boy and a burro spend Chapter 14 figuring each other out. Sort each moment. Is it Jack, or is it Stubb? Then plan your 2 sentences."
+  },
+  "saved": {
+   "file": "assets/audio/guide/mason/g5ela-29-vr-saved.mp3",
+   "prompt": "[pleased] Video submitted! You packed Stubb for the mountains and explained Praiseworthy’s clever plan. Another horn spoon for your field notes.",
+   "transcript": "Video submitted! You packed Stubb for the mountains and explained Praiseworthy’s clever plan. Another horn spoon for your field notes."
+  }
+ }
+}
