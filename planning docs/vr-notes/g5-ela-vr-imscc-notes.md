@@ -15,5 +15,6 @@ Canvas name is always `<W>.2 VR · <Title>` with a middle dot — the headset's 
 | 24 | 24.2 VR · The Choctaw Four | https://optimaondemand.github.io/optima-5th-ela/vr-24.html | ON | ON |
 | 25 | 25.2 VR · Two Stowaways | https://optimaondemand.github.io/optima-5th-ela/vr-25.html | ON | ON |
 | 26 | 26.2 VR · The Secret Shortcut | https://optimaondemand.github.io/optima-5th-ela/vr-26.html | ON | ON |
+| 27 | 27.2 VR · A Barbershop on the Porch | https://optimaondemand.github.io/optima-5th-ela/vr-27.html | ON | ON |
 
 Add a row for every week built.

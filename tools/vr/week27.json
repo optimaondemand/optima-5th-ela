@@ -1,0 +1,94 @@
+{
+ "week": 27,
+ "day": 2,
+ "bookId": "btghs",
+ "book": "By the Great Horn Spoon!",
+ "chapters": "Chapter 8",
+ "title": "A Barbershop on the Porch",
+ "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "map": "Western Town",
+ "mapFilter": "Western Town",
+ "minutes": 15,
+ "banner": "porch-town",
+ "variety": {"hook": "postcard", "task": "shop", "mechanic": "fix the word"},
+ "token": {
+  "name": "horn spoon",
+  "art": "spoon",
+  "line": "Only Story Expedition travelers earn this one. In Chapter 8, a very hairy miner says the saying in the book’s title."
+ },
+ "journal": {
+  "kicker": "A postcard from Mason",
+  "h": "Greetings from San Francisco!",
+  "body": [
+   "Dear expedition team, Jack and Praiseworthy have just landed in the fastest growing city in the world. They have $38 and no way to pay for the trip to the mines.",
+   "Prices here are wild. Water costs a dollar a bucket, and some laundries send shirts all the way to China to be washed.",
+   "Praiseworthy does not panic. He picks up a pair of shears. Today’s expedition: build his barbershop on the hotel porch."
+  ],
+  "sign": "Mason",
+  "word": "<b>Shears</b>: big, heavy scissors. Praiseworthy uses them to start a one man barbershop."
+ },
+ "mission": {
+  "h": "Build Praiseworthy’s barbershop on the hotel porch",
+  "p": "Set up a one man barbershop, with a pan ready to catch the hair. Then explain how one very hairy customer helps solve the money problem."
+ },
+ "job": "Build the barbershop in VR",
+ "groups": [
+  {"k": "shop", "h": "The barbershop"},
+  {"k": "money", "h": "The money problem"}
+ ],
+ "models": [
+  {"name": "Log Cabin - Porch (with Roof)", "is": "the hotel porch", "group": "shop"},
+  {"name": "Rocking Chair (Optima Domi)", "is": "the barber chair", "group": "shop"},
+  {"name": "Gold Pan", "is": "the pan that catches every lock of hair", "group": "shop"},
+  {"name": "Water Barrel", "is": "water, at a dollar a bucket", "group": "money"},
+  {"name": "Dollar Sign", "is": "the $38 they arrive with", "group": "money"}
+ ],
+ "steps": {
+  "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build the shop:<ol class=\"road-order\"><li><b>The barbershop:</b> the porch, the chair on it, and the gold pan right under the chair.</li><li><b>The money problem:</b> the water barrel and the dollar sign at the edge of the porch.</li></ol>",
+  "say": "Stand beside the barber chair. Practice saying these 2 sentences out loud:",
+  "frame": "“Quartz Jackson wants every lock of hair saved because ___. This helps Jack and Praiseworthy because ___.”",
+  "extra": "Put a <b>Gold Nugget</b> in the gold pan. It stands for the gold dust that was hiding in Quartz Jackson’s whiskers. This step earns your horn spoon.",
+  "extraModels": ["Gold Nugget"],
+  "fits": "the porch, the chair and the pan"
+ },
+ "points": "Your video is 30 seconds or less. It shows your barbershop, and you say 2 sentences: why Quartz Jackson wants his hair saved, and how that helps Jack and Praiseworthy.",
+ "alt": {
+  "h": "Fix the field notes",
+  "job": "Fix 6 spellings",
+  "p": "I was so excited about Chapter 8 that I made a spelling mistake in every note. Tap the word that is spelled wrong to fix it.",
+  "game": "choice",
+  "mode": "fix",
+  "clue": "🔎 <b>Clue:</b> say each word in your head, then look closely. Does it look the way it sounds? One word in each note is spelled wrong.",
+  "miss": "That word is spelled right. Look for the one that is not.",
+  "win": "✓ All fixed! Every note is spelled right now. Now plan your 2 sentences.",
+  "tally": "fixed",
+  "cards": [
+   {"ch": "Arriving", "t": "Jack and Praiseworthy arive in San Francisco with $38.", "bad": "arive", "good": "arrive", "why": "Arrive has a double r."},
+   {"ch": "A new job", "t": "Praiseworthy picks up a pair of sheers and becomes a barber.", "bad": "sheers", "good": "shears", "why": "Sheer and shear sound the same. Shears are what you cut hair with."},
+   {"ch": "The customer", "t": "Quartz Jackson is a very hairey miner.", "bad": "hairey", "good": "hairy", "why": "Hair plus y makes hairy. No extra e."},
+   {"ch": "The odd request", "t": "He wants every lock of hair cawt as it falls.", "bad": "cawt", "good": "caught", "why": "Caught is spelled with augh, like taught."},
+   {"ch": "Panning", "t": "The water in the pan turns browne from the dirt in his whiskers.", "bad": "browne", "good": "brown", "why": "Brown has no e at the end."},
+   {"ch": "The surprise", "t": "At the bottom of the pan, Jack sees gold dusst!", "bad": "dusst", "good": "dust", "why": "Dust has just one s."}
+  ]
+ },
+ "write": {
+  "q": "In <b>2 sentences</b>, explain why Quartz Jackson wants <b>every lock of hair saved</b>, and how that helps Jack and Praiseworthy with their <b>money problem</b>.",
+  "chips": [
+   {"k": "hair", "t": "the hair", "rx": "\\b(hair|whiskers?|beard|locks?|haircut)\\b"},
+   {"k": "gold", "t": "the gold", "rx": "\\b(gold|dust|pan\\w*|money|rich)\\b"},
+   {"k": "why", "t": "because", "rx": "\\b(because|since|so)\\b"}
+  ],
+  "starters": [
+   "Quartz Jackson wants every lock of hair saved because ___.",
+   "This helps Jack and Praiseworthy because ___."
+  ]
+ },
+ "playtestPara": "Quartz Jackson wants every lock of hair saved because gold dust is hiding in his whiskers. This helps Jack and Praiseworthy because the gold dust in the pan gives them money for the trip.",
+ "scripts": {
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 8, Jack and Praiseworthy land in San Francisco with thirty eight dollars and a big money problem. [amused] So Praiseworthy, the very proper butler, opens a barbershop on a hotel porch. Today you’ll build it. Then tell me how one very hairy customer changes everything.",
+  "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. I got so excited about Chapter 8 that I made a spelling mistake in every note. Find the word that is spelled wrong and tap it. Then plan your 2 sentences.",
+  "saved": "[pleased] Video submitted! You built the barbershop and explained how a haircut turned into gold. Another horn spoon for your field notes."
+ },
+ "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."
+}

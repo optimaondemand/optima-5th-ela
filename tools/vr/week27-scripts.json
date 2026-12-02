@@ -1,0 +1,24 @@
+{
+ "pre": "g5ela-27-vr",
+ "voice": "1Mx54eW85zYpnx1WfIdU",
+ "folder": "mason",
+ "model": "eleven_v4",
+ "status": "deferred until Bethany says to add clips",
+ "clips": {
+  "brief": {
+   "file": "assets/audio/guide/mason/g5ela-27-vr-brief.mp3",
+   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 8, Jack and Praiseworthy land in San Francisco with thirty eight dollars and a big money problem. [amused] So Praiseworthy, the very proper butler, opens a barbershop on a hotel porch. Today you’ll build it. Then tell me how one very hairy customer changes everything.",
+   "transcript": "Welcome to your Story Expedition. I’m Mason. In Chapter 8, Jack and Praiseworthy land in San Francisco with thirty eight dollars and a big money problem. So Praiseworthy, the very proper butler, opens a barbershop on a hotel porch. Today you’ll build it. Then tell me how one very hairy customer changes everything."
+  },
+  "alt": {
+   "file": "assets/audio/guide/mason/g5ela-27-vr-alt.mp3",
+   "prompt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. I got so excited about Chapter 8 that I made a spelling mistake in every note. Find the word that is spelled wrong and tap it. Then plan your 2 sentences.",
+   "transcript": "No headset today? That’s fine. Field Notes Day works just as well. I got so excited about Chapter 8 that I made a spelling mistake in every note. Find the word that is spelled wrong and tap it. Then plan your 2 sentences."
+  },
+  "saved": {
+   "file": "assets/audio/guide/mason/g5ela-27-vr-saved.mp3",
+   "prompt": "[pleased] Video submitted! You built the barbershop and explained how a haircut turned into gold. Another horn spoon for your field notes.",
+   "transcript": "Video submitted! You built the barbershop and explained how a haircut turned into gold. Another horn spoon for your field notes."
+  }
+ }
+}
