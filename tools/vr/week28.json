@@ -1,0 +1,289 @@
+{
+ "week": 28,
+ "day": 2,
+ "bookId": "btghs",
+ "book": "By the Great Horn Spoon!",
+ "chapters": "Chapter 11",
+ "title": "Hangtown at Last",
+ "guide": {
+  "name": "Mason",
+  "initials": "M",
+  "color": "#1F3F7A",
+  "folder": "mason",
+  "photo": "assets/companions/mason-v2.jpg",
+  "voice": "1Mx54eW85zYpnx1WfIdU"
+ },
+ "map": "Tranquil Forest",
+ "mapFilter": "Tranquil",
+ "minutes": 15,
+ "banner": "gold-creek",
+ "variety": {
+  "hook": "word card",
+  "task": "work site",
+  "mechanic": "clue reveal"
+ },
+ "token": {
+  "name": "horn spoon",
+  "art": "spoon",
+  "line": "Only Story Expedition travelers earn this one. It comes from the saying in the book’s title: By the Great Horn Spoon!"
+ },
+ "journal": {
+  "kicker": "Mason’s word card",
+  "h": "A new name in the diggings",
+  "body": [
+   "After 15,000 miles, Jack finally reaches the gold diggings. On his first day, he gets something he did not expect: a new name.",
+   ">Jamoka Jack|the name a miner gives Jack, Chapter 11",
+   "*Jack forces down a can of terrible coffee.",
+   "*Why? He is afraid the miner will take the name back if he does not drink it all.",
+   "Today’s expedition: build Jack’s first day at the diggings."
+  ],
+  "sign": "Mason",
+  "word": "<b>Hangtown</b>: the gold rush town where Jack and Praiseworthy finally reach the diggings. Its store shacks stand on wood pilings."
+ },
+ "mission": {
+  "h": "Build Jack’s first day at the diggings",
+  "p": "Set up a miner’s work site by the creek. Then explain how the diggings are different from what Jack expected."
+ },
+ "job": "Build the work site in VR",
+ "groups": [
+  {
+   "k": "town",
+   "h": "Hangtown"
+  },
+  {
+   "k": "dig",
+   "h": "The diggings by the creek"
+  }
+ ],
+ "models": [
+  {
+   "name": "Log Cabin - Wall",
+   "is": "a store shack (use 2)",
+   "group": "town"
+  },
+  {
+   "name": "Dog",
+   "is": "one of the many dogs in Hangtown",
+   "group": "town"
+  },
+  {
+   "name": "Pick Axe",
+   "is": "the tool for hard, muddy digging",
+   "group": "dig"
+  },
+  {
+   "name": "Gold Pan",
+   "is": "Praiseworthy’s umbrella, which Pitch-pine Billy turns into a gold pan",
+   "group": "dig"
+  },
+  {
+   "name": "Cup of Coffee",
+   "is": "Jack’s terrible coffee",
+   "group": "dig"
+  }
+ ],
+ "steps": {
+  "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build two spots:<ol class=\"road-order\"><li><b>Hangtown:</b> 2 store shacks and a dog, back from the water.</li><li><b>The diggings:</b> the pick axe, the gold pan and Jack’s coffee, right at the edge of the creek.</li></ol>",
+  "say": "Stand at the edge of the creek. Practice saying these 2 sentences out loud:",
+  "frame": "“Jack expected the diggings to be ___. Instead, ___.”",
+  "extra": "Put a tiny <b>Gold Nugget (Physics)</b> in the gold pan. By the end of the chapter, the partners have a thimbleful of gold. It is small, but it is a start. This step earns your horn spoon.",
+  "extraModels": [
+   "Gold Nugget (Physics)"
+  ],
+  "fits": "the shacks and the diggings"
+ },
+ "points": "Your video is 30 seconds or less. It shows Hangtown and the diggings, and you say 2 sentences: what Jack expected, and one detail that shows what the diggings are really like.",
+ "alt": {
+  "h": "Diggings detective",
+  "job": "Solve 6 riddles",
+  "p": "Every answer is a person, place or thing from Chapter 11. Each riddle starts with one clue. Show more clues if you need them.",
+  "game": "choice",
+  "mode": "mystery",
+  "clue": "🔎 <b>Clue:</b> try to solve each riddle with just one clue. If you are stuck, show the next clue. The last clue is the biggest hint.",
+  "miss": "Not that one. Show the next clue and try again.",
+  "win": "✓ All solved! You know your way around the diggings. Now plan your 2 sentences.",
+  "tally": "solved",
+  "cards": [
+   {
+    "ch": "Riddle 1",
+    "clues": [
+     "It is a place, so it starts with a capital letter.",
+     "Its store shacks stand on wood pilings, and dogs run everywhere.",
+     "It is the town where Jack finally reaches the diggings."
+    ],
+    "opts": [
+     {
+      "k": "sf",
+      "t": "San Francisco"
+     },
+     {
+      "k": "hangtown",
+      "t": "Hangtown"
+     },
+     {
+      "k": "boston",
+      "t": "Boston"
+     }
+    ],
+    "ans": "hangtown",
+    "why": "Hangtown is muddy and busy, not much like Jack’s dream."
+   },
+   {
+    "ch": "Riddle 2",
+    "clues": [
+     "Praiseworthy has carried it since Chapter 1.",
+     "It is black, and he never travels without it.",
+     "Pitch-pine Billy uses it as a gold pan!"
+    ],
+    "opts": [
+     {
+      "k": "hat",
+      "t": "bowler hat"
+     },
+     {
+      "k": "gloves",
+      "t": "white gloves"
+     },
+     {
+      "k": "umbrella",
+      "t": "umbrella"
+     }
+    ],
+    "ans": "umbrella",
+    "why": "Praiseworthy watches with a kind of quiet horror."
+   },
+   {
+    "ch": "Riddle 3",
+    "clues": [
+     "Jack thinks it tastes terrible.",
+     "He forces down mouthful after mouthful.",
+     "He drinks the whole can so the miner will not take back his new name."
+    ],
+    "opts": [
+     {
+      "k": "coffee",
+      "t": "coffee"
+     },
+     {
+      "k": "soup",
+      "t": "soup"
+     },
+     {
+      "k": "water",
+      "t": "creek water"
+     }
+    ],
+    "ans": "coffee",
+    "why": "Jack wants to belong in the diggings."
+   },
+   {
+    "ch": "Riddle 4",
+    "clues": [
+     "It is a new name.",
+     "A miner gives it to Jack.",
+     "Jack wants to keep it, because it makes him feel like a real miner."
+    ],
+    "opts": [
+     {
+      "k": "master",
+      "t": "Master Jack"
+     },
+     {
+      "k": "jamoka",
+      "t": "Jamoka Jack"
+     },
+     {
+      "k": "bullwhip",
+      "t": "Bullwhip"
+     }
+    ],
+    "ans": "jamoka",
+    "why": "That is why Jack drains the can of coffee."
+   },
+   {
+    "ch": "Riddle 5",
+    "clues": [
+     "Praiseworthy will not skip it.",
+     "Jack wants to rush to the diggings instead.",
+     "Praiseworthy insists on eating it before they visit the diggings."
+    ],
+    "opts": [
+     {
+      "k": "lunch",
+      "t": "lunch"
+     },
+     {
+      "k": "nap",
+      "t": "a nap"
+     },
+     {
+      "k": "bath",
+      "t": "a bath"
+     }
+    ],
+    "ans": "lunch",
+    "why": "Praiseworthy’s patience drives Jack a little crazy."
+   },
+   {
+    "ch": "Riddle 6",
+    "clues": [
+     "It is very small, but it is a start.",
+     "It is what the partners came all this way to find.",
+     "By the end of Chapter 11, they have a thimbleful of it."
+    ],
+    "opts": [
+     {
+      "k": "gold",
+      "t": "gold"
+     },
+     {
+      "k": "sand",
+      "t": "sand"
+     },
+     {
+      "k": "coffee",
+      "t": "coffee"
+     }
+    ],
+    "ans": "gold",
+    "why": "Two months are left, and Aunt Arabella’s house is still at stake."
+   }
+  ]
+ },
+ "write": {
+  "q": "In <b>2 sentences</b>, explain how the diggings are <b>different from what Jack expected</b>. Give <b>one detail from Chapter 11</b>.",
+  "chips": [
+   {
+    "k": "expect",
+    "t": "what he expected",
+    "rx": "\\b(expect\\w*|dream\\w*|thought|imagin\\w*|hoped|rich|easy)\\b"
+   },
+   {
+    "k": "detail",
+    "t": "a detail",
+    "rx": "\\b(icy|ice|cold|mud\\w*|coffee|umbrella|thimble\\w*|dogs?|feet|hard|work|lunch|hangtown)\\b"
+   },
+   {
+    "k": "but",
+    "t": "instead",
+    "rx": "\\b(instead|but|actually|really)\\b"
+   }
+  ],
+  "starters": [
+   "Jack expected the diggings to be ___.",
+   "Instead, ___."
+  ]
+ },
+ "playtestPara": "Jack expected the diggings to make him rich fast. Instead, he gets icy feet, terrible coffee and only a thimbleful of gold.",
+ "scripts": {
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. After fifteen thousand miles, Jack finally reaches the gold diggings. [amused] It is cold, it is muddy, and the coffee is terrible. But he gets a brand new name. Today you’ll build his first day in the diggings. Then tell me how it is different from what Jack expected.",
+  "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Today you’re a diggings detective. Each riddle starts with one clue. Try to solve it fast, or show more clues if you need them. Then plan your 2 sentences.",
+  "saved": "[pleased] Video submitted! You built Jack’s first day in the diggings and explained the gap between his dream and the real thing. Another horn spoon for your field notes."
+ },
+ "labels": {
+  "brief": "Mason · today’s expedition",
+  "alt": "Mason · Field Notes Day",
+  "saved": "Video submitted!"
+ },
+ "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."
+}

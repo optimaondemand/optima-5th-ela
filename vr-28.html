@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Optima Academy Online – G5 ELA 28.2 VR · Hangtown at Last</title>
+<!--
+  28.2 VR · Hangtown at Last · By the Great Horn Spoon!, Chapter 11. Guide: Mason (folder mason, voice 1Mx54eW85zYpnx1WfIdU; audio deferred). Map: Tranquil Forest. Models: Log Cabin - Wall, Dog, Pick Axe, Gold Pan, Cup of Coffee. Step 5: Gold Nugget (Physics). Field Notes Day game: choice. Token: horn spoon.
+  Built by tools/vr/build_vr.py from tools/vr/week28.json. Edit the JSON, not this file.
+-->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0E1C42;--gold:#C7922C;--cream:#FFF3DC;--paper:#FFFDF7;--ink:#2B1D12;--soft:#4F5A73;--edge:#EBD9AF;--rose:#B5476B;--teal:#1F6F78;--green:#2F7A55;--red:#C8553D}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',Verdana,sans-serif;background:#F3EEE4;color:var(--ink);line-height:1.6}
+.wrap{max-width:920px;margin:0 auto;background:#FBF8F2;min-height:100vh;box-shadow:0 0 40px rgba(43,29,18,.06);overflow:hidden}
+img{max-width:100%}button{font-family:inherit}
+h2,h3,.hd-title{font-family:'Lora',Georgia,serif}
+.hd{background:linear-gradient(135deg,#0E1C42,#1B2C5E 60%,#0E1C42);border-bottom:5px solid var(--gold);padding:14px 22px;display:flex;align-items:center;gap:14px}
+.hd-logo{width:46px;height:46px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hd-logo img{width:40px;height:32px}
+.hd-org{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#C9D2EE;font-weight:800}
+.hd-title{font-size:25px;color:#fff;font-weight:700;line-height:1.2}
+.hd-sub{font-size:13px;color:#C9D2EE;margin-top:3px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.hd-sub b{color:#fff}
+.wk{background:var(--cream);color:var(--navy);font-weight:900;font-size:11px;letter-spacing:1px;padding:2px 8px;border-radius:4px;transform:rotate(-2deg);display:inline-block}
+.banner{border-bottom:4px solid var(--gold);background:#F6D7C3;line-height:0}
+.banner svg{width:100%;height:auto;display:block}
+main{padding:22px 22px 40px}
+.card{background:var(--paper);border:2px solid #EADFCB;border-radius:18px;box-shadow:0 2px 12px rgba(43,29,18,.06);margin:0 0 22px}
+.card-pad{padding:18px 22px}
+.kicker{font-size:11px;font-weight:900;letter-spacing:1.4px;text-transform:uppercase;color:#8A6420}
+h2{font-size:23px;color:var(--navy);line-height:1.25;margin:2px 0 8px;font-weight:700}
+h3{font-size:19px;color:var(--navy);margin:0 0 6px;font-weight:700}
+p{font-size:17px;color:var(--soft);line-height:1.7;margin-bottom:10px}
+p:last-child{margin-bottom:0}
+.media{margin:0 0 18px}
+.vslot-ph{display:none}html.review .vslot-ph.on{display:block;border:2px dashed #C9B489;border-radius:12px;padding:10px 14px;font-size:13px;color:#7A6A55;margin-bottom:10px}
+.vid video{width:100%;border-radius:12px;display:block;background:#000}
+.cc-btn{margin-top:6px;background:#fff;border:1.5px solid #C9B489;border-radius:999px;padding:3px 12px;font-weight:800;font-size:12px;cursor:pointer}
+.cc-btn[aria-pressed="true"]{background:var(--navy);color:#fff}
+/* guide clip */
+.radio{display:flex;gap:14px;align-items:center;background:var(--cream);border:1.5px solid var(--edge);border-radius:14px;padding:10px 14px}
+.radio.hidden{display:none}
+.av{width:62px;height:62px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fff;font:900 22px 'Nunito',sans-serif;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.35),rgba(255,255,255,0) 62%),var(--avc);border:3px solid #fff;box-shadow:0 0 0 2px var(--avc),0 3px 8px rgba(0,0,0,.18);position:relative}
+.av img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.radio.playing .av::after{content:'';position:absolute;inset:-8px;border-radius:50%;border:3px solid var(--gold);animation:ring 1.3s ease-out infinite}
+@keyframes ring{from{opacity:.9;transform:scale(.92)}to{opacity:0;transform:scale(1.18)}}
+.r-body{flex:1;min-width:0}
+.r-who{font:900 12px 'Nunito',sans-serif;color:#8A6420;text-transform:uppercase;letter-spacing:.8px}
+.r-label{font-size:16px;font-weight:900;color:var(--navy);margin:1px 0 5px}
+.r-ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.r-play{background:var(--navy);color:#fff;border:0;border-radius:999px;padding:6px 14px;font:800 14px 'Nunito',sans-serif;cursor:pointer}
+.r-read{background:none;border:0;color:#8A6420;font:800 13px 'Nunito',sans-serif;text-decoration:underline;cursor:pointer}
+.r-tr{display:none;margin-top:8px;font-size:16px;line-height:1.6;background:rgba(255,255,255,.7);border-radius:10px;padding:8px 12px}
+.r-tr.open{display:block}
+.radio.playing .r-tr span:not(.said):not(.now){color:#9C8C70}
+.r-tr span.now{background:#FFE08A;border-radius:4px;box-shadow:0 0 0 2px #FFE08A}
+/* postcard */
+.postcard{display:grid;grid-template-columns:1.25fr .9fr;gap:0;background:#FFFBF1;border:2px solid #E5D3AE;border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(43,29,18,.10);transform:rotate(-.6deg);margin:0 0 22px}
+.pc-l{padding:18px 22px;border-right:2px dashed #D9C49A}
+.pc-l p{font-family:'Lora',Georgia,serif;font-style:italic;color:#3D2E1E;font-size:18px}
+.pc-sign{font-family:'Lora',Georgia,serif;font-style:italic;font-weight:700;color:var(--rose);font-size:20px;text-align:right}
+.pc-r{padding:16px 18px;display:flex;flex-direction:column;gap:12px;background:repeating-linear-gradient(0deg,#FFFBF1 0 30px,#EFE3CA 30px 31px)}
+.pc-stamp{align-self:flex-end;width:74px;height:88px;border:3px dotted #C9B489;background:#F7E7E1;display:flex;align-items:center;justify-content:center;transform:rotate(4deg)}
+.pc-word{background:#fff;border-left:4px solid var(--gold);border-radius:8px;padding:8px 12px;font-size:15px;color:var(--soft)}
+.pc-word b{color:var(--navy)}
+.pc-l blockquote{font-family:'Lora',Georgia,serif;font-style:italic;font-size:19px;color:var(--navy);border-left:4px solid var(--gold);padding:4px 0 4px 12px;margin:4px 0 12px}
+.pc-l blockquote cite{display:block;font-style:normal;font-family:'Nunito',sans-serif;font-size:13px;color:#8A6420;margin-top:2px}
+.pc-list{margin:4px 0 12px 22px;font-family:'Lora',Georgia,serif;font-size:17.5px;color:#3D2E1E;line-height:1.6}
+.pc-list li{margin:2px 0}
+.journal{background:repeating-linear-gradient(0deg,#FFFBF1 0 30px,#EFE3CA 30px 31px)}
+/* path bar */
+.pathbar{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 22px}
+.pb{display:flex;gap:12px;align-items:center;text-align:left;border:2.5px solid #E2D6C4;background:#fff;border-radius:16px;padding:12px 14px;cursor:pointer;color:var(--ink)}
+.pb:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pb-ic{font-size:30px}
+.pb-t b{display:block;font-size:17px;color:var(--navy)}
+.pb-t small{display:block;font-size:13.5px;color:var(--soft);line-height:1.35}
+.pb[aria-pressed="true"]{border-color:var(--navy);background:var(--navy)}
+.pb[aria-pressed="true"] b{color:#fff}.pb[aria-pressed="true"] small{color:#D6DEF2}
+.alt{display:none}body.path-alt .alt{display:block}body.path-alt .vr-only{display:none}
+/* mission */
+.mission-top{display:flex;gap:14px;align-items:center;padding:18px 22px;border-bottom:2px solid #EFE6D3}
+.mission-ic{font-size:40px}
+.peek{margin-left:auto;text-align:center;flex-shrink:0}
+.peek small{display:block;font-size:12px;font-weight:800;color:#8A6420;line-height:1.2}
+.peek svg{width:70px;height:70px}
+.mission-body{padding:18px 22px}
+.jobline{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;background:#F4F7FD;border:1.5px solid #CBD6EE;border-radius:12px;padding:8px 12px;margin:0 0 12px;font-size:15px}
+.job-k{font-weight:900;color:var(--navy);text-transform:uppercase;font-size:11.5px;letter-spacing:1px;margin-right:4px}
+.job-s{font-weight:800;color:var(--navy)}
+.job-s i{font-style:normal;display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#fff;align-items:center;justify-content:center;font-size:12px;margin-right:5px}
+.job-a{color:#9AA6C4}
+.meter{display:flex;align-items:center;gap:10px;margin:0 0 6px}
+.meter-bar{flex:1;height:10px;background:#EDE5D6;border-radius:999px;overflow:hidden}
+.meter-bar i{display:block;height:100%;width:0;background:var(--green);transition:width .3s}
+.meter b{font-size:14px;color:var(--navy)}
+.steps{list-style:none;margin:6px 0 14px}
+.phase{font-weight:900;color:#8A6420;font-size:12.5px;letter-spacing:1px;text-transform:uppercase;margin:16px 0 6px;display:flex;gap:6px;align-items:center}
+.phase:first-child{margin-top:4px}
+.step{display:flex;gap:12px;align-items:flex-start;background:#fff;border:2px solid #EADFCB;border-radius:14px;padding:12px 14px;margin:0 0 10px}
+.step.done{background:#EEF8F0;border-color:#B8E8CF}
+.chk{width:34px;height:34px;flex-shrink:0;border-radius:9px;border:2.5px solid #C9B489;background:#fff;font-weight:900;font-size:18px;color:#fff;cursor:pointer}
+.step.done .chk{background:var(--green);border-color:var(--green)}
+.chk:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.step-n{font-weight:900;color:var(--navy);font-size:15px}
+.step-t{font-size:16.5px;color:#3E4558;line-height:1.6}
+.step-t b{color:var(--navy)}
+.mlist,.road-order,.sub{margin:8px 0 8px 24px;font-size:17px;line-height:1.7}.mlist b{color:var(--navy)}
+.howto{background:#F4F7FD;border:1.5px solid #CBD6EE;border-radius:10px;padding:8px 12px;margin-top:8px;font-size:15px;color:#3E4558}
+.xtag{display:inline-block;background:var(--gold);color:#fff;font-weight:900;font-size:11px;letter-spacing:.8px;border-radius:999px;padding:1px 9px;margin-right:6px;text-transform:uppercase}
+.points{background:#FFF8E6;border:1.5px solid #F2D58E;border-radius:12px;padding:10px 14px;margin:12px 0;font-size:15.5px;color:#5A4D3E}
+.points ul{margin:4px 0 0 20px}
+.done-box{display:none;text-align:center;background:linear-gradient(180deg,#FFFDF7,var(--cream));border:2px solid var(--edge);border-radius:16px;padding:16px 18px;margin-top:12px}
+.done-box.show{display:block}
+.done-box svg.keep{width:120px;height:120px;animation:press .7s ease-out}
+@keyframes press{from{transform:scale(1.4) rotate(-12deg);opacity:0}to{transform:none;opacity:1}}
+/* help drawer */
+.helpdrawer{border:2px solid #CBD6EE;border-radius:14px;background:#F8FAFE;margin:12px 0}
+.helpdrawer summary{list-style:none;display:flex;gap:10px;align-items:center;padding:10px 14px;cursor:pointer}
+.helpdrawer summary::-webkit-details-marker{display:none}
+.helpdrawer summary b{display:block;color:var(--navy)}.helpdrawer summary small{display:block;color:var(--soft);font-size:13px}
+.hd-ic{font-size:24px}.hd-chev{margin-left:auto;transition:transform .2s}.helpdrawer[open] .hd-chev{transform:rotate(180deg)}
+.hd-body{padding:4px 14px 14px}
+.hd-frame{position:relative;padding-top:56.25%;background:#0E1C42;border-radius:10px;overflow:hidden}
+.hd-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.hd-cap{font-size:13px;text-align:center;margin-top:4px}
+.hd-note{font-size:14.5px;background:#FFF8E6;border-radius:8px;padding:6px 10px;margin:10px 0}
+.hd-group{font-size:15px;color:var(--navy);margin:14px 0 6px}
+.hd-steps{list-style:none}
+.hd-step{display:grid;grid-template-columns:200px 1fr;gap:12px;align-items:start;background:#fff;border:1.5px solid #E2E8F4;border-radius:10px;padding:8px;margin-bottom:8px}
+.hd-step img{width:100%;border-radius:6px;border:1px solid #DDD}
+.hd-step b{color:var(--navy)}.hd-step p{font-size:14.5px;margin:2px 0 0}
+.hd-n{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:900;align-items:center;justify-content:center;margin-right:6px}
+.hd-alt{font-size:14.5px}
+/* field notes day */
+.alt-note{display:flex;gap:10px;align-items:center;background:#F4F7FD;border-radius:10px;padding:8px 12px;font-size:14.5px;color:#3E4558;margin-top:12px}
+.msg{display:none;margin:10px 0;padding:8px 12px;border-radius:10px;font-weight:700;font-size:15.5px;background:#FDECEA;color:#8A2E22}
+.msg.show{display:block}.msg.ok{background:#EEF8F0;color:#1a6b35}
+.bmark{display:none;margin:12px auto 0;text-align:center}.bmark.show{display:block}
+.bmark svg{width:110px;height:110px;animation:press .7s ease-out}
+.bmark b{display:block;color:var(--navy)}
+.write-q{font-size:17px;color:#3E4558}
+textarea.answer{width:100%;min-height:150px;border:2px solid #E2D6C4;border-radius:12px;padding:10px 12px;font:16.5px/1.6 'Nunito',sans-serif;margin-top:8px;resize:vertical}
+textarea.answer:focus{outline:none;border-color:var(--gold)}
+.counter{font-size:14px;font-weight:800;color:#8A6420;margin:4px 0}.counter.met{color:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+.chips .lbl{font-size:13px;font-weight:800;color:#7A6A55}
+.chip{border:1.5px solid #D0C8BE;border-radius:999px;padding:2px 10px;font-size:13.5px;font-weight:800;color:#7A6A55;background:#fff}
+.chip.on{background:#EEF8F0;border-color:#34B76F;color:#1a6b35}.chip.on::before{content:'✓ '}
+.help-btn{background:none;border:0;color:#8A6420;font-weight:800;text-decoration:underline;cursor:pointer;font-size:14.5px;margin:4px 0}
+.helps{display:none;background:#FFF8E6;border-radius:10px;padding:8px 14px;font-size:15px}.helps.show{display:block}
+.helps ul{margin:4px 0 0 18px}
+.gathered-card{background:#fff;border:2px solid #CBD6EE;border-radius:18px;overflow:hidden;margin:0 0 22px}
+.gathered-header{display:flex;gap:12px;align-items:center;background:var(--navy);color:#fff;padding:12px 18px}
+.gathered-header .ic{font-size:26px}.gathered-header .k{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;color:#C9D2EE;font-weight:800}
+.gathered-header .t{font-family:'Lora',Georgia,serif;font-size:19px;font-weight:700}
+.gathered-body{padding:14px 18px}
+.name-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.name-row label{font-weight:800;color:var(--navy)}
+.name-row input{flex:1 1 200px;border:2px solid #E2D6C4;border-radius:10px;padding:8px 12px;font:16px 'Nunito',sans-serif}
+.name-msg{color:var(--red);font-size:14px;min-height:1em}
+.g-out{white-space:pre-wrap;background:#FAFAF6;border:1px solid #E2E8F4;border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0;max-height:260px;overflow:auto}
+.btn{border:0;border-radius:999px;padding:10px 18px;font-weight:900;font-size:16px;cursor:pointer;background:var(--navy);color:#fff}
+.btn.green{background:var(--green)}
+.turnin{font-size:15px;margin-top:8px}
+.turn-steps{margin:0 0 0 20px;font-size:16px}.turn-steps li{margin:4px 0}
+.timer-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:10px 0}.timer{font-size:22px;color:var(--navy);font-variant-numeric:tabular-nums}.timer.up{color:var(--red)}
+footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px solid #EADFCB}
+.vclue{background:#F4F7FD;border:1.5px solid #CBD6EE;border-radius:10px;padding:8px 12px;font-size:15px;color:#3E4558;margin:0 0 10px}
+.vtally{font-weight:900;color:var(--navy);font-size:14px;margin:0 0 6px}
+.gcards{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gcards.one{grid-template-columns:1fr}
+.gcard{background:#fff;border:2px solid #E2D6C4;border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.gcard.got{background:#EEF8F0;border-color:#B8E8CF}
+.gc-ch{display:block;font-family:'Nunito',sans-serif;font-size:11px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:#8A6420}
+.gc-t{font-family:'Lora',Georgia,serif;font-size:16.5px;color:var(--ink);line-height:1.6}
+.gquote{font-family:'Lora',Georgia,serif;font-style:italic;font-size:17px;color:var(--navy);border-left:4px solid var(--gold);padding:2px 0 2px 10px}
+.gblank{display:inline-block;min-width:70px;border-bottom:2.5px solid var(--gold);text-align:center;color:#C7922C;font-family:'Nunito',sans-serif;font-weight:900}
+.gfill{color:var(--green)}
+.gclues{margin:0 0 0 22px;font-size:16px;color:#3E4558}
+.gclues li{margin:2px 0}
+.gmore{align-self:flex-start;background:none;border:0;color:#8A6420;font-weight:800;text-decoration:underline;cursor:pointer;font-size:14.5px}
+.gc-btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.gbtn{flex:1 1 120px;border:2px solid #E2D6C4;background:#FFFBF1;border-radius:999px;padding:6px 10px;font-weight:800;font-size:14px;color:var(--navy);cursor:pointer}
+.gbtn:hover{border-color:var(--gold)}
+.gbtn.no{border-color:#E7B3A9;background:#FDECEA;color:#8A2E22;text-decoration:line-through}
+.gc-words{line-height:2.2}
+.gword{flex:none;display:inline-block;padding:1px 8px;font:inherit;font-family:'Lora',Georgia,serif;font-size:16px;border-radius:8px;border:1.5px dashed #E2D6C4;background:#fff;color:var(--ink)}
+.gc-why{font-size:14.5px;color:#3E4558}
+@media (max-width:560px){.gcards{grid-template-columns:1fr}}
+.bf-tw{animation:bftw 3s ease-in-out infinite}@keyframes bftw{50%{opacity:.55}}.bf-glint{animation:bfgl 3.5s ease-in-out infinite}@keyframes bfgl{50%{opacity:.3;transform:translateX(6px)}}.bf-drift{animation:bfdr 14s ease-in-out infinite}@keyframes bfdr{50%{transform:translateX(-26px)}}.bf-snow{animation:bfsn 9s linear infinite}@keyframes bfsn{from{transform:translateY(-12px)}to{transform:translateY(12px)}}.bf-rain{animation:bfrn 1.2s linear infinite}@keyframes bfrn{from{transform:translate(4px,-10px)}to{transform:translate(-4px,10px)}}.bf-steam{animation:bfst 3s ease-in-out infinite}@keyframes bfst{50%{opacity:.25;transform:translateY(-6px)}}.bf-flag{animation:bffl 2s ease-in-out infinite;transform-origin:118px -126px}@keyframes bffl{50%{transform:skewY(6deg)}}.bf-spin{animation:none}.bf-wheel{animation:bfwh 12s linear infinite}@keyframes bfwh{to{transform:rotate(360deg)}}
+@media (max-width:700px){.postcard{grid-template-columns:1fr}.pc-l{border-right:0;border-bottom:2px dashed #D9C49A}.groups{grid-template-columns:1fr}.hd-step{grid-template-columns:1fr}.hd-title{font-size:21px}}
+@media (max-width:480px){main{padding:16px 14px 30px}.card-pad,.mission-body,.mission-top{padding:14px}.pathbar{grid-template-columns:1fr}.hd{padding:12px 14px}.peek{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hd">
+  <div class="hd-logo"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" /></div>
+  <div>
+    <div class="hd-org">Optima Academy Online · 5th Grade ELA</div>
+    <div class="hd-title">Hangtown at Last</div>
+    <div class="hd-sub"><span class="wk">WEEK 28</span><span>By the Great Horn Spoon!, Chapter 11 · Guide: <b>Mason</b></span></div>
+  </div>
+</header>
+<div class="banner" aria-hidden="true"><svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tents by a mountain creek and a gold pan with gold dust"><defs><linearGradient id="skgoldcreek" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E9BD3"/><stop offset=".45" stop-color="#8FC1E6"/><stop offset=".8" stop-color="#CFE6F2"/><stop offset="1" stop-color="#EAF4F4"/></linearGradient></defs><rect width="920" height="260" fill="url(#skgoldcreek)"/><path d="M0 260 L0 143 L63 92 L120 159 L182 89 L229 144 L289 71 L353 153 L399 87 L443 152 L488 92 L547 146 L593 99 L646 147 L688 94 L741 150 L803 92 L848 156 L904 56 L920 260Z" fill="#7E8CA8"/><path d="M13 128 L-8 170 L34 170 Z M13 147 L-14 194 L40 194 Z" fill="#3B5A44"/><rect x="11" y="194" width="4" height="7" fill="#4A3325"/><path d="M80 118 L56 164 L103 164 Z M80 139 L49 190 L110 190 Z" fill="#3B5A44"/><rect x="78" y="190" width="4" height="8" fill="#4A3325"/><path d="M134 120 L112 163 L155 163 Z M134 140 L105 187 L162 187 Z" fill="#3B5A44"/><rect x="132" y="187" width="4" height="8" fill="#4A3325"/><path d="M204 115 L179 165 L228 165 Z M204 138 L171 192 L236 192 Z" fill="#3B5A44"/><rect x="202" y="192" width="4" height="9" fill="#4A3325"/><path d="M238 133 L220 168 L255 168 Z M238 149 L214 188 L261 188 Z" fill="#3B5A44"/><rect x="236" y="188" width="4" height="6" fill="#4A3325"/><path d="M266 140 L249 173 L282 173 Z M266 155 L244 191 L287 191 Z" fill="#3B5A44"/><rect x="264" y="191" width="4" height="6" fill="#4A3325"/><path d="M277 124 L257 164 L296 164 Z M277 142 L250 186 L303 186 Z" fill="#3B5A44"/><rect x="275" y="186" width="4" height="7" fill="#4A3325"/><path d="M291 133 L271 172 L310 172 Z M291 151 L265 193 L316 193 Z" fill="#3B5A44"/><rect x="289" y="193" width="4" height="7" fill="#4A3325"/><path d="M459 127 L439 166 L478 166 Z M459 145 L433 188 L484 188 Z" fill="#3B5A44"/><rect x="457" y="188" width="4" height="7" fill="#4A3325"/><path d="M627 115 L603 163 L651 163 Z M627 137 L595 190 L658 190 Z" fill="#3B5A44"/><rect x="625" y="190" width="4" height="9" fill="#4A3325"/><path d="M648 115 L623 165 L672 165 Z M648 138 L615 192 L680 192 Z" fill="#3B5A44"/><rect x="646" y="192" width="4" height="9" fill="#4A3325"/><path d="M678 124 L655 169 L700 169 Z M678 145 L648 194 L707 194 Z" fill="#3B5A44"/><rect x="676" y="194" width="4" height="8" fill="#4A3325"/><path d="M691 142 L673 177 L708 177 Z M691 158 L668 196 L713 196 Z" fill="#3B5A44"/><rect x="689" y="196" width="4" height="6" fill="#4A3325"/><path d="M695 135 L677 170 L712 170 Z M695 151 L672 189 L717 189 Z" fill="#3B5A44"/><rect x="693" y="189" width="4" height="6" fill="#4A3325"/><path d="M789 117 L765 164 L812 164 Z M789 138 L758 190 L819 190 Z" fill="#3B5A44"/><rect x="787" y="190" width="4" height="8" fill="#4A3325"/><path d="M816 140 L798 175 L833 175 Z M816 156 L792 195 L839 195 Z" fill="#3B5A44"/><rect x="814" y="195" width="4" height="6" fill="#4A3325"/><rect x="0" y="200" width="920" height="60" fill="#8A7650"/><g transform="translate(120 212)"><path d="M0 0 L26 -34 L52 0Z" fill="#E9DFC4" stroke="#BFB28E" stroke-width="2"/><path d="M26 -34 L22 0 L30 0Z" fill="#6B5A3E"/></g><g transform="translate(190 216)"><path d="M0 0 L26 -34 L52 0Z" fill="#E9DFC4" stroke="#BFB28E" stroke-width="2"/><path d="M26 -34 L22 0 L30 0Z" fill="#6B5A3E"/></g><g transform="translate(760 214)"><path d="M0 0 L26 -34 L52 0Z" fill="#E9DFC4" stroke="#BFB28E" stroke-width="2"/><path d="M26 -34 L22 0 L30 0Z" fill="#6B5A3E"/></g><path d="M0 222 Q230 212 460 220 T920 218 V260 H0Z" fill="#5E8FB0"/><g class="bf-glint" fill="#FFF3D0" opacity=".6"><rect x="807" y="252" width="31" height="2" rx="1"/><rect x="471" y="230" width="21" height="2" rx="1"/><rect x="242" y="231" width="24" height="2" rx="1"/><rect x="407" y="251" width="36" height="2" rx="1"/><rect x="819" y="242" width="17" height="2" rx="1"/><rect x="551" y="234" width="37" height="2" rx="1"/><rect x="550" y="246" width="20" height="2" rx="1"/><rect x="597" y="244" width="32" height="2" rx="1"/><rect x="476" y="235" width="35" height="2" rx="1"/><rect x="467" y="237" width="28" height="2" rx="1"/><rect x="341" y="244" width="21" height="2" rx="1"/><rect x="281" y="231" width="14" height="2" rx="1"/></g><ellipse cx="465" cy="246" rx="2.8" ry="1.7" fill="#C9952A"/><ellipse cx="485" cy="250" rx="3.9" ry="2.2" fill="#C9952A"/><ellipse cx="446" cy="236" rx="2.6" ry="1.7" fill="#E8B93A"/><ellipse cx="388" cy="245" rx="4.6" ry="2.4" fill="#F5D36B"/><ellipse cx="377" cy="247" rx="2.6" ry="2.7" fill="#E8B93A"/><ellipse cx="468" cy="238" rx="3.5" ry="2.9" fill="#C9952A"/><ellipse cx="454" cy="247" rx="4.5" ry="1.6" fill="#E8B93A"/><ellipse cx="549" cy="239" rx="3.7" ry="2.3" fill="#C9952A"/><ellipse cx="381" cy="239" rx="4.9" ry="1.6" fill="#F5D36B"/><ellipse cx="430" cy="249" rx="4.9" ry="1.7" fill="#C9952A"/><ellipse cx="382" cy="237" rx="2.2" ry="2.0" fill="#C9952A"/><ellipse cx="409" cy="245" rx="2.5" ry="2.4" fill="#E8B93A"/><ellipse cx="471" cy="237" rx="2.4" ry="3.0" fill="#E8B93A"/><ellipse cx="374" cy="248" rx="3.5" ry="2.0" fill="#F5D36B"/><ellipse cx="445" cy="247" rx="4.9" ry="2.7" fill="#F5D36B"/><ellipse cx="526" cy="247" rx="2.6" ry="2.0" fill="#C9952A"/><ellipse cx="388" cy="239" rx="2.2" ry="1.8" fill="#E8B93A"/><ellipse cx="491" cy="246" rx="3.2" ry="2.8" fill="#C9952A"/><g transform="translate(470 244)"><ellipse cx="0" cy="0" rx="40" ry="11" fill="#5B5B5B"/><ellipse cx="0" cy="-3" rx="32" ry="7" fill="#7A7A7A"/><circle cx="-6" cy="-3" r="2.6" fill="#F5D36B"/><circle cx="6" cy="-2" r="1.8" fill="#E8B93A"/><circle cx="1" cy="-5" r="1.4" fill="#F5D36B"/></g></svg></div>
+<main>
+  <section class="media">
+    <div class="vslot-ph" data-ph="vr">🎥 Teacher video slot: assets/video/teacher/g5ela-28-vr.mp4 (+ .jpg, .vtt). Hidden from students until the file exists.</div>
+    <div id="vslot-vr"></div>
+    <div class="vr-only"><div class="radio" data-clip="brief" data-label="Mason · today’s expedition"></div></div>
+  </section>
+
+  <section class="postcard journal" aria-label="Mason’s word card">
+    <div class="pc-l"><div class="kicker">Mason’s word card</div><h2>A new name in the diggings</h2><p>After 15,000 miles, Jack finally reaches the gold diggings. On his first day, he gets something he did not expect: a new name.</p><blockquote>Jamoka Jack<cite>the name a miner gives Jack, Chapter 11</cite></blockquote><ul class="pc-list"><li>Jack forces down a can of terrible coffee.</li><li>Why? He is afraid the miner will take the name back if he does not drink it all.</li></ul><p>Today’s expedition: build Jack’s first day at the diggings.</p><div class="pc-sign">Mason</div></div>
+    <div class="pc-r"><div class="pc-stamp" aria-hidden="true"><svg class="pcs" viewBox="0 0 120 120" width="60" height="60" aria-hidden="true"><rect x="12" y="12" width="96" height="96" rx="6" fill="#FFFBF1" stroke="#E5D3AE" stroke-width="2" transform="rotate(3 60 60)"/><g transform="rotate(-38 60 60)"><ellipse cx="60" cy="34" rx="15" ry="20" fill="#5C4030"/><ellipse cx="60" cy="33" rx="11" ry="15" fill="#8A6448"/><ellipse cx="56" cy="28" rx="4" ry="6" fill="#B58D6A" opacity=".8"/><path d="M57 52 Q55 80 60 98 Q65 80 63 52Z" fill="#6B4A36"/><path d="M58 62 H62 M58 72 H62 M59 82 H61" stroke="#3A2618" stroke-width="1.5"/></g><rect x="40" y="6" width="40" height="13" fill="#F2E3B8" opacity=".85" transform="rotate(5 60 12)"/></svg></div><div class="pc-word"><b>Hangtown</b>: the gold rush town where Jack and Praiseworthy finally reach the diggings. Its store shacks stand on wood pilings.</div></div>
+  </section>
+
+  <div class="pathbar" role="group" aria-label="Choose how you will do this activity">
+    <button type="button" class="pb" id="pb-vr"><span class="pb-ic">🥽</span><span class="pb-t"><b>Story Expedition</b><small>Use your headset and earn a horn spoon</small></span></button>
+    <button type="button" class="pb" id="pb-alt"><span class="pb-ic">📓</span><span class="pb-t"><b>No headset today?</b><small>Do Field Notes Day on your computer</small></span></button>
+  </div>
+
+  <section class="card vr-only" id="vr">
+    <div class="mission-top">
+      <div class="mission-ic" aria-hidden="true">🥽</div>
+      <div><div class="kicker">Story Expedition · about 15 minutes</div><h2>Build Jack’s first day at the diggings</h2><p>Set up a miner’s work site by the creek. Then explain how the diggings are different from what Jack expected.</p></div>
+      <div class="peek" aria-hidden="true"><svg class="peekart" viewBox="0 0 120 120" width="70" height="70" aria-hidden="true"><rect x="12" y="12" width="96" height="96" rx="6" fill="#FFFBF1" stroke="#E5D3AE" stroke-width="2" transform="rotate(3 60 60)"/><g transform="rotate(-38 60 60)"><ellipse cx="60" cy="34" rx="15" ry="20" fill="#5C4030"/><ellipse cx="60" cy="33" rx="11" ry="15" fill="#8A6448"/><ellipse cx="56" cy="28" rx="4" ry="6" fill="#B58D6A" opacity=".8"/><path d="M57 52 Q55 80 60 98 Q65 80 63 52Z" fill="#6B4A36"/><path d="M58 62 H62 M58 72 H62 M59 82 H61" stroke="#3A2618" stroke-width="1.5"/></g><rect x="40" y="6" width="40" height="13" fill="#F2E3B8" opacity=".85" transform="rotate(5 60 12)"/></svg><small>Horn spoon</small></div>
+    </div>
+    <div class="mission-body">
+      <div class="jobline"><span class="job-k">Your job</span><span class="job-s"><i>1</i>Build the work site in VR</span><span class="job-a">→</span><span class="job-s"><i>2</i>Record a 30 second video</span><span class="job-a">→</span><span class="job-s"><i>3</i>Submit it to Canvas</span></div>
+      <div class="meter"><div class="meter-bar"><i id="vr-bar"></i></div><b id="vr-count">0 of 7 steps</b></div>
+      <p style="font-size:15px">Tap the box next to each step when you finish it.</p>
+      <ol class="steps" id="vr-steps">
+        <li class="phase">🖥️ Before you put on your headset</li>
+        <li class="step"><button class="chk" type="button" aria-label="Mark step 1 done"></button><div><div class="step-n">Step 1 · Know your models</div><div class="step-t">You need these models. In VR, type the first word in the <b>Filter models</b> box.<p style="margin:8px 0 0;font-size:15px"><b>Hangtown</b></p><ol class="mlist"><li><b>Log Cabin (Wall)</b>: a store shack (use 2)</li><li><b>Dog</b>: one of the many dogs in Hangtown</li></ol><p style="margin:8px 0 0;font-size:15px"><b>The diggings by the creek</b></p><ol class="mlist"><li><b>Pick Axe</b>: the tool for hard, muddy digging</li><li><b>Gold Pan</b>: Praiseworthy’s umbrella, which Pitch-pine Billy turns into a gold pan</li><li><b>Cup of Coffee</b>: Jack’s terrible coffee</li></ol>This list is also in VR: open your menu, click the <b>Canvas</b> tab, then pick our assignment.</div></div></li>
+        <li class="phase">🥽 In VR</li>
+        <li class="step"><button class="chk" type="button" aria-label="Mark step 2 done"></button><div><div class="step-n">Step 2 · Go in</div><div class="step-t"><div class="howto" style="margin:0 0 8px">🔗 <b>First time?</b> Connect Canvas at <a href="https://xr.optimaed.com" target="_blank" rel="noopener">xr.optimaed.com</a> first. See <b>Having trouble in VR?</b> below.</div><ol class="sub"><li>Put on your headset. Open the <b>On-Demand</b> app.</li><li>Click <b>Explore</b>. Type <b>Tranquil</b> in the <b>Filter environments</b> box.</li><li>Click <b>Tranquil Forest</b>, then <b>Begin Solo</b>.</li></ol></div></div></li>
+        <li class="step"><button class="chk" type="button" aria-label="Mark step 3 done"></button><div><div class="step-n">Step 3 · Build it</div><div class="step-t">Open your menu (top button, right controller) and click <b>Models</b>. Build two spots:<ol class="road-order"><li><b>Hangtown:</b> 2 store shacks and a dog, back from the water.</li><li><b>The diggings:</b> the pick axe, the gold pan and Jack’s coffee, right at the edge of the creek.</li></ol><div class="howto">✋ <b>To move a model:</b> grab it with the <b>palm trigger</b> (under your middle finger). Use <b>both</b> palm triggers to make it bigger or smaller.</div></div></div></li>
+        <li class="step"><button class="chk" type="button" aria-label="Mark step 4 done"></button><div><div class="step-n">Step 4 · Practice your 2 sentences</div><div class="step-t">Stand at the edge of the creek. Practice saying these 2 sentences out loud:<div class="howto">🗣 “Jack expected the diggings to be ___. Instead, ___.”</div></div></div></li>
+        <li class="step"><button class="chk" type="button" aria-label="Mark step 5 done"></button><div><div class="step-n">Step 5 · Earn your horn spoon</div><div class="step-t"><span class="xtag">VR only</span>Put a tiny <b>Gold Nugget (Physics)</b> in the gold pan. By the end of the chapter, the partners have a thimbleful of gold. It is small, but it is a start. This step earns your horn spoon.</div></div></li>
+        <li class="step"><button class="chk" type="button" aria-label="Mark step 6 done"></button><div><div class="step-n">Step 6 · Record and submit</div><div class="step-t"><ol class="sub"><li>Stand back so you can see the shacks and the diggings.</li><li>Open your menu. Click <b>Library</b>, then <b>Camera</b>, then <b>Video</b>.</li><li>Record. Show your build and say your 2 sentences. Stop by <b>30 seconds</b>.</li><li>Click the <b>Canvas</b> tab. Pick <b>28.2 VR · Hangtown at Last</b>.</li><li>Click <b>Choose from My Files</b>. Pick your video. Click <b>Use this file</b>.</li><li>Click <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</li></ol><div class="howto">📌 This video is the only thing you turn in. Want to fix it? Record again and submit again.</div></div></div></li>
+        <li class="phase">✅ After</li>
+        <li class="step"><button class="chk" type="button" aria-label="Mark step 7 done"></button><div><div class="step-n">Step 7 · Check and leave</div><div class="step-t"><ol class="sub"><li>Press the <b>Meta button</b> on your right controller. Click <b>Quit</b>.</li><li>Open the Canvas assignment. Check that your video is there.</li></ol>Not there? Open <b>Having trouble in VR?</b> below.</div></div></li>
+      </ol>
+      <details class="helpdrawer" id="vr-help"><summary><span class="hd-ic">🛟</span><span><b>Having trouble in VR?</b><small>Steps with pictures, and a how-to video</small></span><span class="hd-chev" aria-hidden="true">▾</span></summary><div class="hd-body"><div class="hd-video"><div class="hd-frame" data-src="https://www.youtube-nocookie.com/embed/slDH-WN4scY?rel=0"></div><p class="hd-cap">How-to video: Optima On-Demand and Canvas</p></div><p class="hd-note">These pictures come from other maps. Your map will be <b>Tranquil Forest</b>, but the buttons are the same.</p><h4 class="hd-group">🖥️ First time only: connect Canvas (on your computer)</h4><ol class="hd-steps"><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-01-login.jpg" alt="The Optima On Demand login page, with the Sign In button circled."><div><span class="hd-n">1</span><b>Log in</b><p>Go to <a href="https://xr.optimaed.com" target="_blank" rel="noopener">xr.optimaed.com</a> on your computer. Log in with the same login you use in VR.</p></div></li><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-02-authorize.jpg" alt="The Canvas box that asks to connect, with the Authorize button circled."><div><span class="hd-n">2</span><b>Connect to Canvas</b><p>Click <b>Connect to Canvas</b>. Log in with your usual Canvas username and password, then click <b>Authorize</b>. You will see <b>Canvas connection completed</b>.</p></div></li><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-03-connected.jpg" alt="The Canvas page on the website, with the Canvas button and the list of assignments circled."><div><span class="hd-n">3</span><b>Find our class</b><p>Click <b>Canvas</b> on the left and pick our class. Our assignments show up. You only do this part one time.</p></div></li></ol><h4 class="hd-group">📄 Only if the assignment has a file</h4><ol class="hd-steps"><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-04-upload.jpg" alt="The Upload file box, with the Upload File button circled."><div><span class="hd-n">4</span><b>Get the file ready</b><p>Open the assignment and click <b>Open in Canvas</b> to download the file. Then click <b>My Files</b> and <b>Upload File</b>.</p></div></li></ol><h4 class="hd-group">🥽 In the headset</h4><ol class="hd-steps"><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-05-explore.jpg" alt="The Explore tab in the headset, with the tab and the filter box circled."><div><span class="hd-n">5</span><b>Explore tab</b><p>Put on your headset. Click the <b>Explore</b> tab and type the map’s name in <b>Filter environments</b>.</p></div></li><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-06-begin-solo.jpg" alt="A map is picked and the Begin Solo button is circled."><div><span class="hd-n">6</span><b>Begin Solo</b><p>Click the map, then click <b>Begin Solo</b>.</p></div></li><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-07-canvas.jpg" alt="The Canvas tab in the headset, with the tab and the assignment box circled."><div><span class="hd-n">7</span><b>Read the assignment</b><p>Press the <b>top button on your right controller</b> to open your menu. Click the <b>Canvas</b> tab and pick our assignment to read the directions. Tip: point at a mint side grip and squeeze to pull the tablet to your hand.</p></div></li><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-08-models.jpg" alt="The Models tab open in an ocean map, with a list of models."><div><span class="hd-n">8</span><b>Bring out the models</b><p>Click <b>Models</b>. Type the exact name in the search box, or scroll with your thumbstick. Click a model to bring it out.</p></div></li><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-08b-move.jpg" alt="A controller moving a fish model in an ocean map."><div><span class="hd-n">9</span><b>Move and resize</b><p>Grab a model with the <b>palm trigger</b>. Turn and move it with the thumbstick. Use <b>both</b> palm triggers to make it bigger or smaller.</p></div></li><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-09-placed.jpg" alt="A picture file placed in an ocean map."><div><span class="hd-n">10</span><b>Need a file?</b><p>Click <b>Library</b>, then <b>Files</b>. Pick your file to place it in the world, next to your model.</p></div></li><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-10-camera.jpg" alt="The Library camera, with the Height slider circled."><div><span class="hd-n">11</span><b>Record a video</b><p>Click <b>Library</b>, then <b>Camera</b>. Move the tablet until your whole scene fits. Slide <b>Height</b> or the zoom bar if you need to. Switch to <b>Video</b> and start recording. Say your 2 sentences, then stop at 30 seconds or less.</p></div></li><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-11-choose.jpg" alt="The My Files list in the headset, with the newest file circled."><div><span class="hd-n">12</span><b>Pick your video</b><p>Click the <b>Canvas</b> tab and pick our assignment. Click <b>Choose from My Files</b>, pick your newest video, then click <b>Use this file</b>.</p></div></li><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-12-submitted.jpg" alt="The Canvas tab after submitting, with the green Submitted tag circled."><div><span class="hd-n">13</span><b>Submit to Canvas</b><p>Click <b>Submit to Canvas</b> and look for the green <b>Submitted</b> tag. To leave VR, press the <b>Meta button</b> on your right controller, then click <b>Quit</b>.</p></div></li></ol><h4 class="hd-group">🔁 Didn’t work in VR? Two other ways</h4><ol class="hd-steps"><li class="hd-step"><img loading="lazy" src="assets/vr/vr-canvas-help-13-portal-submit.jpg" alt="The Canvas page on the website, with the Choose from My Files button circled."><div><span class="hd-n">14</span><b>Use the website</b><p>Go to <a href="https://xr.optimaed.com" target="_blank" rel="noopener">xr.optimaed.com</a> and click <b>Canvas</b>. Pick our assignment, click <b>Choose from My Files</b>, pick your video and submit it.</p></div></li></ol><p class="hd-alt">Your videos save to <b>My Files</b> at xr.optimaed.com on their own. You can also download your video there and upload it to the Canvas assignment yourself.</p></div></details>
+      <div class="points">⭐ <b>Full points:</b><ul><li>Your video is 30 seconds or less. It shows Hangtown and the diggings, and you say 2 sentences: what Jack expected, and one detail that shows what the diggings are really like.</li></ul></div>
+      <div class="done-box" id="vr-done">
+        <svg class="keep" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><rect x="12" y="12" width="96" height="96" rx="6" fill="#FFFBF1" stroke="#E5D3AE" stroke-width="2" transform="rotate(3 60 60)"/><g transform="rotate(-38 60 60)"><ellipse cx="60" cy="34" rx="15" ry="20" fill="#5C4030"/><ellipse cx="60" cy="33" rx="11" ry="15" fill="#8A6448"/><ellipse cx="56" cy="28" rx="4" ry="6" fill="#B58D6A" opacity=".8"/><path d="M57 52 Q55 80 60 98 Q65 80 63 52Z" fill="#6B4A36"/><path d="M58 62 H62 M58 72 H62 M59 82 H61" stroke="#3A2618" stroke-width="1.5"/></g><rect x="40" y="6" width="40" height="13" fill="#F2E3B8" opacity=".85" transform="rotate(5 60 12)"/></svg>
+        <h3>Horn spoon earned!</h3>
+        <p style="font-size:15px">Only Story Expedition travelers earn this one. It comes from the saying in the book’s title: By the Great Horn Spoon!</p>
+        <div class="radio" data-wait data-clip="saved" data-label="Video submitted!" style="text-align:left;margin-top:10px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="card"><div class="card-pad">
+      <div class="kicker">Field Notes Day · no headset</div>
+      <h2>Diggings detective</h2>
+      <div class="radio" data-clip="alt" data-label="Mason · Field Notes Day" style="margin:8px 0 12px"></div>
+      <div class="jobline"><span class="job-k">Your job</span><span class="job-s"><i>1</i>Solve 6 riddles</span><span class="job-a">→</span><span class="job-s"><i>2</i>Plan 2 sentences</span><span class="job-a">→</span><span class="job-s"><i>3</i>Record a 30 second video</span></div>
+      <p>Every answer is a person, place or thing from Chapter 11. Each riddle starts with one clue. Show more clues if you need them.</p>
+      <div class="vclue">🔎 <b>Clue:</b> try to solve each riddle with just one clue. If you are stuck, show the next clue. The last clue is the biggest hint.</div><div class="vtally" id="vr-tally"></div><ol class="gcards" id="vr-cards"></ol>
+      <div class="msg" id="g-msg" role="status" aria-live="polite"></div>
+      <div class="bmark" id="bmark"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#1F3F7A" opacity=".9"><circle cx="60" cy="60" r="52" stroke-width="5"/><circle cx="60" cy="60" r="42" stroke-width="2" stroke-dasharray="3 4"/><path d="M60 86 V50" stroke-width="5" stroke-linecap="round"/><path d="M60 50 Q42 46 34 66 M60 50 Q78 46 86 66 M60 56 Q48 58 44 76 M60 56 Q72 58 76 76" stroke-width="3" stroke-linecap="round"/><path d="M28 90 Q44 84 60 90 T92 90" stroke-width="3.5"/></g></svg><b>Field notes stamp earned!</b></div>
+      <div class="alt-note">📌 <span>Story Expedition travelers earn a horn spoon. You’ll earn a field notes stamp. Got a headset after all? Pick <b>Story Expedition</b> at the top.</span></div>
+    </div></div>
+
+    <div class="card"><div class="card-pad">
+      <div class="kicker">Explain your thinking</div>
+      <h3>Say 2 sentences on video (30 seconds or less)</h3>
+      <p class="write-q">In <b>2 sentences</b>, explain how the diggings are <b>different from what Jack expected</b>. Give <b>one detail from Chapter 11</b>.</p>
+      <textarea class="answer" id="para" data-label="My 2 sentences" placeholder="Plan your 2 sentences here. You do not turn this in."></textarea>
+      <div class="counter" id="para-count">0 of 2 sentences</div>
+      <div class="chips"><span class="lbl">Your sentences need</span><span class="chip" data-chip="expect">what he expected</span><span class="chip" data-chip="detail">a detail</span><span class="chip" data-chip="but">instead</span></div>
+      <button class="help-btn" type="button" id="help-btn">💡 Need help starting?</button>
+      <div class="helps" id="helps">Try these sentence starters:<ul><li>Jack expected the diggings to be ___.</li><li>Instead, ___.</li></ul></div>
+      <div class="timer-row"><button class="btn" type="button" id="timer-btn">⏱ Practice with a 30 second timer</button><b class="timer" id="timer" aria-live="polite"></b></div>
+      <div class="points">⭐ <b>Full points:</b><ul><li>You finished the game.</li><li>Your video is 30 seconds or less.</li><li>Your 2 sentences have all 3 checks.</li></ul></div>
+    </div></div>
+
+    <div class="gathered-card">
+      <div class="gathered-header"><span class="ic">🎥</span><div><div class="k">Turn it in</div><div class="t">Record your video</div></div></div>
+      <div class="gathered-body">
+        <ol class="turn-steps">
+          <li>Open the Canvas assignment <b>28.2 VR · Hangtown at Last</b> and click <b>Start Assignment</b>.</li>
+          <li>Click <b>Media</b>, then <b>Record/Upload Media</b>, then <b>Start Recording</b>.</li>
+          <li>Say your 2 sentences. Stop at <b>30 seconds</b> or less. Click <b>Finish</b>, then <b>Save</b>.</li>
+          <li>Click <b>Submit Assignment</b>.</li>
+        </ol>
+        <p class="turnin">📌 This video is the only thing you turn in.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching.</footer>
+</div>
+<script type="application/json" id="vr-data">{"week": 28, "pre": "g5ela-28-vr", "canvas": "28.2 VR · Hangtown at Last", "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg"}, "transcripts": {"brief": "Welcome to your Story Expedition. I’m Mason. After fifteen thousand miles, Jack finally reaches the gold diggings. It is cold, it is muddy, and the coffee is terrible. But he gets a brand new name. Today you’ll build his first day in the diggings. Then tell me how it is different from what Jack expected.", "alt": "No headset today? That’s fine. Field Notes Day works just as well. Today you’re a diggings detective. Each riddle starts with one clue. Try to solve it fast, or show more clues if you need them. Then plan your 2 sentences.", "saved": "Video submitted! You built Jack’s first day in the diggings and explained the gap between his dream and the real thing. Another horn spoon for your field notes."}, "game": {"mode": "mystery", "opts": null, "cards": [{"ch": "Riddle 1", "clues": ["It is a place, so it starts with a capital letter.", "Its store shacks stand on wood pilings, and dogs run everywhere.", "It is the town where Jack finally reaches the diggings."], "opts": [{"k": "sf", "t": "San Francisco"}, {"k": "hangtown", "t": "Hangtown"}, {"k": "boston", "t": "Boston"}], "ans": "hangtown", "why": "Hangtown is muddy and busy, not much like Jack’s dream."}, {"ch": "Riddle 2", "clues": ["Praiseworthy has carried it since Chapter 1.", "It is black, and he never travels without it.", "Pitch-pine Billy uses it as a gold pan!"], "opts": [{"k": "hat", "t": "bowler hat"}, {"k": "gloves", "t": "white gloves"}, {"k": "umbrella", "t": "umbrella"}], "ans": "umbrella", "why": "Praiseworthy watches with a kind of quiet horror."}, {"ch": "Riddle 3", "clues": ["Jack thinks it tastes terrible.", "He forces down mouthful after mouthful.", "He drinks the whole can so the miner will not take back his new name."], "opts": [{"k": "coffee", "t": "coffee"}, {"k": "soup", "t": "soup"}, {"k": "water", "t": "creek water"}], "ans": "coffee", "why": "Jack wants to belong in the diggings."}, {"ch": "Riddle 4", "clues": ["It is a new name.", "A miner gives it to Jack.", "Jack wants to keep it, because it makes him feel like a real miner."], "opts": [{"k": "master", "t": "Master Jack"}, {"k": "jamoka", "t": "Jamoka Jack"}, {"k": "bullwhip", "t": "Bullwhip"}], "ans": "jamoka", "why": "That is why Jack drains the can of coffee."}, {"ch": "Riddle 5", "clues": ["Praiseworthy will not skip it.", "Jack wants to rush to the diggings instead.", "Praiseworthy insists on eating it before they visit the diggings."], "opts": [{"k": "lunch", "t": "lunch"}, {"k": "nap", "t": "a nap"}, {"k": "bath", "t": "a bath"}], "ans": "lunch", "why": "Praiseworthy’s patience drives Jack a little crazy."}, {"ch": "Riddle 6", "clues": ["It is very small, but it is a start.", "It is what the partners came all this way to find.", "By the end of Chapter 11, they have a thimbleful of it."], "opts": [{"k": "gold", "t": "gold"}, {"k": "sand", "t": "sand"}, {"k": "coffee", "t": "coffee"}], "ans": "gold", "why": "Two months are left, and Aunt Arabella’s house is still at stake."}], "miss": "Not that one. Show the next clue and try again.", "win": "✓ All solved! You know your way around the diggings. Now plan your 2 sentences.", "tally": "solved"}, "chips": [{"k": "expect", "rx": "\\b(expect\\w*|dream\\w*|thought|imagin\\w*|hoped|rich|easy)\\b"}, {"k": "detail", "rx": "\\b(icy|ice|cold|mud\\w*|coffee|umbrella|thimble\\w*|dogs?|feet|hard|work|lunch|hangtown)\\b"}, {"k": "but", "rx": "\\b(instead|but|actually|really)\\b"}], "writeQ": "In 2 sentences, explain how the diggings are different from what Jack expected. Give one detail from Chapter 11."}</script>
+<script>
+(function () {
+  'use strict';
+  var D = JSON.parse(document.getElementById('vr-data').textContent);
+  var PRE = D.pre, AUDIO = 'assets/audio/guide/' + D.guide.folder + '/', VIDEO = 'assets/video/teacher/';
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function get(k, d) { try { var v = localStorage.getItem(PRE + '-' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }
+  function set(k, v) { try { localStorage.setItem(PRE + '-' + k, JSON.stringify(v)); } catch (e) {} }
+  if (/[?&]review\b/.test(location.search)) document.documentElement.classList.add('review');
+
+  /* sounds (WebAudio, never on load) */
+  var AC = null;
+  function ac() { try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {} return AC; }
+  function tone(f, t0, d, type, vol) { var c = ac(); if (!c) return; var o = c.createOscillator(), g = c.createGain(); o.type = type || 'sine'; o.frequency.value = f;
+    g.gain.setValueAtTime(0.0001, c.currentTime + t0); g.gain.exponentialRampToValueAtTime(vol || 0.08, c.currentTime + t0 + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + t0 + d);
+    o.connect(g); g.connect(c.destination); o.start(c.currentTime + t0); o.stop(c.currentTime + t0 + d + 0.05); }
+  function ding() { tone(660, 0, 0.18); tone(990, 0.09, 0.25); }
+  function bonk() { tone(180, 0, 0.18, 'triangle', 0.06); }
+  function fanfare() { [523, 659, 784, 1047].forEach(function (f, i) { tone(f, i * 0.11, 0.3, 'triangle', 0.07); }); }
+
+  /* guide clips: hidden until the mp3 exists */
+  var current = null;
+  function makeRadio(host) {
+    var id = host.dataset.clip, src = AUDIO + PRE + '-' + id + '.mp3', words = (D.transcripts[id] || '').split(/(\s+)/);
+    host.classList.add('hidden');
+    host.innerHTML = '<div class="av" style="--avc:' + D.guide.color + '">' + (D.guide.photo ? '<img src="' + esc(D.guide.photo) + '" alt="">' : esc(D.guide.initials)) + '</div>' +
+      '<div class="r-body"><div class="r-who">' + esc(D.guide.name) + '</div><div class="r-label">' + esc(host.dataset.label) + '</div>' +
+      '<div class="r-ctl"><button class="r-play" type="button">▶ Listen</button><button class="r-read" type="button">Read along</button></div>' +
+      '<div class="r-tr">' + words.map(function (w, i) { return /^\s+$/.test(w) ? w : '<span data-w="' + i + '">' + esc(w) + '</span>'; }).join('') + '</div></div>';
+    var audio = new Audio(); audio.preload = 'metadata';
+    var wait = host.hasAttribute('data-wait');
+    function showIf() { if (host.dataset.ok && (!wait || host.dataset.reveal)) host.classList.remove('hidden'); }
+    audio.addEventListener('loadedmetadata', function () { host.dataset.ok = '1'; showIf(); });
+    audio.src = src;
+    var b = $('.r-play', host), tr = $('.r-tr', host), wordEls = $$('[data-w]', tr), raf = null;
+    $('.r-read', host).addEventListener('click', function () { tr.classList.toggle('open'); });
+    function frame() { if (audio.duration) { var k = Math.floor(audio.currentTime / audio.duration * wordEls.length); wordEls.forEach(function (w, i) { w.classList.toggle('said', i < k); w.classList.toggle('now', i === k); }); } raf = requestAnimationFrame(frame); }
+    function stop() { host.classList.remove('playing'); b.textContent = '▶ Listen'; cancelAnimationFrame(raf); wordEls.forEach(function (w) { w.classList.remove('now'); }); }
+    b.addEventListener('click', function () {
+      if (!audio.paused) { audio.pause(); return; }
+      if (current && current !== audio) current.pause();
+      current = audio; tr.classList.add('open'); audio.play().then(function () { host.classList.add('playing'); b.textContent = '❚❚ Pause'; frame(); }).catch(function () {});
+    });
+    audio.addEventListener('pause', stop); audio.addEventListener('ended', function () { stop(); wordEls.forEach(function (w) { w.classList.add('said'); }); });
+    host.reveal = function () { host.dataset.reveal = '1'; showIf(); };
+  }
+  $$('.radio').forEach(makeRadio);
+
+  /* teacher video slot: hidden until the file exists */
+  function probe(url, cb) { fetch(url, { method: 'HEAD', cache: 'no-store' }).then(function (r) { cb(r.ok && !/text\/html/.test(r.headers.get('content-type') || '')); }).catch(function () { cb(false); }); }
+  (function () {
+    var file = VIDEO + PRE + '.mp4', host = $('#vslot-vr'), ph = $('[data-ph="vr"]');
+    probe(file, function (ok) {
+      if (!ok) { ph.classList.add('on'); return; }
+      host.innerHTML = '<div class="vid"><video controls playsinline preload="metadata" poster="' + file.replace('.mp4', '.jpg') + '" src="' + file + '"><track kind="captions" srclang="en" label="English" src="' + file.replace('.mp4', '.vtt') + '"></video><button class="cc-btn" type="button" aria-pressed="false">CC Captions</button></div>';
+      var v = $('video', host), cc = $('.cc-btn', host);
+      function setCC(on) { if (v.textTracks[0]) v.textTracks[0].mode = on ? 'showing' : 'hidden'; cc.setAttribute('aria-pressed', on ? 'true' : 'false'); set('cc', on); }
+      v.addEventListener('loadedmetadata', function () { setCC(!!get('cc', false)); });
+      cc.addEventListener('click', function () { setCC(cc.getAttribute('aria-pressed') !== 'true'); });
+    });
+  })();
+
+  /* help drawer: the video loads only when opened */
+  (function () { var d = $('#vr-help'); if (!d) return; d.addEventListener('toggle', function () { var f = $('.hd-frame', d); if (d.open && f && !f.firstChild) { var i = document.createElement('iframe'); i.src = f.dataset.src; i.title = 'How-to video: Optima On-Demand and Canvas'; i.allow = 'encrypted-media; picture-in-picture; fullscreen'; i.allowFullscreen = true; f.appendChild(i); } }); })();
+
+  /* path toggle (VR is the default) */
+  function setPath(p) {
+    document.body.classList.toggle('path-alt', p === 'alt'); set('path', p);
+    $('#pb-vr').setAttribute('aria-pressed', p === 'alt' ? 'false' : 'true'); $('#pb-alt').setAttribute('aria-pressed', p === 'alt' ? 'true' : 'false');
+  }
+  $('#pb-alt').addEventListener('click', function () { setPath('alt'); });
+  $('#pb-vr').addEventListener('click', function () { setPath('vr'); });
+  setPath(get('path', 'vr'));
+
+  /* VR checklist: the chapter token needs all 7 steps (step 5 is the token step) */
+  var steps = $$('#vr-steps .step'), vrDone = get('steps', []);
+  function vrUpd(celebrate) {
+    var n = 0; steps.forEach(function (s, i) { var on = vrDone.indexOf(i) >= 0; s.classList.toggle('done', on); $('.chk', s).textContent = on ? '✓' : ''; $('.chk', s).setAttribute('aria-pressed', on ? 'true' : 'false'); if (on) n++; });
+    $('#vr-bar').style.width = (n / steps.length * 100) + '%'; $('#vr-count').textContent = n + ' of ' + steps.length + ' steps';
+    var req = [0, 1, 2, 3, 4, 5, 6].every(function (i) { return vrDone.indexOf(i) >= 0; });
+    var box = $('#vr-done'), was = box.classList.contains('show');
+    box.classList.toggle('show', req);
+    if (req) $('#vr-done .radio').reveal();
+    if (req && !was && celebrate) { fanfare(); setTimeout(function () { box.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 200); }
+  }
+  steps.forEach(function (s, i) { $('.chk', s).addEventListener('click', function () { var k = vrDone.indexOf(i); if (k >= 0) vrDone.splice(k, 1); else { vrDone.push(i); ding(); } set('steps', vrDone); vrUpd(true); }); });
+  vrUpd(false);
+
+  /* shared helpers for the game */
+  var msg = $('#g-msg');
+  var KIT = {
+    D: D, $: $, $$: $$, esc: esc, get: get, set: set, ding: ding, bonk: bonk, fanfare: fanfare,
+    say: function (t, ok) { msg.textContent = t; msg.className = 'msg show' + (ok ? ' ok' : ''); },
+    done: function (yes) { $('#bmark').classList.toggle('show', !!yes); },
+    refresh: function () { refreshG(); }
+  };
+  /* ── Field Notes Day game: choice ──
+     One engine, five mechanics (the week JSON picks alt.mode):
+       sort     two-way sort: every card goes in one of two bins (alt.opts)
+       quote    who said it: each quote card names its speaker from alt.opts
+       fill     fill the gap: each sentence has a ___ and its own word choices
+       fix      fix the field note: tap the one wrong word in each sentence
+       mystery  clue reveal: clues show one at a time; guess the answer any time
+     A wrong pick gets the clue line and a bonk; a right pick shows the proof from the book.
+     All cards right = field notes stamp. Buttons are .gbtn[data-i][data-a]; card i is right when data-a == cards[i].ans. */
+  var GAME = (function () {
+    var G = D.game, $ = KIT.$, $$ = KIT.$$, esc = KIT.esc;
+    var st = KIT.get('game', { got: [], seen: {} });   /* got = cards answered right; seen = clues shown per mystery card */
+    if (!st.seen) st.seen = {};
+    function complete() { return st.got.length === G.cards.length; }
+    function save() { KIT.set('game', st); }
+    function optsFor(c) { return c.opts || G.opts; }
+    function label(c, a) { var o = optsFor(c) || []; for (var k = 0; k < o.length; k++) if (String(o[k].k) === String(a)) return o[k].t; return a; }
+    function body(c, i, got) {
+      if (G.mode === 'fix') {
+        if (got) return '<div class="gc-t">' + esc(c.fixed) + '</div>';
+        return '<div class="gc-t gc-words">' + c.words.map(function (w, k) { return '<button type="button" class="gbtn gword" data-i="' + i + '" data-a="' + k + '">' + esc(w) + '</button>'; }).join(' ') + '</div>';
+      }
+      if (G.mode === 'fill') return '<div class="gc-t">' + esc(c.t).replace('___', got ? '<b class="gfill">' + esc(label(c, c.ans)) + '</b>' : '<span class="gblank">?</span>') + '</div>';
+      if (G.mode === 'mystery') {
+        var n = got ? c.clues.length : Math.max(1, st.seen[i] || 1);
+        return '<ol class="gclues">' + c.clues.slice(0, n).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' +
+          (!got && n < c.clues.length ? '<button type="button" class="gmore" data-i="' + i + '">🔎 Show the next clue</button>' : '');
+      }
+      if (G.mode === 'quote') return '<blockquote class="gquote">' + esc(c.t) + '</blockquote>';
+      return '<div class="gc-t">' + esc(c.t) + '</div>';
+    }
+    function render() {
+      $('#vr-cards').innerHTML = G.cards.map(function (c, i) {
+        var got = st.got.indexOf(i) > -1;
+        var btns = (G.mode === 'fix' || got) ? '' : '<div class="gc-btns">' + optsFor(c).map(function (o) { return '<button type="button" class="gbtn" data-i="' + i + '" data-a="' + esc(o.k) + '">' + esc(o.t) + '</button>'; }).join('') + '</div>';
+        var why = got ? '<div class="gc-why">' + (G.mode === 'fix' ? '<b>' + esc(c.bad) + ' → ' + esc(c.good) + '.</b> ' : '<b>' + esc(label(c, c.ans)) + '.</b> ') + esc(c.why) + '</div>' : '';
+        return '<li class="gcard' + (got ? ' got' : '') + '"><span class="gc-ch">' + esc(c.ch) + '</span>' + body(c, i, got) + btns + why + '</li>';
+      }).join('');
+      $('#vr-tally').textContent = st.got.length + ' of ' + G.cards.length + ' ' + (G.tally || 'done');
+      $$('.gbtn', $('#vr-cards')).forEach(function (b) { b.addEventListener('click', function () {
+        var i = +b.dataset.i, c = G.cards[i];
+        if (String(b.dataset.a) === String(c.ans)) {
+          st.got.push(i); save(); KIT.ding();
+          KIT.say(complete() ? G.win : '✓ Right.', true);
+          if (complete()) KIT.fanfare();
+          render();
+        } else { KIT.bonk(); b.classList.add('no'); KIT.say(G.miss); }
+      }); });
+      $$('.gmore', $('#vr-cards')).forEach(function (b) { b.addEventListener('click', function () {
+        var i = +b.dataset.i; st.seen[i] = Math.max(1, st.seen[i] || 1) + 1; save(); render();
+      }); });
+      KIT.done(complete()); KIT.refresh();
+    }
+    return { render: render, complete: complete };
+  })();
+
+
+  /* 2 sentences: counter + chips + help (planning only, not turned in) */
+  var para = $('#para'), MIN = 2, RX = {};
+  D.chips.forEach(function (c) { RX[c.k] = new RegExp(c.rx, 'i'); });
+  function sentences(t) { return t.split(/[.!?]+/).filter(function (s) { return /[A-Za-z]{2,}/.test(s); }).length; }
+  function updPara() {
+    var t = para.value, n = sentences(t), cnt = $('#para-count');
+    cnt.textContent = Math.min(n, 9) + ' of ' + MIN + ' sentences' + (n >= MIN ? ' ✓' : ''); cnt.classList.toggle('met', n >= MIN);
+    $$('[data-chip]').forEach(function (c) { c.classList.toggle('on', RX[c.dataset.chip].test(t)); });
+    set('para', t);
+  }
+  para.value = get('para', ''); para.addEventListener('input', updPara);
+  $('#help-btn').addEventListener('click', function () { $('#helps').classList.toggle('show'); });
+  function refreshG() {}
+
+  /* 30 second practice timer */
+  var tick = null;
+  $('#timer-btn').addEventListener('click', function () {
+    var left = 30, el = $('#timer'), btn = this;
+    if (tick) { clearInterval(tick); tick = null; el.textContent = ''; el.classList.remove('up'); btn.textContent = '⏱ Practice with a 30 second timer'; return; }
+    btn.textContent = '■ Stop the timer'; el.classList.remove('up'); el.textContent = '0:30'; ding();
+    tick = setInterval(function () {
+      left--; el.textContent = '0:' + (left < 10 ? '0' : '') + left;
+      if (left <= 0) { clearInterval(tick); tick = null; el.textContent = 'Time!'; el.classList.add('up'); bonk(); btn.textContent = '⏱ Practice again'; }
+    }, 1000);
+  });
+
+  GAME.render(); updPara();
+})();
+</script>
+</body>
+</html>
