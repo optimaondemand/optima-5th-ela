@@ -123,12 +123,48 @@ elif G == 'order':
         if mix[0] != 0 and all(mix[k + 1] != mix[k] + 1 for k in range(n - 1)): break
     GAME_HTML = ('<div class="vclue">%s</div><div class="vtally" id="vr-tally"></div>'
                  '<h3 class="gh">Your timeline</h3><ol class="oline" id="vr-line"></ol>'
+                 '<div class="oredo" id="vr-redo" style="display:none">🔁 You built the whole timeline, but not on the first try every time. Build it once more with <b>no wrong taps</b> to finish the game.<br><button class="btn" type="button" id="vr-again">Start the clean run</button></div>'
                  '<h3 class="gh" id="vr-poolh">Tap the event that comes next</h3><div class="opool" id="vr-pool"></div>') % A['clue']
     GAME_CFG = {'events': ev, 'mix': mix, 'miss': A['miss'], 'win': A['win'], 'tally': A.get('tally', 'in order')}
 else:
     sys.exit('unknown game: ' + G)
 GAME_JS = open(os.path.join(HERE, 'games', G + '.js'), encoding='utf-8').read()
 GAME_CSS = open(os.path.join(HERE, 'games', G + '.css'), encoding='utf-8').read()
+
+# ── Field Notes Day: build it in words (one note per build group) + 3 sentence reflection (Bethany, 2 Dec 2026) ──
+STOP = set('''that this with they them their there from where which when what each side other half make made line both
+stands stand turns turn brings bring carries carry uses used into onto over under about after before very little more most
+just only also your these those then than will would could should does done have from first second third last next long
+standing show shows shown like away back down near ready right left pair some many much every thing things place put
+around move moves really going found step steps fill arm edge turning three keep tool tools finding real became catches
+washing beside person middle everyone drop deep sit sits hide hard huge across leave'''.split())
+def kw(text):
+    text = re.sub(r'\([^)]*\)', ' ', strip(text)).lower()
+    return [w for w in re.findall(r"[a-z’']+", text) if len(w) >= 4 and w not in STOP]
+groups_w = D.get('groups') or [{'k': 'all', 'h': 'Your scene'}]
+WORDS_DATA, wh = [], ''
+for g in groups_w:
+    ms = [m for m in D['models'] if m.get('group', 'all') == g['k']] if D.get('groups') else D['models']
+    # the detail check ignores words that are already in the model names, so naming the model is not enough:
+    # the note has to name what it stands for in the reading (Gabe, Nita, the tailrace...)
+    names = set(w.rstrip('s') for m in D['models'] for w in re.findall(r"[a-z’']+", m['name'].lower()))
+    words = []
+    for m in ms + D['models']:
+        for w in kw(m['is']):
+            if w.rstrip('s') not in names and w not in words: words.append(w)
+    words += [w for w in g.get('details', []) if w not in words and w.rstrip('s') not in names]
+    assert words, 'no detail words for group ' + g['k']
+    rx = r'\b(%s)\w*' % '|'.join(re.escape(w.rstrip('s')) for w in words)
+    WORDS_DATA.append({'k': g['k'], 'rx': rx})
+    wh += ('<div class="wgroup"><h4>%s</h4><div class="wmodels">Pieces: %s</div>'
+           '<textarea class="answer wnote" data-w="%s" data-label="%s" placeholder="Write what goes here and the chapter detail each piece stands for."></textarea>'
+           '<div class="chips"><span class="lbl">Needs</span><span class="chip" data-wc="n">10+ words</span><span class="chip" data-wc="d">a detail</span><span class="chip" data-wc="l">because</span></div></div>'
+           ) % (e(g['h']), e(', '.join(show(m['name']) for m in ms)), g['k'], e(g['h']))
+WORDS_HTML = ('<div class="card"><div class="card-pad"><div class="kicker">Field notes · build it in words</div><h3>Build the scene in words</h3>'
+              '<p class="write-q">Build this scene in words. For each part, tell what goes there and what it stands for in the reading.</p>%s</div></div>') % wh
+RF = D.get('reflect', {})
+REFLECT_Q = RF.get('q', 'Write <b>3 sentences</b>: something you noticed, the hardest part and why, and what you will watch for next time.')
+REFLECT_STARTERS = RF.get('starters', ['One thing I noticed in the reading was ___.', 'The hardest part of today was ___ because ___.', 'Next time I read, I will watch for ___.'])
 
 banner, banner_css = art.BANNERS[D['banner']]()
 K = D['token']
@@ -182,8 +218,9 @@ REPL = {
  '{{WRITE_Q}}': WR['q'], '{{CHIPS}}': ''.join('<span class="chip" data-chip="%s">%s</span>' % (c['k'], e(c['t'])) for c in WR['chips']),
  '{{NCHIPS}}': str(len(WR['chips'])), '{{STARTERS}}': ''.join('<li>%s</li>' % e(s) for s in WR['starters']),
  '{{CREDITS}}': e(D.get('credits', '')),
+ '{{WORDS}}': WORDS_HTML, '{{REFLECT_Q}}': REFLECT_Q, '{{REFLECT_STARTERS}}': ''.join('<li>%s</li>' % e(x) for x in REFLECT_STARTERS),
  '{{DATA}}': json.dumps({'week': W, 'pre': PRE, 'canvas': CANVAS, 'guide': {k: g[k] for k in ('name', 'initials', 'color', 'folder', 'photo') if k in g},
-                          'transcripts': TRANSCRIPTS, 'game': GAME_CFG, 'chips': [{'k': c['k'], 'rx': c['rx']} for c in WR['chips']],
+                          'transcripts': TRANSCRIPTS, 'game': GAME_CFG, 'words': WORDS_DATA, 'chips': [{'k': c['k'], 'rx': c['rx']} for c in WR['chips']],
                           'writeQ': strip(WR['q'])}, ensure_ascii=False).replace('</', '<\\/'),
 }
 page = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()

@@ -19,6 +19,9 @@ Task shape: a circle. Build the night circle where the two families told their s
 ## Field Notes Day
 Game **Who said it?** (mechanic: who said it, `choice` mode `quote`). 6 lines from Ch. 13, 6 speakers (Gabe, Isaac's mother, Isaac's father, Isaac, Old Man, Joseph); clue = think about what each person knows. Lines: "We should talk about something." (Gabe); "Do you know where Naomi is?" (mother); "What do you need to tell us, son?" (father); "Ghosts come to me." (Isaac); "We are proud of you, Isaac." (Old Man); "Right now, we need to find Naomi." (Joseph). Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 20.2 VR · Two Secrets in the Circle

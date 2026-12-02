@@ -168,6 +168,13 @@ textarea.answer:focus{outline:none;border-color:var(--gold)}
 .turnin{font-size:15px;margin-top:8px}
 .turn-steps{margin:0 0 0 20px;font-size:16px}.turn-steps li{margin:4px 0}
 .timer-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:10px 0}.timer{font-size:22px;color:var(--navy);font-variant-numeric:tabular-nums}.timer.up{color:var(--red)}
+.wgroup{background:#fff;border:2px solid #EADFCB;border-radius:14px;padding:10px 14px;margin:10px 0}
+.wgroup h4{font-size:16px;color:var(--navy);margin:0 0 2px}
+.wmodels{font-size:15px;color:#3E4558;margin:0 0 4px}
+.wgroup textarea.answer{min-height:90px}
+.wgroup.ok{border-color:#B8E8CF;background:#F6FCF8}
+.needs{background:#F4F7FD;border:1.5px solid #CBD6EE;border-radius:12px;padding:8px 14px;margin:10px 0;font-size:15px;color:#3E4558}
+.needs ul{list-style:none;margin:4px 0 0}.needs li::before{content:'○ ';color:#9AA6C4;font-weight:900}.needs li.on{color:#1a6b35;font-weight:800}.needs li.on::before{content:'✓ ';color:var(--green)}
 footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px solid #EADFCB}
 .vclue{background:#F4F7FD;border:1.5px solid #CBD6EE;border-radius:10px;padding:8px 12px;font-size:15px;color:#3E4558;margin:0 0 10px}
 .vtally{font-weight:900;color:var(--navy);font-size:14px;margin:0 0 6px}
@@ -191,6 +198,11 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
 .gword{flex:none;display:inline-block;padding:1px 8px;font:inherit;font-family:'Lora',Georgia,serif;font-size:16px;border-radius:8px;border:1.5px dashed #E2D6C4;background:#fff;color:var(--ink)}
 .gc-why{font-size:14.5px;color:#3E4558}
 @media (max-width:560px){.gcards{grid-template-columns:1fr}}
+.gcard.wait{background:#FBF8F2;border-style:dashed;opacity:.85}
+.gcard.again{border-color:var(--gold);box-shadow:0 0 0 3px #F6E3B5}
+.gc-wait{font-size:14px;font-weight:800;color:#8A6420}
+.gc-step{font-size:14.5px;color:#3E4558}
+.gc-reasons .gbtn{flex:1 1 100%;text-align:left;border-radius:12px;font-weight:700}
 .bf-tw{animation:bftw 3s ease-in-out infinite}@keyframes bftw{50%{opacity:.55}}.bf-glint{animation:bfgl 3.5s ease-in-out infinite}@keyframes bfgl{50%{opacity:.3;transform:translateX(6px)}}.bf-drift{animation:bfdr 14s ease-in-out infinite}@keyframes bfdr{50%{transform:translateX(-26px)}}.bf-snow{animation:bfsn 9s linear infinite}@keyframes bfsn{from{transform:translateY(-12px)}to{transform:translateY(12px)}}.bf-rain{animation:bfrn 1.2s linear infinite}@keyframes bfrn{from{transform:translate(4px,-10px)}to{transform:translate(-4px,10px)}}.bf-steam{animation:bfst 3s ease-in-out infinite}@keyframes bfst{50%{opacity:.25;transform:translateY(-6px)}}.bf-flag{animation:bffl 2s ease-in-out infinite;transform-origin:118px -126px}@keyframes bffl{50%{transform:skewY(6deg)}}.bf-spin{animation:none}.bf-wheel{animation:bfwh 12s linear infinite}@keyframes bfwh{to{transform:rotate(360deg)}}
 @media (max-width:700px){.postcard{grid-template-columns:1fr}.pc-l{border-right:0;border-bottom:2px dashed #D9C49A}.groups{grid-template-columns:1fr}.hd-step{grid-template-columns:1fr}.hd-title{font-size:21px}}
 @media (max-width:480px){main{padding:16px 14px 30px}.card-pad,.mission-body,.mission-top{padding:14px}.pathbar{grid-template-columns:1fr}.hd{padding:12px 14px}.peek{display:none}}
@@ -267,10 +279,10 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
       <p>Each sentence about Chapter 5 is missing one word or name. Pick the one that makes the sentence true to the book.</p>
       <div class="vclue">🔎 <b>Clue:</b> some gaps are place names or ship names, so they start with a capital letter. Think about where the Lady Wilma really is.</div><div class="vtally" id="vr-tally"></div><ol class="gcards one" id="vr-cards"></ol>
       <div class="msg" id="g-msg" role="status" aria-live="polite"></div>
-      <div class="bmark" id="bmark"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#1F3F7A" opacity=".9"><circle cx="60" cy="60" r="52" stroke-width="5"/><circle cx="60" cy="60" r="42" stroke-width="2" stroke-dasharray="3 4"/><path d="M60 86 V50" stroke-width="5" stroke-linecap="round"/><path d="M60 50 Q42 46 34 66 M60 50 Q78 46 86 66 M60 56 Q48 58 44 76 M60 56 Q72 58 76 76" stroke-width="3" stroke-linecap="round"/><path d="M28 90 Q44 84 60 90 T92 90" stroke-width="3.5"/></g></svg><b>Field notes stamp earned!</b></div>
-      <div class="alt-note">📌 <span>Story Expedition travelers earn a horn spoon. You’ll earn a field notes stamp. Got a headset after all? Pick <b>Story Expedition</b> at the top.</span></div>
+      <div class="alt-note">📌 <span>Got a headset after all? Pick <b>Story Expedition</b> at the top.</span></div>
     </div></div>
 
+<div class="card"><div class="card-pad"><div class="kicker">Field notes · build it in words</div><h3>Build the scene in words</h3><p class="write-q">Build this scene in words. For each part, tell what goes there and what it stands for in the reading.</p><div class="wgroup"><h4>The narrow passage</h4><div class="wmodels">Pieces: The Mayflower, Optima Domi Ice Berg 1, Optima Domi Ice Berg 2, Compass Rose</div><textarea class="answer wnote" data-w="passage" data-label="The narrow passage" placeholder="Write what goes here and the chapter detail each piece stands for."></textarea><div class="chips"><span class="lbl">Needs</span><span class="chip" data-wc="n">10+ words</span><span class="chip" data-wc="d">a detail</span><span class="chip" data-wc="l">because</span></div></div><div class="wgroup"><h4>The storm</h4><div class="wmodels">Pieces: Rain Effect</div><textarea class="answer wnote" data-w="storm" data-label="The storm" placeholder="Write what goes here and the chapter detail each piece stands for."></textarea><div class="chips"><span class="lbl">Needs</span><span class="chip" data-wc="n">10+ words</span><span class="chip" data-wc="d">a detail</span><span class="chip" data-wc="l">because</span></div></div></div></div>
     <div class="card"><div class="card-pad">
       <div class="kicker">Explain your thinking</div>
       <h3>Say 2 sentences on video (30 seconds or less)</h3>
@@ -281,7 +293,7 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
       <button class="help-btn" type="button" id="help-btn">💡 Need help starting?</button>
       <div class="helps" id="helps">Try these sentence starters:<ul><li>During the storms, Praiseworthy keeps the passengers calm by ___.</li><li>He does this because ___.</li></ul></div>
       <div class="timer-row"><button class="btn" type="button" id="timer-btn">⏱ Practice with a 30 second timer</button><b class="timer" id="timer" aria-live="polite"></b></div>
-      <div class="points">⭐ <b>Full points:</b><ul><li>You finished the game.</li><li>Your video is 30 seconds or less.</li><li>Your 2 sentences have all 3 checks.</li></ul></div>
+      <div class="points">⭐ <b>Full points:</b><ul><li>You finished the game and your scene notes.</li><li>Your video is 30 seconds or less.</li><li>Your 2 sentences have all 3 checks.</li></ul></div>
     </div></div>
 
     <div class="gathered-card">
@@ -296,11 +308,23 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
         <p class="turnin">📌 This video is the only thing you turn in.</p>
       </div>
     </div>
+
+    <div class="card" id="refl-card"><div class="card-pad">
+      <div class="kicker">Last step · reflection</div>
+      <h3>Reflect in 3 sentences</h3>
+      <p class="write-q">Write <b>3 sentences</b>: something you noticed, the hardest part and why, and what you will watch for next time.</p>
+      <textarea class="answer" id="refl" data-label="My reflection" placeholder="Write 3 sentences here. You do not turn this in."></textarea>
+      <div class="counter" id="refl-count">0 of 3 sentences</div>
+      <button class="help-btn" type="button" id="refl-help-btn">💡 Need help starting?</button>
+      <div class="helps" id="refl-helps">Try these sentence starters:<ul><li>One thing I noticed in the reading was ___.</li><li>The hardest part of today was ___ because ___.</li><li>Next time I read, I will watch for ___.</li></ul></div>
+      <div class="needs" id="needs"><b>Field notes stamp needs:</b><ul><li data-need="game">the game, finished</li><li data-need="words">your scene notes</li><li data-need="refl">your 3 sentence reflection</li></ul></div>
+      <div class="bmark" id="bmark"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#1F3F7A" opacity=".9"><circle cx="60" cy="60" r="52" stroke-width="5"/><circle cx="60" cy="60" r="42" stroke-width="2" stroke-dasharray="3 4"/><path d="M60 86 V50" stroke-width="5" stroke-linecap="round"/><path d="M60 50 Q42 46 34 66 M60 50 Q78 46 86 66 M60 56 Q48 58 44 76 M60 56 Q72 58 76 76" stroke-width="3" stroke-linecap="round"/><path d="M28 90 Q44 84 60 90 T92 90" stroke-width="3.5"/></g></svg><b>Field notes stamp earned!</b></div>
+    </div></div>
   </section>
 </main>
 <footer>Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching.</footer>
 </div>
-<script type="application/json" id="vr-data">{"week": 26, "pre": "g5ela-26-vr", "canvas": "26.2 VR · The Secret Shortcut", "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg"}, "transcripts": {"brief": "Welcome to your Story Expedition. I’m Mason. In Chapter 5, the passengers ride out thirty seven days of storms. Everyone thinks they are going around Cape Horn. But Captain Swain has a secret. Today you’ll build the narrow, stormy shortcut he chose. Then tell me how Praiseworthy keeps everyone calm.", "alt": "No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 5 is missing one word or name. Some are place names, so watch for capital letters. Pick the right one, then plan your 2 sentences.", "saved": "Video submitted! You sailed the secret shortcut and explained how Praiseworthy keeps everyone calm. Another horn spoon for your field notes."}, "game": {"mode": "fill", "opts": null, "cards": [{"ch": "The voyage", "t": "The passengers ride out 37 days of ___.", "opts": [{"k": "sunshine", "t": "sunshine"}, {"k": "storms", "t": "storms"}, {"k": "fog", "t": "fog"}], "ans": "storms", "why": "Everyone thinks they are being tossed around Cape Horn."}, {"ch": "Jack’s clue", "t": "Jack never saw the fires of Tierra del ___.", "opts": [{"k": "fuego", "t": "Fuego"}, {"k": "norte", "t": "Norte"}, {"k": "plata", "t": "Plata"}], "ans": "fuego", "why": "That one detail tells Praiseworthy where they really are."}, {"ch": "The secret", "t": "Captain Swain takes the ship through the Strait of ___.", "opts": [{"k": "panama", "t": "Panama"}, {"k": "magellan", "t": "Magellan"}, {"k": "gibraltar", "t": "Gibraltar"}], "ans": "magellan", "why": "It is a narrow and dangerous shortcut."}, {"ch": "The secret", "t": "He does not sail the long way around Cape ___.", "opts": [{"k": "cod", "t": "Cod"}, {"k": "town", "t": "Town"}, {"k": "horn", "t": "Horn"}], "ans": "horn", "why": "Everyone on board believed they were going around the Horn."}, {"ch": "After the storms", "t": "The passengers find the ___ behind them.", "opts": [{"k": "searaven", "t": "Sea Raven"}, {"k": "ladywilma", "t": "Lady Wilma"}, {"k": "mayflower", "t": "Mayflower"}], "ans": "searaven", "why": "Jack thinks it is the most exciting moment of his life."}, {"ch": "The reveal", "t": "When Mr. Azariah Jones learns where they have been, he turns ___.", "opts": [{"k": "red", "t": "red"}, {"k": "white", "t": "white"}, {"k": "green", "t": "green"}], "ans": "white", "why": "He asks if they have been bouncing around in that awful place."}], "miss": "Not quite. Think back to Chapter 5: which word or name makes this true?", "win": "✓ All filled! Every sentence is true to Chapter 5 now. Now plan your 2 sentences.", "tally": "filled"}, "chips": [{"k": "calm", "rx": "\\b(calm\\w*|nonsense|steady|brave\\w*|stories|story|scared|afraid|worry|worried)\\b"}, {"k": "detail", "rx": "\\b(storms?|horn|cape|strait|magellan|sea raven|captain|swain|passengers?|ship)\\b"}, {"k": "why", "rx": "\\b(because|since|so)\\b"}], "writeQ": "In 2 sentences, explain how Praiseworthy keeps the passengers calm during the storms in Chapter 5, and why he does it."}</script>
+<script type="application/json" id="vr-data">{"week": 26, "pre": "g5ela-26-vr", "canvas": "26.2 VR · The Secret Shortcut", "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg"}, "transcripts": {"brief": "Welcome to your Story Expedition. I’m Mason. In Chapter 5, the passengers ride out thirty seven days of storms. Everyone thinks they are going around Cape Horn. But Captain Swain has a secret. Today you’ll build the narrow, stormy shortcut he chose. Then tell me how Praiseworthy keeps everyone calm.", "alt": "No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 5 is missing one word or name. Some are place names, so watch for capital letters. Pick the right one, then plan your 2 sentences.", "saved": "Video submitted! You sailed the secret shortcut and explained how Praiseworthy keeps everyone calm. Another horn spoon for your field notes."}, "game": {"mode": "fill", "opts": null, "cards": [{"ch": "The voyage", "t": "The passengers ride out 37 days of ___.", "opts": [{"k": "sunshine", "t": "sunshine"}, {"k": "storms", "t": "storms"}, {"k": "fog", "t": "fog"}, {"k": "snow", "t": "snow"}], "ans": "storms", "why": "Everyone thinks they are being tossed around Cape Horn."}, {"ch": "Jack’s clue", "t": "Jack never saw the fires of Tierra del ___.", "opts": [{"k": "fuego", "t": "Fuego"}, {"k": "norte", "t": "Norte"}, {"k": "plata", "t": "Plata"}, {"k": "verde", "t": "Verde"}], "ans": "fuego", "why": "That one detail tells Praiseworthy where they really are."}, {"ch": "The secret", "t": "Captain Swain takes the ship through the Strait of ___.", "opts": [{"k": "panama", "t": "Panama"}, {"k": "magellan", "t": "Magellan"}, {"k": "gibraltar", "t": "Gibraltar"}, {"k": "cook", "t": "Cook"}], "ans": "magellan", "why": "It is a narrow and dangerous shortcut."}, {"ch": "The secret", "t": "He does not sail the long way around Cape ___.", "opts": [{"k": "cod", "t": "Cod"}, {"k": "town", "t": "Town"}, {"k": "horn", "t": "Horn"}, {"k": "hope", "t": "Hope"}], "ans": "horn", "why": "Everyone on board believed they were going around the Horn."}, {"ch": "After the storms", "t": "The passengers find the ___ behind them.", "opts": [{"k": "searaven", "t": "Sea Raven"}, {"k": "ladywilma", "t": "Lady Wilma"}, {"k": "mayflower", "t": "Mayflower"}, {"k": "gate", "t": "Golden Gate"}], "ans": "searaven", "why": "Jack thinks it is the most exciting moment of his life."}, {"ch": "The reveal", "t": "When Mr. Azariah Jones learns where they have been, he turns ___.", "opts": [{"k": "red", "t": "red"}, {"k": "white", "t": "white"}, {"k": "green", "t": "green"}, {"k": "pale", "t": "gray"}], "ans": "white", "why": "He asks if they have been bouncing around in that awful place."}], "miss": "Not quite. Think back to Chapter 5: which word or name makes this true?", "win": "✓ All filled! Every sentence is true to Chapter 5 now. Now plan your 2 sentences.", "tally": "filled"}, "words": [{"k": "passage", "rx": "\\b(ship|lady|wilma|cold|wall|day|storm|magellan|strait|horn|praiseworthy|calm|swain|raven|fuego)\\w*"}, {"k": "storm", "rx": "\\b(day|storm|ship|lady|wilma|cold|wall|magellan|strait|horn|praiseworthy|calm|swain|raven|fuego)\\w*"}], "chips": [{"k": "calm", "rx": "\\b(calm\\w*|nonsense|steady|brave\\w*|stories|story|scared|afraid|worry|worried)\\b"}, {"k": "detail", "rx": "\\b(storms?|horn|cape|strait|magellan|sea raven|captain|swain|passengers?|ship)\\b"}, {"k": "why", "rx": "\\b(because|since|so)\\b"}], "writeQ": "In 2 sentences, explain how Praiseworthy keeps the passengers calm during the storms in Chapter 5, and why he does it."}</script>
 <script>
 (function () {
   'use strict';
@@ -391,61 +415,98 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
   steps.forEach(function (s, i) { $('.chk', s).addEventListener('click', function () { var k = vrDone.indexOf(i); if (k >= 0) vrDone.splice(k, 1); else { vrDone.push(i); ding(); } set('steps', vrDone); vrUpd(true); }); });
   vrUpd(false);
 
+  /* field notes stamp: the game, the scene notes and the reflection (Bethany, 2 Dec 2026) */
+  var gameDone = false, stampWas = null;
   /* shared helpers for the game */
   var msg = $('#g-msg');
   var KIT = {
     D: D, $: $, $$: $$, esc: esc, get: get, set: set, ding: ding, bonk: bonk, fanfare: fanfare,
     say: function (t, ok) { msg.textContent = t; msg.className = 'msg show' + (ok ? ' ok' : ''); },
-    done: function (yes) { $('#bmark').classList.toggle('show', !!yes); },
+    done: function (yes) { gameDone = !!yes; stampCheck(); },
     refresh: function () { refreshG(); }
   };
   /* ── Field Notes Day game: choice ──
      One engine, five mechanics (the week JSON picks alt.mode):
-       sort     two-way sort: every card goes in one of two bins (alt.opts)
+       sort     two-way sort, then pick the reason it belongs there (c.reasons, c.reason)
        quote    who said it: each quote card names its speaker from alt.opts
        fill     fill the gap: each sentence has a ___ and its own word choices
        fix      fix the field note: tap the one wrong word in each sentence
        mystery  clue reveal: clues show one at a time; guess the answer any time
-     A wrong pick gets the clue line and a bonk; a right pick shows the proof from the book.
-     All cards right = field notes stamp. Buttons are .gbtn[data-i][data-a]; card i is right when data-a == cards[i].ans. */
+     No guessing through (Bethany, 2 Dec 2026): a card answered right on the first try is done.
+     A card that took a wrong pick comes back in a final round, and stays in it until it is right
+     on the first try. Every card done = the game is complete (the stamp also needs the notes and the reflection).
+     Buttons: .gbtn[data-i][data-a] (answer), .gbtn.greason[data-i][data-r] (sort reason). */
   var GAME = (function () {
-    var G = D.game, $ = KIT.$, $$ = KIT.$$, esc = KIT.esc;
-    var st = KIT.get('game', { got: [], seen: {} });   /* got = cards answered right; seen = clues shown per mystery card */
-    if (!st.seen) st.seen = {};
-    function complete() { return st.got.length === G.cards.length; }
+    var G = D.game, $ = KIT.$, $$ = KIT.$$, esc = KIT.esc, N = G.cards.length;
+    var st = KIT.get('game', null);
+    if (!st || !st.v2) st = { v2: 1, done: [], retry: [], later: [], miss: {}, bin: {}, seen: {}, round: 1 };
+    if (!st.later) st.later = [];
+    function complete() { return st.done.length === N; }
     function save() { KIT.set('game', st); }
+    function has(a, i) { return a.indexOf(i) > -1; }
+    function finalRound() { return st.done.length + st.retry.length === N && st.retry.length > 0; }
+    function open(i) { return !has(st.done, i) && (finalRound() ? has(st.retry, i) && !has(st.later, i) : !has(st.retry, i)); }
     function optsFor(c) { return c.opts || G.opts; }
-    function label(c, a) { var o = optsFor(c) || []; for (var k = 0; k < o.length; k++) if (String(o[k].k) === String(a)) return o[k].t; return a; }
-    function body(c, i, got) {
+    function mix(list, i) {   /* a new button order each round, so the final round is not a memory of positions */
+      var a = list.slice(), r = (i + 1) * 7 + st.round * 13;
+      for (var k = a.length - 1; k > 0; k--) { r = (r * 9301 + 49297) % 233280; var j = Math.floor(r / 233280 * (k + 1)); var t = a[k]; a[k] = a[j]; a[j] = t; }
+      return a;
+    }
+    function label(list, a) { for (var k = 0; k < (list || []).length; k++) if (String(list[k].k) === String(a)) return list[k].t; return a; }
+    function body(c, i, shut) {
       if (G.mode === 'fix') {
-        if (got) return '<div class="gc-t">' + esc(c.fixed) + '</div>';
-        return '<div class="gc-t gc-words">' + c.words.map(function (w, k) { return '<button type="button" class="gbtn gword" data-i="' + i + '" data-a="' + k + '">' + esc(w) + '</button>'; }).join(' ') + '</div>';
+        if (has(st.done, i)) return '<div class="gc-t">' + esc(c.fixed) + '</div>';
+        return '<div class="gc-t gc-words">' + c.words.map(function (w, k) { return shut ? esc(w) : '<button type="button" class="gbtn gword" data-i="' + i + '" data-a="' + k + '">' + esc(w) + '</button>'; }).join(' ') + '</div>';
       }
-      if (G.mode === 'fill') return '<div class="gc-t">' + esc(c.t).replace('___', got ? '<b class="gfill">' + esc(label(c, c.ans)) + '</b>' : '<span class="gblank">?</span>') + '</div>';
+      if (G.mode === 'fill') return '<div class="gc-t">' + esc(c.t).replace('___', has(st.done, i) ? '<b class="gfill">' + esc(label(optsFor(c), c.ans)) + '</b>' : '<span class="gblank">?</span>') + '</div>';
       if (G.mode === 'mystery') {
-        var n = got ? c.clues.length : Math.max(1, st.seen[i] || 1);
+        var n = has(st.done, i) ? c.clues.length : Math.max(1, st.seen[i] || 1);
         return '<ol class="gclues">' + c.clues.slice(0, n).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' +
-          (!got && n < c.clues.length ? '<button type="button" class="gmore" data-i="' + i + '">🔎 Show the next clue</button>' : '');
+          (!shut && n < c.clues.length ? '<button type="button" class="gmore" data-i="' + i + '">🔎 Show the next clue</button>' : '');
       }
       if (G.mode === 'quote') return '<blockquote class="gquote">' + esc(c.t) + '</blockquote>';
       return '<div class="gc-t">' + esc(c.t) + '</div>';
     }
+    function buttons(c, i) {
+      if (G.mode === 'fix') return '';
+      if (G.mode === 'sort' && st.bin[i]) {
+        return '<div class="gc-step"><b>' + esc(label(optsFor(c), c.ans)) + '.</b> Now pick the reason:</div><div class="gc-btns gc-reasons">' +
+          mix(c.reasons, i).map(function (o) { return '<button type="button" class="gbtn greason" data-i="' + i + '" data-r="' + esc(o.k) + '">' + esc(o.t) + '</button>'; }).join('') + '</div>';
+      }
+      return '<div class="gc-btns">' + mix(optsFor(c), i).map(function (o) { return '<button type="button" class="gbtn" data-i="' + i + '" data-a="' + esc(o.k) + '">' + esc(o.t) + '</button>'; }).join('') + '</div>';
+    }
+    function right(i) {
+      var c = G.cards[i];
+      var wasFinal = finalRound();
+      if (st.miss[i]) { if (!has(st.retry, i)) st.retry.push(i); if (wasFinal) st.later.push(i); }
+      else { st.done.push(i); var k = st.retry.indexOf(i); if (k > -1) st.retry.splice(k, 1); }
+      st.miss[i] = false; st.bin[i] = false; KIT.ding();
+      var left = st.retry.filter(function (x) { return !has(st.later, x); });
+      if (complete()) { KIT.say(G.win, true); KIT.fanfare(); }
+      else if (st.done.length + st.retry.length === N && (!wasFinal || !left.length)) {
+        st.round++; st.later = []; KIT.say('🔁 Final round: the cards you missed are back. Get each one right on the first try.', true);
+      } else KIT.say(st.miss[i] === false && has(st.retry, i) ? '✓ Right, but it took more than one try, so this card comes back for another round.' : '✓ Right on the first try.', true);
+      save(); render();
+    }
+    function wrong(b, i) { st.miss[i] = true; save(); KIT.bonk(); b.classList.add('no'); KIT.say(G.miss); }
     function render() {
+      var fr = finalRound();
       $('#vr-cards').innerHTML = G.cards.map(function (c, i) {
-        var got = st.got.indexOf(i) > -1;
-        var btns = (G.mode === 'fix' || got) ? '' : '<div class="gc-btns">' + optsFor(c).map(function (o) { return '<button type="button" class="gbtn" data-i="' + i + '" data-a="' + esc(o.k) + '">' + esc(o.t) + '</button>'; }).join('') + '</div>';
-        var why = got ? '<div class="gc-why">' + (G.mode === 'fix' ? '<b>' + esc(c.bad) + ' → ' + esc(c.good) + '.</b> ' : '<b>' + esc(label(c, c.ans)) + '.</b> ') + esc(c.why) + '</div>' : '';
-        return '<li class="gcard' + (got ? ' got' : '') + '"><span class="gc-ch">' + esc(c.ch) + '</span>' + body(c, i, got) + btns + why + '</li>';
+        var done = has(st.done, i), waiting = !done && !open(i);
+        var why = done ? '<div class="gc-why">' + (G.mode === 'fix' ? '<b>' + esc(c.bad) + ' → ' + esc(c.good) + '.</b> ' : '<b>' + esc(label(optsFor(c), c.ans)) + '.</b> ') +
+          (c.reasons ? esc(label(c.reasons, c.reason)) + ' ' : '') + esc(c.why) + '</div>' : '';
+        var wait = waiting ? '<div class="gc-wait">🔁 This one comes back in the final round.</div>' : '';
+        return '<li class="gcard' + (done ? ' got' : '') + (waiting ? ' wait' : '') + (fr && open(i) ? ' again' : '') + '"><span class="gc-ch">' + esc(c.ch) + (fr && open(i) ? ' · final round' : '') + '</span>' +
+          body(c, i, !open(i)) + (open(i) ? buttons(c, i) : '') + why + wait + '</li>';
       }).join('');
-      $('#vr-tally').textContent = st.got.length + ' of ' + G.cards.length + ' ' + (G.tally || 'done');
+      $('#vr-tally').textContent = st.done.length + ' of ' + N + ' ' + (G.tally || 'done') + (st.retry.length ? ' · ' + st.retry.length + ' to try again' : '');
       $$('.gbtn', $('#vr-cards')).forEach(function (b) { b.addEventListener('click', function () {
         var i = +b.dataset.i, c = G.cards[i];
+        if (b.classList.contains('greason')) { if (String(b.dataset.r) === String(c.reason)) right(i); else wrong(b, i); return; }
         if (String(b.dataset.a) === String(c.ans)) {
-          st.got.push(i); save(); KIT.ding();
-          KIT.say(complete() ? G.win : '✓ Right.', true);
-          if (complete()) KIT.fanfare();
-          render();
-        } else { KIT.bonk(); b.classList.add('no'); KIT.say(G.miss); }
+          if (G.mode === 'sort' && c.reasons) { st.bin[i] = true; save(); KIT.ding(); KIT.say('✓ Right group. Now pick the reason.', true); render(); }
+          else right(i);
+        } else wrong(b, i);
       }); });
       $$('.gmore', $('#vr-cards')).forEach(function (b) { b.addEventListener('click', function () {
         var i = +b.dataset.i; st.seen[i] = Math.max(1, st.seen[i] || 1) + 1; save(); render();
@@ -470,6 +531,45 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
   $('#help-btn').addEventListener('click', function () { $('#helps').classList.toggle('show'); });
   function refreshG() {}
 
+  /* scene notes: one note per build group, each needs 10+ words, a chapter detail and a link word */
+  var WRX = {}, LINK = /\b(because|stands? for|shows?|since|so|for)\b/i;
+  (D.words || []).forEach(function (w) { WRX[w.k] = new RegExp(w.rx, 'i'); });
+  function wcount(t) { return (t.match(/[A-Za-z’']+/g) || []).length; }
+  function noteOk(el) { var t = el.value, k = el.dataset.w; return wcount(t) >= 10 && WRX[k].test(t) && LINK.test(t); }
+  function wordsOk() { var a = $$('.wnote'); return a.length > 0 && a.every(noteOk); }
+  $$('.wnote').forEach(function (el) {
+    var box = el.closest('.wgroup'), saved = get('w-' + el.dataset.w, '');
+    function upd() {
+      var t = el.value, k = el.dataset.w;
+      $('[data-wc="n"]', box).classList.toggle('on', wcount(t) >= 10);
+      $('[data-wc="d"]', box).classList.toggle('on', WRX[k].test(t));
+      $('[data-wc="l"]', box).classList.toggle('on', LINK.test(t));
+      box.classList.toggle('ok', noteOk(el)); set('w-' + k, t); stampCheck();
+    }
+    el.value = saved; el.addEventListener('input', upd); upd();
+  });
+
+  /* reflection: 3 sentences, not turned in, needed for the stamp */
+  var refl = $('#refl');
+  function reflOk() { return sentences(refl.value) >= 3 && wcount(refl.value) >= 20; }
+  function updRefl() {
+    var n = sentences(refl.value), c = $('#refl-count');
+    c.textContent = Math.min(n, 9) + ' of 3 sentences' + (reflOk() ? ' ✓' : ''); c.classList.toggle('met', reflOk());
+    set('refl', refl.value); stampCheck();
+  }
+  refl.value = get('refl', ''); refl.addEventListener('input', updRefl);
+  $('#refl-help-btn').addEventListener('click', function () { $('#refl-helps').classList.toggle('show'); });
+
+  function stampCheck() {
+    if (!refl) return;
+    var w = wordsOk(), r = reflOk(), all = gameDone && w && r;
+    var need = { game: gameDone, words: w, refl: r };
+    $$('[data-need]').forEach(function (li) { li.classList.toggle('on', !!need[li.dataset.need]); });
+    $('#bmark').classList.toggle('show', all);
+    if (all && stampWas === false) KIT.fanfare();
+    stampWas = all;
+  }
+
   /* 30 second practice timer */
   var tick = null;
   $('#timer-btn').addEventListener('click', function () {
@@ -482,7 +582,7 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
     }, 1000);
   });
 
-  GAME.render(); updPara();
+  GAME.render(); updPara(); updRefl();
 })();
 </script>
 </body>

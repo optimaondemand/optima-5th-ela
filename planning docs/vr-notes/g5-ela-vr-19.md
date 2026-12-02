@@ -20,6 +20,9 @@ Task shape: one shared camp scene. Build the camp where two families became one,
 ## Field Notes Day
 Game **Story timeline** (mechanic: timeline order, `games/order.js`). 6 events from Ch. 9 to tap in order; clue = follow the weather (sunny, then wind, then rain turning to ice). Events: Gabe brings blankets (Yakoke); a branch falls and Nita hides under Isaac's blanket; Nita tells everyone Isaac is her big brother; Isaac cuts blanket shoes; the hard rain and the ice; the families share pashofa. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 19.2 VR · Two Families, One Camp

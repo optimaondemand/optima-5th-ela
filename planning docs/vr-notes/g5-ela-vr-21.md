@@ -20,6 +20,9 @@ Task shape: a trail from one spot to another. Build Isaac's walk back to his fam
 ## Field Notes Day
 Game **Fill the gap** (mechanic: fill the gap, `choice` mode `fill`). 6 sentences, 3 word choices each; clue = picture the moment, pick the word the book uses. Answers: humor (Nani Humma), wagon (Naomi stays close to it), ropes (Joseph's sharp stone), Nita (why Naomi might not go), tongue (Jumper), soup (best bowl of corn soup). Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 21.2 VR · Walking Backwards

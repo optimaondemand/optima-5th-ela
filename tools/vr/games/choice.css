@@ -20,3 +20,8 @@
 .gword{flex:none;display:inline-block;padding:1px 8px;font:inherit;font-family:'Lora',Georgia,serif;font-size:16px;border-radius:8px;border:1.5px dashed #E2D6C4;background:#fff;color:var(--ink)}
 .gc-why{font-size:14.5px;color:#3E4558}
 @media (max-width:560px){.gcards{grid-template-columns:1fr}}
+.gcard.wait{background:#FBF8F2;border-style:dashed;opacity:.85}
+.gcard.again{border-color:var(--gold);box-shadow:0 0 0 3px #F6E3B5}
+.gc-wait{font-size:14px;font-weight:800;color:#8A6420}
+.gc-step{font-size:14.5px;color:#3E4558}
+.gc-reasons .gbtn{flex:1 1 100%;text-align:left;border-radius:12px;font-weight:700}

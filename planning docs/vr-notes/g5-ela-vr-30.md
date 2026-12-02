@@ -20,6 +20,9 @@ Task shape: a marked plot. Stake the claim and set up the tools, then explain wh
 ## Field Notes Day
 Game **The whole story in order** (mechanic: timeline order, last used week 24). 7 moments from the whole book, chapter shown only once placed: potato barrels on the Lady Wilma (1); the sow and the coal dust (2); the Strait of Magellan (5); Quartz Jackson's haircut and gold dust (8); the umbrella as a gold pan in Hangtown (11); riding Stubb (14); the claim and the match (17). Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 30.2 VR · Staking the Claim

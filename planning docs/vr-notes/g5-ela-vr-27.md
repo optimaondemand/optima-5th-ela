@@ -20,6 +20,9 @@ Task shape: a shop. Build Praiseworthy's one man barbershop on the hotel porch, 
 ## Field Notes Day
 Game **Fix the field notes** (mechanic: fix the word, a spelling version; last used week 22). 6 notes on Ch. 8, each with one misspelled word to tap: arive → arrive, sheers → shears, hairey → hairy, cawt → caught, browne → brown, dusst → dust. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 27.2 VR · A Barbershop on the Porch

@@ -5,12 +5,23 @@
  "book": "By the Great Horn Spoon!",
  "chapters": "Chapter 14",
  "title": "Stubb the Burro",
- "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "guide": {
+  "name": "Mason",
+  "initials": "M",
+  "color": "#1F3F7A",
+  "folder": "mason",
+  "photo": "assets/companions/mason-v2.jpg",
+  "voice": "1Mx54eW85zYpnx1WfIdU"
+ },
  "map": "Medieval Forest",
  "mapFilter": "Medieval Forest",
  "minutes": 15,
  "banner": "trail-hills",
- "variety": {"hook": "two quotes", "task": "pack and go", "mechanic": "two-way sort"},
+ "variety": {
+  "hook": "two quotes",
+  "task": "pack and go",
+  "mechanic": "two-way sort"
+ },
  "token": {
   "name": "horn spoon",
   "art": "spoon",
@@ -34,29 +45,75 @@
  },
  "job": "Pack up in VR",
  "groups": [
-  {"k": "stubb", "h": "Stubb"},
-  {"k": "packs", "h": "The packs"}
+  {
+   "k": "stubb",
+   "h": "Stubb",
+   "details": [
+    "praiseworthy",
+    "jack",
+    "burro",
+    "mule",
+    "boxing",
+    "respect",
+    "proud"
+   ]
+  },
+  {
+   "k": "packs",
+   "h": "The packs",
+   "details": [
+    "praiseworthy",
+    "jack",
+    "burro",
+    "mule",
+    "boxing",
+    "respect",
+    "proud"
+   ]
+  }
  ],
  "models": [
-  {"name": "Orange Horse - Idle", "is": "Stubb (there is no burro model, so a horse stands in; Stubb would like that, since he thinks he is a mule)", "group": "stubb"},
-  {"name": "Empty Sack", "is": "the packs (use 2, one on each side)", "group": "packs"},
-  {"name": "Rope 1", "is": "the rope that ties the packs on", "group": "packs"},
-  {"name": "Shovel", "is": "a digging tool for the mountains", "group": "packs"},
-  {"name": "Gold Pan", "is": "a pan for finding gold", "group": "packs"}
+  {
+   "name": "Orange Horse - Idle",
+   "is": "Stubb (there is no burro model, so a horse stands in; Stubb would like that, since he thinks he is a mule)",
+   "group": "stubb"
+  },
+  {
+   "name": "Empty Sack",
+   "is": "the packs (use 2, one on each side)",
+   "group": "packs"
+  },
+  {
+   "name": "Rope 1",
+   "is": "the rope that ties the packs on",
+   "group": "packs"
+  },
+  {
+   "name": "Shovel",
+   "is": "a digging tool for the mountains",
+   "group": "packs"
+  },
+  {
+   "name": "Gold Pan",
+   "is": "a pan for finding gold",
+   "group": "packs"
+  }
  ],
  "steps": {
   "build": "Open your menu (top button, right controller) and click <b>Models</b>. Pack up at the edge of the forest:<ol class=\"road-order\"><li><b>Stubb:</b> the horse, standing on the trail.</li><li><b>The packs:</b> 2 sacks on his sides, the rope across them, and the shovel and gold pan on top.</li></ol>",
   "say": "Stand beside Stubb. Practice saying these 2 sentences out loud:",
   "frame": "“Praiseworthy plans to beat the Mountain Ox by ___. This shows that Praiseworthy is ___.”",
   "extra": "Put a <b>HTKAM (Literature Book)</b> on top of the packs. It stands for The Gentleman’s Book of Boxing. Miss Arabella once asked Praiseworthy to destroy it, but he read it instead. This step earns your horn spoon.",
-  "extraModels": ["HTKAM - Literature Book"],
+  "extraModels": [
+   "HTKAM - Literature Book"
+  ],
   "fits": "Stubb and all the packs"
  },
  "points": "Your video is 30 seconds or less. It shows Stubb packed up for the mountains, and you say 2 sentences: Praiseworthy’s plan to beat the Mountain Ox, and what that plan shows about him.",
  "alt": {
   "h": "Jack or Stubb?",
   "job": "Sort 6 moments",
-  "p": "In Chapter 14, a boy and a burro try to figure each other out. Sort each moment: is it about Jack or about Stubb?",
+  "p": "In Chapter 14, a boy and a burro try to figure each other out. Sort each moment: is it about Jack or about Stubb? Then pick the reason.",
   "game": "choice",
   "mode": "sort",
   "clue": "🔎 <b>Clue:</b> one of them is a boy getting ready for the mountains. The other is a proud burro who wants respect.",
@@ -64,24 +121,162 @@
   "win": "✓ All sorted! You can tell the rider from the ride. Now plan your 2 sentences.",
   "tally": "sorted",
   "opts": [
-   {"k": "jack", "t": "👦 Jack"},
-   {"k": "stubb", "t": "🐴 Stubb"}
+   {
+    "k": "jack",
+    "t": "👦 Jack"
+   },
+   {
+    "k": "stubb",
+    "t": "🐴 Stubb"
+   }
   ],
   "cards": [
-   {"ch": "Chapter 14", "t": "He falls off on the first try.", "ans": "jack", "why": "Stubb throws Jack off before letting him ride."},
-   {"ch": "Chapter 14", "t": "Sometimes he thinks he is a mule.", "ans": "stubb", "why": "That is what the man who sold him says."},
-   {"ch": "Chapter 14", "t": "He holds on tight on the second try.", "ans": "jack", "why": "This time Jack stays on."},
-   {"ch": "Chapter 14", "t": "He flags his ears when he feels he has been shown respect.", "ans": "stubb", "why": "Stubb wants to be treated like the proud animal he is."},
-   {"ch": "Chapter 14", "t": "He finds it hard to walk away from Pitch-pine Billy and his friends.", "ans": "jack", "why": "Jack thinks coming back would be even harder."},
-   {"ch": "Chapter 14", "t": "He gives one more little kick, just to get it out of his system.", "ans": "stubb", "why": "Even after he is satisfied, Stubb has one more opinion."}
+   {
+    "ch": "Chapter 14",
+    "t": "He falls off on the first try.",
+    "ans": "jack",
+    "why": "Stubb throws Jack off before letting him ride.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "Jack is still learning to ride, so he gets thrown off."
+     },
+     {
+      "k": "r2",
+      "t": "Stubb slips on the trail."
+     },
+     {
+      "k": "r3",
+      "t": "Jack jumps off on purpose."
+     }
+    ],
+    "reason": "r1"
+   },
+   {
+    "ch": "Chapter 14",
+    "t": "Sometimes he thinks he is a mule.",
+    "ans": "stubb",
+    "why": "That is what the man who sold him says.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "The man who sold him says Stubb is proud."
+     },
+     {
+      "k": "r2",
+      "t": "Jack thinks he is a horse."
+     },
+     {
+      "k": "r3",
+      "t": "Praiseworthy calls him a mule."
+     }
+    ],
+    "reason": "r1"
+   },
+   {
+    "ch": "Chapter 14",
+    "t": "He holds on tight on the second try.",
+    "ans": "jack",
+    "why": "This time Jack stays on.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "Jack does not give up after falling off."
+     },
+     {
+      "k": "r2",
+      "t": "Stubb ties Jack on with rope."
+     },
+     {
+      "k": "r3",
+      "t": "Praiseworthy holds the reins."
+     }
+    ],
+    "reason": "r1"
+   },
+   {
+    "ch": "Chapter 14",
+    "t": "He flags his ears when he feels he has been shown respect.",
+    "ans": "stubb",
+    "why": "Stubb wants to be treated like the proud animal he is.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "Stubb is satisfied once he has been shown proper respect."
+     },
+     {
+      "k": "r2",
+      "t": "Stubb hears the Mountain Ox."
+     },
+     {
+      "k": "r3",
+      "t": "Stubb is cold."
+     }
+    ],
+    "reason": "r1"
+   },
+   {
+    "ch": "Chapter 14",
+    "t": "He finds it hard to walk away from Pitch-pine Billy and his friends.",
+    "ans": "jack",
+    "why": "Jack thinks coming back would be even harder.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "Jack has made real friends in the diggings."
+     },
+     {
+      "k": "r2",
+      "t": "Jack wants to stay and pan for gold alone."
+     },
+     {
+      "k": "r3",
+      "t": "Jack is afraid of the mountains."
+     }
+    ],
+    "reason": "r1"
+   },
+   {
+    "ch": "Chapter 14",
+    "t": "He gives one more little kick, just to get it out of his system.",
+    "ans": "stubb",
+    "why": "Even after he is satisfied, Stubb has one more opinion.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "Even a satisfied burro has one more opinion."
+     },
+     {
+      "k": "r2",
+      "t": "Stubb wants to go back to Hangtown."
+     },
+     {
+      "k": "r3",
+      "t": "Stubb is trying to throw Praiseworthy."
+     }
+    ],
+    "reason": "r1"
+   }
   ]
  },
  "write": {
   "q": "In <b>2 sentences</b>, explain how Praiseworthy plans to beat the <b>Mountain Ox</b>, and what that plan shows about him.",
   "chips": [
-   {"k": "plan", "t": "the plan", "rx": "\\b(book|read\\w*|boxing|study\\w*|learn\\w*|outread)\\b"},
-   {"k": "shows", "t": "what it shows", "rx": "\\b(smart|clever|patient|calm|prepared|wise|brave|careful|thinks?|shows?)\\b"},
-   {"k": "ox", "t": "the Mountain Ox", "rx": "\\b(mountain ox|ox|fight|match)\\b"}
+   {
+    "k": "plan",
+    "t": "the plan",
+    "rx": "\\b(book|read\\w*|boxing|study\\w*|learn\\w*|outread)\\b"
+   },
+   {
+    "k": "shows",
+    "t": "what it shows",
+    "rx": "\\b(smart|clever|patient|calm|prepared|wise|brave|careful|thinks?|shows?)\\b"
+   },
+   {
+    "k": "ox",
+    "t": "the Mountain Ox",
+    "rx": "\\b(mountain ox|ox|fight|match)\\b"
+   }
   ],
   "starters": [
    "Praiseworthy plans to beat the Mountain Ox by ___.",
@@ -94,6 +289,10 @@
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. A boy and a burro spend Chapter 14 figuring each other out. Sort each moment. Is it Jack, or is it Stubb? Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You packed Stubb for the mountains and explained Praiseworthy’s clever plan. Another horn spoon for your field notes."
  },
- "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "labels": {
+  "brief": "Mason · today’s expedition",
+  "alt": "Mason · Field Notes Day",
+  "saved": "Video submitted!"
+ },
  "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."
 }

@@ -20,6 +20,9 @@ Task shape: pack and go. Load Stubb for the trip into the mountains, then explai
 ## Field Notes Day
 Game **Jack or Stubb?** (mechanic: two-way sort, last used week 25). 6 moments: falls off on the first try (Jack); thinks he is a mule (Stubb); holds on tight on the second try (Jack); flags his ears when shown respect (Stubb); hard to walk away from Pitch-pine Billy (Jack); one more little kick (Stubb). Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 29.2 VR · Stubb the Burro

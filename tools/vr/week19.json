@@ -51,11 +51,23 @@
  "groups": [
   {
    "k": "warm",
-   "h": "Keeping warm"
+   "h": "Keeping warm",
+   "details": [
+    "nita",
+    "promise",
+    "gabe",
+    "ice"
+   ]
   },
   {
    "k": "supper",
-   "h": "Supper for one big family"
+   "h": "Supper for one big family",
+   "details": [
+    "nita",
+    "promise",
+    "gabe",
+    "ice"
+   ]
   }
  ],
  "models": [

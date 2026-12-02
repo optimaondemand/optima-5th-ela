@@ -168,6 +168,13 @@ textarea.answer:focus{outline:none;border-color:var(--gold)}
 .turnin{font-size:15px;margin-top:8px}
 .turn-steps{margin:0 0 0 20px;font-size:16px}.turn-steps li{margin:4px 0}
 .timer-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:10px 0}.timer{font-size:22px;color:var(--navy);font-variant-numeric:tabular-nums}.timer.up{color:var(--red)}
+.wgroup{background:#fff;border:2px solid #EADFCB;border-radius:14px;padding:10px 14px;margin:10px 0}
+.wgroup h4{font-size:16px;color:var(--navy);margin:0 0 2px}
+.wmodels{font-size:15px;color:#3E4558;margin:0 0 4px}
+.wgroup textarea.answer{min-height:90px}
+.wgroup.ok{border-color:#B8E8CF;background:#F6FCF8}
+.needs{background:#F4F7FD;border:1.5px solid #CBD6EE;border-radius:12px;padding:8px 14px;margin:10px 0;font-size:15px;color:#3E4558}
+.needs ul{list-style:none;margin:4px 0 0}.needs li::before{content:'○ ';color:#9AA6C4;font-weight:900}.needs li.on{color:#1a6b35;font-weight:800}.needs li.on::before{content:'✓ ';color:var(--green)}
 footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px solid #EADFCB}
 {{GAME_CSS}}
 @media (max-width:700px){.postcard{grid-template-columns:1fr}.pc-l{border-right:0;border-bottom:2px dashed #D9C49A}.groups{grid-template-columns:1fr}.hd-step{grid-template-columns:1fr}.hd-title{font-size:21px}}
@@ -245,10 +252,10 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
       <p>{{ALT_P}}</p>
       {{GAME_HTML}}
       <div class="msg" id="g-msg" role="status" aria-live="polite"></div>
-      <div class="bmark" id="bmark">{{BMARK_ART}}<b>Field notes stamp earned!</b></div>
-      <div class="alt-note">📌 <span>Story Expedition travelers earn a {{KEEP_NAME}}. You’ll earn a field notes stamp. Got a headset after all? Pick <b>Story Expedition</b> at the top.</span></div>
+      <div class="alt-note">📌 <span>Got a headset after all? Pick <b>Story Expedition</b> at the top.</span></div>
     </div></div>
 
+{{WORDS}}
     <div class="card"><div class="card-pad">
       <div class="kicker">Explain your thinking</div>
       <h3>Say 2 sentences on video (30 seconds or less)</h3>
@@ -259,7 +266,7 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
       <button class="help-btn" type="button" id="help-btn">💡 Need help starting?</button>
       <div class="helps" id="helps">Try these sentence starters:<ul>{{STARTERS}}</ul></div>
       <div class="timer-row"><button class="btn" type="button" id="timer-btn">⏱ Practice with a 30 second timer</button><b class="timer" id="timer" aria-live="polite"></b></div>
-      <div class="points">⭐ <b>Full points:</b><ul><li>You finished the game.</li><li>Your video is 30 seconds or less.</li><li>Your 2 sentences have all {{NCHIPS}} checks.</li></ul></div>
+      <div class="points">⭐ <b>Full points:</b><ul><li>You finished the game and your scene notes.</li><li>Your video is 30 seconds or less.</li><li>Your 2 sentences have all {{NCHIPS}} checks.</li></ul></div>
     </div></div>
 
     <div class="gathered-card">
@@ -274,6 +281,18 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
         <p class="turnin">📌 This video is the only thing you turn in.</p>
       </div>
     </div>
+
+    <div class="card" id="refl-card"><div class="card-pad">
+      <div class="kicker">Last step · reflection</div>
+      <h3>Reflect in 3 sentences</h3>
+      <p class="write-q">{{REFLECT_Q}}</p>
+      <textarea class="answer" id="refl" data-label="My reflection" placeholder="Write 3 sentences here. You do not turn this in."></textarea>
+      <div class="counter" id="refl-count">0 of 3 sentences</div>
+      <button class="help-btn" type="button" id="refl-help-btn">💡 Need help starting?</button>
+      <div class="helps" id="refl-helps">Try these sentence starters:<ul>{{REFLECT_STARTERS}}</ul></div>
+      <div class="needs" id="needs"><b>Field notes stamp needs:</b><ul><li data-need="game">the game, finished</li><li data-need="words">your scene notes</li><li data-need="refl">your 3 sentence reflection</li></ul></div>
+      <div class="bmark" id="bmark">{{BMARK_ART}}<b>Field notes stamp earned!</b></div>
+    </div></div>
   </section>
 </main>
 <footer>{{CREDITS}}</footer>
@@ -369,12 +388,14 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
   steps.forEach(function (s, i) { $('.chk', s).addEventListener('click', function () { var k = vrDone.indexOf(i); if (k >= 0) vrDone.splice(k, 1); else { vrDone.push(i); ding(); } set('steps', vrDone); vrUpd(true); }); });
   vrUpd(false);
 
+  /* field notes stamp: the game, the scene notes and the reflection (Bethany, 2 Dec 2026) */
+  var gameDone = false, stampWas = null;
   /* shared helpers for the game */
   var msg = $('#g-msg');
   var KIT = {
     D: D, $: $, $$: $$, esc: esc, get: get, set: set, ding: ding, bonk: bonk, fanfare: fanfare,
     say: function (t, ok) { msg.textContent = t; msg.className = 'msg show' + (ok ? ' ok' : ''); },
-    done: function (yes) { $('#bmark').classList.toggle('show', !!yes); },
+    done: function (yes) { gameDone = !!yes; stampCheck(); },
     refresh: function () { refreshG(); }
   };
 {{GAME_JS}}
@@ -393,6 +414,45 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
   $('#help-btn').addEventListener('click', function () { $('#helps').classList.toggle('show'); });
   function refreshG() {}
 
+  /* scene notes: one note per build group, each needs 10+ words, a chapter detail and a link word */
+  var WRX = {}, LINK = /\b(because|stands? for|shows?|since|so|for)\b/i;
+  (D.words || []).forEach(function (w) { WRX[w.k] = new RegExp(w.rx, 'i'); });
+  function wcount(t) { return (t.match(/[A-Za-z’']+/g) || []).length; }
+  function noteOk(el) { var t = el.value, k = el.dataset.w; return wcount(t) >= 10 && WRX[k].test(t) && LINK.test(t); }
+  function wordsOk() { var a = $$('.wnote'); return a.length > 0 && a.every(noteOk); }
+  $$('.wnote').forEach(function (el) {
+    var box = el.closest('.wgroup'), saved = get('w-' + el.dataset.w, '');
+    function upd() {
+      var t = el.value, k = el.dataset.w;
+      $('[data-wc="n"]', box).classList.toggle('on', wcount(t) >= 10);
+      $('[data-wc="d"]', box).classList.toggle('on', WRX[k].test(t));
+      $('[data-wc="l"]', box).classList.toggle('on', LINK.test(t));
+      box.classList.toggle('ok', noteOk(el)); set('w-' + k, t); stampCheck();
+    }
+    el.value = saved; el.addEventListener('input', upd); upd();
+  });
+
+  /* reflection: 3 sentences, not turned in, needed for the stamp */
+  var refl = $('#refl');
+  function reflOk() { return sentences(refl.value) >= 3 && wcount(refl.value) >= 20; }
+  function updRefl() {
+    var n = sentences(refl.value), c = $('#refl-count');
+    c.textContent = Math.min(n, 9) + ' of 3 sentences' + (reflOk() ? ' ✓' : ''); c.classList.toggle('met', reflOk());
+    set('refl', refl.value); stampCheck();
+  }
+  refl.value = get('refl', ''); refl.addEventListener('input', updRefl);
+  $('#refl-help-btn').addEventListener('click', function () { $('#refl-helps').classList.toggle('show'); });
+
+  function stampCheck() {
+    if (!refl) return;
+    var w = wordsOk(), r = reflOk(), all = gameDone && w && r;
+    var need = { game: gameDone, words: w, refl: r };
+    $$('[data-need]').forEach(function (li) { li.classList.toggle('on', !!need[li.dataset.need]); });
+    $('#bmark').classList.toggle('show', all);
+    if (all && stampWas === false) KIT.fanfare();
+    stampWas = all;
+  }
+
   /* 30 second practice timer */
   var tick = null;
   $('#timer-btn').addEventListener('click', function () {
@@ -405,7 +465,7 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
     }, 1000);
   });
 
-  GAME.render(); updPara();
+  GAME.render(); updPara(); updRefl();
 })();
 </script>
 </body>

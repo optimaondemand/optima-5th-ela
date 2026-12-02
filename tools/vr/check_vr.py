@@ -95,6 +95,17 @@ for f in glob.glob(os.path.join(ROOT, 'lesson-*.html')):
     s = open(f, encoding='utf-8', errors='ignore').read()
     if re.search(r'vr-\d+\.html', s): errs.append('a lesson links a VR page: ' + os.path.basename(f))
 
+# 7b. the no-headset path is at least as demanding (Bethany, 2 Dec 2026): 4+ choices on fill, mystery and quote cards,
+#     a reason step on sort cards, scene notes and a 3 sentence reflection on the page
+A = D['alt']
+if A['game'] == 'choice':
+    for c in A['cards']:
+        if A['mode'] in ('fill', 'mystery', 'quote') and len(c.get('opts') or A.get('opts')) < 4: errs.append('needs 4+ choices: ' + c.get('t', c.get('ch', ''))[:50])
+        if A['mode'] == 'sort' and not (c.get('reasons') and c.get('reason') in [r['k'] for r in c['reasons']]): errs.append('sort card needs reasons: ' + c['t'][:50])
+if A['game'] != 'vision-real':
+    if 'class="wnote"' not in page.replace('class="answer wnote"', 'class="wnote"'): errs.append('scene notes (build it in words) missing')
+    if 'id="refl"' not in page: errs.append('3 sentence reflection missing')
+
 # 8. variety: hook format, map, task shape and game mechanic may not repeat within the last 3 log rows before this week
 logp = os.path.join(ROOT, 'Planning docs', 'vr-notes', 'g5-ela-vr-variety-log.md')
 V = D.get('variety')

@@ -47,11 +47,21 @@
  "groups": [
   {
    "k": "four",
-   "h": "The Choctaw Four (one object each)"
+   "h": "The Choctaw Four (one object each)",
+   "details": [
+    "pushmataha",
+    "hero",
+    "chief"
+   ]
   },
   {
    "k": "evening",
-   "h": "The evening"
+   "h": "The evening",
+   "details": [
+    "pushmataha",
+    "hero",
+    "chief"
+   ]
   }
  ],
  "models": [

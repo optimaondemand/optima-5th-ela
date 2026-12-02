@@ -19,6 +19,9 @@ Task shape: a symbol row (one object stands for each character). Build one objec
 ## Field Notes Day
 Game **The whole story in order** (mechanic: timeline order, last used week 19, out of the window). 7 moments from the whole book, no chapter labels until placed: Treaty Talk (Ch. 1); the river is their home (Ch. 3); blanket shoes for Nita (Ch. 9); Joseph in the moonlight (Ch. 13); chi pisa lachike (Ch. 17); Jumper's splash, Naomi gets away (Ch. 21); Naomi cooks for her bigger family (Ch. 29). Clue = follow Isaac's journey. Then the same 2-sentence video (Field Notes students also pick an object for one hero). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 24.2 VR · The Choctaw Four

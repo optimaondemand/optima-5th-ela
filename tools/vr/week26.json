@@ -5,12 +5,23 @@
  "book": "By the Great Horn Spoon!",
  "chapters": "Chapter 5",
  "title": "The Secret Shortcut",
- "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "guide": {
+  "name": "Mason",
+  "initials": "M",
+  "color": "#1F3F7A",
+  "folder": "mason",
+  "photo": "assets/companions/mason-v2.jpg",
+  "voice": "1Mx54eW85zYpnx1WfIdU"
+ },
  "map": "Deserted Isles",
  "mapFilter": "Deserted Isles",
  "minutes": 15,
  "banner": "strait",
- "variety": {"hook": "riddle card", "task": "narrow passage", "mechanic": "fill the gap"},
+ "variety": {
+  "hook": "riddle card",
+  "task": "narrow passage",
+  "mechanic": "fill the gap"
+ },
  "token": {
   "name": "horn spoon",
   "art": "spoon",
@@ -36,22 +47,70 @@
  },
  "job": "Build the shortcut in VR",
  "groups": [
-  {"k": "passage", "h": "The narrow passage"},
-  {"k": "storm", "h": "The storm"}
+  {
+   "k": "passage",
+   "h": "The narrow passage",
+   "details": [
+    "magellan",
+    "strait",
+    "horn",
+    "praiseworthy",
+    "calm",
+    "swain",
+    "raven",
+    "fuego"
+   ]
+  },
+  {
+   "k": "storm",
+   "h": "The storm",
+   "details": [
+    "magellan",
+    "strait",
+    "horn",
+    "praiseworthy",
+    "calm",
+    "swain",
+    "raven",
+    "fuego"
+   ]
+  }
  ],
  "models": [
-  {"name": "The Mayflower", "is": "a ship to stand for the Lady Wilma", "group": "passage"},
-  {"name": "Optima Domi Ice Berg 1", "is": "the cold walls on one side (use 2 or 3)", "group": "passage"},
-  {"name": "Optima Domi Ice Berg 2", "is": "the cold walls on the other side (use 2 or 3)", "group": "passage"},
-  {"name": "Compass Rose", "is": "which way the ship is really going", "group": "passage"},
-  {"name": "Rain Effect", "is": "37 days of storms", "group": "storm"}
+  {
+   "name": "The Mayflower",
+   "is": "a ship to stand for the Lady Wilma",
+   "group": "passage"
+  },
+  {
+   "name": "Optima Domi Ice Berg 1",
+   "is": "the cold walls on one side (use 2 or 3)",
+   "group": "passage"
+  },
+  {
+   "name": "Optima Domi Ice Berg 2",
+   "is": "the cold walls on the other side (use 2 or 3)",
+   "group": "passage"
+  },
+  {
+   "name": "Compass Rose",
+   "is": "which way the ship is really going",
+   "group": "passage"
+  },
+  {
+   "name": "Rain Effect",
+   "is": "37 days of storms",
+   "group": "storm"
+  }
  ],
  "steps": {
   "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build the shortcut:<ol class=\"road-order\"><li><b>The narrow passage:</b> two rows of ice, close together, with the ship squeezing between them. Put the compass at the front.</li><li><b>The storm:</b> the rain over the whole passage.</li></ol>",
   "say": "Stand at the front of the ship. Practice saying these 2 sentences out loud:",
   "frame": "“During the storms, Praiseworthy keeps the passengers calm by ___. He does this because ___.”",
   "extra": "Put an <b>Olympic Sailboat</b> far behind your ship. When the storms end, the passengers find the Sea Raven behind them. This step earns your horn spoon.",
-  "extraModels": ["Olympic Sailboat"],
+  "extraModels": [
+   "Olympic Sailboat"
+  ],
   "fits": "the ship and both rows of ice"
  },
  "points": "Your video is 30 seconds or less. It shows your ship in the narrow passage, and you say 2 sentences: how Praiseworthy keeps the passengers calm, and why.",
@@ -66,20 +125,170 @@
   "win": "✓ All filled! Every sentence is true to Chapter 5 now. Now plan your 2 sentences.",
   "tally": "filled",
   "cards": [
-   {"ch": "The voyage", "t": "The passengers ride out 37 days of ___.", "opts": [{"k": "sunshine", "t": "sunshine"}, {"k": "storms", "t": "storms"}, {"k": "fog", "t": "fog"}], "ans": "storms", "why": "Everyone thinks they are being tossed around Cape Horn."},
-   {"ch": "Jack’s clue", "t": "Jack never saw the fires of Tierra del ___.", "opts": [{"k": "fuego", "t": "Fuego"}, {"k": "norte", "t": "Norte"}, {"k": "plata", "t": "Plata"}], "ans": "fuego", "why": "That one detail tells Praiseworthy where they really are."},
-   {"ch": "The secret", "t": "Captain Swain takes the ship through the Strait of ___.", "opts": [{"k": "panama", "t": "Panama"}, {"k": "magellan", "t": "Magellan"}, {"k": "gibraltar", "t": "Gibraltar"}], "ans": "magellan", "why": "It is a narrow and dangerous shortcut."},
-   {"ch": "The secret", "t": "He does not sail the long way around Cape ___.", "opts": [{"k": "cod", "t": "Cod"}, {"k": "town", "t": "Town"}, {"k": "horn", "t": "Horn"}], "ans": "horn", "why": "Everyone on board believed they were going around the Horn."},
-   {"ch": "After the storms", "t": "The passengers find the ___ behind them.", "opts": [{"k": "searaven", "t": "Sea Raven"}, {"k": "ladywilma", "t": "Lady Wilma"}, {"k": "mayflower", "t": "Mayflower"}], "ans": "searaven", "why": "Jack thinks it is the most exciting moment of his life."},
-   {"ch": "The reveal", "t": "When Mr. Azariah Jones learns where they have been, he turns ___.", "opts": [{"k": "red", "t": "red"}, {"k": "white", "t": "white"}, {"k": "green", "t": "green"}], "ans": "white", "why": "He asks if they have been bouncing around in that awful place."}
+   {
+    "ch": "The voyage",
+    "t": "The passengers ride out 37 days of ___.",
+    "opts": [
+     {
+      "k": "sunshine",
+      "t": "sunshine"
+     },
+     {
+      "k": "storms",
+      "t": "storms"
+     },
+     {
+      "k": "fog",
+      "t": "fog"
+     },
+     {
+      "k": "snow",
+      "t": "snow"
+     }
+    ],
+    "ans": "storms",
+    "why": "Everyone thinks they are being tossed around Cape Horn."
+   },
+   {
+    "ch": "Jack’s clue",
+    "t": "Jack never saw the fires of Tierra del ___.",
+    "opts": [
+     {
+      "k": "fuego",
+      "t": "Fuego"
+     },
+     {
+      "k": "norte",
+      "t": "Norte"
+     },
+     {
+      "k": "plata",
+      "t": "Plata"
+     },
+     {
+      "k": "verde",
+      "t": "Verde"
+     }
+    ],
+    "ans": "fuego",
+    "why": "That one detail tells Praiseworthy where they really are."
+   },
+   {
+    "ch": "The secret",
+    "t": "Captain Swain takes the ship through the Strait of ___.",
+    "opts": [
+     {
+      "k": "panama",
+      "t": "Panama"
+     },
+     {
+      "k": "magellan",
+      "t": "Magellan"
+     },
+     {
+      "k": "gibraltar",
+      "t": "Gibraltar"
+     },
+     {
+      "k": "cook",
+      "t": "Cook"
+     }
+    ],
+    "ans": "magellan",
+    "why": "It is a narrow and dangerous shortcut."
+   },
+   {
+    "ch": "The secret",
+    "t": "He does not sail the long way around Cape ___.",
+    "opts": [
+     {
+      "k": "cod",
+      "t": "Cod"
+     },
+     {
+      "k": "town",
+      "t": "Town"
+     },
+     {
+      "k": "horn",
+      "t": "Horn"
+     },
+     {
+      "k": "hope",
+      "t": "Hope"
+     }
+    ],
+    "ans": "horn",
+    "why": "Everyone on board believed they were going around the Horn."
+   },
+   {
+    "ch": "After the storms",
+    "t": "The passengers find the ___ behind them.",
+    "opts": [
+     {
+      "k": "searaven",
+      "t": "Sea Raven"
+     },
+     {
+      "k": "ladywilma",
+      "t": "Lady Wilma"
+     },
+     {
+      "k": "mayflower",
+      "t": "Mayflower"
+     },
+     {
+      "k": "gate",
+      "t": "Golden Gate"
+     }
+    ],
+    "ans": "searaven",
+    "why": "Jack thinks it is the most exciting moment of his life."
+   },
+   {
+    "ch": "The reveal",
+    "t": "When Mr. Azariah Jones learns where they have been, he turns ___.",
+    "opts": [
+     {
+      "k": "red",
+      "t": "red"
+     },
+     {
+      "k": "white",
+      "t": "white"
+     },
+     {
+      "k": "green",
+      "t": "green"
+     },
+     {
+      "k": "pale",
+      "t": "gray"
+     }
+    ],
+    "ans": "white",
+    "why": "He asks if they have been bouncing around in that awful place."
+   }
   ]
  },
  "write": {
   "q": "In <b>2 sentences</b>, explain how Praiseworthy keeps the passengers <b>calm</b> during the storms in Chapter 5, and <b>why</b> he does it.",
   "chips": [
-   {"k": "calm", "t": "how he keeps calm", "rx": "\\b(calm\\w*|nonsense|steady|brave\\w*|stories|story|scared|afraid|worry|worried)\\b"},
-   {"k": "detail", "t": "a detail", "rx": "\\b(storms?|horn|cape|strait|magellan|sea raven|captain|swain|passengers?|ship)\\b"},
-   {"k": "why", "t": "because", "rx": "\\b(because|since|so)\\b"}
+   {
+    "k": "calm",
+    "t": "how he keeps calm",
+    "rx": "\\b(calm\\w*|nonsense|steady|brave\\w*|stories|story|scared|afraid|worry|worried)\\b"
+   },
+   {
+    "k": "detail",
+    "t": "a detail",
+    "rx": "\\b(storms?|horn|cape|strait|magellan|sea raven|captain|swain|passengers?|ship)\\b"
+   },
+   {
+    "k": "why",
+    "t": "because",
+    "rx": "\\b(because|since|so)\\b"
+   }
   ],
   "starters": [
    "During the storms, Praiseworthy keeps the passengers calm by ___.",
@@ -92,6 +301,10 @@
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 5 is missing one word or name. Some are place names, so watch for capital letters. Pick the right one, then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You sailed the secret shortcut and explained how Praiseworthy keeps everyone calm. Another horn spoon for your field notes."
  },
- "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "labels": {
+  "brief": "Mason · today’s expedition",
+  "alt": "Mason · Field Notes Day",
+  "saved": "Video submitted!"
+ },
  "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."
 }

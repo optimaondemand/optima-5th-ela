@@ -5,12 +5,23 @@
  "book": "By the Great Horn Spoon!",
  "chapters": "Chapter 17",
  "title": "Staking the Claim",
- "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "guide": {
+  "name": "Mason",
+  "initials": "M",
+  "color": "#1F3F7A",
+  "folder": "mason",
+  "photo": "assets/companions/mason-v2.jpg",
+  "voice": "1Mx54eW85zYpnx1WfIdU"
+ },
  "map": "The Countryside",
  "mapFilter": "Countryside",
  "minutes": 15,
  "banner": "claim-hill",
- "variety": {"hook": "riddle card", "task": "marked plot", "mechanic": "timeline order"},
+ "variety": {
+  "hook": "riddle card",
+  "task": "marked plot",
+  "mechanic": "timeline order"
+ },
  "token": {
   "name": "horn spoon",
   "art": "spoon",
@@ -35,22 +46,66 @@
  },
  "job": "Stake the claim in VR",
  "groups": [
-  {"k": "claim", "h": "The claim"},
-  {"k": "work", "h": "The work"}
+  {
+   "k": "claim",
+   "h": "The claim",
+   "details": [
+    "umbrella",
+    "praiseworthy",
+    "jack",
+    "partner",
+    "bedrock",
+    "struck"
+   ]
+  },
+  {
+   "k": "work",
+   "h": "The work",
+   "details": [
+    "umbrella",
+    "praiseworthy",
+    "jack",
+    "partner",
+    "bedrock",
+    "struck"
+   ]
+  }
  ],
  "models": [
-  {"name": "Rope 1", "is": "the edges of the claim (use 4 to make a square)", "group": "claim"},
-  {"name": "Shovel", "is": "for digging the deep pit", "group": "work"},
-  {"name": "Pick Axe", "is": "for digging down to bedrock", "group": "work"},
-  {"name": "Gold Pan", "is": "for washing the dirt", "group": "work"},
-  {"name": "Gold Nugget", "is": "the gold they strike at bedrock", "group": "work"}
+  {
+   "name": "Rope 1",
+   "is": "the edges of the claim (use 4 to make a square)",
+   "group": "claim"
+  },
+  {
+   "name": "Shovel",
+   "is": "for digging the deep pit",
+   "group": "work"
+  },
+  {
+   "name": "Pick Axe",
+   "is": "for digging down to bedrock",
+   "group": "work"
+  },
+  {
+   "name": "Gold Pan",
+   "is": "for washing the dirt",
+   "group": "work"
+  },
+  {
+   "name": "Gold Nugget",
+   "is": "the gold they strike at bedrock",
+   "group": "work"
+  }
  ],
  "steps": {
   "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build the claim on the hillside:<ol class=\"road-order\"><li><b>The claim:</b> 4 ropes in a square on the ground.</li><li><b>The work:</b> the shovel, pick axe and gold pan inside the square, and the gold nugget in the middle where they hit bedrock.</li></ol>",
   "say": "Stand at one corner of your claim. Practice saying these 2 sentences out loud:",
   "frame": "“To strike gold, Jack and Praiseworthy ___. This shows that they ___.”",
   "extra": "Put an <b>Olympic Gold Medal</b> just outside your claim. On the fifteenth of August, Praiseworthy wins the match with the Mountain Ox by dodging, jabbing and studying, not by muscle. This step earns your horn spoon.",
-  "extraModels": ["Olympic Gold Medal"],
+  "extraModels": [
+   "Olympic Gold Medal"
+  ],
   "fits": "the whole square and the tools"
  },
  "points": "Your video is 30 seconds or less. It shows your claim, and you say 2 sentences: what the partners do to strike gold, and what that shows about them.",
@@ -64,21 +119,61 @@
   "win": "✓ The whole adventure, in order! Now plan your 2 sentences.",
   "tally": "in order",
   "events": [
-   {"ch": "", "t": "Jack and Praiseworthy hide in potato barrels on the Lady Wilma.", "why": "Chapter 1"},
-   {"ch": "", "t": "Praiseworthy uses a sow and some coal dust to catch a thief.", "why": "Chapter 2"},
-   {"ch": "", "t": "Captain Swain takes a secret shortcut through the Strait of Magellan.", "why": "Chapter 5"},
-   {"ch": "", "t": "Praiseworthy cuts Quartz Jackson’s hair, and gold dust shows up in the pan.", "why": "Chapter 8"},
-   {"ch": "", "t": "In Hangtown, Pitch-pine Billy uses Praiseworthy’s umbrella as a gold pan.", "why": "Chapter 11"},
-   {"ch": "", "t": "Jack learns to ride a proud burro named Stubb.", "why": "Chapter 14"},
-   {"ch": "", "t": "The partners stake their claim, and Praiseworthy wins the match.", "why": "Chapter 17"}
+   {
+    "ch": "",
+    "t": "Jack and Praiseworthy hide in potato barrels on the Lady Wilma.",
+    "why": "Chapter 1"
+   },
+   {
+    "ch": "",
+    "t": "Praiseworthy uses a sow and some coal dust to catch a thief.",
+    "why": "Chapter 2"
+   },
+   {
+    "ch": "",
+    "t": "Captain Swain takes a secret shortcut through the Strait of Magellan.",
+    "why": "Chapter 5"
+   },
+   {
+    "ch": "",
+    "t": "Praiseworthy cuts Quartz Jackson’s hair, and gold dust shows up in the pan.",
+    "why": "Chapter 8"
+   },
+   {
+    "ch": "",
+    "t": "In Hangtown, Pitch-pine Billy uses Praiseworthy’s umbrella as a gold pan.",
+    "why": "Chapter 11"
+   },
+   {
+    "ch": "",
+    "t": "Jack learns to ride a proud burro named Stubb.",
+    "why": "Chapter 14"
+   },
+   {
+    "ch": "",
+    "t": "The partners stake their claim, and Praiseworthy wins the match.",
+    "why": "Chapter 17"
+   }
   ]
  },
  "write": {
   "q": "In <b>2 sentences</b>, explain what Jack and Praiseworthy do to <b>strike gold</b>, and what that shows about them as partners.",
   "chips": [
-   {"k": "work", "t": "what they do", "rx": "\\b(dig\\w*|dug|work\\w*|claim|bedrock|pit|hole|pan\\w*)\\b"},
-   {"k": "shows", "t": "what it shows", "rx": "\\b(never give up|keep going|kept going|patient|hard working|hardworking|together|partners?|team|shows?)\\b"},
-   {"k": "gold", "t": "the gold", "rx": "\\b(gold|struck|strike)\\b"}
+   {
+    "k": "work",
+    "t": "what they do",
+    "rx": "\\b(dig\\w*|dug|work\\w*|claim|bedrock|pit|hole|pan\\w*)\\b"
+   },
+   {
+    "k": "shows",
+    "t": "what it shows",
+    "rx": "\\b(never give up|keep going|kept going|patient|hard working|hardworking|together|partners?|team|shows?)\\b"
+   },
+   {
+    "k": "gold",
+    "t": "the gold",
+    "rx": "\\b(gold|struck|strike)\\b"
+   }
   ],
   "starters": [
    "To strike gold, Jack and Praiseworthy ___.",
@@ -91,6 +186,10 @@
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. You finished the book, so let’s look back at the whole adventure. Put seven big moments in order, from the potato barrels to the gold. Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You staked the claim and explained what it shows about two true partners. That is your last horn spoon for this book. [laughs] By the Great Horn Spoon, well done!"
  },
- "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "labels": {
+  "brief": "Mason · today’s expedition",
+  "alt": "Mason · Field Notes Day",
+  "saved": "Video submitted!"
+ },
  "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."
 }

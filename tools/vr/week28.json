@@ -48,11 +48,23 @@
  "groups": [
   {
    "k": "town",
-   "h": "Hangtown"
+   "h": "Hangtown",
+   "details": [
+    "jamoka",
+    "jack",
+    "coffee",
+    "thimble"
+   ]
   },
   {
    "k": "dig",
-   "h": "The diggings by the creek"
+   "h": "The diggings by the creek",
+   "details": [
+    "jamoka",
+    "jack",
+    "coffee",
+    "thimble"
+   ]
   }
  ],
  "models": [
@@ -123,6 +135,10 @@
      {
       "k": "boston",
       "t": "Boston"
+     },
+     {
+      "k": "sacramento",
+      "t": "Sacramento"
      }
     ],
     "ans": "hangtown",
@@ -147,6 +163,10 @@
      {
       "k": "umbrella",
       "t": "umbrella"
+     },
+     {
+      "k": "shovel",
+      "t": "coal shovel"
      }
     ],
     "ans": "umbrella",
@@ -171,6 +191,10 @@
      {
       "k": "water",
       "t": "creek water"
+     },
+     {
+      "k": "milk",
+      "t": "milk"
      }
     ],
     "ans": "coffee",
@@ -195,6 +219,10 @@
      {
       "k": "bullwhip",
       "t": "Bullwhip"
+     },
+     {
+      "k": "stubb",
+      "t": "Stubb"
      }
     ],
     "ans": "jamoka",
@@ -219,6 +247,10 @@
      {
       "k": "bath",
       "t": "a bath"
+     },
+     {
+      "k": "shave",
+      "t": "a shave"
      }
     ],
     "ans": "lunch",
@@ -243,6 +275,10 @@
      {
       "k": "coffee",
       "t": "coffee"
+     },
+     {
+      "k": "pebbles",
+      "t": "pebbles"
      }
     ],
     "ans": "gold",

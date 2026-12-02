@@ -20,6 +20,9 @@ Task shape: three stops. Build the rescue plan in three stops, then name two hel
 ## Field Notes Day
 Game **Fix the field notes** (mechanic: fix the word, `choice` mode `fix`). 6 notes on Ch. 21, each with one wrong word to tap: leafy → naked, sun → moon, bark → splash, children → women, up → down, younger → older. Clue = read the whole note first. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 22.2 VR · Waiting for the Cloud

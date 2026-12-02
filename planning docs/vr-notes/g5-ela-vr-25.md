@@ -21,6 +21,9 @@ Task shape: a hiding place. Build the cargo hold, the captain's cabin and the co
 ## Field Notes Day
 Game **Jack or Praiseworthy?** (mechanic: two-way sort, `choice` mode `sort`). 6 clues from Ch. 1: twelve years old (Jack); never travels without his black umbrella (P); overheard Banker Stites (Jack); spotless white gloves (P); turns down ship's boy (Jack); "not the beginning of a race that counts, but the end" (P). Clue = the boy or the butler. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 25.2 VR · Two Stowaways

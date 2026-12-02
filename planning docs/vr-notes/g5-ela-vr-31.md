@@ -20,6 +20,9 @@ Task shape: real and imagined, side by side. Build Sutter's sawmill (the real pl
 ## Field Notes Day
 Game **Fill the gap** (mechanic: fill the gap, last used week 26). 6 sentences: diary, Sutter (not Swain or Stites, which are novel names), tailrace, reporter, imagined, there. Clue = a primary source is made at the time by someone who was there. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 31.2 VR · The Real Gold Rush

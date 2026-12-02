@@ -168,6 +168,13 @@ textarea.answer:focus{outline:none;border-color:var(--gold)}
 .turnin{font-size:15px;margin-top:8px}
 .turn-steps{margin:0 0 0 20px;font-size:16px}.turn-steps li{margin:4px 0}
 .timer-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:10px 0}.timer{font-size:22px;color:var(--navy);font-variant-numeric:tabular-nums}.timer.up{color:var(--red)}
+.wgroup{background:#fff;border:2px solid #EADFCB;border-radius:14px;padding:10px 14px;margin:10px 0}
+.wgroup h4{font-size:16px;color:var(--navy);margin:0 0 2px}
+.wmodels{font-size:15px;color:#3E4558;margin:0 0 4px}
+.wgroup textarea.answer{min-height:90px}
+.wgroup.ok{border-color:#B8E8CF;background:#F6FCF8}
+.needs{background:#F4F7FD;border:1.5px solid #CBD6EE;border-radius:12px;padding:8px 14px;margin:10px 0;font-size:15px;color:#3E4558}
+.needs ul{list-style:none;margin:4px 0 0}.needs li::before{content:'○ ';color:#9AA6C4;font-weight:900}.needs li.on{color:#1a6b35;font-weight:800}.needs li.on::before{content:'✓ ';color:var(--green)}
 footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px solid #EADFCB}
 .vclue{background:#F4F7FD;border:1.5px solid #CBD6EE;border-radius:10px;padding:8px 12px;font-size:15px;color:#3E4558;margin:0 0 10px}
 .vtally{font-weight:900;color:var(--navy);font-size:14px;margin:0 0 6px}
@@ -183,6 +190,8 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
 .gbtn:hover{border-color:var(--gold)}
 .gbtn.no{border-color:#E7B3A9;background:#FDECEA;color:#8A2E22}
 @media (max-width:560px){.opool{grid-template-columns:1fr}}
+.oredo{background:#FFF8E6;border:1.5px solid #F2D58E;border-radius:12px;padding:10px 14px;margin:6px 0 10px;font-size:15.5px;color:#5A4D3E}
+.oredo .btn{margin-top:6px}
 .bf-tw{animation:bftw 3s ease-in-out infinite}@keyframes bftw{50%{opacity:.55}}.bf-glint{animation:bfgl 3.5s ease-in-out infinite}@keyframes bfgl{50%{opacity:.3;transform:translateX(6px)}}.bf-drift{animation:bfdr 14s ease-in-out infinite}@keyframes bfdr{50%{transform:translateX(-26px)}}.bf-snow{animation:bfsn 9s linear infinite}@keyframes bfsn{from{transform:translateY(-12px)}to{transform:translateY(12px)}}.bf-rain{animation:bfrn 1.2s linear infinite}@keyframes bfrn{from{transform:translate(4px,-10px)}to{transform:translate(-4px,10px)}}.bf-steam{animation:bfst 3s ease-in-out infinite}@keyframes bfst{50%{opacity:.25;transform:translateY(-6px)}}.bf-flag{animation:bffl 2s ease-in-out infinite;transform-origin:118px -126px}@keyframes bffl{50%{transform:skewY(6deg)}}.bf-spin{animation:none}.bf-wheel{animation:bfwh 12s linear infinite}@keyframes bfwh{to{transform:rotate(360deg)}}
 @media (max-width:700px){.postcard{grid-template-columns:1fr}.pc-l{border-right:0;border-bottom:2px dashed #D9C49A}.groups{grid-template-columns:1fr}.hd-step{grid-template-columns:1fr}.hd-title{font-size:21px}}
 @media (max-width:480px){main{padding:16px 14px 30px}.card-pad,.mission-body,.mission-top{padding:14px}.pathbar{grid-template-columns:1fr}.hd{padding:12px 14px}.peek{display:none}}
@@ -257,12 +266,12 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
       <div class="radio" data-clip="alt" data-label="Mason · Field Notes Day" style="margin:8px 0 12px"></div>
       <div class="jobline"><span class="job-k">Your job</span><span class="job-s"><i>1</i>Put 7 moments in order</span><span class="job-a">→</span><span class="job-s"><i>2</i>Plan 2 sentences</span><span class="job-a">→</span><span class="job-s"><i>3</i>Record a 30 second video</span></div>
       <p>You finished By the Great Horn Spoon! Look back at the whole adventure. Tap the 7 big moments in the order they happen.</p>
-      <div class="vclue">🔎 <b>Clue:</b> follow the trip. It starts at sea, reaches San Francisco, then heads into the gold country and up into the mountains.</div><div class="vtally" id="vr-tally"></div><h3 class="gh">Your timeline</h3><ol class="oline" id="vr-line"></ol><h3 class="gh" id="vr-poolh">Tap the event that comes next</h3><div class="opool" id="vr-pool"></div>
+      <div class="vclue">🔎 <b>Clue:</b> follow the trip. It starts at sea, reaches San Francisco, then heads into the gold country and up into the mountains.</div><div class="vtally" id="vr-tally"></div><h3 class="gh">Your timeline</h3><ol class="oline" id="vr-line"></ol><div class="oredo" id="vr-redo" style="display:none">🔁 You built the whole timeline, but not on the first try every time. Build it once more with <b>no wrong taps</b> to finish the game.<br><button class="btn" type="button" id="vr-again">Start the clean run</button></div><h3 class="gh" id="vr-poolh">Tap the event that comes next</h3><div class="opool" id="vr-pool"></div>
       <div class="msg" id="g-msg" role="status" aria-live="polite"></div>
-      <div class="bmark" id="bmark"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#1F3F7A" opacity=".9"><circle cx="60" cy="60" r="52" stroke-width="5"/><circle cx="60" cy="60" r="42" stroke-width="2" stroke-dasharray="3 4"/><path d="M60 86 V50" stroke-width="5" stroke-linecap="round"/><path d="M60 50 Q42 46 34 66 M60 50 Q78 46 86 66 M60 56 Q48 58 44 76 M60 56 Q72 58 76 76" stroke-width="3" stroke-linecap="round"/><path d="M28 90 Q44 84 60 90 T92 90" stroke-width="3.5"/></g></svg><b>Field notes stamp earned!</b></div>
-      <div class="alt-note">📌 <span>Story Expedition travelers earn a horn spoon. You’ll earn a field notes stamp. Got a headset after all? Pick <b>Story Expedition</b> at the top.</span></div>
+      <div class="alt-note">📌 <span>Got a headset after all? Pick <b>Story Expedition</b> at the top.</span></div>
     </div></div>
 
+<div class="card"><div class="card-pad"><div class="kicker">Field notes · build it in words</div><h3>Build the scene in words</h3><p class="write-q">Build this scene in words. For each part, tell what goes there and what it stands for in the reading.</p><div class="wgroup"><h4>The claim</h4><div class="wmodels">Pieces: Rope 1</div><textarea class="answer wnote" data-w="claim" data-label="The claim" placeholder="Write what goes here and the chapter detail each piece stands for."></textarea><div class="chips"><span class="lbl">Needs</span><span class="chip" data-wc="n">10+ words</span><span class="chip" data-wc="d">a detail</span><span class="chip" data-wc="l">because</span></div></div><div class="wgroup"><h4>The work</h4><div class="wmodels">Pieces: Shovel, Pick Axe, Gold Pan, Gold Nugget</div><textarea class="answer wnote" data-w="work" data-label="The work" placeholder="Write what goes here and the chapter detail each piece stands for."></textarea><div class="chips"><span class="lbl">Needs</span><span class="chip" data-wc="n">10+ words</span><span class="chip" data-wc="d">a detail</span><span class="chip" data-wc="l">because</span></div></div></div></div>
     <div class="card"><div class="card-pad">
       <div class="kicker">Explain your thinking</div>
       <h3>Say 2 sentences on video (30 seconds or less)</h3>
@@ -273,7 +282,7 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
       <button class="help-btn" type="button" id="help-btn">💡 Need help starting?</button>
       <div class="helps" id="helps">Try these sentence starters:<ul><li>To strike gold, Jack and Praiseworthy ___.</li><li>This shows that they ___.</li></ul></div>
       <div class="timer-row"><button class="btn" type="button" id="timer-btn">⏱ Practice with a 30 second timer</button><b class="timer" id="timer" aria-live="polite"></b></div>
-      <div class="points">⭐ <b>Full points:</b><ul><li>You finished the game.</li><li>Your video is 30 seconds or less.</li><li>Your 2 sentences have all 3 checks.</li></ul></div>
+      <div class="points">⭐ <b>Full points:</b><ul><li>You finished the game and your scene notes.</li><li>Your video is 30 seconds or less.</li><li>Your 2 sentences have all 3 checks.</li></ul></div>
     </div></div>
 
     <div class="gathered-card">
@@ -288,11 +297,23 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
         <p class="turnin">📌 This video is the only thing you turn in.</p>
       </div>
     </div>
+
+    <div class="card" id="refl-card"><div class="card-pad">
+      <div class="kicker">Last step · reflection</div>
+      <h3>Reflect in 3 sentences</h3>
+      <p class="write-q">Write <b>3 sentences</b>: something you noticed, the hardest part and why, and what you will watch for next time.</p>
+      <textarea class="answer" id="refl" data-label="My reflection" placeholder="Write 3 sentences here. You do not turn this in."></textarea>
+      <div class="counter" id="refl-count">0 of 3 sentences</div>
+      <button class="help-btn" type="button" id="refl-help-btn">💡 Need help starting?</button>
+      <div class="helps" id="refl-helps">Try these sentence starters:<ul><li>One thing I noticed in the reading was ___.</li><li>The hardest part of today was ___ because ___.</li><li>Next time I read, I will watch for ___.</li></ul></div>
+      <div class="needs" id="needs"><b>Field notes stamp needs:</b><ul><li data-need="game">the game, finished</li><li data-need="words">your scene notes</li><li data-need="refl">your 3 sentence reflection</li></ul></div>
+      <div class="bmark" id="bmark"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#1F3F7A" opacity=".9"><circle cx="60" cy="60" r="52" stroke-width="5"/><circle cx="60" cy="60" r="42" stroke-width="2" stroke-dasharray="3 4"/><path d="M60 86 V50" stroke-width="5" stroke-linecap="round"/><path d="M60 50 Q42 46 34 66 M60 50 Q78 46 86 66 M60 56 Q48 58 44 76 M60 56 Q72 58 76 76" stroke-width="3" stroke-linecap="round"/><path d="M28 90 Q44 84 60 90 T92 90" stroke-width="3.5"/></g></svg><b>Field notes stamp earned!</b></div>
+    </div></div>
   </section>
 </main>
 <footer>Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching.</footer>
 </div>
-<script type="application/json" id="vr-data">{"week": 30, "pre": "g5ela-30-vr", "canvas": "30.2 VR · Staking the Claim", "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg"}, "transcripts": {"brief": "Welcome to your last Story Expedition for this book. I’m Mason. In Chapter 17, the partners stake a claim, and a very old friend marks one corner of it: Praiseworthy’s tattered umbrella. They dig and dig until they strike gold. Today you’ll build that claim. Then tell me what it shows about Jack and Praiseworthy.", "alt": "No headset today? That’s fine. Field Notes Day works just as well. You finished the book, so let’s look back at the whole adventure. Put seven big moments in order, from the potato barrels to the gold. Then plan your 2 sentences.", "saved": "Video submitted! You staked the claim and explained what it shows about two true partners. That is your last horn spoon for this book. By the Great Horn Spoon, well done!"}, "game": {"events": [{"ch": "", "t": "Jack and Praiseworthy hide in potato barrels on the Lady Wilma.", "why": "Chapter 1"}, {"ch": "", "t": "Praiseworthy uses a sow and some coal dust to catch a thief.", "why": "Chapter 2"}, {"ch": "", "t": "Captain Swain takes a secret shortcut through the Strait of Magellan.", "why": "Chapter 5"}, {"ch": "", "t": "Praiseworthy cuts Quartz Jackson’s hair, and gold dust shows up in the pan.", "why": "Chapter 8"}, {"ch": "", "t": "In Hangtown, Pitch-pine Billy uses Praiseworthy’s umbrella as a gold pan.", "why": "Chapter 11"}, {"ch": "", "t": "Jack learns to ride a proud burro named Stubb.", "why": "Chapter 14"}, {"ch": "", "t": "The partners stake their claim, and Praiseworthy wins the match.", "why": "Chapter 17"}], "mix": [1, 5, 4, 0, 3, 6, 2], "miss": "Not yet. Think about where Jack and Praiseworthy are when this happens.", "win": "✓ The whole adventure, in order! Now plan your 2 sentences.", "tally": "in order"}, "chips": [{"k": "work", "rx": "\\b(dig\\w*|dug|work\\w*|claim|bedrock|pit|hole|pan\\w*)\\b"}, {"k": "shows", "rx": "\\b(never give up|keep going|kept going|patient|hard working|hardworking|together|partners?|team|shows?)\\b"}, {"k": "gold", "rx": "\\b(gold|struck|strike)\\b"}], "writeQ": "In 2 sentences, explain what Jack and Praiseworthy do to strike gold, and what that shows about them as partners."}</script>
+<script type="application/json" id="vr-data">{"week": 30, "pre": "g5ela-30-vr", "canvas": "30.2 VR · Staking the Claim", "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg"}, "transcripts": {"brief": "Welcome to your last Story Expedition for this book. I’m Mason. In Chapter 17, the partners stake a claim, and a very old friend marks one corner of it: Praiseworthy’s tattered umbrella. They dig and dig until they strike gold. Today you’ll build that claim. Then tell me what it shows about Jack and Praiseworthy.", "alt": "No headset today? That’s fine. Field Notes Day works just as well. You finished the book, so let’s look back at the whole adventure. Put seven big moments in order, from the potato barrels to the gold. Then plan your 2 sentences.", "saved": "Video submitted! You staked the claim and explained what it shows about two true partners. That is your last horn spoon for this book. By the Great Horn Spoon, well done!"}, "game": {"events": [{"ch": "", "t": "Jack and Praiseworthy hide in potato barrels on the Lady Wilma.", "why": "Chapter 1"}, {"ch": "", "t": "Praiseworthy uses a sow and some coal dust to catch a thief.", "why": "Chapter 2"}, {"ch": "", "t": "Captain Swain takes a secret shortcut through the Strait of Magellan.", "why": "Chapter 5"}, {"ch": "", "t": "Praiseworthy cuts Quartz Jackson’s hair, and gold dust shows up in the pan.", "why": "Chapter 8"}, {"ch": "", "t": "In Hangtown, Pitch-pine Billy uses Praiseworthy’s umbrella as a gold pan.", "why": "Chapter 11"}, {"ch": "", "t": "Jack learns to ride a proud burro named Stubb.", "why": "Chapter 14"}, {"ch": "", "t": "The partners stake their claim, and Praiseworthy wins the match.", "why": "Chapter 17"}], "mix": [1, 5, 4, 0, 3, 6, 2], "miss": "Not yet. Think about where Jack and Praiseworthy are when this happens.", "win": "✓ The whole adventure, in order! Now plan your 2 sentences.", "tally": "in order"}, "words": [{"k": "claim", "rx": "\\b(edge|claim|digging|bedrock|dirt|strike|umbrella|praiseworthy|jack|partner|struck)\\w*"}, {"k": "work", "rx": "\\b(digging|bedrock|dirt|strike|edge|claim|umbrella|praiseworthy|jack|partner|struck)\\w*"}], "chips": [{"k": "work", "rx": "\\b(dig\\w*|dug|work\\w*|claim|bedrock|pit|hole|pan\\w*)\\b"}, {"k": "shows", "rx": "\\b(never give up|keep going|kept going|patient|hard working|hardworking|together|partners?|team|shows?)\\b"}, {"k": "gold", "rx": "\\b(gold|struck|strike)\\b"}], "writeQ": "In 2 sentences, explain what Jack and Praiseworthy do to strike gold, and what that shows about them as partners."}</script>
 <script>
 (function () {
   'use strict';
@@ -383,41 +404,54 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
   steps.forEach(function (s, i) { $('.chk', s).addEventListener('click', function () { var k = vrDone.indexOf(i); if (k >= 0) vrDone.splice(k, 1); else { vrDone.push(i); ding(); } set('steps', vrDone); vrUpd(true); }); });
   vrUpd(false);
 
+  /* field notes stamp: the game, the scene notes and the reflection (Bethany, 2 Dec 2026) */
+  var gameDone = false, stampWas = null;
   /* shared helpers for the game */
   var msg = $('#g-msg');
   var KIT = {
     D: D, $: $, $$: $$, esc: esc, get: get, set: set, ding: ding, bonk: bonk, fanfare: fanfare,
     say: function (t, ok) { msg.textContent = t; msg.className = 'msg show' + (ok ? ' ok' : ''); },
-    done: function (yes) { $('#bmark').classList.toggle('show', !!yes); },
+    done: function (yes) { gameDone = !!yes; stampCheck(); },
     refresh: function () { refreshG(); }
   };
   /* ── Field Notes Day game: order ──
      Story timeline: the events show up mixed. Students tap them in the order they happen in the book.
      Each right tap moves the event onto the numbered timeline; a wrong tap gets the clue line and a bonk.
-     Whole timeline built = field notes stamp. Buttons are .gbtn[data-a] where data-a is the event's true place (0 first). */
+     No guessing through (Bethany, 2 Dec 2026): a timeline built with any wrong tap must be built once more
+     with no wrong taps. A clean run = the game is complete (the stamp also needs the notes and the reflection).
+     Buttons are .gbtn[data-a] where data-a is the event's true place (0 first); #vr-again starts the clean run. */
   var GAME = (function () {
     var G = D.game, $ = KIT.$, $$ = KIT.$$, esc = KIT.esc;
-    var st = KIT.get('game', { placed: [] });
-    function complete() { return st.placed.length === G.events.length; }
+    var st = KIT.get('game', null);
+    if (!st || !st.v2) st = { v2: 1, placed: [], slips: 0, runs: 0, clean: false };
+    function complete() { return !!st.clean; }
+    function full() { return st.placed.length === G.events.length; }
     function save() { KIT.set('game', st); }
     function render() {
-      $('#vr-line').innerHTML = st.placed.map(function (k, n) { var e = G.events[k]; return '<li><span class="ol-n">' + (n + 1) + '</span><div><span class="gc-ch">' + esc(e.ch) + '</span>' + esc(e.t) + (e.why ? '<div class="gc-why">' + esc(e.why) + '</div>' : '') + '</div></li>'; }).join('') ||
+      $('#vr-line').innerHTML = st.placed.map(function (k, n) { var e = G.events[k]; return '<li><span class="ol-n">' + (n + 1) + '</span><div>' + (e.ch ? '<span class="gc-ch">' + esc(e.ch) + '</span>' : '') + esc(e.t) + (e.why ? '<div class="gc-why">' + esc(e.why) + '</div>' : '') + '</div></li>'; }).join('') ||
         '<li class="ol-empty">Tap the event that happens first.</li>';
-      $('#vr-pool').innerHTML = G.mix.filter(function (k) { return st.placed.indexOf(k) < 0; }).map(function (k) {
-        var e = G.events[k]; return '<button type="button" class="gbtn opick" data-a="' + k + '"><span class="gc-ch">' + esc(e.ch) + '</span>' + esc(e.t) + '</button>'; }).join('');
-      $('#vr-tally').textContent = st.placed.length + ' of ' + G.events.length + ' ' + (G.tally || 'in order');
+      var mix = st.runs % 2 ? G.mix.slice().reverse() : G.mix;
+      $('#vr-pool').innerHTML = mix.filter(function (k) { return st.placed.indexOf(k) < 0; }).map(function (k) {
+        var e = G.events[k]; return '<button type="button" class="gbtn opick" data-a="' + k + '">' + (e.ch ? '<span class="gc-ch">' + esc(e.ch) + '</span>' : '') + esc(e.t) + '</button>'; }).join('');
+      var again = full() && !st.clean;
+      $('#vr-redo').style.display = again ? '' : 'none';
+      $('#vr-poolh').style.display = full() ? 'none' : '';
+      $('#vr-tally').textContent = st.placed.length + ' of ' + G.events.length + ' ' + (G.tally || 'in order') +
+        (st.slips ? ' · ' + st.slips + ' wrong tap' + (st.slips > 1 ? 's' : '') + ' this run' : '') + (st.clean ? ' · clean run ✓' : '');
       $$('.opick', $('#vr-pool')).forEach(function (b) { b.addEventListener('click', function () {
         var k = +b.dataset.a;
         if (k === st.placed.length) {
-          st.placed.push(k); save(); KIT.ding();
-          KIT.say(complete() ? G.win : '✓ Yes. What happens next?', true);
-          if (complete()) KIT.fanfare();
-          render();
-        } else { KIT.bonk(); b.classList.add('no'); KIT.say(G.miss); }
+          st.placed.push(k); KIT.ding();
+          if (full()) {
+            if (!st.slips) { st.clean = true; KIT.say(G.win, true); KIT.fanfare(); }
+            else KIT.say('Timeline built, but with ' + st.slips + ' wrong tap' + (st.slips > 1 ? 's' : '') + '. Build it once more with no wrong taps to finish the game.');
+          } else KIT.say('✓ Yes. What happens next?', true);
+          save(); render();
+        } else { st.slips++; save(); KIT.bonk(); b.classList.add('no'); KIT.say(G.miss); render(); }
       }); });
-      $('#vr-poolh').style.display = complete() ? 'none' : '';
       KIT.done(complete()); KIT.refresh();
     }
+    $('#vr-again').addEventListener('click', function () { st.placed = []; st.slips = 0; st.runs++; save(); KIT.say('Clean run: tap every event in order with no wrong taps.', true); render(); });
     return { render: render, complete: complete };
   })();
 
@@ -436,6 +470,45 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
   $('#help-btn').addEventListener('click', function () { $('#helps').classList.toggle('show'); });
   function refreshG() {}
 
+  /* scene notes: one note per build group, each needs 10+ words, a chapter detail and a link word */
+  var WRX = {}, LINK = /\b(because|stands? for|shows?|since|so|for)\b/i;
+  (D.words || []).forEach(function (w) { WRX[w.k] = new RegExp(w.rx, 'i'); });
+  function wcount(t) { return (t.match(/[A-Za-z’']+/g) || []).length; }
+  function noteOk(el) { var t = el.value, k = el.dataset.w; return wcount(t) >= 10 && WRX[k].test(t) && LINK.test(t); }
+  function wordsOk() { var a = $$('.wnote'); return a.length > 0 && a.every(noteOk); }
+  $$('.wnote').forEach(function (el) {
+    var box = el.closest('.wgroup'), saved = get('w-' + el.dataset.w, '');
+    function upd() {
+      var t = el.value, k = el.dataset.w;
+      $('[data-wc="n"]', box).classList.toggle('on', wcount(t) >= 10);
+      $('[data-wc="d"]', box).classList.toggle('on', WRX[k].test(t));
+      $('[data-wc="l"]', box).classList.toggle('on', LINK.test(t));
+      box.classList.toggle('ok', noteOk(el)); set('w-' + k, t); stampCheck();
+    }
+    el.value = saved; el.addEventListener('input', upd); upd();
+  });
+
+  /* reflection: 3 sentences, not turned in, needed for the stamp */
+  var refl = $('#refl');
+  function reflOk() { return sentences(refl.value) >= 3 && wcount(refl.value) >= 20; }
+  function updRefl() {
+    var n = sentences(refl.value), c = $('#refl-count');
+    c.textContent = Math.min(n, 9) + ' of 3 sentences' + (reflOk() ? ' ✓' : ''); c.classList.toggle('met', reflOk());
+    set('refl', refl.value); stampCheck();
+  }
+  refl.value = get('refl', ''); refl.addEventListener('input', updRefl);
+  $('#refl-help-btn').addEventListener('click', function () { $('#refl-helps').classList.toggle('show'); });
+
+  function stampCheck() {
+    if (!refl) return;
+    var w = wordsOk(), r = reflOk(), all = gameDone && w && r;
+    var need = { game: gameDone, words: w, refl: r };
+    $$('[data-need]').forEach(function (li) { li.classList.toggle('on', !!need[li.dataset.need]); });
+    $('#bmark').classList.toggle('show', all);
+    if (all && stampWas === false) KIT.fanfare();
+    stampWas = all;
+  }
+
   /* 30 second practice timer */
   var tick = null;
   $('#timer-btn').addEventListener('click', function () {
@@ -448,7 +521,7 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
     }, 1000);
   });
 
-  GAME.render(); updPara();
+  GAME.render(); updPara(); updRefl();
 })();
 </script>
 </body>

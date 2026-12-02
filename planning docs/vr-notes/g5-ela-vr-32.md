@@ -18,6 +18,9 @@ Task shape: a gallery path. One object for each of the year's five books, in rea
 ## Field Notes Day
 Game **Which book is it?** (mechanic: clue reveal, last used week 28). 5 riddles, clues one at a time (a year first, then the place, then a character); the same 5 book titles as choices on every card. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 32.2 VR · A Gallery of the Year

@@ -12,3 +12,5 @@
 .gbtn:hover{border-color:var(--gold)}
 .gbtn.no{border-color:#E7B3A9;background:#FDECEA;color:#8A2E22}
 @media (max-width:560px){.opool{grid-template-columns:1fr}}
+.oredo{background:#FFF8E6;border:1.5px solid #F2D58E;border-radius:12px;padding:10px 14px;margin:6px 0 10px;font-size:15.5px;color:#5A4D3E}
+.oredo .btn{margin-top:6px}

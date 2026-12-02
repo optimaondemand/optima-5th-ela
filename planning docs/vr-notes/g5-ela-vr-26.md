@@ -20,6 +20,9 @@ Task shape: a narrow passage. Build the ship squeezing between two rows of ice i
 ## Field Notes Day
 Game **Fill the gap** (mechanic: fill the gap, last used week 21). 6 sentences, 3 choices each: storms, Fuego, Magellan, Horn, Sea Raven, white (Mr. Azariah Jones). Clue = some gaps are names, so they start with a capital letter. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 26.2 VR · The Secret Shortcut

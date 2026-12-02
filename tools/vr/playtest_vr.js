@@ -43,24 +43,52 @@ const srv = http.createServer((q, r) => {
     ok(await page.$eval('#vr', s => getComputedStyle(s).display) === 'none', 'Field Notes Day hides the VR card');
     const G = await page.evaluate(() => JSON.parse(document.getElementById('vr-data').textContent).game);
     const stampShown = () => page.$eval('#bmark', b => b.classList.contains('show'));
+    const gameOn = () => page.$eval('[data-need="game"]', li => li.classList.contains('on'));
     if (data.alt.game === 'order') {
       const n = G.events.length;
       ok(await page.$$eval('#vr-pool .gbtn', a => a.length) === n, n + ' events to put in order');
       await page.click('#vr-pool .gbtn[data-a="1"]');
       ok(!(await page.$eval('#g-msg', m => m.classList.contains('ok'))) && !(await stampShown()), 'a wrong pick gets the clue, no stamp');
       for (let k = 0; k < n; k++) await page.click(`#vr-pool .gbtn[data-a="${k}"]`);
-      ok(new RegExp(`${n} of ${n}`).test(await page.textContent('#vr-tally')), `tally reaches ${n} of ${n}`);
+      ok(!(await gameOn()) && await page.$eval('#vr-redo', d => d.style.display !== 'none'), 'a timeline with a wrong tap is not finished: a clean run is asked for');
+      await page.click('#vr-again');
+      for (let k = 0; k < n; k++) await page.click(`#vr-pool .gbtn[data-a="${k}"]`);
+      ok(await gameOn() && /clean run/.test(await page.textContent('#vr-tally')), 'the clean run finishes the game');
     } else {
       const C = G.cards, sel = data.alt.game === 'vision-real' ? '.vbtn' : '.gbtn', n = C.length;
       ok(await page.$$eval('#vr-cards > li', a => a.length) === n, n + ' cards');
+      if (['fill', 'mystery', 'quote'].includes(G.mode)) ok(C.every(c => (c.opts || G.opts).length >= 4), 'every card has 4 or more choices');
+      const answer = async i => {
+        await page.click(`${sel}[data-i="${i}"][data-a="${C[i].ans}"]`);
+        if (G.mode === 'sort' && C[i].reasons) await page.click(`.greason[data-i="${i}"][data-r="${C[i].reason}"]`);
+      };
       const wrong = await page.$$eval(`${sel}[data-i="0"]`, (a, ans) => a.map(b => b.dataset.a).find(x => x !== String(ans)), C[0].ans);
       await page.click(`${sel}[data-i="0"][data-a="${wrong}"]`);
       ok(!(await page.$eval('#g-msg', m => m.classList.contains('ok'))) && !(await stampShown()), 'a wrong pick gets the clue, no stamp');
       if (G.mode === 'mystery') { const more = await page.$('.gmore'); ok(!!more, 'mystery: a next clue button shows'); if (more) { await more.click(); ok(await page.$$eval('#vr-cards > li:first-child .gclues li', a => a.length) === 2, 'mystery: the second clue appears'); } }
-      for (let i = 0; i < n; i++) await page.click(`${sel}[data-i="${i}"][data-a="${C[i].ans}"]`);
-      ok(new RegExp(`${n} of ${n}`).test(await page.textContent('#vr-tally')), `tally reaches ${n} of ${n}`);
+      for (let i = 0; i < n; i++) await answer(i);
+      if (G.mode === 'sort' && C[0].reasons) ok(true, 'sort cards ask for the reason after the group');
+      ok(!(await gameOn()) && new RegExp(`${n - 1} of ${n}`).test(await page.textContent('#vr-tally')), 'the missed card is not done: it comes back in a final round');
+      ok(await page.$eval('#vr-cards > li:first-child', li => li.classList.contains('again')), 'the final round reopens the missed card');
+      await answer(0);
+      ok(new RegExp(`${n} of ${n}`).test(await page.textContent('#vr-tally')) && await gameOn(), `right on the first try in the final round: ${n} of ${n}`);
     }
-    ok(await stampShown(), 'field notes stamp shows when the game is done');
+    ok(!(await stampShown()), 'the game alone does not earn the stamp');
+    const WN = await page.evaluate(() => JSON.parse(document.getElementById("vr-data").textContent).words);
+    const notes = await page.$$('.wnote');
+    ok(notes.length === WN.length && notes.length > 0, notes.length + ' scene notes, one per build group');
+    const nm = data.models[0].name.split(/[ (:-]/)[0].toLowerCase();
+    await notes[0].fill(`I would put the ${nm} right here because it looks really good in this spot.`);
+    ok(!(await page.$eval('.wgroup [data-wc="d"]', c => c.classList.contains('on'))), 'naming only the model does not count as a chapter detail');
+    for (let k = 0; k < notes.length; k++) {
+      const word = WN[k].rx.match(/\(([a-z’']+)[|)]/)[1];
+      await notes[k].fill(`I would put the ${word} piece right here because it stands for an important detail from the reading today.`);
+    }
+    ok(await page.$$eval('.wgroup', a => a.every(g => g.classList.contains('ok'))), 'scene notes light all their checks');
+    ok(!(await stampShown()), 'still no stamp before the reflection');
+    await page.fill('#refl', 'One thing I noticed in the reading was how much the characters care about each other. The hardest part of today was the game because I had to read every clue closely. Next time I read, I will watch for small details.');
+    ok(/3 of 3 sentences ✓/.test(await page.textContent('#refl-count')), 'the reflection counter reaches 3 sentences');
+    ok(await stampShown(), 'field notes stamp shows when the game, the notes and the reflection are done');
     ok(await scrollW() <= 0, 'no horizontal scroll (Field Notes Day)');
     const para = data.playtestPara || 'Isaac’s mother says the river is their home because the land matters more than a building. In Chapter 3, the old women dance on the stones to say good-bye.';
     await page.fill('#para', para);
@@ -75,7 +103,7 @@ const srv = http.createServer((q, r) => {
     else await page.screenshot({ path: `/tmp/vr${W}-alt-${width}.png`, fullPage: true });
     if (width === 420) { await page.click('#pb-vr'); await page.screenshot({ path: `/tmp/vr${W}-vr-${width}.png`, fullPage: false }); await page.click('#pb-alt'); }
     await page.reload();
-    ok(await page.$eval('#bmark', b => b.classList.contains('show')) && (await page.inputValue('#para')).length > 50, 'progress survives a reload');
+    ok(await page.$eval('#bmark', b => b.classList.contains('show')) && (await page.inputValue('#para')).length > 50 && (await page.inputValue('#refl')).length > 50, 'progress survives a reload (game, notes, reflection)');
     ok(errs.length === 0, 'no page errors' + (errs.length ? ': ' + errs.join(' | ') : ''));
     await page.close();
   }

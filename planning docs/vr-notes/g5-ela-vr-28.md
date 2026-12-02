@@ -20,6 +20,9 @@ Task shape: a work site. Build Hangtown and the diggings by the creek, then expl
 ## Field Notes Day
 Game **Diggings detective** (mechanic: clue reveal, last used week 23). 6 riddles, clues one at a time: Hangtown, the umbrella, coffee, Jamoka Jack, lunch, gold (a thimbleful). Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 28.2 VR · Hangtown at Last

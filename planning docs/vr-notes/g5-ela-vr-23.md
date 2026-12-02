@@ -19,6 +19,9 @@ Task shape: spell a word with letter models. Spell SAFE under the warm yellow cl
 ## Field Notes Day
 Game **Word detective** (mechanic: clue reveal, `choice` mode `mystery`). 6 riddles, clues shown one at a time, the last clue is a line from Ch. 25; 3 choices each, some sound alike. Answers: quiet (not quite, quit), reins (not rains, reigns), patch (simile: a patch of snow on the road), horseback (compound), shadows, safe. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
 
+
+**Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
+
 ## Canvas assignment description
 ```
 23.2 VR · A Quiet, Strong Voice

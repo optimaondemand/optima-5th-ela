@@ -49,15 +49,36 @@
  "groups": [
   {
    "k": "hold",
-   "h": "The cargo hold"
+   "h": "The cargo hold",
+   "details": [
+    "jack",
+    "praiseworthy",
+    "stowaway",
+    "barrel",
+    "arabella"
+   ]
   },
   {
    "k": "cabin",
-   "h": "Captain Swain’s cabin"
+   "h": "Captain Swain’s cabin",
+   "details": [
+    "jack",
+    "praiseworthy",
+    "stowaway",
+    "barrel",
+    "arabella"
+   ]
   },
   {
    "k": "coal",
-   "h": "The coal bunkers"
+   "h": "The coal bunkers",
+   "details": [
+    "jack",
+    "praiseworthy",
+    "stowaway",
+    "barrel",
+    "arabella"
+   ]
   }
  ],
  "models": [
@@ -101,7 +122,7 @@
  "alt": {
   "h": "Jack or Praiseworthy?",
   "job": "Sort 6 clues",
-  "p": "Chapter 1 introduces two partners who could not be more different. Sort each clue: is it about Jack or about Praiseworthy?",
+  "p": "Chapter 1 introduces two partners who could not be more different. Sort each clue: is it about Jack or about Praiseworthy? Then pick the reason.",
   "game": "choice",
   "mode": "sort",
   "clue": "🔎 <b>Clue:</b> one partner is a twelve year old boy. The other is a butler who is very proper.",
@@ -123,37 +144,127 @@
     "ch": "Chapter 1",
     "t": "He is twelve years old.",
     "ans": "jack",
-    "why": "Jack is the boy who leaves Boston to find gold."
+    "why": "Jack is the boy who leaves Boston to find gold.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "He is the boy who sets off to help his family."
+     },
+     {
+      "k": "r2",
+      "t": "He is the butler, and butlers are grown men."
+     },
+     {
+      "k": "r3",
+      "t": "He is the ship’s captain."
+     }
+    ],
+    "reason": "r1"
    },
    {
     "ch": "Chapter 1",
     "t": "He never travels without his black umbrella.",
     "ans": "praiseworthy",
-    "why": "Even a stowaway butler keeps his umbrella on his arm."
+    "why": "Even a stowaway butler keeps his umbrella on his arm.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "A proper butler always keeps it with him."
+     },
+     {
+      "k": "r2",
+      "t": "A boy needs it for the coal bunkers."
+     },
+     {
+      "k": "r3",
+      "t": "It belongs to Captain Swain."
+     }
+    ],
+    "reason": "r1"
    },
    {
     "ch": "Chapter 1",
     "t": "He overheard Banker Stites say that Aunt Arabella’s money was almost gone.",
     "ans": "jack",
-    "why": "That is Jack’s problem, and the reason the whole adventure begins."
+    "why": "That is Jack’s problem, and the reason the whole adventure begins.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "Jack learns the family money is almost gone, and that starts his adventure."
+     },
+     {
+      "k": "r2",
+      "t": "Praiseworthy works for the bank."
+     },
+     {
+      "k": "r3",
+      "t": "The captain told him about it."
+     }
+    ],
+    "reason": "r1"
    },
    {
     "ch": "Chapter 1",
     "t": "He pulls on a pair of spotless white gloves.",
     "ans": "praiseworthy",
-    "why": "Praiseworthy dresses like a butler, even in a cargo hold."
+    "why": "Praiseworthy dresses like a butler, even in a cargo hold.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "A butler dresses neatly, even as a stowaway."
+     },
+     {
+      "k": "r2",
+      "t": "Jack needs them to shovel coal."
+     },
+     {
+      "k": "r3",
+      "t": "They are part of a ship’s uniform."
+     }
+    ],
+    "reason": "r1"
    },
    {
     "ch": "Chapter 1",
     "t": "He turns down the job of ship’s boy so he can stay with his partner.",
     "ans": "jack",
-    "why": "Jack chooses the coal bunkers over comfort."
+    "why": "Jack chooses the coal bunkers over comfort.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "Jack is loyal and wants to stay with his partner."
+     },
+     {
+      "k": "r2",
+      "t": "Jack is afraid of the captain."
+     },
+     {
+      "k": "r3",
+      "t": "Jack does not know how to be a ship’s boy."
+     }
+    ],
+    "reason": "r1"
    },
    {
     "ch": "Chapter 1",
     "t": "He tells the captain it is not the beginning of a race that counts, but the end.",
     "ans": "praiseworthy",
-    "why": "Praiseworthy is calm and sure, even when they are caught."
+    "why": "Praiseworthy is calm and sure, even when they are caught.",
+    "reasons": [
+     {
+      "k": "r1",
+      "t": "Praiseworthy stays calm and sure, even when they are caught."
+     },
+     {
+      "k": "r2",
+      "t": "Jack wants to race other ships."
+     },
+     {
+      "k": "r3",
+      "t": "The captain loves races."
+     }
+    ],
+    "reason": "r1"
    }
   ]
  },

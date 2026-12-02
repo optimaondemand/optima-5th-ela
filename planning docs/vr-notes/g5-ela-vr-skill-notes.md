@@ -131,3 +131,14 @@ Same images and YouTube embed as G4 ELA:
 - Push only when Bethany says "push." Pages take 4-6 minutes to go live; verify with a `?n=` cache buster.
 - One local commit per week: `sparkle: week <W> VR (<W>.2 <Title>)` — the page, the week JSON and scripts JSON, and any new art or game. Never commit `__pycache__`, sparkle lessons, or other weeks' files.
 - Git on this computer needs delete permission on the repo folder (it removes its own lock files).
+
+---
+
+## Field Notes Day must be at least as demanding as the headset (Bethany, 2 Dec 2026)
+
+The stamp needs all three, in this order on the page; none of it is turned in (the video stays the only submission):
+1. **The game, with no guessing through.** `choice`: a card that took a wrong pick comes back in a final round and stays there until it is right on the first try. `order`: a timeline built with any wrong tap must be built once more with no wrong taps (the clean run). Fill, mystery and quote cards have **4 or more choices**; sort cards add a **reason step** (`reasons` + `reason` on each card). Button order reshuffles each round.
+2. **Build it in words (scene notes).** One note per build group (`groups`, or the whole scene if there are none). Each note needs 10+ words, a chapter detail and a link word (because, stands for, shows). The detail check ignores words that are in the model names, so naming the model is not enough; `groups[].details` adds detail words by hand.
+3. **A 3 sentence reflection** at the end of the path (20+ words). Default prompt: something you noticed, the hardest part and why, what you will watch for next time; `reflect` {q, starters} in the week JSON overrides it.
+
+The VR path does not change: no notes, no reflection. `check_vr.py` fails a page without the notes, the reflection, 4 choices or sort reasons; `playtest_vr.js` walks the final round or clean run, checks a model-name-only note does not pass, and checks the stamp waits for all three. Keep each path under 850 words (the new parts add about 100 to Field Notes Day).

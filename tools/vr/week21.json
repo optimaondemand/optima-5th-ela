@@ -5,12 +5,23 @@
  "book": "How I Became a Ghost",
  "chapters": "Chapter 17",
  "title": "Walking Backwards",
- "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "guide": {
+  "name": "Mason",
+  "initials": "M",
+  "color": "#1F3F7A",
+  "folder": "mason",
+  "photo": "assets/companions/mason-v2.jpg",
+  "voice": "1Mx54eW85zYpnx1WfIdU"
+ },
  "map": "The Everglades",
  "mapFilter": "Everglades",
  "minutes": 15,
  "banner": "walk-back",
- "variety": {"hook": "word card", "task": "trail", "mechanic": "fill the gap"},
+ "variety": {
+  "hook": "word card",
+  "task": "trail",
+  "mechanic": "fill the gap"
+ },
  "token": {
   "name": "river stone",
   "art": "stone",
@@ -35,24 +46,77 @@
  },
  "job": "Build the path in VR",
  "groups": [
-  {"k": "start", "h": "Where the walk starts"},
-  {"k": "path", "h": "The path by the river"},
-  {"k": "family", "h": "Isaac’s family"}
+  {
+   "k": "start",
+   "h": "Where the walk starts",
+   "details": [
+    "chi pisa",
+    "lachike",
+    "luke",
+    "visit"
+   ]
+  },
+  {
+   "k": "path",
+   "h": "The path by the river",
+   "details": [
+    "chi pisa",
+    "lachike",
+    "luke",
+    "visit"
+   ]
+  },
+  {
+   "k": "family",
+   "h": "Isaac’s family",
+   "details": [
+    "chi pisa",
+    "lachike",
+    "luke",
+    "visit"
+   ]
+  }
  ],
  "models": [
-  {"name": "Covered Wagon", "is": "the wagon where Isaac leaves his rolled up blanket", "group": "start"},
-  {"name": "Footprint (Left)", "is": "Isaac and Joseph walking in the trees", "group": "path"},
-  {"name": "Footprint (Right)", "is": "the other half of each step (make a long line of both)", "group": "path"},
-  {"name": "Lilypads - Large", "is": "the river beside the path (use 3 or 4)", "group": "path"},
-  {"name": "Dog", "is": "Jumper, who jumps into Isaac’s arms", "group": "family"},
-  {"name": "Wooden Soup Bowl", "is": "the pashofa they share at noon (use 4)", "group": "family"}
+  {
+   "name": "Covered Wagon",
+   "is": "the wagon where Isaac leaves his rolled up blanket",
+   "group": "start"
+  },
+  {
+   "name": "Footprint (Left)",
+   "is": "Isaac and Joseph walking in the trees",
+   "group": "path"
+  },
+  {
+   "name": "Footprint (Right)",
+   "is": "the other half of each step (make a long line of both)",
+   "group": "path"
+  },
+  {
+   "name": "Lilypads - Large",
+   "is": "the river beside the path (use 3 or 4)",
+   "group": "path"
+  },
+  {
+   "name": "Dog",
+   "is": "Jumper, who jumps into Isaac’s arms",
+   "group": "family"
+  },
+  {
+   "name": "Wooden Soup Bowl",
+   "is": "the pashofa they share at noon (use 4)",
+   "group": "family"
+  }
  ],
  "steps": {
   "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build the walk in 3 parts, in a long line:<ol class=\"road-order\"><li><b>The start:</b> the wagon.</li><li><b>The path:</b> footprints along the river.</li><li><b>The family:</b> Jumper and 4 bowls of pashofa at the end of the path.</li></ol>",
   "say": "Walk your path from the wagon to the family. Practice saying these 2 sentences out loud:",
   "frame": "“Chi pisa lachike means ___. It fits the end of Isaac’s visit because ___.”",
   "extra": "Put a <b>Soup Bowl with Spoon</b> back by the river. Luke carries a bowl of pashofa to Joseph, who waits by the river. This step earns your river stone.",
-  "extraModels": ["Soup Bowl with Spoon"],
+  "extraModels": [
+   "Soup Bowl with Spoon"
+  ],
   "fits": "the wagon, the path and the family"
  },
  "points": "Your video is 30 seconds or less. It shows your path from the wagon to Isaac’s family, and you say 2 sentences: what chi pisa lachike means, and one detail from Chapter 17 that shows why it fits.",
@@ -67,20 +131,170 @@
   "win": "✓ All filled! Every sentence is true to Chapter 17 now. Now plan your 2 sentences.",
   "tally": "filled",
   "cards": [
-   {"ch": "Nani Humma", "t": "Nani Humma is powerful and important, but he still has a sense of ___.", "opts": [{"k": "humor", "t": "humor"}, {"k": "danger", "t": "danger"}, {"k": "smell", "t": "smell"}], "ans": "humor", "why": "He jokes that Isaac and Joseph should walk backwards, and they laugh for the first time in days."},
-   {"ch": "The evening report", "t": "Joseph says Naomi stays close to the ___ all day.", "opts": [{"k": "wagon", "t": "wagon"}, {"k": "creek", "t": "creek"}, {"k": "river", "t": "river"}], "ans": "wagon", "why": "She cooks the meals and climbs into the wagon to sleep."},
-   {"ch": "The plan", "t": "Joseph still has his sharp stone, good for cutting ___.", "opts": [{"k": "bread", "t": "bread"}, {"k": "ropes", "t": "ropes"}, {"k": "wood", "t": "wood"}], "ans": "ropes", "why": "That is how he plans to set Naomi free."},
-   {"ch": "Isaac’s worry", "t": "Isaac worries that Naomi might not go, because she thinks ___ is alive.", "opts": [{"k": "luke", "t": "Luke"}, {"k": "nita", "t": "Nita"}, {"k": "joseph", "t": "Joseph"}], "ans": "nita", "why": "Naomi might stay to keep her little sister safe."},
-   {"ch": "The visit", "t": "Jumper licks Isaac’s face with his sloppy wet ___.", "opts": [{"k": "paw", "t": "paw"}, {"k": "nose", "t": "nose"}, {"k": "tongue", "t": "tongue"}], "ans": "tongue", "why": "Isaac says, “I missed you Jumper. But I did not miss your tongue!”"},
-   {"ch": "The visit", "t": "Isaac says the pashofa is the best bowl of corn ___ he has ever had.", "opts": [{"k": "soup", "t": "soup"}, {"k": "bread", "t": "bread"}, {"k": "milk", "t": "milk"}], "ans": "soup", "why": "He and Luke build the fire at noon, and the family eats together."}
+   {
+    "ch": "Nani Humma",
+    "t": "Nani Humma is powerful and important, but he still has a sense of ___.",
+    "opts": [
+     {
+      "k": "humor",
+      "t": "humor"
+     },
+     {
+      "k": "danger",
+      "t": "danger"
+     },
+     {
+      "k": "smell",
+      "t": "smell"
+     },
+     {
+      "k": "patience",
+      "t": "patience"
+     }
+    ],
+    "ans": "humor",
+    "why": "He jokes that Isaac and Joseph should walk backwards, and they laugh for the first time in days."
+   },
+   {
+    "ch": "The evening report",
+    "t": "Joseph says Naomi stays close to the ___ all day.",
+    "opts": [
+     {
+      "k": "wagon",
+      "t": "wagon"
+     },
+     {
+      "k": "creek",
+      "t": "creek"
+     },
+     {
+      "k": "river",
+      "t": "river"
+     },
+     {
+      "k": "wagon2",
+      "t": "tent"
+     }
+    ],
+    "ans": "wagon",
+    "why": "She cooks the meals and climbs into the wagon to sleep."
+   },
+   {
+    "ch": "The plan",
+    "t": "Joseph still has his sharp stone, good for cutting ___.",
+    "opts": [
+     {
+      "k": "bread",
+      "t": "bread"
+     },
+     {
+      "k": "ropes",
+      "t": "ropes"
+     },
+     {
+      "k": "wood",
+      "t": "wood"
+     },
+     {
+      "k": "fish",
+      "t": "fish"
+     }
+    ],
+    "ans": "ropes",
+    "why": "That is how he plans to set Naomi free."
+   },
+   {
+    "ch": "Isaac’s worry",
+    "t": "Isaac worries that Naomi might not go, because she thinks ___ is alive.",
+    "opts": [
+     {
+      "k": "luke",
+      "t": "Luke"
+     },
+     {
+      "k": "nita",
+      "t": "Nita"
+     },
+     {
+      "k": "joseph",
+      "t": "Joseph"
+     },
+     {
+      "k": "oldman",
+      "t": "Old Man"
+     }
+    ],
+    "ans": "nita",
+    "why": "Naomi might stay to keep her little sister safe."
+   },
+   {
+    "ch": "The visit",
+    "t": "Jumper licks Isaac’s face with his sloppy wet ___.",
+    "opts": [
+     {
+      "k": "paw",
+      "t": "paw"
+     },
+     {
+      "k": "nose",
+      "t": "nose"
+     },
+     {
+      "k": "tongue",
+      "t": "tongue"
+     },
+     {
+      "k": "tail",
+      "t": "tail"
+     }
+    ],
+    "ans": "tongue",
+    "why": "Isaac says, “I missed you Jumper. But I did not miss your tongue!”"
+   },
+   {
+    "ch": "The visit",
+    "t": "Isaac says the pashofa is the best bowl of corn ___ he has ever had.",
+    "opts": [
+     {
+      "k": "soup",
+      "t": "soup"
+     },
+     {
+      "k": "bread",
+      "t": "bread"
+     },
+     {
+      "k": "milk",
+      "t": "milk"
+     },
+     {
+      "k": "cake",
+      "t": "cake"
+     }
+    ],
+    "ans": "soup",
+    "why": "He and Luke build the fire at noon, and the family eats together."
+   }
   ]
  },
  "write": {
   "q": "In <b>2 sentences</b>, explain what <b>chi pisa lachike</b> means and why it fits the end of Isaac’s visit. Give <b>one detail from Chapter 17</b>.",
   "chips": [
-   {"k": "phrase", "t": "what it means", "rx": "(see you again|chi pisa|good-?bye)"},
-   {"k": "detail", "t": "a detail", "rx": "\\b(jumper|pashofa|soup|bowl|backwards|river|joseph|luke|hug\\w*|famil(y|ies)|visit|mother|father|sun|sky)\\b"},
-   {"k": "why", "t": "because", "rx": "\\b(because|since|so|shows?)\\b"}
+   {
+    "k": "phrase",
+    "t": "what it means",
+    "rx": "(see you again|chi pisa|good-?bye)"
+   },
+   {
+    "k": "detail",
+    "t": "a detail",
+    "rx": "\\b(jumper|pashofa|soup|bowl|backwards|river|joseph|luke|hug\\w*|famil(y|ies)|visit|mother|father|sun|sky)\\b"
+   },
+   {
+    "k": "why",
+    "t": "because",
+    "rx": "\\b(because|since|so|shows?)\\b"
+   }
   ],
   "starters": [
    "Chi pisa lachike means ___.",
@@ -93,6 +307,10 @@
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 17 is missing one word. Picture the moment in the book, then pick the word that makes it true. Then plan your 2 sentences about chi pisa lachike.",
   "saved": "[pleased] Video submitted! You built Isaac’s walk and explained a phrase that means I will see you again. Another river stone for your field notes. [softly] Chi pisa lachike."
  },
- "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "labels": {
+  "brief": "Mason · today’s expedition",
+  "alt": "Mason · Field Notes Day",
+  "saved": "Video submitted!"
+ },
  "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."
 }

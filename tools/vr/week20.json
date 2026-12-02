@@ -5,12 +5,23 @@
  "book": "How I Became a Ghost",
  "chapters": "Chapter 13",
  "title": "Two Secrets in the Circle",
- "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "guide": {
+  "name": "Mason",
+  "initials": "M",
+  "color": "#1F3F7A",
+  "folder": "mason",
+  "photo": "assets/companions/mason-v2.jpg",
+  "voice": "1Mx54eW85zYpnx1WfIdU"
+ },
  "map": "The Countryside",
  "mapFilter": "Countryside",
  "minutes": 15,
  "banner": "moon-circle",
- "variety": {"hook": "riddle card", "task": "circle", "mechanic": "who said it"},
+ "variety": {
+  "hook": "riddle card",
+  "task": "circle",
+  "mechanic": "who said it"
+ },
  "token": {
   "name": "river stone",
   "art": "stone",
@@ -36,23 +47,69 @@
  },
  "job": "Build the night circle in VR",
  "groups": [
-  {"k": "circle", "h": "The circle"},
-  {"k": "night", "h": "The night"}
+  {
+   "k": "circle",
+   "h": "The circle",
+   "details": [
+    "secret",
+    "naomi",
+    "gabe",
+    "joseph",
+    "ghost"
+   ]
+  },
+  {
+   "k": "night",
+   "h": "The night",
+   "details": [
+    "secret",
+    "naomi",
+    "gabe",
+    "joseph",
+    "ghost"
+   ]
+  }
  ],
  "models": [
-  {"name": "Red Folded Blanket", "is": "one for each person in the circle (use 6)", "group": "circle"},
-  {"name": "Soup Pot", "is": "the supper pot in the middle, where everyone gathers to listen", "group": "circle"},
-  {"name": "Moon Phases - Full Moon", "is": "the bright moonlight", "group": "night"},
-  {"name": "Dog", "is": "Jumper, who sits up but does not bark", "group": "night"},
-  {"name": "Footprint (Left)", "is": "Isaac’s steps as he leaves camp", "group": "night"},
-  {"name": "Footprint (Right)", "is": "the other half of each step (make a line of both)", "group": "night"}
+  {
+   "name": "Red Folded Blanket",
+   "is": "one for each person in the circle (use 6)",
+   "group": "circle"
+  },
+  {
+   "name": "Soup Pot",
+   "is": "the supper pot in the middle, where everyone gathers to listen",
+   "group": "circle"
+  },
+  {
+   "name": "Moon Phases - Full Moon",
+   "is": "the bright moonlight",
+   "group": "night"
+  },
+  {
+   "name": "Dog",
+   "is": "Jumper, who sits up but does not bark",
+   "group": "night"
+  },
+  {
+   "name": "Footprint (Left)",
+   "is": "Isaac’s steps as he leaves camp",
+   "group": "night"
+  },
+  {
+   "name": "Footprint (Right)",
+   "is": "the other half of each step (make a line of both)",
+   "group": "night"
+  }
  ],
  "steps": {
   "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build the night camp:<ol class=\"road-order\"><li><b>The circle:</b> 6 blankets in a ring around the soup pot.</li><li><b>The night:</b> the moon up high, Jumper by one blanket, and a line of footprints leading away from the circle.</li></ol>",
   "say": "Stand in the middle of your circle. Practice saying these 2 sentences out loud:",
   "frame": "“The two secrets in Chapter 13 are ___ and ___. They are hard to tell because ___.”",
   "extra": "Put one <b>Williamsburg (Blanket)</b> a little apart from the circle. It saves a place for Naomi, the sister the families hope to find. This step earns your river stone.",
-  "extraModels": ["Williamsburg - Blanket"],
+  "extraModels": [
+   "Williamsburg - Blanket"
+  ],
   "fits": "the circle and the footprints"
  },
  "points": "Your video is 30 seconds or less. It shows your circle and the night, and you say 2 sentences: the two secrets told in Chapter 13, and why they are hard to tell.",
@@ -67,28 +124,88 @@
   "win": "✓ All matched! You can follow who is talking, even with no name next to the line. Now plan your 2 sentences.",
   "tally": "matched",
   "opts": [
-   {"k": "gabe", "t": "Gabe"},
-   {"k": "mother", "t": "Isaac’s mother"},
-   {"k": "father", "t": "Isaac’s father"},
-   {"k": "isaac", "t": "Isaac"},
-   {"k": "oldman", "t": "Old Man"},
-   {"k": "joseph", "t": "Joseph"}
+   {
+    "k": "gabe",
+    "t": "Gabe"
+   },
+   {
+    "k": "mother",
+    "t": "Isaac’s mother"
+   },
+   {
+    "k": "father",
+    "t": "Isaac’s father"
+   },
+   {
+    "k": "isaac",
+    "t": "Isaac"
+   },
+   {
+    "k": "oldman",
+    "t": "Old Man"
+   },
+   {
+    "k": "joseph",
+    "t": "Joseph"
+   }
   ],
   "cards": [
-   {"ch": "After supper", "t": "We should talk about something.", "ans": "gabe", "why": "Gabe speaks first, and everyone gathers to listen."},
-   {"ch": "After Gabe’s story", "t": "Do you know where Naomi is?", "ans": "mother", "why": "Isaac’s mother asks this after Gabe tells how the soldiers took Naomi."},
-   {"ch": "Isaac’s turn", "t": "What do you need to tell us, son?", "ans": "father", "why": "Isaac’s father asks this when Isaac starts to share his own secret."},
-   {"ch": "Isaac’s turn", "t": "Ghosts come to me.", "ans": "isaac", "why": "Isaac explains how he knows things before they happen."},
-   {"ch": "In the circle of ghosts", "t": "We are proud of you, Isaac.", "ans": "oldman", "why": "Old Man says this from the circle of ghosts that only Isaac can see."},
-   {"ch": "In the moonlight", "t": "Right now, we need to find Naomi.", "ans": "joseph", "why": "Joseph wakes Isaac before morning. He knows the soldiers still have her."}
+   {
+    "ch": "After supper",
+    "t": "We should talk about something.",
+    "ans": "gabe",
+    "why": "Gabe speaks first, and everyone gathers to listen."
+   },
+   {
+    "ch": "After Gabe’s story",
+    "t": "Do you know where Naomi is?",
+    "ans": "mother",
+    "why": "Isaac’s mother asks this after Gabe tells how the soldiers took Naomi."
+   },
+   {
+    "ch": "Isaac’s turn",
+    "t": "What do you need to tell us, son?",
+    "ans": "father",
+    "why": "Isaac’s father asks this when Isaac starts to share his own secret."
+   },
+   {
+    "ch": "Isaac’s turn",
+    "t": "Ghosts come to me.",
+    "ans": "isaac",
+    "why": "Isaac explains how he knows things before they happen."
+   },
+   {
+    "ch": "In the circle of ghosts",
+    "t": "We are proud of you, Isaac.",
+    "ans": "oldman",
+    "why": "Old Man says this from the circle of ghosts that only Isaac can see."
+   },
+   {
+    "ch": "In the moonlight",
+    "t": "Right now, we need to find Naomi.",
+    "ans": "joseph",
+    "why": "Joseph wakes Isaac before morning. He knows the soldiers still have her."
+   }
   ]
  },
  "write": {
   "q": "In <b>2 sentences</b>, name the <b>two secrets</b> told around the circle in Chapter 13. Explain <b>why</b> they are hard to tell.",
   "chips": [
-   {"k": "secret", "t": "a secret", "rx": "\\b(secrets?|naomi|ghost|sister|daughter)\\b"},
-   {"k": "who", "t": "who told it", "rx": "\\b(gabe|isaac|ruth)\\b"},
-   {"k": "why", "t": "because", "rx": "\\b(because|since|so|afraid|scared|worried)\\b"}
+   {
+    "k": "secret",
+    "t": "a secret",
+    "rx": "\\b(secrets?|naomi|ghost|sister|daughter)\\b"
+   },
+   {
+    "k": "who",
+    "t": "who told it",
+    "rx": "\\b(gabe|isaac|ruth)\\b"
+   },
+   {
+    "k": "why",
+    "t": "because",
+    "rx": "\\b(because|since|so|afraid|scared|worried)\\b"
+   }
   ],
   "starters": [
    "The two secrets in Chapter 13 are ___ and ___.",
@@ -101,6 +218,10 @@
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Chapter 13 is full of talking, and the book does not always say who is speaking. Read each line and decide who said it. Think about what each person knows. Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You built the circle and named both secrets. That takes careful reading. Another river stone for your field notes."
  },
- "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "labels": {
+  "brief": "Mason · today’s expedition",
+  "alt": "Mason · Field Notes Day",
+  "saved": "Video submitted!"
+ },
  "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."
 }

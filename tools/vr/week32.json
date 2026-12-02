@@ -50,7 +50,12 @@
  "groups": [
   {
    "k": "gallery",
-   "h": "The gallery (in the order we read them)"
+   "h": "The gallery (in the order we read them)",
+   "details": [
+    "favorite",
+    "book",
+    "novel"
+   ]
   }
  ],
  "models": [
