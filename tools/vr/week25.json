@@ -1,0 +1,196 @@
+{
+ "week": 25,
+ "day": 2,
+ "bookId": "btghs",
+ "book": "By the Great Horn Spoon!",
+ "chapters": "Chapter 1",
+ "title": "Two Stowaways",
+ "guide": {
+  "name": "Mason",
+  "initials": "M",
+  "color": "#1F3F7A",
+  "folder": "mason",
+  "photo": "assets/companions/mason-v2.jpg",
+  "voice": "1Mx54eW85zYpnx1WfIdU"
+ },
+ "map": "Immigrant Steam Ship (Day)",
+ "mapFilter": "Immigrant Steam Ship",
+ "minutes": 15,
+ "banner": "ship-sea",
+ "variety": {
+  "hook": "packing list",
+  "task": "hiding place",
+  "mechanic": "two-way sort"
+ },
+ "token": {
+  "name": "horn spoon",
+  "art": "spoon",
+  "line": "Only Story Expedition travelers earn this one. It comes from the saying in the book’s title: By the Great Horn Spoon!"
+ },
+ "journal": {
+  "kicker": "Mason’s packing list",
+  "h": "What do two stowaways bring?",
+  "body": [
+   "It is 1849. A ship called the Lady Wilma sails out of Boston harbor, bound for the gold fields of California. Below decks, two stowaways hide with only these:",
+   "*Two potato barrels to hide in",
+   "*A bowler hat",
+   "*A pair of spotless white gloves",
+   "*A black umbrella (Praiseworthy never travels without it)",
+   "Jack is twelve. Praiseworthy is a butler. Today’s expedition: build their hiding place, and the place they choose to work."
+  ],
+  "sign": "Mason",
+  "word": "<b>Butler</b>: the head servant in a large house. Praiseworthy is the butler for Jack’s Aunt Arabella."
+ },
+ "mission": {
+  "h": "Build the stowaways’ hiding place",
+  "p": "Build the cargo hold where Jack and Praiseworthy hide, the captain’s cabin where they are caught, and the coal bunkers where they end up. Then explain why Jack chooses the coal."
+ },
+ "job": "Build the hiding place in VR",
+ "groups": [
+  {
+   "k": "hold",
+   "h": "The cargo hold"
+  },
+  {
+   "k": "cabin",
+   "h": "Captain Swain’s cabin"
+  },
+  {
+   "k": "coal",
+   "h": "The coal bunkers"
+  }
+ ],
+ "models": [
+  {
+   "name": "Empty Barrel",
+   "is": "the two potato barrels they hide in (use 2)",
+   "group": "hold"
+  },
+  {
+   "name": "Crate",
+   "is": "the cargo all around them (use 3 or more)",
+   "group": "hold"
+  },
+  {
+   "name": "Large Table",
+   "is": "the long table Captain Swain stands over",
+   "group": "cabin"
+  },
+  {
+   "name": "Candle Small",
+   "is": "the candle he uses to thaw the ice in his curly black whiskers",
+   "group": "cabin"
+  },
+  {
+   "name": "Shovel",
+   "is": "the coal shovels (use 2, one for each partner)",
+   "group": "coal"
+  }
+ ],
+ "steps": {
+  "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build three spots in a row:<ol class=\"road-order\"><li><b>The cargo hold:</b> 2 potato barrels hidden behind the crates.</li><li><b>The captain’s cabin:</b> the long table with a candle on it.</li><li><b>The coal bunkers:</b> 2 shovels side by side.</li></ol>",
+  "say": "Walk from the barrels to the shovels. Practice saying these 2 sentences out loud:",
+  "frame": "“Jack chooses the coal bunkers instead of the job as ship’s boy because ___. This shows that Jack is ___.”",
+  "extra": "Put a <b>Gold Coin</b> on top of one barrel. It stands for Aunt Arabella’s money, which is almost gone. Jack sails for California to help. This step earns your horn spoon.",
+  "extraModels": [
+   "Gold Coin"
+  ],
+  "fits": "all three spots"
+ },
+ "points": "Your video is 30 seconds or less. It shows your three spots, and you say 2 sentences: why Jack chooses the coal bunkers, and what that shows about him.",
+ "alt": {
+  "h": "Jack or Praiseworthy?",
+  "job": "Sort 6 clues",
+  "p": "Chapter 1 introduces two partners who could not be more different. Sort each clue: is it about Jack or about Praiseworthy?",
+  "game": "choice",
+  "mode": "sort",
+  "clue": "🔎 <b>Clue:</b> one partner is a twelve year old boy. The other is a butler who is very proper.",
+  "miss": "Not quite. Check the clue: does this sound like the boy or the butler?",
+  "win": "✓ All sorted! You can tell these two partners apart. Now plan your 2 sentences.",
+  "tally": "sorted",
+  "opts": [
+   {
+    "k": "jack",
+    "t": "👦 Jack"
+   },
+   {
+    "k": "praiseworthy",
+    "t": "🎩 Praiseworthy"
+   }
+  ],
+  "cards": [
+   {
+    "ch": "Chapter 1",
+    "t": "He is twelve years old.",
+    "ans": "jack",
+    "why": "Jack is the boy who leaves Boston to find gold."
+   },
+   {
+    "ch": "Chapter 1",
+    "t": "He never travels without his black umbrella.",
+    "ans": "praiseworthy",
+    "why": "Even a stowaway butler keeps his umbrella on his arm."
+   },
+   {
+    "ch": "Chapter 1",
+    "t": "He overheard Banker Stites say that Aunt Arabella’s money was almost gone.",
+    "ans": "jack",
+    "why": "That is Jack’s problem, and the reason the whole adventure begins."
+   },
+   {
+    "ch": "Chapter 1",
+    "t": "He pulls on a pair of spotless white gloves.",
+    "ans": "praiseworthy",
+    "why": "Praiseworthy dresses like a butler, even in a cargo hold."
+   },
+   {
+    "ch": "Chapter 1",
+    "t": "He turns down the job of ship’s boy so he can stay with his partner.",
+    "ans": "jack",
+    "why": "Jack chooses the coal bunkers over comfort."
+   },
+   {
+    "ch": "Chapter 1",
+    "t": "He tells the captain it is not the beginning of a race that counts, but the end.",
+    "ans": "praiseworthy",
+    "why": "Praiseworthy is calm and sure, even when they are caught."
+   }
+  ]
+ },
+ "write": {
+  "q": "In <b>2 sentences</b>, explain why Jack chooses the <b>coal bunkers</b> instead of the job as ship’s boy, and what that choice shows about him.",
+  "chips": [
+   {
+    "k": "choice",
+    "t": "Jack’s choice",
+    "rx": "\\b(coal|bunkers?|ship’?'?s boy|job|partners?|praiseworthy|stay\\w*)\\b"
+   },
+   {
+    "k": "trait",
+    "t": "what it shows",
+    "rx": "\\b(loyal\\w*|brave\\w*|courage\\w*|true|caring|kind|friend\\w*|stubborn|shows?)\\b"
+   },
+   {
+    "k": "why",
+    "t": "because",
+    "rx": "\\b(because|since|so)\\b"
+   }
+  ],
+  "starters": [
+   "Jack chooses the coal bunkers because ___.",
+   "This choice shows that Jack is ___."
+  ]
+ },
+ "playtestPara": "Jack chooses the coal bunkers because he wants to stay with his partner, Praiseworthy. This choice shows that Jack is loyal.",
+ "scripts": {
+  "brief": "[warmly] Welcome to a brand new book and a brand new Story Expedition. I’m Mason. It is 1849, and a ship is sailing for the gold fields of California. Hidden in two potato barrels below decks are a twelve year old boy and a very proper butler. [curious] Today you’ll build their hiding place. Then tell me about the choice Jack makes.",
+  "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Jack and Praiseworthy are partners, but they are very different. Sort each clue. Is it about the boy, or about the butler? Then plan your 2 sentences.",
+  "saved": "[pleased] Video submitted! You built the hiding place and explained Jack’s big choice. Your first horn spoon for this book. [laughs] By the Great Horn Spoon, nice work!"
+ },
+ "labels": {
+  "brief": "Mason · today’s expedition",
+  "alt": "Mason · Field Notes Day",
+  "saved": "Video submitted!"
+ },
+ "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."
+}

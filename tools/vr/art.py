@@ -220,6 +220,30 @@ def banner_scene(key, seed, sky, layers):
             x, y, r = o.get('x', 700), o.get('y', 120), o.get('r', 56)
             s.append('<g transform="translate(%d %d)" class="bf-spin"><circle r="%d" fill="#FFFBF1" stroke="#C7922C" stroke-width="5"/><circle r="%d" fill="none" stroke="#E5D3AE" stroke-width="2" stroke-dasharray="3 4"/>'
                      '<path d="M0 %d L8 0 L0 %d L-8 0Z" fill="#B5476B"/><path d="M0 %d L8 0 L-8 0Z" fill="#1F3F7A"/><circle r="5" fill="#C7922C"/></g>' % (x, y, r, r - 9, -r + 12, r - 12, r - 12))
+        elif kind == 'town':
+            x0, y = o.get('x', 60), o.get('y', 214)
+            cols = ['#B98B5E', '#9C6B45', '#C9A27A', '#8A5F3E', '#B07A52', '#A88464']
+            for k in range(o.get('n', 6)):
+                x = x0 + k * 132; h = 70 + (k * 23) % 34; c = cols[k % len(cols)]
+                s.append('<rect x="%d" y="%d" width="112" height="%d" fill="%s"/><rect x="%d" y="%d" width="112" height="10" fill="#6B4A33"/>' % (x, y - h, h, c, x, y - h))
+                s.append('<rect x="%d" y="%d" width="22" height="30" fill="#3A2618"/><rect x="%d" y="%d" width="18" height="16" fill="#FFE8B0"/><rect x="%d" y="%d" width="18" height="16" fill="#FFE8B0"/>' % (x + 45, y - 30, x + 12, y - h + 22, x + 82, y - h + 22))
+                s.append('<rect x="%d" y="%d" width="112" height="6" fill="#5B3A26"/><rect x="%d" y="%d" width="4" height="26" fill="#5B3A26"/><rect x="%d" y="%d" width="4" height="26" fill="#5B3A26"/>' % (x, y - 32, x + 2, y - 30, x + 106, y - 30))
+        elif kind == 'burro':
+            x, y = o.get('x', 520), o.get('y', 206)
+            s.append('<g transform="translate(%d %d)" fill="#7B6B5E"><ellipse cx="0" cy="0" rx="26" ry="13"/><rect x="-20" y="6" width="5" height="22"/><rect x="-8" y="8" width="5" height="20"/><rect x="8" y="8" width="5" height="20"/><rect x="18" y="6" width="5" height="22"/>'
+                     '<path d="M20 -6 L34 -20 L44 -16 L40 -8 L28 2Z"/><path d="M34 -20 L33 -34 L37 -22Z M38 -19 L40 -33 L42 -20Z"/><path d="M-26 -2 Q-34 4 -32 14" stroke="#7B6B5E" stroke-width="3" fill="none"/>'
+                     '<rect x="-14" y="-22" width="26" height="12" rx="3" fill="#C9A27A"/><rect x="-10" y="-30" width="18" height="8" rx="2" fill="#8A5F3E"/></g>' % (x, y))
+        elif kind == 'claim':
+            x, y, w, h = o.get('x', 380), o.get('y', 214), o.get('w', 200), o.get('h', 30)
+            s.append('<path d="M%d %d L%d %d L%d %d L%d %d Z" fill="#8C6A44" opacity=".55"/>' % (x, y, x + w, y, x + w + 30, y + h, x - 30, y + h))
+            s.append('<path d="M%d %d L%d %d L%d %d L%d %d Z" fill="none" stroke="#E9DFC4" stroke-width="2" stroke-dasharray="6 4"/>' % (x, y, x + w, y, x + w + 30, y + h, x - 30, y + h))
+            for px, py in ((x, y), (x + w, y), (x + w + 30, y + h), (x - 30, y + h)):
+                s.append('<rect x="%d" y="%d" width="5" height="26" fill="#4A3325"/>' % (px - 2, py - 24))
+        elif kind == 'wheel':
+            x, y, r = o.get('x', 640), o.get('y', 176), o.get('r', 46)
+            s.append('<rect x="%d" y="%d" width="120" height="70" fill="#8A5F3E"/><path d="M%d %d L%d %d L%d %d Z" fill="#5B3A26"/>' % (x + 20, y - 60, x + 14, y - 60, x + 80, y - 96, x + 146, y - 60))
+            s.append('<g class="bf-wheel" style="transform-origin:%dpx %dpx"><circle cx="%d" cy="%d" r="%d" fill="none" stroke="#5B3A26" stroke-width="7"/>' % (x, y, x, y, r) +
+                     ''.join('<path d="M%d %d L%.0f %.0f" stroke="#5B3A26" stroke-width="4"/>' % (x, y, x + r * __import__('math').cos(a / 8 * 6.283), y + r * __import__('math').sin(a / 8 * 6.283)) for a in range(8)) + '</g>')
     s.append('</svg>')
     css = ('.bf-tw{animation:bftw 3s ease-in-out infinite}@keyframes bftw{50%{opacity:.55}}'
            '.bf-glint{animation:bfgl 3.5s ease-in-out infinite}@keyframes bfgl{50%{opacity:.3;transform:translateX(6px)}}'
@@ -228,7 +252,8 @@ def banner_scene(key, seed, sky, layers):
            '.bf-rain{animation:bfrn 1.2s linear infinite}@keyframes bfrn{from{transform:translate(4px,-10px)}to{transform:translate(-4px,10px)}}'
            '.bf-steam{animation:bfst 3s ease-in-out infinite}@keyframes bfst{50%{opacity:.25;transform:translateY(-6px)}}'
            '.bf-flag{animation:bffl 2s ease-in-out infinite;transform-origin:118px -126px}@keyframes bffl{50%{transform:skewY(6deg)}}'
-           '.bf-spin{animation:none}')
+           '.bf-spin{animation:none}'
+           '.bf-wheel{animation:bfwh 12s linear infinite}@keyframes bfwh{to{transform:rotate(360deg)}}')
     return ''.join(s), css
 
 
@@ -243,6 +268,14 @@ RECIPES = {
  'panther-cloud': (22, 'night', [('stars', {'n': 40}), ('moon', {'x': 700, 'y': 60, 'r': 26, 'phase': 'quarter'}), ('cloud', {'x': 600, 'y': 70, 'w': 200, 'c': '#3A4670', 'op': .9}),
               ('hills', {'y': 170, 'c': '#1E2B4A'}), ('river', {'y': 204, 'c': '#24405C'}), ('limb', {'x': 560, 'y': 110, 'w': 260}), ('panther', {'x': 650, 'y': 104})]),
  'ice-voice': (23, 'winter', [('sun', {'x': 460, 'y': 90}), ('cloud', {'x': 460, 'y': 80, 'w': 340, 'c': '#FFE08A', 'op': .45}), ('hills', {'y': 156, 'c': '#9AA8BC'}), ('pines', {'y': 190, 'y1': 206, 'n': 18, 'c': '#46625A', 'h': 70}), ('snow', {'y': 216, 'fall': True})]),
+ 'ship-sea': (25, 'sea', [('sun', {'x': 760, 'y': 70}), ('cloud', {'x': 260, 'y': 56, 'w': 200}), ('cloud', {'x': 600, 'y': 40, 'w': 140}), ('sea', {'y': 186}), ('ship', {'x': 360, 'y': 196})]),
+ 'strait': (26, 'winter', [('cloud', {'x': 200, 'y': 40, 'w': 320, 'c': '#5E6B80'}), ('cloud', {'x': 700, 'y': 50, 'w': 300, 'c': '#58657A'}), ('mountains', {'y': 176, 'c': '#4A5468'}), ('sea', {'y': 200, 'c': '#2C4A66'}), ('ship', {'x': 400, 'y': 206}), ('rain', {})]),
+ 'porch-town': (27, 'gold', [('cloud', {'x': 700, 'y': 46, 'w': 180}), ('hills', {'y': 150, 'c': '#B9A27A', 'amp': 20}), ('ground', {'y': 214, 'c': '#A8875C'}), ('town', {'x': 20, 'y': 214, 'n': 7})]),
+ 'gold-creek': (28, 'day', [('mountains', {'y': 140, 'c': '#7E8CA8'}), ('pines', {'y': 186, 'y1': 196, 'n': 16, 'c': '#3B5A44', 'h': 64}), ('ground', {'y': 200, 'c': '#8A7650'}), ('tents', {'at': [(120, 212), (190, 216), (760, 214)]}), ('river', {'y': 222, 'c': '#5E8FB0'}), ('gold', {'x0': 360, 'x1': 600}), ('pan', {'x': 470, 'y': 244})]),
+ 'trail-hills': (29, 'dawn', [('sun', {'x': 200, 'y': 150}), ('mountains', {'y': 150, 'c': '#6B6A8E'}), ('hills', {'y': 178, 'c': '#5E7A4E', 'amp': 8}), ('path', {'x0': 300, 'qx': 470, 'qy': 216, 'x1': 640, 'y1': 182, 'w': 30}), ('pines', {'xs': [60, 110, 780, 840, 890], 'y': 200, 'h': 70}), ('burro', {'x': 520, 'y': 206})]),
+ 'claim-hill': (30, 'gold', [('sun', {'x': 720, 'y': 80}), ('hills', {'y': 150, 'c': '#9C8A5E', 'amp': 24}), ('hills', {'y': 190, 'c': '#7E6A44', 'amp': 10}), ('claim', {'x': 380, 'y': 214, 'w': 180, 'h': 28}), ('gold', {'x0': 380, 'x1': 560, 'n': 26})]),
+ 'mill-wheel': (31, 'day', [('cloud', {'x': 260, 'y': 50, 'w': 220}), ('mountains', {'y': 150, 'c': '#7E8CA8'}), ('pines', {'y': 186, 'y1': 200, 'n': 14, 'c': '#3B5A44', 'h': 64}), ('ground', {'y': 204, 'c': '#7E6A44'}), ('river', {'y': 214, 'c': '#5E8FB0'}), ('wheel', {'x': 640, 'y': 186, 'r': 44}), ('gold', {'x0': 300, 'x1': 520, 'n': 10})]),
+ 'year-shelf': (32, 'dusk', [('stars', {'n': 40}), ('moon', {'x': 160, 'y': 60, 'r': 22}), ('hills', {'y': 190, 'c': '#3E3A5C', 'amp': 8}), ('books', {'x': 300, 'y': 236}), ('compass', {'x': 720, 'y': 150, 'r': 52})]),
  'new-wagon': (24, 'dusk', [('stars', {'n': 18}), ('hills', {'y': 160, 'c': '#4E4A6E'}), ('snow', {'y': 214}), ('wagons', {'at': [(170, 196, 1.1), (660, 196, 1.1)]}), ('pot', {'x': 460, 'y': 232}),
               ('blankets', {'at': [(330, 230, '#8A2F2F'), (540, 230, '#2F5F8A')]})]),
 }
@@ -253,6 +286,14 @@ BANNER_ALT = {
  'panther-cloud': 'A quarter moon behind a cloud and a panther on a tree limb by a river',
  'ice-voice': 'Snowy woods under a warm yellow cloud',
  'new-wagon': 'Two covered wagons and a pot of corn soup in the snow at dusk',
+ 'ship-sea': 'A sailing ship on a bright blue sea',
+ 'strait': 'A ship in a stormy, narrow passage between dark mountains',
+ 'porch-town': 'A row of wooden shops with porches in a gold rush town',
+ 'gold-creek': 'Tents by a mountain creek and a gold pan with gold dust',
+ 'trail-hills': 'A burro with packs on a trail into the hills at sunrise',
+ 'claim-hill': 'A roped off claim on a sunny hillside with gold in the dirt',
+ 'mill-wheel': 'A water wheel turning beside a mill on a mountain river',
+ 'year-shelf': 'A shelf of books and a compass under the evening stars',
 }
 
 
