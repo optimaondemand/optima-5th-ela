@@ -1,0 +1,24 @@
+{
+ "pre": "g5ela-30-vr",
+ "voice": "1Mx54eW85zYpnx1WfIdU",
+ "folder": "mason",
+ "model": "eleven_v4",
+ "status": "deferred until Bethany says to add clips",
+ "clips": {
+  "brief": {
+   "file": "assets/audio/guide/mason/g5ela-30-vr-brief.mp3",
+   "prompt": "[warmly] Welcome to your last Story Expedition for this book. I’m Mason. In Chapter 17, the partners stake a claim, and a very old friend marks one corner of it: Praiseworthy’s tattered umbrella. [excited] They dig and dig until they strike gold. Today you’ll build that claim. Then tell me what it shows about Jack and Praiseworthy.",
+   "transcript": "Welcome to your last Story Expedition for this book. I’m Mason. In Chapter 17, the partners stake a claim, and a very old friend marks one corner of it: Praiseworthy’s tattered umbrella. They dig and dig until they strike gold. Today you’ll build that claim. Then tell me what it shows about Jack and Praiseworthy."
+  },
+  "alt": {
+   "file": "assets/audio/guide/mason/g5ela-30-vr-alt.mp3",
+   "prompt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. You finished the book, so let’s look back at the whole adventure. Put seven big moments in order, from the potato barrels to the gold. Then plan your 2 sentences.",
+   "transcript": "No headset today? That’s fine. Field Notes Day works just as well. You finished the book, so let’s look back at the whole adventure. Put seven big moments in order, from the potato barrels to the gold. Then plan your 2 sentences."
+  },
+  "saved": {
+   "file": "assets/audio/guide/mason/g5ela-30-vr-saved.mp3",
+   "prompt": "[pleased] Video submitted! You staked the claim and explained what it shows about two true partners. That is your last horn spoon for this book. [laughs] By the Great Horn Spoon, well done!",
+   "transcript": "Video submitted! You staked the claim and explained what it shows about two true partners. That is your last horn spoon for this book. By the Great Horn Spoon, well done!"
+  }
+ }
+}
