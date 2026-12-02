@@ -68,8 +68,20 @@ cut = body.find('<section class="alt">')
 top = body[:body.find('<section class="card vr-only" id="vr">')]
 vr_words = count(body[:cut])
 game = json.loads(re.search(r'(?s)id="vr-data">(.*?)</script>', page).group(1))['game']
-gtxt = ' '.join(str(v) for v in re.findall(r'"(?:plain|hint|t|s|why)":\s*"([^"]*)"', json.dumps(game, ensure_ascii=False)))
-alt_words = count(top) + count(body[cut:]) + count(gtxt) + sum(len(o) for r in game.get('rename', []) for o in r['opts']) // 6 + len(re.findall(r'\w+', json.dumps(game.get('cards', []))) ) // 3
+def strings(o, skip=('ans', 'k', 'mode', 'rx', 'words', 'mix', 'fixed')):
+    if isinstance(o, str): return [o]
+    if isinstance(o, list): return [s for v in o for s in strings(v, skip)]
+    if isinstance(o, dict): return [s for k, v in o.items() if k not in skip for s in strings(v, skip)]
+    return []
+gstrings = strings(game)
+gtxt = ' '.join(gstrings)
+if D['alt']['game'] == 'vision-real':   # week 18 count, kept as it was
+    gtxt = ' '.join(str(v) for v in re.findall(r'"(?:plain|hint|t|s|why)":\s*"([^"]*)"', json.dumps(game, ensure_ascii=False)))
+    alt_words = count(top) + count(body[cut:]) + count(gtxt) + len(re.findall(r'\w+', json.dumps(game.get('cards', [])))) // 3
+else:
+    alt_words = count(top) + count(body[cut:]) + count(gtxt)
+for s in gstrings:
+    if re.search(r'\s[-–—]\s|—|–', s): errs.append('dash in game text: ' + s[:60])
 for nm, nw in (('Story Expedition path', vr_words), ('Field Notes Day path', alt_words)):
     (errs if nw > 850 else notes).append('%s: about %d visible words (fail over 850 for G5; aim near 600; the help drawer is not counted)' % (nm, nw))
 if re.search(r'\s[-–—]\s|—|–', text): errs.append('dash in student text: ' + re.search(r'.{0,30}(\s[-–—]\s|—|–).{0,30}', text).group(0))
@@ -82,6 +94,22 @@ if re.search(r'\s[-–—]\s|—|–', spoken): errs.append('dash in a transcrip
 for f in glob.glob(os.path.join(ROOT, 'lesson-*.html')):
     s = open(f, encoding='utf-8', errors='ignore').read()
     if re.search(r'vr-\d+\.html', s): errs.append('a lesson links a VR page: ' + os.path.basename(f))
+
+# 8. variety: hook format, map, task shape and game mechanic may not repeat within the last 3 log rows before this week
+logp = os.path.join(ROOT, 'Planning docs', 'vr-notes', 'g5-ela-vr-variety-log.md')
+V = D.get('variety')
+if not V: errs.append('week JSON needs a "variety" block (hook, task, mechanic)')
+elif os.path.exists(logp):
+    rows = [[c.strip() for c in l.strip().strip('|').split('|')] for l in open(logp, encoding='utf-8') if re.match(r'\|\s*\d+\s*\|', l)]
+    head = [c.strip().lower() for c in next(l for l in open(logp, encoding='utf-8') if l.startswith('| Week')).strip().strip('|').split('|')]
+    col = lambda name: next(i for i, h in enumerate(head) if h.startswith(name))
+    prev = [r for r in rows if int(r[0]) < W][-3:]
+    for key, cname, val in (('hook', 'hook', V['hook']), ('map', 'map', D['map']), ('task', 'task', V['task']), ('mechanic', 'field notes', V['mechanic'])):
+        for r in prev:
+            cell = r[col(cname)].lower()
+            hit = (cell == val.lower()) if key == 'map' else (val.lower() in cell)
+            if hit: errs.append('variety: %s "%s" was used in week %s (last 3 rows)' % (key, val, r[0]))
+    notes.append('variety checked against weeks ' + ', '.join(r[0] for r in prev))
 
 for n in notes: print('  ·', n)
 if errs:

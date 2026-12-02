@@ -1,0 +1,14 @@
+.vclue{background:#F4F7FD;border:1.5px solid #CBD6EE;border-radius:10px;padding:8px 12px;font-size:15px;color:#3E4558;margin:0 0 10px}
+.vtally{font-weight:900;color:var(--navy);font-size:14px;margin:0 0 6px}
+.gh{font-size:16px;color:var(--navy);margin:12px 0 6px}
+.oline{list-style:none;border-left:4px solid var(--gold);margin:0 0 6px 10px;padding:2px 0 2px 14px}
+.oline li{display:flex;gap:10px;align-items:flex-start;background:#EEF8F0;border:1.5px solid #B8E8CF;border-radius:12px;padding:8px 10px;margin:0 0 8px;font-family:'Lora',Georgia,serif;font-size:16px;color:var(--ink);line-height:1.5}
+.oline li.ol-empty{background:#FFFBF1;border:1.5px dashed #E2D6C4;color:#7A6A55;font-family:'Nunito',sans-serif;font-size:15px}
+.ol-n{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;font:900 13px 'Nunito',sans-serif;display:flex;align-items:center;justify-content:center}
+.gc-ch{display:block;font-family:'Nunito',sans-serif;font-size:11px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:#8A6420}
+.gc-why{font-family:'Nunito',sans-serif;font-size:14px;color:#3E4558;margin-top:2px}
+.opool{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.gbtn{border:2px solid #E2D6C4;background:#FFFBF1;border-radius:14px;padding:8px 12px;font-weight:700;font-size:15.5px;color:var(--ink);cursor:pointer;text-align:left;font-family:'Lora',Georgia,serif;line-height:1.5}
+.gbtn:hover{border-color:var(--gold)}
+.gbtn.no{border-color:#E7B3A9;background:#FDECEA;color:#8A2E22}
+@media (max-width:560px){.opool{grid-template-columns:1fr}}

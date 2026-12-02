@@ -41,16 +41,28 @@ const srv = http.createServer((q, r) => {
 
     await page.click('#pb-alt');
     ok(await page.$eval('#vr', s => getComputedStyle(s).display) === 'none', 'Field Notes Day hides the VR card');
-    const C = data.alt.cards;
-    ok(await page.$$eval('.vcard', a => a.length) === C.length, C.length + ' cards to sort');
-    const wrong = C[0].ans === 'vision' ? 'real' : 'vision';
-    await page.click(`.vbtn[data-i="0"][data-a="${wrong}"]`);
-    ok(!(await page.$eval('#g-msg', m => m.classList.contains('ok'))) && !(await page.$eval('#bmark', b => b.classList.contains('show'))), 'a wrong pick gets the clue, no stamp');
-    for (let i = 0; i < C.length; i++) await page.click(`.vbtn[data-i="${i}"][data-a="${C[i].ans}"]`);
-    ok(/6 of 6/.test(await page.textContent('#vr-tally')), 'tally reaches 6 of 6');
-    ok(await page.$eval('#bmark', b => b.classList.contains('show')), 'field notes stamp shows when the game is done');
+    const G = await page.evaluate(() => JSON.parse(document.getElementById('vr-data').textContent).game);
+    const stampShown = () => page.$eval('#bmark', b => b.classList.contains('show'));
+    if (data.alt.game === 'order') {
+      const n = G.events.length;
+      ok(await page.$$eval('#vr-pool .gbtn', a => a.length) === n, n + ' events to put in order');
+      await page.click('#vr-pool .gbtn[data-a="1"]');
+      ok(!(await page.$eval('#g-msg', m => m.classList.contains('ok'))) && !(await stampShown()), 'a wrong pick gets the clue, no stamp');
+      for (let k = 0; k < n; k++) await page.click(`#vr-pool .gbtn[data-a="${k}"]`);
+      ok(new RegExp(`${n} of ${n}`).test(await page.textContent('#vr-tally')), `tally reaches ${n} of ${n}`);
+    } else {
+      const C = G.cards, sel = data.alt.game === 'vision-real' ? '.vbtn' : '.gbtn', n = C.length;
+      ok(await page.$$eval('#vr-cards > li', a => a.length) === n, n + ' cards');
+      const wrong = await page.$$eval(`${sel}[data-i="0"]`, (a, ans) => a.map(b => b.dataset.a).find(x => x !== String(ans)), C[0].ans);
+      await page.click(`${sel}[data-i="0"][data-a="${wrong}"]`);
+      ok(!(await page.$eval('#g-msg', m => m.classList.contains('ok'))) && !(await stampShown()), 'a wrong pick gets the clue, no stamp');
+      if (G.mode === 'mystery') { const more = await page.$('.gmore'); ok(!!more, 'mystery: a next clue button shows'); if (more) { await more.click(); ok(await page.$$eval('#vr-cards > li:first-child .gclues li', a => a.length) === 2, 'mystery: the second clue appears'); } }
+      for (let i = 0; i < n; i++) await page.click(`${sel}[data-i="${i}"][data-a="${C[i].ans}"]`);
+      ok(new RegExp(`${n} of ${n}`).test(await page.textContent('#vr-tally')), `tally reaches ${n} of ${n}`);
+    }
+    ok(await stampShown(), 'field notes stamp shows when the game is done');
     ok(await scrollW() <= 0, 'no horizontal scroll (Field Notes Day)');
-    const para = 'Isaac’s mother says the river is their home because the land matters more than a building. In Chapter 3, the old women dance on the stones to say good-bye.';
+    const para = data.playtestPara || 'Isaac’s mother says the river is their home because the land matters more than a building. In Chapter 3, the old women dance on the stones to say good-bye.';
     await page.fill('#para', para);
     ok(await page.$$eval('.chip', c => c.every(x => x.classList.contains('on'))), '2 good sentences light every chip');
     ok(/2 of 2 sentences ✓/.test(await page.textContent('#para-count')), 'sentence counter reaches 2');
@@ -60,7 +72,8 @@ const srv = http.createServer((q, r) => {
     ok(/^0:2\d$/.test(await page.textContent('#timer')), 'the 30 second timer counts down');
     await page.click('#timer-btn');
     if (width === 1150) await page.screenshot({ path: `/tmp/vr${W}-alt-${width}.png`, fullPage: true });
-    else await page.screenshot({ path: `/tmp/vr${W}-alt-${width}.png`, fullPage: false });
+    else await page.screenshot({ path: `/tmp/vr${W}-alt-${width}.png`, fullPage: true });
+    if (width === 420) { await page.click('#pb-vr'); await page.screenshot({ path: `/tmp/vr${W}-vr-${width}.png`, fullPage: false }); await page.click('#pb-alt'); }
     await page.reload();
     ok(await page.$eval('#bmark', b => b.classList.contains('show')) && (await page.inputValue('#para')).length > 50, 'progress survives a reload');
     ok(errs.length === 0, 'no page errors' + (errs.length ? ': ' + errs.join(' | ') : ''));

@@ -1,0 +1,12 @@
+# G5 ELA .imscc notes — VR assignments
+
+Every VR week must be exported with **File Upload ON + Media Recording ON**. The VR path turns in a video file from My Files (File Upload); Field Notes Day records in Canvas (Media Recording). One of the two alone breaks a path.
+
+Canvas name is always `<W>.2 VR · <Title>` with a middle dot — the headset's Canvas tab finds the assignment by this name.
+
+| Week | Canvas name | Embed | File Upload | Media Recording |
+|------|-------------|-------|-------------|-----------------|
+| 18 | 18.2 VR · This River, This Dirt | https://optimaondemand.github.io/optima-5th-ela/vr-18.html | ON | ON |
+| 19 | 19.2 VR · Two Families, One Camp | https://optimaondemand.github.io/optima-5th-ela/vr-19.html | ON | ON |
+
+Add a row for every week built.

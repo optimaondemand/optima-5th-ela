@@ -12,6 +12,11 @@ Guide: Mason (G5 ELA narrator, voice 1Mx54eW85zYpnx1WfIdU, eleven_v4). Audio is 
 hidden until assets/audio/guide/mason/g5ela-<W>-vr-{brief,alt,saved}.mp3 exist. Never voice Isaac or a Choctaw character.
 Copied from the G4 ELA kit (optima-4th-ela/tools/vr) on 9 Nov 2026.
 
+Field Notes Day games (games/): vision-real (week 18 only), choice (alt.mode = sort | quote | fill | fix | mystery), order.
+Hook lines in journal.body: '>' quote|cite, '*' list item, '#' numbered clue, anything else is a paragraph.
+week<W>.json also carries "variety" {hook, task, mechanic} (check_vr.py compares it with the last 3 log rows) and
+"playtestPara" (2 sentences playtest_vr.js types; they must light every chip).
+
 usage: python3 tools/vr/build_vr.py tools/vr/week18.json
 """
 import html, json, os, re, sys
@@ -88,6 +93,38 @@ elif G == 'rename-order':
                  '<h3 class="gh">2 · In order</h3><p class="lock" id="order-lock">Finish part 1 first.</p><p style="font-size:16px">%s</p>'
                  '<div class="road" id="road"><ol class="mile" id="mile"></ol></div><div class="stops" id="stops"></div>') % e(A['orderQ'])
     GAME_CFG = {'rename': A['rename'], 'order': A['order'], 'orderMiss': A['orderMiss']}
+elif G == 'choice':
+    # one engine, five mechanics: sort | quote | fill | fix | mystery (see games/choice.js)
+    mode = A['mode']
+    cards = []
+    for c in A['cards']:
+        c = dict(c)
+        if mode == 'fix':
+            words = c['t'].split()
+            hit = [k for k, w in enumerate(words) if re.sub(r'[^\w’\']', '', w) == c['bad']]
+            assert len(hit) == 1, 'fix card needs the wrong word exactly once: ' + c['t']
+            c['words'], c['ans'] = words, hit[0]
+            c['fixed'] = ' '.join(w.replace(c['bad'], c['good']) if k == hit[0] else w for k, w in enumerate(words))
+        if mode == 'fill': assert c['t'].count('___') == 1, 'fill card needs one ___: ' + c['t']
+        if mode == 'mystery': assert len(c['clues']) >= 2, 'mystery card needs 2+ clues'
+        opts = c.get('opts') or A.get('opts')
+        if mode != 'fix': assert opts and str(c['ans']) in [str(o['k']) for o in opts], 'answer not among the choices: ' + str(c)
+        cards.append(c)
+    one = ' one' if mode in ('fix', 'quote', 'fill') else ''
+    GAME_HTML = '<div class="vclue">%s</div><div class="vtally" id="vr-tally"></div><ol class="gcards%s" id="vr-cards"></ol>' % (A['clue'], one)
+    GAME_CFG = {'mode': mode, 'opts': A.get('opts'), 'cards': cards, 'miss': A['miss'], 'win': A['win'], 'tally': A.get('tally', 'done')}
+elif G == 'order':
+    ev = A['events']
+    n = len(ev)
+    mix = list(range(n))
+    rnd = __import__('random').Random(W * 7 + 3)
+    while True:
+        rnd.shuffle(mix)
+        if mix[0] != 0 and all(mix[k + 1] != mix[k] + 1 for k in range(n - 1)): break
+    GAME_HTML = ('<div class="vclue">%s</div><div class="vtally" id="vr-tally"></div>'
+                 '<h3 class="gh">Your timeline</h3><ol class="oline" id="vr-line"></ol>'
+                 '<h3 class="gh" id="vr-poolh">Tap the event that comes next</h3><div class="opool" id="vr-pool"></div>') % A['clue']
+    GAME_CFG = {'events': ev, 'mix': mix, 'miss': A['miss'], 'win': A['win'], 'tally': A.get('tally', 'in order')}
 else:
     sys.exit('unknown game: ' + G)
 GAME_JS = open(os.path.join(HERE, 'games', G + '.js'), encoding='utf-8').read()
@@ -107,6 +144,22 @@ def journal_p(t):
     return '<p>%s</p>' % e(t)
 
 
+def journal_body(lines):
+    """hook formats: '>' quote|cite, '*' list item (packing list, word card), '#' numbered clue (riddle card), else a paragraph"""
+    out, run, kind = [], [], None
+    def flush():
+        if run: out.append('<%s class="pc-list">%s</%s>' % (kind, ''.join('<li>%s</li>' % x for x in run), kind)); run.clear()
+    for t in lines:
+        k = {'*': 'ul', '#': 'ol'}.get(t[:1])
+        if k:
+            if kind != k: flush()
+            kind = k; run.append(e(t[1:].strip()).replace('**', '').replace('[b]', '<b>').replace('[/b]', '</b>'))
+        else:
+            flush(); kind = None; out.append(journal_p(t))
+    flush()
+    return ''.join(out)
+
+
 g = D['guide']
 head = ('%s · %s, %s. Guide: %s (folder %s, voice %s; audio deferred). Map: %s. Models: %s. Step 5: %s. Field Notes Day game: %s. Token: %s.'
         % (CANVAS, D['book'], D['chapters'], g['name'], g['folder'], g['voice'], D['map'],
@@ -117,8 +170,8 @@ REPL = {
  '{{CANVAS}}': e(CANVAS), '{{HEADCOMMENT}}': e(head), '{{WEEK}}': str(W), '{{TITLE}}': e(D['title']), '{{BOOK}}': e(D['book']), '{{CHAPTERS}}': e(D['chapters']),
  '{{GUIDE}}': e(g['name']), '{{BANNER}}': banner, '{{PRE}}': PRE,
  '{{L_BRIEF}}': e(D['labels']['brief']), '{{L_ALT}}': e(D['labels']['alt']), '{{L_SAVED}}': e(D['labels']['saved']),
- '{{PC_KICKER}}': e(J['kicker']), '{{PC_H}}': e(J['h']), '{{PC_BODY}}': ''.join(journal_p(p) for p in J['body']),
- '{{PC_SIGN}}': e(J['sign']), '{{PC_WORD}}': J['word'], '{{STAMP_ART}}': art.STAMPS[K['art']](),
+ '{{PC_KICKER}}': e(J['kicker']), '{{PC_H}}': e(J['h']), '{{PC_BODY}}': journal_body(J['body']),
+ '{{PC_SIGN}}': e(J['sign']), '{{PC_WORD}}': J['word'], '{{STAMP_ART}}': art.STAMPS[J.get('stamp', K['art'])](),
  '{{KEEP_NAME}}': e(K['name']), '{{KEEP_SHORT}}': e(K['name'][0].upper() + K['name'][1:]), '{{KEEP_TITLE}}': e(K['name'][0].upper() + K['name'][1:] + ' earned!'),
  '{{KEEP_LINE}}': e(K['line']), '{{KEEP_ART}}': keep(70, 'peekart'), '{{KEEP_ART_BIG}}': keep(120, 'keep'), '{{BMARK_ART}}': art.field_stamp(),
  '{{MINUTES}}': str(D['minutes']), '{{MISSION_H}}': e(D['mission']['h']), '{{MISSION_P}}': e(D['mission']['p']), '{{JOB}}': e(D['job']),
