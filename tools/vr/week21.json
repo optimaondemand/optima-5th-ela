@@ -1,0 +1,98 @@
+{
+ "week": 21,
+ "day": 2,
+ "bookId": "hbg",
+ "book": "How I Became a Ghost",
+ "chapters": "Chapter 17",
+ "title": "Walking Backwards",
+ "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "map": "The Everglades",
+ "mapFilter": "Everglades",
+ "minutes": 15,
+ "banner": "walk-back",
+ "variety": {"hook": "word card", "task": "trail", "mechanic": "fill the gap"},
+ "token": {
+  "name": "river stone",
+  "art": "stone",
+  "line": "Only Story Expedition travelers earn this one. Isaac follows the river to find his family."
+ },
+ "journal": {
+  "kicker": "Mason’s word card",
+  "h": "A phrase with no good-bye in it",
+  "body": [
+   "One phrase in Chapter 17 does not fit into English, so I wrote it on its own card:",
+   ">Chi pisa lachike.|Isaac, Chapter 17",
+   "*It means: I will see you again, in the future.",
+   "*Choctaws never say good-bye. There is no word for it.",
+   "Isaac says it at the end of a short visit with his family. Today’s expedition: build that visit, from the council wagon to the river to his family."
+  ],
+  "sign": "Mason",
+  "word": "<b>Walk backwards</b>: Nani Humma’s joke. He means go back up the line of walkers and visit your family."
+ },
+ "mission": {
+  "h": "Build Isaac’s walk back to his family",
+  "p": "Make a path from the council wagon, along the river, to Isaac’s family. Then explain what chi pisa lachike means."
+ },
+ "job": "Build the path in VR",
+ "groups": [
+  {"k": "start", "h": "Where the walk starts"},
+  {"k": "path", "h": "The path by the river"},
+  {"k": "family", "h": "Isaac’s family"}
+ ],
+ "models": [
+  {"name": "Covered Wagon", "is": "the wagon where Isaac leaves his rolled up blanket", "group": "start"},
+  {"name": "Footprint (Left)", "is": "Isaac and Joseph walking in the trees", "group": "path"},
+  {"name": "Footprint (Right)", "is": "the other half of each step (make a long line of both)", "group": "path"},
+  {"name": "Lilypads - Large", "is": "the river beside the path (use 3 or 4)", "group": "path"},
+  {"name": "Dog", "is": "Jumper, who jumps into Isaac’s arms", "group": "family"},
+  {"name": "Wooden Soup Bowl", "is": "the pashofa they share at noon (use 4)", "group": "family"}
+ ],
+ "steps": {
+  "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build the walk in 3 parts, in a long line:<ol class=\"road-order\"><li><b>The start:</b> the wagon.</li><li><b>The path:</b> footprints along the river.</li><li><b>The family:</b> Jumper and 4 bowls of pashofa at the end of the path.</li></ol>",
+  "say": "Walk your path from the wagon to the family. Practice saying these 2 sentences out loud:",
+  "frame": "“Chi pisa lachike means ___. It fits the end of Isaac’s visit because ___.”",
+  "extra": "Put a <b>Soup Bowl with Spoon</b> back by the river. Luke carries a bowl of pashofa to Joseph, who waits by the river. This step earns your river stone.",
+  "extraModels": ["Soup Bowl with Spoon"],
+  "fits": "the wagon, the path and the family"
+ },
+ "points": "Your video is 30 seconds or less. It shows your path from the wagon to Isaac’s family, and you say 2 sentences: what chi pisa lachike means, and one detail from Chapter 17 that shows why it fits.",
+ "alt": {
+  "h": "Fill the gap",
+  "job": "Fill 6 gaps",
+  "p": "Each sentence about Chapter 17 is missing one word. Pick the word that makes the sentence true to the book.",
+  "game": "choice",
+  "mode": "fill",
+  "clue": "🔎 <b>Clue:</b> every sentence matches a moment in Chapter 17. Picture the moment, then pick the word the book uses.",
+  "miss": "Not quite. Think back to the chapter: which word makes this true?",
+  "win": "✓ All filled! Every sentence is true to Chapter 17 now. Now plan your 2 sentences.",
+  "tally": "filled",
+  "cards": [
+   {"ch": "Nani Humma", "t": "Nani Humma is powerful and important, but he still has a sense of ___.", "opts": [{"k": "humor", "t": "humor"}, {"k": "danger", "t": "danger"}, {"k": "smell", "t": "smell"}], "ans": "humor", "why": "He jokes that Isaac and Joseph should walk backwards, and they laugh for the first time in days."},
+   {"ch": "The evening report", "t": "Joseph says Naomi stays close to the ___ all day.", "opts": [{"k": "wagon", "t": "wagon"}, {"k": "creek", "t": "creek"}, {"k": "river", "t": "river"}], "ans": "wagon", "why": "She cooks the meals and climbs into the wagon to sleep."},
+   {"ch": "The plan", "t": "Joseph still has his sharp stone, good for cutting ___.", "opts": [{"k": "bread", "t": "bread"}, {"k": "ropes", "t": "ropes"}, {"k": "wood", "t": "wood"}], "ans": "ropes", "why": "That is how he plans to set Naomi free."},
+   {"ch": "Isaac’s worry", "t": "Isaac worries that Naomi might not go, because she thinks ___ is alive.", "opts": [{"k": "luke", "t": "Luke"}, {"k": "nita", "t": "Nita"}, {"k": "joseph", "t": "Joseph"}], "ans": "nita", "why": "Naomi might stay to keep her little sister safe."},
+   {"ch": "The visit", "t": "Jumper licks Isaac’s face with his sloppy wet ___.", "opts": [{"k": "paw", "t": "paw"}, {"k": "nose", "t": "nose"}, {"k": "tongue", "t": "tongue"}], "ans": "tongue", "why": "Isaac says, “I missed you Jumper. But I did not miss your tongue!”"},
+   {"ch": "The visit", "t": "Isaac says the pashofa is the best bowl of corn ___ he has ever had.", "opts": [{"k": "soup", "t": "soup"}, {"k": "bread", "t": "bread"}, {"k": "milk", "t": "milk"}], "ans": "soup", "why": "He and Luke build the fire at noon, and the family eats together."}
+  ]
+ },
+ "write": {
+  "q": "In <b>2 sentences</b>, explain what <b>chi pisa lachike</b> means and why it fits the end of Isaac’s visit. Give <b>one detail from Chapter 17</b>.",
+  "chips": [
+   {"k": "phrase", "t": "what it means", "rx": "(see you again|chi pisa|good-?bye)"},
+   {"k": "detail", "t": "a detail", "rx": "\\b(jumper|pashofa|soup|bowl|backwards|river|joseph|luke|hug\\w*|famil(y|ies)|visit|mother|father|sun|sky)\\b"},
+   {"k": "why", "t": "because", "rx": "\\b(because|since|so|shows?)\\b"}
+  ],
+  "starters": [
+   "Chi pisa lachike means ___.",
+   "It fits the end of Isaac’s visit because ___."
+  ]
+ },
+ "playtestPara": "Chi pisa lachike means I will see you again, in the future. It fits because Isaac shares pashofa with his family and hugs Jumper, and he will never really leave them.",
+ "scripts": {
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 17, Isaac and Joseph walk backwards. [laughs] Well, not really. They walk back up the line of walkers so Isaac can visit his family. Today you’ll build that path, from the council wagon, along the river, to his family. Then tell me what chi pisa lachike means.",
+  "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 17 is missing one word. Picture the moment in the book, then pick the word that makes it true. Then plan your 2 sentences about chi pisa lachike.",
+  "saved": "[pleased] Video submitted! You built Isaac’s walk and explained a phrase that means I will see you again. Another river stone for your field notes. [softly] Chi pisa lachike."
+ },
+ "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."
+}

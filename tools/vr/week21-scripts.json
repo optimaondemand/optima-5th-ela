@@ -1,0 +1,24 @@
+{
+ "pre": "g5ela-21-vr",
+ "voice": "1Mx54eW85zYpnx1WfIdU",
+ "folder": "mason",
+ "model": "eleven_v4",
+ "status": "deferred until Bethany says to add clips",
+ "clips": {
+  "brief": {
+   "file": "assets/audio/guide/mason/g5ela-21-vr-brief.mp3",
+   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 17, Isaac and Joseph walk backwards. [laughs] Well, not really. They walk back up the line of walkers so Isaac can visit his family. Today you’ll build that path, from the council wagon, along the river, to his family. Then tell me what chi pisa lachike means.",
+   "transcript": "Welcome to your Story Expedition. I’m Mason. In Chapter 17, Isaac and Joseph walk backwards. Well, not really. They walk back up the line of walkers so Isaac can visit his family. Today you’ll build that path, from the council wagon, along the river, to his family. Then tell me what chi pisa lachike means."
+  },
+  "alt": {
+   "file": "assets/audio/guide/mason/g5ela-21-vr-alt.mp3",
+   "prompt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 17 is missing one word. Picture the moment in the book, then pick the word that makes it true. Then plan your 2 sentences about chi pisa lachike.",
+   "transcript": "No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 17 is missing one word. Picture the moment in the book, then pick the word that makes it true. Then plan your 2 sentences about chi pisa lachike."
+  },
+  "saved": {
+   "file": "assets/audio/guide/mason/g5ela-21-vr-saved.mp3",
+   "prompt": "[pleased] Video submitted! You built Isaac’s walk and explained a phrase that means I will see you again. Another river stone for your field notes. [softly] Chi pisa lachike.",
+   "transcript": "Video submitted! You built Isaac’s walk and explained a phrase that means I will see you again. Another river stone for your field notes. Chi pisa lachike."
+  }
+ }
+}
