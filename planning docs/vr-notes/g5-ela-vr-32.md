@@ -13,10 +13,10 @@
 Task shape: a gallery path. One object for each of the year's five books, in reading order, with the favorite made a little bigger; then tell a future 5th grader about the favorite.
 - Lilypads - White Lily (The Witch of Blackbird Pond), Quill Brown (Johnny Tremain carries messages for the patriots), Compass (Functional) (Carry On, Mr. Bowditch: a real boy who studies navigation), Red Folded Blanket (How I Became a Ghost: the blanket Isaac cut for Nita), Gold Pan (By the Great Horn Spoon!)
 - Step 5 (earns the trail compass): School Supplies: Notebook at the start of the path = the reading journal
-- Video: 30 sec or less, 2 sentences: favorite book and what its object stands for + one part a future 5th grader should look forward to.
+- VR video: 30 sec or less, 2 sentences: favorite book and what its object stands for + one part a future 5th grader should look forward to.
 
 ## Field Notes Day
-Game **Which book is it?** (mechanic: clue reveal, last used week 28). 5 riddles, clues one at a time (a year first, then the place, then a character); the same 5 book titles as choices on every card. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
+Game **Which book is it?** (mechanic: clue reveal, last used week 28). 5 riddles, clues one at a time (a year first, then the place, then a character); the same 5 book titles as choices on every card. Then students write scene notes, 2 sentences and a 3 sentence reflection, and paste them into Canvas (Text Entry); no video. Earns the field notes stamp.
 
 
 **Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
@@ -29,11 +29,12 @@ Map: National Library. Build a gallery path with one object for each book we rea
 Make the object for your favorite book a little bigger. Say out loud which book is your favorite and what its object stands for, and one part a future 5th grader should look forward to.
 Step 5 (earns your trail compass): put a School Supplies: Notebook at the start of your path for your reading journal.
 Then: Library -> Camera -> Video -> Canvas tab -> this assignment -> Choose from My Files -> Use this file -> Submit to Canvas.
+No headset? Do Field Notes Day on the page, then click Start Assignment -> Text Entry and paste your field notes.
 ```
 
 ## Canvas settings
 - Name: `32.2 VR · A Gallery of the Year`
-- Submission types: **File Upload ON + Media Recording ON**
+- Submission types: **File Upload ON + Text Entry ON** (Media Recording not needed: no video on the no-headset path)
 - Published, with a due date (set when the .imscc is built)
 - Embed: `https://optimaondemand.github.io/optima-5th-ela/vr-32.html`
 

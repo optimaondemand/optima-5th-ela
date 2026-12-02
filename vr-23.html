@@ -164,7 +164,7 @@ textarea.answer:focus{outline:none;border-color:var(--gold)}
 .name-msg{color:var(--red);font-size:14px;min-height:1em}
 .g-out{white-space:pre-wrap;background:#FAFAF6;border:1px solid #E2E8F4;border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0;max-height:260px;overflow:auto}
 .btn{border:0;border-radius:999px;padding:10px 18px;font-weight:900;font-size:16px;cursor:pointer;background:var(--navy);color:#fff}
-.btn.green{background:var(--green)}
+.btn.green{background:var(--green)}.btn:disabled{opacity:.45;cursor:not-allowed}
 .turnin{font-size:15px;margin-top:8px}
 .turn-steps{margin:0 0 0 20px;font-size:16px}.turn-steps li{margin:4px 0}
 .timer-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:10px 0}.timer{font-size:22px;color:var(--navy);font-variant-numeric:tabular-nums}.timer.up{color:var(--red)}
@@ -275,7 +275,7 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
       <div class="kicker">Field Notes Day · no headset</div>
       <h2>Word detective</h2>
       <div class="radio" data-clip="alt" data-label="Mason · Field Notes Day" style="margin:8px 0 12px"></div>
-      <div class="jobline"><span class="job-k">Your job</span><span class="job-s"><i>1</i>Solve 6 word riddles</span><span class="job-a">→</span><span class="job-s"><i>2</i>Plan 2 sentences</span><span class="job-a">→</span><span class="job-s"><i>3</i>Record a 30 second video</span></div>
+      <div class="jobline"><span class="job-k">Your job</span><span class="job-s"><i>1</i>Solve 6 word riddles</span><span class="job-a">→</span><span class="job-s"><i>2</i>Write your field notes</span><span class="job-a">→</span><span class="job-s"><i>3</i>Paste them into Canvas</span></div>
       <p>Every answer is a word from Chapter 25. Each riddle starts with one clue. Show more clues if you need them, then pick the word that is spelled right.</p>
       <div class="vclue">🔎 <b>Clue:</b> the last clue for every riddle is a line from Chapter 25. Watch the spelling: some choices sound the same.</div><div class="vtally" id="vr-tally"></div><ol class="gcards" id="vr-cards"></ol>
       <div class="msg" id="g-msg" role="status" aria-live="polite"></div>
@@ -285,41 +285,42 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
 <div class="card"><div class="card-pad"><div class="kicker">Field notes · build it in words</div><h3>Build the scene in words</h3><p class="write-q">Build this scene in words. For each part, tell what goes there and what it stands for in the reading.</p><div class="wgroup"><h4>The word</h4><div class="wmodels">Pieces: Capital Letter (S), Capital Letter (A), Capital Letter (F), Capital Letter (E)</div><textarea class="answer wnote" data-w="word" data-label="The word" placeholder="Write what goes here and the chapter detail each piece stands for."></textarea><div class="chips"><span class="lbl">Needs</span><span class="chip" data-wc="n">10+ words</span><span class="chip" data-wc="d">a detail</span><span class="chip" data-wc="l">because</span></div></div><div class="wgroup"><h4>The day</h4><div class="wmodels">Pieces: Fluffy Clouds Effect, Snowfall Effect</div><textarea class="answer wnote" data-w="day" data-label="The day" placeholder="Write what goes here and the chapter detail each piece stands for."></textarea><div class="chips"><span class="lbl">Needs</span><span class="chip" data-wc="n">10+ words</span><span class="chip" data-wc="d">a detail</span><span class="chip" data-wc="l">because</span></div></div></div></div>
     <div class="card"><div class="card-pad">
       <div class="kicker">Explain your thinking</div>
-      <h3>Say 2 sentences on video (30 seconds or less)</h3>
+      <h3>Write 2 sentences</h3>
       <p class="write-q">In <b>2 sentences</b>, explain what Isaac wants for everyone <b>when the sun sets on this day</b>, and <b>one thing he tells his families to do</b>.</p>
-      <textarea class="answer" id="para" data-label="My 2 sentences" placeholder="Plan your 2 sentences here. You do not turn this in."></textarea>
+      <textarea class="answer" id="para" data-label="My 2 sentences" placeholder="Write your 2 sentences here."></textarea>
       <div class="counter" id="para-count">0 of 2 sentences</div>
       <div class="chips"><span class="lbl">Your sentences need</span><span class="chip" data-chip="safe">safe</span><span class="chip" data-chip="do">what he tells them</span><span class="chip" data-chip="why">because</span></div>
       <button class="help-btn" type="button" id="help-btn">💡 Need help starting?</button>
       <div class="helps" id="helps">Try these sentence starters:<ul><li>When the sun sets, Isaac wants everyone to be ___.</li><li>He tells his families to ___ because ___.</li></ul></div>
-      <div class="timer-row"><button class="btn" type="button" id="timer-btn">⏱ Practice with a 30 second timer</button><b class="timer" id="timer" aria-live="polite"></b></div>
-      <div class="points">⭐ <b>Full points:</b><ul><li>You finished the game and your scene notes.</li><li>Your video is 30 seconds or less.</li><li>Your 2 sentences have all 3 checks.</li></ul></div>
     </div></div>
-
-    <div class="gathered-card">
-      <div class="gathered-header"><span class="ic">🎥</span><div><div class="k">Turn it in</div><div class="t">Record your video</div></div></div>
-      <div class="gathered-body">
-        <ol class="turn-steps">
-          <li>Open the Canvas assignment <b>23.2 VR · A Quiet, Strong Voice</b> and click <b>Start Assignment</b>.</li>
-          <li>Click <b>Media</b>, then <b>Record/Upload Media</b>, then <b>Start Recording</b>.</li>
-          <li>Say your 2 sentences. Stop at <b>30 seconds</b> or less. Click <b>Finish</b>, then <b>Save</b>.</li>
-          <li>Click <b>Submit Assignment</b>.</li>
-        </ol>
-        <p class="turnin">📌 This video is the only thing you turn in.</p>
-      </div>
-    </div>
 
     <div class="card" id="refl-card"><div class="card-pad">
       <div class="kicker">Last step · reflection</div>
       <h3>Reflect in 3 sentences</h3>
       <p class="write-q">Write <b>3 sentences</b>: something you noticed, the hardest part and why, and what you will watch for next time.</p>
-      <textarea class="answer" id="refl" data-label="My reflection" placeholder="Write 3 sentences here. You do not turn this in."></textarea>
+      <textarea class="answer" id="refl" data-label="My reflection" placeholder="Write 3 sentences here."></textarea>
       <div class="counter" id="refl-count">0 of 3 sentences</div>
       <button class="help-btn" type="button" id="refl-help-btn">💡 Need help starting?</button>
       <div class="helps" id="refl-helps">Try these sentence starters:<ul><li>One thing I noticed in the reading was ___.</li><li>The hardest part of today was ___ because ___.</li><li>Next time I read, I will watch for ___.</li></ul></div>
-      <div class="needs" id="needs"><b>Field notes stamp needs:</b><ul><li data-need="game">the game, finished</li><li data-need="words">your scene notes</li><li data-need="refl">your 3 sentence reflection</li></ul></div>
+      <div class="needs" id="needs"><b>Field notes stamp needs:</b><ul><li data-need="game">the game, finished</li><li data-need="words">your scene notes</li><li data-need="para">your 2 sentences, with every check</li><li data-need="refl">your 3 sentence reflection</li></ul></div>
       <div class="bmark" id="bmark"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#1F3F7A" opacity=".9"><circle cx="60" cy="60" r="52" stroke-width="5"/><circle cx="60" cy="60" r="42" stroke-width="2" stroke-dasharray="3 4"/><path d="M60 86 V50" stroke-width="5" stroke-linecap="round"/><path d="M60 50 Q42 46 34 66 M60 50 Q78 46 86 66 M60 56 Q48 58 44 76 M60 56 Q72 58 76 76" stroke-width="3" stroke-linecap="round"/><path d="M28 90 Q44 84 60 90 T92 90" stroke-width="3.5"/></g></svg><b>Field notes stamp earned!</b></div>
     </div></div>
+
+    <div class="gathered-card">
+      <div class="gathered-header"><span class="ic">📓</span><div><div class="k">Turn it in</div><div class="t">Paste your field notes into Canvas</div></div></div>
+      <div class="gathered-body">
+        <ol class="turn-steps">
+          <li>Earn your field notes stamp. Then click <b>Copy my field notes</b>.</li>
+          <li>Open the Canvas assignment <b>23.2 VR · A Quiet, Strong Voice</b> and click <b>Start Assignment</b>.</li>
+          <li>Click <b>Text Entry</b>. Click in the box and paste (Ctrl+V, or Cmd+V on a Mac).</li>
+          <li>Click <b>Submit Assignment</b>.</li>
+        </ol>
+        <button class="btn green" type="button" id="copy-btn" disabled>📋 Copy my field notes</button>
+        <div class="name-msg" id="copy-msg" role="status" aria-live="polite"></div>
+        <pre class="g-out" id="g-out" aria-label="Your field notes"></pre>
+        <div class="points">⭐ <b>Full points:</b><ul><li>You finished the game.</li><li>Your scene notes, 2 sentences and reflection are all in Canvas.</li><li>Your 2 sentences have all 3 checks.</li></ul></div>
+      </div>
+    </div>
   </section>
 </main>
 <footer>Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching.</footer>
@@ -525,7 +526,7 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
     var t = para.value, n = sentences(t), cnt = $('#para-count');
     cnt.textContent = Math.min(n, 9) + ' of ' + MIN + ' sentences' + (n >= MIN ? ' ✓' : ''); cnt.classList.toggle('met', n >= MIN);
     $$('[data-chip]').forEach(function (c) { c.classList.toggle('on', RX[c.dataset.chip].test(t)); });
-    set('para', t);
+    set('para', t); stampCheck();
   }
   para.value = get('para', ''); para.addEventListener('input', updPara);
   $('#help-btn').addEventListener('click', function () { $('#helps').classList.toggle('show'); });
@@ -562,24 +563,28 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
 
   function stampCheck() {
     if (!refl) return;
-    var w = wordsOk(), r = reflOk(), all = gameDone && w && r;
-    var need = { game: gameDone, words: w, refl: r };
+    var w = wordsOk(), r = reflOk(), pz = paraOk(), all = gameDone && w && r && pz;
+    var need = { game: gameDone, words: w, refl: r, para: pz };
     $$('[data-need]').forEach(function (li) { li.classList.toggle('on', !!need[li.dataset.need]); });
     $('#bmark').classList.toggle('show', all);
     if (all && stampWas === false) KIT.fanfare();
     stampWas = all;
+    $('#copy-btn').disabled = !all;
+    $('#g-out').textContent = all ? gather() : 'Your field notes show up here once you earn the stamp.';
   }
-
-  /* 30 second practice timer */
-  var tick = null;
-  $('#timer-btn').addEventListener('click', function () {
-    var left = 30, el = $('#timer'), btn = this;
-    if (tick) { clearInterval(tick); tick = null; el.textContent = ''; el.classList.remove('up'); btn.textContent = '⏱ Practice with a 30 second timer'; return; }
-    btn.textContent = '■ Stop the timer'; el.classList.remove('up'); el.textContent = '0:30'; ding();
-    tick = setInterval(function () {
-      left--; el.textContent = '0:' + (left < 10 ? '0' : '') + left;
-      if (left <= 0) { clearInterval(tick); tick = null; el.textContent = 'Time!'; el.classList.add('up'); bonk(); btn.textContent = '⏱ Practice again'; }
-    }, 1000);
+  function paraOk() { return sentences(para.value) >= 2 && $$('[data-chip]').every(function (c) { return RX[c.dataset.chip].test(para.value); }); }
+  function gather() {
+    var out = [D.canvas, 'Field Notes Day', ''];
+    $$('.wnote').forEach(function (el) { out.push(el.dataset.label + ':', el.value.trim(), ''); });
+    out.push('My 2 sentences:', para.value.trim(), '', 'My reflection:', refl.value.trim());
+    return out.join('\n');
+  }
+  $('#copy-btn').addEventListener('click', function () {
+    var t = gather(), m = $('#copy-msg');
+    function ok() { m.textContent = '✓ Copied! Now paste it into the Canvas Text Entry box.'; m.style.color = 'var(--green)'; }
+    function manual() { var r = document.createRange(); r.selectNodeContents($('#g-out')); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      m.textContent = 'Your field notes are selected below. Press Ctrl+C (or Cmd+C) to copy them.'; m.style.color = 'var(--navy)'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, manual); else manual();
   });
 
   GAME.render(); updPara(); updRefl();

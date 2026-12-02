@@ -16,10 +16,10 @@ Task shape: a hiding place. Build the cargo hold, the captain's cabin and the co
 - Captain Swain's cabin: Large Table (the long table he stands over), Candle Small (he thaws the ice in his whiskers over a candle)
 - The coal bunkers: Shovel (2)
 - Step 5 (earns the horn spoon): Gold Coin on a barrel = Aunt Arabella's money, almost gone
-- Video: 30 sec or less, 2 sentences: why Jack turns down ship's boy for the coal bunkers + what that shows about him.
+- VR video: 30 sec or less, 2 sentences: why Jack turns down ship's boy for the coal bunkers + what that shows about him.
 
 ## Field Notes Day
-Game **Jack or Praiseworthy?** (mechanic: two-way sort, `choice` mode `sort`). 6 clues from Ch. 1: twelve years old (Jack); never travels without his black umbrella (P); overheard Banker Stites (Jack); spotless white gloves (P); turns down ship's boy (Jack); "not the beginning of a race that counts, but the end" (P). Clue = the boy or the butler. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
+Game **Jack or Praiseworthy?** (mechanic: two-way sort, `choice` mode `sort`). 6 clues from Ch. 1: twelve years old (Jack); never travels without his black umbrella (P); overheard Banker Stites (Jack); spotless white gloves (P); turns down ship's boy (Jack); "not the beginning of a race that counts, but the end" (P). Clue = the boy or the butler. Then students write scene notes, 2 sentences and a 3 sentence reflection, and paste them into Canvas (Text Entry); no video. Earns the field notes stamp.
 
 
 **Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
@@ -34,11 +34,12 @@ Map: Immigrant Steam Ship (Day). Build the three places Jack and Praiseworthy se
 Say out loud why Jack chooses the coal bunkers instead of the job as ship's boy, and what that choice shows about him.
 Step 5 (earns your horn spoon): put a Gold Coin on top of one barrel for Aunt Arabella's money.
 Then: Library -> Camera -> Video -> Canvas tab -> this assignment -> Choose from My Files -> Use this file -> Submit to Canvas.
+No headset? Do Field Notes Day on the page, then click Start Assignment -> Text Entry and paste your field notes.
 ```
 
 ## Canvas settings
 - Name: `25.2 VR · Two Stowaways`
-- Submission types: **File Upload ON + Media Recording ON**
+- Submission types: **File Upload ON + Text Entry ON** (Media Recording not needed: no video on the no-headset path)
 - Published, with a due date (set when the .imscc is built)
 - Embed: `https://optimaondemand.github.io/optima-5th-ela/vr-25.html`
 

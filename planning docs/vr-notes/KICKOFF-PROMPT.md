@@ -54,7 +54,7 @@ The players stay hidden until the mp3 files exist.
 **Always Day 2.** File `vr-<W>.html`. Canvas name `<W>.2 VR · <Title>` — middle dot,
 never a dash (the headset's Canvas tab finds it by this name).
 
-**One submission, one video, both paths.** 30 seconds or less, 2 sentences out loud.
+**Changed 2 Dec 2026, see the skill notes: the VR path turns in one video; Field Notes Day has no video and pastes its field notes into Canvas Text Entry (File Upload ON + Text Entry ON).** Original rule: 30 seconds or less, 2 sentences out loud.
 No PDF, no paragraph upload, no copy button.
 - VR: Library → Camera → Video → Canvas tab → this assignment → Choose from My Files →
   Use this file → Submit to Canvas.

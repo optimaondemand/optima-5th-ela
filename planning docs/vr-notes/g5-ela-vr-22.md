@@ -15,10 +15,10 @@ Task shape: three stops. Build the rescue plan in three stops, then name two hel
 - Stop 2, the splash: Lilypads - Large, Dog (Jumper), Panther (Joseph on a tree limb)
 - Stop 3, safe: Covered Wagon (the old women hide Naomi)
 - Step 5 (earns the river stone): 3 Red Folded Blankets together by the wagon = Naomi with her mother and father ("family stays together")
-- Video: 30 sec or less, 2 sentences: two helpers and what each one does.
+- VR video: 30 sec or less, 2 sentences: two helpers and what each one does.
 
 ## Field Notes Day
-Game **Fix the field notes** (mechanic: fix the word, `choice` mode `fix`). 6 notes on Ch. 21, each with one wrong word to tap: leafy → naked, sun → moon, bark → splash, children → women, up → down, younger → older. Clue = read the whole note first. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
+Game **Fix the field notes** (mechanic: fix the word, `choice` mode `fix`). 6 notes on Ch. 21, each with one wrong word to tap: leafy → naked, sun → moon, bark → splash, children → women, up → down, younger → older. Clue = read the whole note first. Then students write scene notes, 2 sentences and a 3 sentence reflection, and paste them into Canvas (Text Entry); no video. Earns the field notes stamp.
 
 
 **Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
@@ -33,11 +33,12 @@ Map: Tranquil Forest MEGA. Build the rescue plan in 3 stops:
 Say out loud two helpers in Chapter 21 and what each one does.
 Step 5 (earns your river stone): put 3 Red Folded Blankets together beside the wagon for Naomi's family.
 Then: Library -> Camera -> Video -> Canvas tab -> this assignment -> Choose from My Files -> Use this file -> Submit to Canvas.
+No headset? Do Field Notes Day on the page, then click Start Assignment -> Text Entry and paste your field notes.
 ```
 
 ## Canvas settings
 - Name: `22.2 VR · Waiting for the Cloud`
-- Submission types: **File Upload ON + Media Recording ON**
+- Submission types: **File Upload ON + Text Entry ON** (Media Recording not needed: no video on the no-headset path)
 - Published, with a due date (set when the .imscc is built)
 - Embed: `https://optimaondemand.github.io/optima-5th-ela/vr-22.html`
 

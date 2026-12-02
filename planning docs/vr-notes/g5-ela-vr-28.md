@@ -15,10 +15,10 @@ Task shape: a work site. Build Hangtown and the diggings by the creek, then expl
 - Hangtown: Log Cabin - Wall (2 store shacks), Dog
 - The diggings: Pick Axe, Gold Pan (stands for Praiseworthy's umbrella, which Pitch-pine Billy uses as a gold pan), Cup of Coffee
 - Step 5 (earns the horn spoon): a tiny Gold Nugget (Physics) in the pan = the thimbleful of gold
-- Video: 30 sec or less, 2 sentences: what Jack expected + one detail that shows what the diggings are really like.
+- VR video: 30 sec or less, 2 sentences: what Jack expected + one detail that shows what the diggings are really like.
 
 ## Field Notes Day
-Game **Diggings detective** (mechanic: clue reveal, last used week 23). 6 riddles, clues one at a time: Hangtown, the umbrella, coffee, Jamoka Jack, lunch, gold (a thimbleful). Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
+Game **Diggings detective** (mechanic: clue reveal, last used week 23). 6 riddles, clues one at a time: Hangtown, the umbrella, coffee, Jamoka Jack, lunch, gold (a thimbleful). Then students write scene notes, 2 sentences and a 3 sentence reflection, and paste them into Canvas (Text Entry); no video. Earns the field notes stamp.
 
 
 **Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
@@ -32,11 +32,12 @@ Map: Tranquil Forest. Build Jack's first day at the diggings:
 Say out loud how the diggings are different from what Jack expected, with one detail from Chapter 11.
 Step 5 (earns your horn spoon): put a tiny Gold Nugget (Physics) in the gold pan.
 Then: Library -> Camera -> Video -> Canvas tab -> this assignment -> Choose from My Files -> Use this file -> Submit to Canvas.
+No headset? Do Field Notes Day on the page, then click Start Assignment -> Text Entry and paste your field notes.
 ```
 
 ## Canvas settings
 - Name: `28.2 VR · Hangtown at Last`
-- Submission types: **File Upload ON + Media Recording ON**
+- Submission types: **File Upload ON + Text Entry ON** (Media Recording not needed: no video on the no-headset path)
 - Published, with a due date (set when the .imscc is built)
 - Embed: `https://optimaondemand.github.io/optima-5th-ela/vr-28.html`
 

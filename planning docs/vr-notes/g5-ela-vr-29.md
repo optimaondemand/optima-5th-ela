@@ -15,10 +15,10 @@ Task shape: pack and go. Load Stubb for the trip into the mountains, then explai
 - Stubb: Orange Horse - Idle (no burro model exists; the page jokes that Stubb would like a horse, since he thinks he is a mule)
 - The packs: Empty Sack (2), Rope 1, Shovel, Gold Pan
 - Step 5 (earns the horn spoon): HTKAM - Literature Book on the packs = The Gentleman's Book of Boxing (Miss Arabella asked him to destroy it; he read it instead)
-- Video: 30 sec or less, 2 sentences: Praiseworthy's plan to beat the Mountain Ox + what it shows about him.
+- VR video: 30 sec or less, 2 sentences: Praiseworthy's plan to beat the Mountain Ox + what it shows about him.
 
 ## Field Notes Day
-Game **Jack or Stubb?** (mechanic: two-way sort, last used week 25). 6 moments: falls off on the first try (Jack); thinks he is a mule (Stubb); holds on tight on the second try (Jack); flags his ears when shown respect (Stubb); hard to walk away from Pitch-pine Billy (Jack); one more little kick (Stubb). Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
+Game **Jack or Stubb?** (mechanic: two-way sort, last used week 25). 6 moments: falls off on the first try (Jack); thinks he is a mule (Stubb); holds on tight on the second try (Jack); flags his ears when shown respect (Stubb); hard to walk away from Pitch-pine Billy (Jack); one more little kick (Stubb). Then students write scene notes, 2 sentences and a 3 sentence reflection, and paste them into Canvas (Text Entry); no video. Earns the field notes stamp.
 
 
 **Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
@@ -32,11 +32,12 @@ Map: Medieval Forest. Pack up Stubb for the trip into the mountains:
 Say out loud how Praiseworthy plans to beat the Mountain Ox, and what that plan shows about him.
 Step 5 (earns your horn spoon): put a HTKAM - Literature Book on top of the packs for The Gentleman's Book of Boxing.
 Then: Library -> Camera -> Video -> Canvas tab -> this assignment -> Choose from My Files -> Use this file -> Submit to Canvas.
+No headset? Do Field Notes Day on the page, then click Start Assignment -> Text Entry and paste your field notes.
 ```
 
 ## Canvas settings
 - Name: `29.2 VR · Stubb the Burro`
-- Submission types: **File Upload ON + Media Recording ON**
+- Submission types: **File Upload ON + Text Entry ON** (Media Recording not needed: no video on the no-headset path)
 - Published, with a due date (set when the .imscc is built)
 - Embed: `https://optimaondemand.github.io/optima-5th-ela/vr-29.html`
 

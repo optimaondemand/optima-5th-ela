@@ -15,10 +15,10 @@ Task shape: a narrow passage. Build the ship squeezing between two rows of ice i
 - The narrow passage: The Mayflower (stands in for the Lady Wilma), Optima Domi Ice Berg 1 and 2 (two rows), Compass Rose
 - The storm: Rain Effect
 - Step 5 (earns the horn spoon): Olympic Sailboat far behind = the Sea Raven
-- Video: 30 sec or less, 2 sentences: how Praiseworthy keeps the passengers calm + why.
+- VR video: 30 sec or less, 2 sentences: how Praiseworthy keeps the passengers calm + why.
 
 ## Field Notes Day
-Game **Fill the gap** (mechanic: fill the gap, last used week 21). 6 sentences, 3 choices each: storms, Fuego, Magellan, Horn, Sea Raven, white (Mr. Azariah Jones). Clue = some gaps are names, so they start with a capital letter. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
+Game **Fill the gap** (mechanic: fill the gap, last used week 21). 6 sentences, 3 choices each: storms, Fuego, Magellan, Horn, Sea Raven, white (Mr. Azariah Jones). Clue = some gaps are names, so they start with a capital letter. Then students write scene notes, 2 sentences and a 3 sentence reflection, and paste them into Canvas (Text Entry); no video. Earns the field notes stamp.
 
 
 **Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
@@ -32,11 +32,12 @@ Map: Deserted Isles. Build Captain Swain's secret shortcut:
 Say out loud how Praiseworthy keeps the passengers calm during the storms, and why he does it.
 Step 5 (earns your horn spoon): put an Olympic Sailboat far behind your ship for the Sea Raven.
 Then: Library -> Camera -> Video -> Canvas tab -> this assignment -> Choose from My Files -> Use this file -> Submit to Canvas.
+No headset? Do Field Notes Day on the page, then click Start Assignment -> Text Entry and paste your field notes.
 ```
 
 ## Canvas settings
 - Name: `26.2 VR · The Secret Shortcut`
-- Submission types: **File Upload ON + Media Recording ON**
+- Submission types: **File Upload ON + Text Entry ON** (Media Recording not needed: no video on the no-headset path)
 - Published, with a due date (set when the .imscc is built)
 - Embed: `https://optimaondemand.github.io/optima-5th-ela/vr-26.html`
 

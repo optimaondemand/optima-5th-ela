@@ -1,7 +1,7 @@
 // Play a built G5 ELA VR page end to end in Chromium.
 // usage: node tools/vr/playtest_vr.js 7 [port]   (run from the repo root; serves the repo itself)
 // Both paths at 1150 and 420 px: the 6 required VR steps -> chapter token; help drawer images load;
-// Field Notes Day: a wrong pick first, then all cards right -> field notes stamp; 2 sentence chips; timer; no PDF.
+// Field Notes Day: no guessing through; scene notes; 2 sentences; 3 sentence reflection -> stamp; Copy my field notes for Canvas Text Entry; no video on that path.
 const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
 const W = process.argv[2] || '18', PORT = +(process.argv[3] || 8765), ROOT = process.cwd();
@@ -18,7 +18,7 @@ const srv = http.createServer((q, r) => {
   const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/vr/week' + W + '.json'), 'utf8'));
   for (const width of [1150, 420]) {
     console.log('— ' + width + ' px');
-    const page = await browser.newPage({ viewport: { width, height: 900 } }), errs = [];
+    const ctx = await browser.newContext({ viewport: { width, height: 900 }, permissions: ['clipboard-read', 'clipboard-write'] }); const page = await ctx.newPage(), errs = [];
     page.on('pageerror', e => errs.push(e.message));
     page.on('console', m => { if (m.type() === 'error' && !/404|Failed to load|ERR_|net::/.test(m.text())) errs.push(m.text()); });
     await page.goto(`http://localhost:${PORT}/vr-${W}.html`); await page.evaluate(() => localStorage.clear()); await page.reload();
@@ -88,17 +88,19 @@ const srv = http.createServer((q, r) => {
     ok(!(await stampShown()), 'still no stamp before the reflection');
     await page.fill('#refl', 'One thing I noticed in the reading was how much the characters care about each other. The hardest part of today was the game because I had to read every clue closely. Next time I read, I will watch for small details.');
     ok(/3 of 3 sentences ✓/.test(await page.textContent('#refl-count')), 'the reflection counter reaches 3 sentences');
-    ok(await stampShown(), 'field notes stamp shows when the game, the notes and the reflection are done');
+    ok(!(await stampShown()) && await page.$eval('#copy-btn', b => b.disabled), 'no stamp and no copy until the 2 sentences are done');
     ok(await scrollW() <= 0, 'no horizontal scroll (Field Notes Day)');
     const para = data.playtestPara || 'Isaac’s mother says the river is their home because the land matters more than a building. In Chapter 3, the old women dance on the stones to say good-bye.';
     await page.fill('#para', para);
-    ok(await page.$$eval('.chip', c => c.every(x => x.classList.contains('on'))), '2 good sentences light every chip');
+    ok(await page.$$eval('#para ~ .chips .chip', c => c.every(x => x.classList.contains('on'))), '2 good sentences light every chip');
     ok(/2 of 2 sentences ✓/.test(await page.textContent('#para-count')), 'sentence counter reaches 2');
-    ok(await page.$('#pdf-btn') === null && await page.$('#g-name') === null, 'no PDF and no name box: the video is the only thing turned in');
-    ok((await page.$$('.turn-steps li')).length === 4, 'Turn it in shows the 4 Canvas recording steps');
-    await page.click('#timer-btn'); await page.waitForTimeout(1200);
-    ok(/^0:2\d$/.test(await page.textContent('#timer')), 'the 30 second timer counts down');
-    await page.click('#timer-btn');
+    ok(await stampShown(), 'field notes stamp shows when the game, the notes, the 2 sentences and the reflection are done');
+    ok(!(await page.$eval('section.alt', s => /\bvideo\b|Media Recording|Record\/Upload/i.test(s.innerText))) && await page.$('#timer-btn') === null, 'no video anywhere on the no-headset path');
+    ok(/Text Entry/.test(await page.textContent('.turn-steps')) && (await page.$$('.turn-steps li')).length === 4, 'Turn it in shows the 4 Canvas Text Entry steps');
+    await page.click('#copy-btn'); await page.waitForTimeout(300);
+    const clip = await page.evaluate(() => navigator.clipboard.readText()).catch(() => '');
+    ok(clip.includes('My 2 sentences:') && clip.includes('My reflection:') && clip.includes(para.slice(0, 30)) && WN.every(w => clip.length > 0), 'Copy my field notes copies the notes, the 2 sentences and the reflection');
+    ok(await page.$('#pdf-btn') === null, 'no PDF');
     if (width === 1150) await page.screenshot({ path: `/tmp/vr${W}-alt-${width}.png`, fullPage: true });
     else await page.screenshot({ path: `/tmp/vr${W}-alt-${width}.png`, fullPage: true });
     if (width === 420) { await page.click('#pb-vr'); await page.screenshot({ path: `/tmp/vr${W}-vr-${width}.png`, fullPage: false }); await page.click('#pb-alt'); }

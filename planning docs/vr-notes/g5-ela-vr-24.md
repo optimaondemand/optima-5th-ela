@@ -14,7 +14,7 @@ Task shape: a symbol row (one object stands for each character). Build one objec
 - The Choctaw Four: Panther (Joseph), Large Orange Soup Pot (Naomi cooks for her bigger family), Footprint (Left) + Footprint (Right) (Nita's blanket shoes, Ch. 9), Red Folded Blanket (Isaac cut his own blanket for Nita)
 - The evening: Covered Wagon (the old women's new wagon)
 - Step 5 (earns the river stone): Corn Stage 4 by the wagon = the bags of corn brought to every wagon of walkers
-- Video: 30 sec or less, 2 sentences: which hero one object stands for and why + one detail from the book.
+- VR video: 30 sec or less, 2 sentences: which hero one object stands for and why + one detail from the book.
 
 ## Field Notes Day
 Game **The whole story in order** (mechanic: timeline order, last used week 19, out of the window). 7 moments from the whole book, no chapter labels until placed: Treaty Talk (Ch. 1); the river is their home (Ch. 3); blanket shoes for Nita (Ch. 9); Joseph in the moonlight (Ch. 13); chi pisa lachike (Ch. 17); Jumper's splash, Naomi gets away (Ch. 21); Naomi cooks for her bigger family (Ch. 29). Clue = follow Isaac's journey. Then the same 2-sentence video (Field Notes students also pick an object for one hero). Earns the field notes stamp.
@@ -31,11 +31,12 @@ Map: The Countryside. Build one object for each of the Choctaw Four, in a row:
 Pick one object and say out loud which hero it stands for and why, with one detail from the book.
 Step 5 (earns your river stone): put a Corn Stage 4 next to the wagon.
 Then: Library -> Camera -> Video -> Canvas tab -> this assignment -> Choose from My Files -> Use this file -> Submit to Canvas.
+No headset? Do Field Notes Day on the page, then click Start Assignment -> Text Entry and paste your field notes.
 ```
 
 ## Canvas settings
 - Name: `24.2 VR · The Choctaw Four`
-- Submission types: **File Upload ON + Media Recording ON**
+- Submission types: **File Upload ON + Text Entry ON** (Media Recording not needed: no video on the no-headset path)
 - Published, with a due date (set when the .imscc is built)
 - Embed: `https://optimaondemand.github.io/optima-5th-ela/vr-24.html`
 

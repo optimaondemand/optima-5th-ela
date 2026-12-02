@@ -27,7 +27,7 @@ Decisions locked here carry across all G5 ELA VR sessions. Update when anything 
 ## Theme: Story Expedition
 
 - **VR path** = Story Expedition. Students go on a Story Expedition into the chapter's world.
-- **No-headset path** = Field Notes Day. Students play an on-page game and record 2 sentences.
+- **No-headset path** = Field Notes Day. Students play an on-page game, write scene notes, 2 sentences and a 3 sentence reflection, and paste them into Canvas Text Entry (no video, since 2 Dec 2026).
 - Both paths are on **one page**, path buttons right under the hook.
 - Hook = a short page from **Mason's field journal** (or another hook format not in the last 3 log rows).
 - Never write "bonus" anywhere. Never use the 4th grade words: keepsake, bookmark, Imagination Trip, Window Seat.
@@ -46,14 +46,16 @@ Decisions locked here carry across all G5 ELA VR sessions. Update when anything 
 
 ## Submission model
 
-Both paths submit **one video only** (30 seconds or less, 2 sentences). No PDF. No paragraph upload. No copy button.
+**Changed 2 Dec 2026 (weeks 19 on):** the VR path turns in **one video** (30 seconds or less, 2 sentences). The no-headset path has **no video**: students type their field notes on the page and paste them into Canvas Text Entry. No PDF.
 
 | Path | Submit how |
 |------|-----------|
 | VR | Library -> Camera -> Video -> Canvas tab -> assignment -> Choose from My Files -> Use this file -> Submit to Canvas |
-| Field Notes Day | Canvas assignment -> Start Assignment -> Media -> Record/Upload Media |
+| Field Notes Day | Earn the field notes stamp -> **Copy my field notes** (copies the scene notes, the 2 sentences and the reflection) -> Canvas assignment -> Start Assignment -> Text Entry -> paste -> Submit Assignment |
 
-**Canvas assignment settings:** File Upload ON + Media Recording ON (required for both paths), published with a due date.
+**Canvas assignment settings (weeks 19 on):** **File Upload ON + Text Entry ON**, published with a due date. Media Recording is not needed. Week 18's page still asks Field Notes Day for a video, so week 18 keeps File Upload ON + Media Recording ON.
+
+The copy button is allowed on the no-headset path only, and it stays off until the stamp is earned. The VR page has no copy button.
 
 ---
 
@@ -136,7 +138,7 @@ Same images and YouTube embed as G4 ELA:
 
 ## Field Notes Day must be at least as demanding as the headset (Bethany, 2 Dec 2026)
 
-The stamp needs all three, in this order on the page; none of it is turned in (the video stays the only submission):
+The stamp needs all of these, in this order on the page, and then Copy my field notes turns them into the Canvas Text Entry submission (the 2 sentences, with every check, are also required):
 1. **The game, with no guessing through.** `choice`: a card that took a wrong pick comes back in a final round and stays there until it is right on the first try. `order`: a timeline built with any wrong tap must be built once more with no wrong taps (the clean run). Fill, mystery and quote cards have **4 or more choices**; sort cards add a **reason step** (`reasons` + `reason` on each card). Button order reshuffles each round.
 2. **Build it in words (scene notes).** One note per build group (`groups`, or the whole scene if there are none). Each note needs 10+ words, a chapter detail and a link word (because, stands for, shows). The detail check ignores words that are in the model names, so naming the model is not enough; `groups[].details` adds detail words by hand.
 3. **A 3 sentence reflection** at the end of the path (20+ words). Default prompt: something you noticed, the hardest part and why, what you will watch for next time; `reflect` {q, starters} in the week JSON overrides it.

@@ -15,10 +15,10 @@ Task shape: real and imagined, side by side. Build Sutter's sawmill (the real pl
 - The real place: Water Wheel (Moving), Log Cabin - Wall (2), Gold Nugget (Physics) in the water below the wheel (the tailrace)
 - The story place: Gold Pan, Shovel
 - Step 5 (earns the trail compass): Quill Brown + Black Ink Well by the mill = Bigler writing it in his diary that day
-- Video: 30 sec or less, 2 sentences: what a primary source can tell you + what a novel can tell you that it cannot.
+- VR video: 30 sec or less, 2 sentences: what a primary source can tell you + what a novel can tell you that it cannot.
 
 ## Field Notes Day
-Game **Fill the gap** (mechanic: fill the gap, last used week 26). 6 sentences: diary, Sutter (not Swain or Stites, which are novel names), tailrace, reporter, imagined, there. Clue = a primary source is made at the time by someone who was there. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
+Game **Fill the gap** (mechanic: fill the gap, last used week 26). 6 sentences: diary, Sutter (not Swain or Stites, which are novel names), tailrace, reporter, imagined, there. Clue = a primary source is made at the time by someone who was there. Then students write scene notes, 2 sentences and a 3 sentence reflection, and paste them into Canvas (Text Entry); no video. Earns the field notes stamp.
 
 
 **Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
@@ -32,11 +32,12 @@ Map: Tranquil Forest MEGA. Build the real gold rush beside the story one:
 Say out loud what a primary source like Henry Bigler's diary can tell you, and what a novel can tell you that the diary cannot.
 Step 5 (earns your trail compass): put a Quill Brown and a Black Ink Well next to the mill for Bigler's diary.
 Then: Library -> Camera -> Video -> Canvas tab -> this assignment -> Choose from My Files -> Use this file -> Submit to Canvas.
+No headset? Do Field Notes Day on the page, then click Start Assignment -> Text Entry and paste your field notes.
 ```
 
 ## Canvas settings
 - Name: `31.2 VR · The Real Gold Rush`
-- Submission types: **File Upload ON + Media Recording ON**
+- Submission types: **File Upload ON + Text Entry ON** (Media Recording not needed: no video on the no-headset path)
 - Published, with a due date (set when the .imscc is built)
 - Embed: `https://optimaondemand.github.io/optima-5th-ela/vr-31.html`
 

@@ -106,6 +106,12 @@ if A['game'] != 'vision-real':
     if 'class="wnote"' not in page.replace('class="answer wnote"', 'class="wnote"'): errs.append('scene notes (build it in words) missing')
     if 'id="refl"' not in page: errs.append('3 sentence reflection missing')
 
+# 7c. no video on the no-headset path (2 Dec 2026): Field Notes Day is typed into Canvas Text Entry with Copy my field notes
+if A['game'] != 'vision-real':
+    alt_txt = html.unescape(re.sub(r'<[^>]+>', ' ', body[cut:])) + ' ' + json.dumps(A, ensure_ascii=False) + ' ' + D['scripts']['alt']
+    if re.search(r'\bvideos?\b|media recording|record/upload', alt_txt, re.I): errs.append('the no-headset path mentions a video')
+    if 'id="copy-btn"' not in page or 'Text Entry' not in page: errs.append('no-headset path needs Copy my field notes and the Text Entry steps')
+
 # 8. variety: hook format, map, task shape and game mechanic may not repeat within the last 3 log rows before this week
 logp = os.path.join(ROOT, 'Planning docs', 'vr-notes', 'g5-ela-vr-variety-log.md')
 V = D.get('variety')

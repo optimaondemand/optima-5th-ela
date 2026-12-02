@@ -15,10 +15,10 @@ Task shape: a shop. Build Praiseworthy's one man barbershop on the hotel porch, 
 - The barbershop: Log Cabin - Porch (with Roof), Rocking Chair (Optima Domi) (the barber chair), Gold Pan (under the chair, to catch the hair)
 - The money problem: Water Barrel (a dollar a bucket), Dollar Sign (the $38)
 - Step 5 (earns the horn spoon): Gold Nugget in the pan = the gold dust from Quartz Jackson's whiskers
-- Video: 30 sec or less, 2 sentences: why Quartz Jackson wants his hair saved + how that helps.
+- VR video: 30 sec or less, 2 sentences: why Quartz Jackson wants his hair saved + how that helps.
 
 ## Field Notes Day
-Game **Fix the field notes** (mechanic: fix the word, a spelling version; last used week 22). 6 notes on Ch. 8, each with one misspelled word to tap: arive → arrive, sheers → shears, hairey → hairy, cawt → caught, browne → brown, dusst → dust. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
+Game **Fix the field notes** (mechanic: fix the word, a spelling version; last used week 22). 6 notes on Ch. 8, each with one misspelled word to tap: arive → arrive, sheers → shears, hairey → hairy, cawt → caught, browne → brown, dusst → dust. Then students write scene notes, 2 sentences and a 3 sentence reflection, and paste them into Canvas (Text Entry); no video. Earns the field notes stamp.
 
 
 **Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
@@ -32,11 +32,12 @@ Map: Western Town. Build Praiseworthy's barbershop on the hotel porch:
 Say out loud why Quartz Jackson wants every lock of hair saved, and how that helps Jack and Praiseworthy.
 Step 5 (earns your horn spoon): put a Gold Nugget in the gold pan.
 Then: Library -> Camera -> Video -> Canvas tab -> this assignment -> Choose from My Files -> Use this file -> Submit to Canvas.
+No headset? Do Field Notes Day on the page, then click Start Assignment -> Text Entry and paste your field notes.
 ```
 
 ## Canvas settings
 - Name: `27.2 VR · A Barbershop on the Porch`
-- Submission types: **File Upload ON + Media Recording ON**
+- Submission types: **File Upload ON + Text Entry ON** (Media Recording not needed: no video on the no-headset path)
 - Published, with a due date (set when the .imscc is built)
 - Embed: `https://optimaondemand.github.io/optima-5th-ela/vr-27.html`
 

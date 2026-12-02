@@ -14,11 +14,11 @@ Task shape: one shared camp scene. Build the camp where two families became one,
 - Keeping warm: Williamsburg - Blanket (4 in a row), Rain Effect
 - Supper for one big family: Corn Stage 4, Water Jug, Soup Pot with Laddle, Wooden Soup Bowl (3 or more)
 - Step 5 (earns the river stone): Footprint (Left) + Footprint (Right), small, beside the blankets = Nita's blanket shoes
-- Video: 30 sec or less, 2 sentences: how Isaac keeps his promise to Nita + one Ch. 9 detail that shows the families becoming one.
+- VR video: 30 sec or less, 2 sentences: how Isaac keeps his promise to Nita + one Ch. 9 detail that shows the families becoming one.
 - No fire, no people, no ghost figures.
 
 ## Field Notes Day
-Game **Story timeline** (mechanic: timeline order, `games/order.js`). 6 events from Ch. 9 to tap in order; clue = follow the weather (sunny, then wind, then rain turning to ice). Events: Gabe brings blankets (Yakoke); a branch falls and Nita hides under Isaac's blanket; Nita tells everyone Isaac is her big brother; Isaac cuts blanket shoes; the hard rain and the ice; the families share pashofa. Then the same 2-sentence video in Canvas (Media). Earns the field notes stamp.
+Game **Story timeline** (mechanic: timeline order, `games/order.js`). 6 events from Ch. 9 to tap in order; clue = follow the weather (sunny, then wind, then rain turning to ice). Events: Gabe brings blankets (Yakoke); a branch falls and Nita hides under Isaac's blanket; Nita tells everyone Isaac is her big brother; Isaac cuts blanket shoes; the hard rain and the ice; the families share pashofa. Then students write scene notes, 2 sentences and a 3 sentence reflection, and paste them into Canvas (Text Entry); no video. Earns the field notes stamp.
 
 
 **Field Notes Day update (2 Dec 2026):** no guessing through (missed cards come back, or a clean timeline run), 4 choices per card (sort weeks add a reason step), scene notes for each build group, and a required 3 sentence reflection at the end. All three are needed for the stamp; the VR path is unchanged. See the skill notes.
@@ -32,11 +32,12 @@ Map: Medieval Forest. Build the camp where Isaac's family and Nita's family beca
 Say out loud how Isaac keeps his promise to take care of Nita, and give one detail from Chapter 9 that shows the two families becoming one.
 Step 5 (earns your river stone): put a small Footprint (Left) and Footprint (Right) beside the blankets for Nita's blanket shoes.
 Then: Library -> Camera -> Video -> Canvas tab -> this assignment -> Choose from My Files -> Use this file -> Submit to Canvas.
+No headset? Do Field Notes Day on the page, then click Start Assignment -> Text Entry and paste your field notes.
 ```
 
 ## Canvas settings
 - Name: `19.2 VR · Two Families, One Camp`
-- Submission types: **File Upload ON + Media Recording ON**
+- Submission types: **File Upload ON + Text Entry ON** (Media Recording not needed: no video on the no-headset path)
 - Published, with a due date (set when the .imscc is built)
 - Embed: `https://optimaondemand.github.io/optima-5th-ela/vr-19.html`
 
