@@ -1,0 +1,97 @@
+{
+ "week": 22,
+ "day": 2,
+ "bookId": "hbg",
+ "book": "How I Became a Ghost",
+ "chapters": "Chapter 21",
+ "title": "Waiting for the Cloud",
+ "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "map": "Tranquil Forest MEGA",
+ "mapFilter": "Tranquil Forest MEGA",
+ "minutes": 15,
+ "banner": "panther-cloud",
+ "variety": {"hook": "postcard", "task": "three stops", "mechanic": "fix the word"},
+ "token": {
+  "name": "river stone",
+  "art": "stone",
+  "line": "Only Story Expedition travelers earn this one. In Chapter 21, the river is where the plan begins."
+ },
+ "journal": {
+  "kicker": "A postcard from Mason",
+  "h": "Dear expedition team,",
+  "body": [
+   "Chapter 21 is a rescue, and it only works because everyone helps. Isaac and Joseph hide behind a tree and wait for a cloud to cover the moon. Nita runs to wake the Choctaw Council.",
+   "Then something happens that nobody planned. Isaac says it himself:",
+   ">What happened next could never be planned.|Isaac, Chapter 21",
+   "I will give you a hint: he has four legs and he loves to swim. Today’s expedition: build the plan in three stops."
+  ],
+  "sign": "Mason",
+  "word": "<b>Quarter moon</b>: a moon that looks like half a circle. In Chapter 21 it shines so brightly that Isaac and Joseph must wait for a cloud."
+ },
+ "mission": {
+  "h": "Build the rescue plan in three stops",
+  "p": "Show the three parts of the plan: wait for the cloud, make a splash, reach the safe wagon. Then explain how two helpers make the rescue work."
+ },
+ "job": "Build the three stops in VR",
+ "groups": [
+  {"k": "wait", "h": "Stop 1: wait for dark"},
+  {"k": "splash", "h": "Stop 2: the splash"},
+  {"k": "safe", "h": "Stop 3: safe"}
+ ],
+ "models": [
+  {"name": "Moon Phases - First Quarter", "is": "the quarter moon (put it up high)", "group": "wait"},
+  {"name": "Fluffy Clouds Effect", "is": "the huge cloud that moves across the sky", "group": "wait"},
+  {"name": "Lilypads - Large", "is": "the river (use 3 or 4)", "group": "splash"},
+  {"name": "Dog", "is": "Jumper, who dives in with a loud splash", "group": "splash"},
+  {"name": "Panther", "is": "Joseph as the panther, up on a tree limb", "group": "splash"},
+  {"name": "Covered Wagon", "is": "the wagon where three old women hide Naomi", "group": "safe"}
+ ],
+ "steps": {
+  "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build 3 stops with space between them:<ol class=\"road-order\"><li><b>Stop 1, wait:</b> the quarter moon up high and the cloud beside it.</li><li><b>Stop 2, the splash:</b> the river with Jumper in it, and the panther on a tree limb nearby.</li><li><b>Stop 3, safe:</b> the wagon, far from the river.</li></ol>",
+  "say": "Walk from stop 1 to stop 3. Practice saying these 2 sentences out loud:",
+  "frame": "“One helper in Chapter 21 is ___, who ___. Another helper is ___, who ___.”",
+  "extra": "Put 3 <b>Red Folded Blankets</b> together beside the wagon. Naomi is with her mother and father again, and Ruth says family stays together. This step earns your river stone.",
+  "extraModels": ["Red Folded Blanket"],
+  "fits": "all 3 stops"
+ },
+ "points": "Your video is 30 seconds or less. It shows your 3 stops, and you say 2 sentences: two helpers in Chapter 21 and what each one does.",
+ "alt": {
+  "h": "Fix the field notes",
+  "job": "Fix 6 notes",
+  "p": "I wrote these notes on Chapter 21 in a hurry. Each note has one word that does not match the book. Tap the wrong word to fix it.",
+  "game": "choice",
+  "mode": "fix",
+  "clue": "🔎 <b>Clue:</b> read the whole note before you tap. Only one word is wrong, and the rest match Chapter 21.",
+  "miss": "That word matches the book. Read the note again and look for the one that does not.",
+  "win": "✓ All fixed! My notes match Chapter 21 now. Now plan your 2 sentences.",
+  "tally": "fixed",
+  "cards": [
+   {"ch": "Behind the tree", "t": "The quarter moon cast a bright light through the leafy branches of the tree.", "bad": "leafy", "good": "naked", "why": "It is winter. The branches have no leaves."},
+   {"ch": "The plan", "t": "Joseph and Isaac waited until the cloud covered the sun.", "bad": "sun", "good": "moon", "why": "It is night. When the cloud covers the moon, the sky turns dark."},
+   {"ch": "The splash", "t": "Jumper dove into the river with a loud bark.", "bad": "bark", "good": "splash", "why": "Isaac was afraid Jumper would bark. Instead, he made a loud splash."},
+   {"ch": "Nita’s job", "t": "Nita went to wake the Choctaw Council, the men and the children.", "bad": "children", "good": "women", "why": "Isaac tells her to wake the men and women, all of them."},
+   {"ch": "Luke leads the way", "t": "Luke led Naomi to a Choctaw wagon a half mile up the road.", "bad": "up", "good": "down", "why": "The wagon was a half mile down the road."},
+   {"ch": "The wagon", "t": "Three even younger women smiled and welcomed Naomi into their wagon.", "bad": "younger", "good": "older", "why": "An old woman opens the curtain, and three even older women welcome Naomi."}
+  ]
+ },
+ "write": {
+  "q": "The rescue in Chapter 21 needs many helpers. In <b>2 sentences</b>, name <b>two helpers</b> and tell <b>what each one does</b>.",
+  "chips": [
+   {"k": "helper", "t": "a helper", "rx": "\\b(jumper|nita|joseph|panther|luke|council\\w*|women)\\b"},
+   {"k": "does", "t": "what they do", "rx": "\\b(splash\\w*|dove|dives?|jump\\w*|wake|woke|wakes|cuts?|chew\\w*|gnaw\\w*|led|leads?|hid|hides?|ran|runs?|helps?|helped|frees?|freed)\\b"},
+   {"k": "two", "t": "two helpers", "rx": "\\b(another|also|and then|second|too)\\b"}
+  ],
+  "starters": [
+   "One helper in Chapter 21 is ___, who ___.",
+   "Another helper is ___, who ___."
+  ]
+ },
+ "playtestPara": "One helper in Chapter 21 is Jumper, who dives in the river with a loud splash. Another helper is Nita, who runs to wake the Choctaw Council.",
+ "scripts": {
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. Chapter 21 is a rescue, and it only works because everyone helps. Isaac and Joseph wait for a cloud to cover the moon. Then a certain dog makes a big splash. [curious] Today you’ll build the plan in three stops. Then tell me about two of the helpers.",
+  "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. I wrote notes on Chapter 21 in a hurry, and each note has one wrong word. Read the whole note, find the word that does not match the book, and tap it. Then plan your 2 sentences.",
+  "saved": "[pleased] Video submitted! You built the whole rescue plan and named the helpers who made it work. Another river stone for your field notes."
+ },
+ "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."
+}
