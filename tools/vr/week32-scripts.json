@@ -1,0 +1,24 @@
+{
+ "pre": "g5ela-32-vr",
+ "voice": "1Mx54eW85zYpnx1WfIdU",
+ "folder": "mason",
+ "model": "eleven_v4",
+ "status": "deferred until Bethany says to add clips",
+ "clips": {
+  "brief": {
+   "file": "assets/audio/guide/mason/g5ela-32-vr-brief.mp3",
+   "prompt": "[warmly] Welcome to your very last Story Expedition of the year. I’m Mason. Five books, two tokens, and a whole stack of field notes stamps. [thoughtfully] Today you’ll build a gallery of our year, one object for each book, for a 5th grader who has not read them yet. Then tell them about your favorite.",
+   "transcript": "Welcome to your very last Story Expedition of the year. I’m Mason. Five books, two tokens, and a whole stack of field notes stamps. Today you’ll build a gallery of our year, one object for each book, for a 5th grader who has not read them yet. Then tell them about your favorite."
+  },
+  "alt": {
+   "file": "assets/audio/guide/mason/g5ela-32-vr-alt.mp3",
+   "prompt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each riddle is about one of the five books we read this year. Start with one clue, and show more if you need them. Then plan your 2 sentences for a future 5th grader.",
+   "transcript": "No headset today? That’s fine. Field Notes Day works just as well. Each riddle is about one of the five books we read this year. Start with one clue, and show more if you need them. Then plan your 2 sentences for a future 5th grader."
+  },
+  "saved": {
+   "file": "assets/audio/guide/mason/g5ela-32-vr-saved.mp3",
+   "prompt": "[pleased] Video submitted! You built a gallery of our whole year. Your last trail compass is yours. [softly] Thank you for coming on every expedition with me.",
+   "transcript": "Video submitted! You built a gallery of our whole year. Your last trail compass is yours. Thank you for coming on every expedition with me."
+  }
+ }
+}

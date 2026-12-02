@@ -1,0 +1,215 @@
+{
+ "week": 32,
+ "day": 2,
+ "bookId": "year",
+ "book": "Journey’s End",
+ "chapters": "Fluency and Portfolio",
+ "title": "A Gallery of the Year",
+ "guide": {
+  "name": "Mason",
+  "initials": "M",
+  "color": "#1F3F7A",
+  "folder": "mason",
+  "photo": "assets/companions/mason-v2.jpg",
+  "voice": "1Mx54eW85zYpnx1WfIdU"
+ },
+ "map": "National Library",
+ "mapFilter": "National Library",
+ "minutes": 15,
+ "banner": "year-shelf",
+ "variety": {
+  "hook": "packing list",
+  "task": "gallery path",
+  "mechanic": "clue reveal"
+ },
+ "token": {
+  "name": "trail compass",
+  "art": "compass",
+  "line": "Only Story Expedition travelers earn this one. Your last token of the year. Keep your compass for the next expedition."
+ },
+ "journal": {
+  "kicker": "Mason’s packing list",
+  "h": "What I am packing from this year",
+  "body": [
+   "Our expedition is almost over. Here is what I am packing to take with me:",
+   "*Five books I will not forget",
+   "*A river stone from How I Became a Ghost",
+   "*A horn spoon from By the Great Horn Spoon!",
+   "*A trail compass from last week",
+   "*A stack of field notes stamps",
+   "Today’s expedition: build a gallery of our year, one object for each book, for a 5th grader who has not read them yet."
+  ],
+  "sign": "Mason",
+  "word": "<b>Gallery</b>: a room or a path where things are set out for people to look at and learn from."
+ },
+ "mission": {
+  "h": "Build a gallery of the year",
+  "p": "Set out one object for each of the year’s five books, in a path through the library. Then tell a future 5th grader about your favorite."
+ },
+ "job": "Build the gallery in VR",
+ "groups": [
+  {
+   "k": "gallery",
+   "h": "The gallery (in the order we read them)"
+  }
+ ],
+ "models": [
+  {
+   "name": "Lilypads - White Lily",
+   "is": "The Witch of Blackbird Pond",
+   "group": "gallery"
+  },
+  {
+   "name": "Quill Brown",
+   "is": "Johnny Tremain, who carries messages for the patriots in Boston",
+   "group": "gallery"
+  },
+  {
+   "name": "Compass (Functional)",
+   "is": "Carry On, Mr. Bowditch, about a real boy who studies navigation",
+   "group": "gallery"
+  },
+  {
+   "name": "Red Folded Blanket",
+   "is": "How I Became a Ghost, and the blanket Isaac cut for Nita",
+   "group": "gallery"
+  },
+  {
+   "name": "Gold Pan",
+   "is": "By the Great Horn Spoon! and the California Gold Rush",
+   "group": "gallery"
+  }
+ ],
+ "steps": {
+  "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build a path through the library:<ol class=\"road-order\"><li><b>The gallery:</b> the 5 objects in a line, with space to walk between them, in the order we read the books.</li><li><b>Your favorite:</b> make the object for your favorite book a little bigger than the rest.</li></ol>",
+  "say": "Stand beside your favorite. Practice saying these 2 sentences out loud:",
+  "frame": "“My favorite book this year was ___, and this object stands for it because ___. A future 5th grader should look forward to the part where ___.”",
+  "extra": "Put a <b>School Supplies: Notebook</b> at the start of your path. It is your reading journal, where you kept your thinking all year. This step earns your trail compass.",
+  "extraModels": [
+   "School Supplies: Notebook"
+  ],
+  "fits": "the whole path"
+ },
+ "points": "Your video is 30 seconds or less. It shows your gallery path, and you say 2 sentences: your favorite book and what its object stands for, and one part a future 5th grader should look forward to.",
+ "alt": {
+  "h": "Which book is it?",
+  "job": "Solve 5 book riddles",
+  "p": "Each riddle is about one of the five books we read this year. It starts with one clue. Show more clues if you need them, then pick the book.",
+  "game": "choice",
+  "mode": "mystery",
+  "clue": "🔎 <b>Clue:</b> the first clue for each riddle is a year. Put the books in time order in your head: 1687, 1773, 1779, 1830, 1849.",
+  "miss": "Not that book. Show the next clue and try again.",
+  "win": "✓ All solved! You remember every book from our year. Now plan your 2 sentences.",
+  "tally": "solved",
+  "opts": [
+   {
+    "k": "witch",
+    "t": "The Witch of Blackbird Pond"
+   },
+   {
+    "k": "tremain",
+    "t": "Johnny Tremain"
+   },
+   {
+    "k": "bowditch",
+    "t": "Carry On, Mr. Bowditch"
+   },
+   {
+    "k": "ghost",
+    "t": "How I Became a Ghost"
+   },
+   {
+    "k": "spoon",
+    "t": "By the Great Horn Spoon!"
+   }
+  ],
+  "cards": [
+   {
+    "ch": "Riddle 1",
+    "clues": [
+     "It begins in 1830.",
+     "A nation is forced to leave its homeland in Mississippi.",
+     "A boy named Isaac tells the story."
+    ],
+    "ans": "ghost",
+    "why": "How I Became a Ghost, weeks 18 to 24."
+   },
+   {
+    "ch": "Riddle 2",
+    "clues": [
+     "It opens in 1687.",
+     "It takes place in Wethersfield, in the Connecticut colony.",
+     "Kit Tyler stands trial there."
+    ],
+    "ans": "witch",
+    "why": "The Witch of Blackbird Pond, weeks 1 to 5."
+   },
+   {
+    "ch": "Riddle 3",
+    "clues": [
+     "It starts on January 27, 1849.",
+     "It is the year of the California Gold Rush.",
+     "Two partners hide in potato barrels."
+    ],
+    "ans": "spoon",
+    "why": "By the Great Horn Spoon!, weeks 25 to 30."
+   },
+   {
+    "ch": "Riddle 4",
+    "clues": [
+     "It runs from 1773 to 1775.",
+     "It is set in Boston as the Revolution begins.",
+     "Johnny carries messages for the patriots."
+    ],
+    "ans": "tremain",
+    "why": "Johnny Tremain, weeks 6 to 8."
+   },
+   {
+    "ch": "Riddle 5",
+    "clues": [
+     "It begins in 1779.",
+     "It follows a real boy in Salem.",
+     "His name is Nathaniel."
+    ],
+    "ans": "bowditch",
+    "why": "Carry On, Mr. Bowditch, weeks 9 to 14."
+   }
+  ]
+ },
+ "write": {
+  "q": "Pick your <b>favorite book</b> from this year. In <b>2 sentences</b>, tell a future 5th grader what it is about and <b>one part</b> they should look forward to.",
+  "chips": [
+   {
+    "k": "book",
+    "t": "a book",
+    "rx": "\\b(witch|blackbird|johnny|tremain|bowditch|ghost|isaac|horn spoon|jack|praiseworthy|kit|nathaniel)\\b"
+   },
+   {
+    "k": "part",
+    "t": "one part",
+    "rx": "\\b(part|when|where|chapter|moment|scene|ending|beginning)\\b"
+   },
+   {
+    "k": "why",
+    "t": "because",
+    "rx": "\\b(because|since|so)\\b"
+   }
+  ],
+  "starters": [
+   "My favorite book this year was ___, because ___.",
+   "A future 5th grader should look forward to the part where ___."
+  ]
+ },
+ "playtestPara": "My favorite book this year was How I Became a Ghost, because Isaac keeps his promise to Nita. A future 5th grader should look forward to the part where Jumper makes a big splash.",
+ "scripts": {
+  "brief": "[warmly] Welcome to your very last Story Expedition of the year. I’m Mason. Five books, two tokens, and a whole stack of field notes stamps. [thoughtfully] Today you’ll build a gallery of our year, one object for each book, for a 5th grader who has not read them yet. Then tell them about your favorite.",
+  "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each riddle is about one of the five books we read this year. Start with one clue, and show more if you need them. Then plan your 2 sentences for a future 5th grader.",
+  "saved": "[pleased] Video submitted! You built a gallery of our whole year. Your last trail compass is yours. [softly] Thank you for coming on every expedition with me."
+ },
+ "labels": {
+  "brief": "Mason · today’s expedition",
+  "alt": "Mason · Field Notes Day",
+  "saved": "Video submitted!"
+ },
+ "credits": "Drawings made for this page. The year’s books: The Witch of Blackbird Pond (Elizabeth George Speare), Johnny Tremain (Esther Forbes), Carry On, Mr. Bowditch (Jean Lee Latham), How I Became a Ghost (Tim Tingle), By the Great Horn Spoon! (Sid Fleischman)."
+}
