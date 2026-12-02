@@ -1,0 +1,94 @@
+{
+ "week": 31,
+ "day": 2,
+ "bookId": "year",
+ "book": "Comparing Sources",
+ "chapters": "Primary and Secondary Sources",
+ "title": "The Real Gold Rush",
+ "guide": {"name": "Mason", "initials": "M", "color": "#1F3F7A", "folder": "mason", "photo": "assets/companions/mason-v2.jpg", "voice": "1Mx54eW85zYpnx1WfIdU"},
+ "map": "Tranquil Forest MEGA",
+ "mapFilter": "Tranquil Forest MEGA",
+ "minutes": 15,
+ "banner": "mill-wheel",
+ "variety": {"hook": "postcard", "task": "real and imagined", "mechanic": "fill the gap"},
+ "token": {
+  "name": "trail compass",
+  "art": "compass",
+  "line": "Only Story Expedition travelers earn this one. A compass for the last stretch of this year’s expedition."
+ },
+ "journal": {
+  "kicker": "A postcard from Mason",
+  "h": "Greetings from Coloma, California!",
+  "body": [
+   "Dear expedition team, this week we visit a real place. In January 1848, Henry Bigler was working at a sawmill James Marshall was building for John Sutter. Marshall found gold in the mill’s tailrace, the channel where water runs out under the mill, and Bigler wrote about it in his diary that same day.",
+   "A year later, Jack and Praiseworthy sail for those same gold fields. But they come from a writer’s imagination.",
+   "Today’s expedition: build the real place and the story place side by side."
+  ],
+  "sign": "Mason",
+  "word": "<b>Primary source</b>: something made at the time by a person who was there, like a diary, a letter or a news report."
+ },
+ "mission": {
+  "h": "Build the real gold rush beside the story one",
+  "p": "On one side, build the sawmill where gold was really found. On the other side, build the partners’ claim from the novel. Then compare what each one can tell you."
+ },
+ "job": "Build both sides in VR",
+ "groups": [
+  {"k": "real", "h": "The real place (a primary source told us)"},
+  {"k": "story", "h": "The story place (a novel imagined it)"}
+ ],
+ "models": [
+  {"name": "Water Wheel (Moving)", "is": "the turning wheel of the sawmill", "group": "real"},
+  {"name": "Log Cabin - Wall", "is": "the walls of the mill (use 2)", "group": "real"},
+  {"name": "Gold Nugget (Physics)", "is": "the gold Marshall found in the tailrace", "group": "real"},
+  {"name": "Gold Pan", "is": "the partners’ gold pan", "group": "story"},
+  {"name": "Shovel", "is": "for digging their claim", "group": "story"}
+ ],
+ "steps": {
+  "build": "Open your menu (top button, right controller) and click <b>Models</b>. Build two sides with open ground between them:<ol class=\"road-order\"><li><b>The real place:</b> the mill walls by the water, the water wheel beside them, and the gold nugget in the water below the wheel.</li><li><b>The story place:</b> the gold pan and the shovel, where Jack and Praiseworthy would dig.</li></ol>",
+  "say": "Stand in the open ground between your two sides. Practice saying these 2 sentences out loud:",
+  "frame": "“A primary source like Henry Bigler’s diary can tell me ___. A novel like By the Great Horn Spoon! can tell me ___.”",
+  "extra": "Put a <b>Quill Brown</b> and a <b>Black Ink Well</b> next to the mill. Henry Bigler wrote about the gold in his diary on the very day it was found. That diary is the primary source. This step earns your trail compass.",
+  "extraModels": ["Quill Brown", "Black Ink Well"],
+  "fits": "both sides"
+ },
+ "points": "Your video is 30 seconds or less. It shows both sides, and you say 2 sentences: what a primary source can tell you, and what a novel can tell you that a primary source cannot.",
+ "alt": {
+  "h": "Fill the gap",
+  "job": "Fill 6 gaps",
+  "p": "Each sentence about this week’s sources is missing one word. Pick the word that makes it true.",
+  "game": "choice",
+  "mode": "fill",
+  "clue": "🔎 <b>Clue:</b> a primary source is made at the time by someone who was there. A novel is imagined later by a writer.",
+  "miss": "Not quite. Check the clue, then try again.",
+  "win": "✓ All filled! You can tell a real voice from an imagined one. Now plan your 2 sentences.",
+  "tally": "filled",
+  "cards": [
+   {"ch": "Henry Bigler", "t": "Henry Bigler wrote about the gold in his ___.", "opts": [{"k": "diary", "t": "diary"}, {"k": "novel", "t": "novel"}, {"k": "poem", "t": "poem"}], "ans": "diary", "why": "He wrote it the same day the gold was found, January 24, 1848."},
+   {"ch": "The sawmill", "t": "James Marshall was building the sawmill for John ___.", "opts": [{"k": "swain", "t": "Swain"}, {"k": "sutter", "t": "Sutter"}, {"k": "stites", "t": "Stites"}], "ans": "sutter", "why": "It is known as Sutter’s Mill. Swain and Stites are names from the novel."},
+   {"ch": "The gold", "t": "Marshall found gold in the mill’s ___.", "opts": [{"k": "tailrace", "t": "tailrace"}, {"k": "chimney", "t": "chimney"}, {"k": "barn", "t": "barn"}], "ans": "tailrace", "why": "The tailrace is the channel where water runs out under the mill."},
+   {"ch": "Bayard Taylor", "t": "Bayard Taylor was a newspaper ___ who sailed into San Francisco in 1849.", "opts": [{"k": "reporter", "t": "reporter"}, {"k": "captain", "t": "captain"}, {"k": "barber", "t": "barber"}], "ans": "reporter", "why": "He wrote down what he saw, so his writing is a primary source too."},
+   {"ch": "The novel", "t": "Jack and Praiseworthy are characters that a writer ___.", "opts": [{"k": "met", "t": "met"}, {"k": "imagined", "t": "imagined"}, {"k": "photographed", "t": "photographed"}], "ans": "imagined", "why": "A novel is imagined later. It can show what a character thinks and feels."},
+   {"ch": "Sources", "t": "A primary source is made by someone who was ___.", "opts": [{"k": "there", "t": "there"}, {"k": "far away", "t": "far away"}, {"k": "born later", "t": "born later"}], "ans": "there", "why": "That is why a diary, a letter or a news report from the time is so useful."}
+  ]
+ },
+ "write": {
+  "q": "In <b>2 sentences</b>, explain what a <b>primary source</b> like Henry Bigler’s diary can tell you, and what a <b>novel</b> can tell you that the diary cannot.",
+  "chips": [
+   {"k": "source", "t": "the primary source", "rx": "\\b(diary|bigler|primary|source|real\\w*|true)\\b"},
+   {"k": "novel", "t": "the novel", "rx": "\\b(novel|book|story|jack|praiseworthy|imagin\\w*)\\b"},
+   {"k": "compare", "t": "a comparison", "rx": "\\b(but|however|while|cannot|can’?'?t|instead|both)\\b"}
+  ],
+  "starters": [
+   "A primary source like Henry Bigler’s diary can tell me ___.",
+   "A novel can tell me ___, but the diary cannot."
+  ]
+ },
+ "playtestPara": "A primary source like Henry Bigler’s diary can tell me what really happened on the day gold was found. A novel can tell me how Jack and Praiseworthy felt, but the diary cannot.",
+ "scripts": {
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. This week we leave the novels for a moment and visit a real place: the sawmill where gold was found in 1848. A man named Henry Bigler wrote about it in his diary that same day. [curious] Today you’ll build the real place beside the story place. Then tell me what each one can teach you.",
+  "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each sentence about this week’s sources is missing a word. Remember: a primary source is made by someone who was there. Pick the right word, then plan your 2 sentences.",
+  "saved": "[pleased] Video submitted! You built the real gold rush beside the story one and compared them. That trail compass is yours. [softly] One more week to go."
+ },
+ "labels": {"brief": "Mason · today’s expedition", "alt": "Mason · Field Notes Day", "saved": "Video submitted!"},
+ "credits": "Drawings made for this page. Henry Bigler’s diary (1848) and Bayard Taylor’s Eldorado (1850) are in the public domain. By the Great Horn Spoon! is by Sid Fleischman (1963)."
+}

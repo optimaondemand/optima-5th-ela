@@ -65,7 +65,7 @@ Each novel has one **chapter token**, earned every week of that novel. Step 5 of
 |-------|-------|-------|-------|
 | *How I Became a Ghost* (HBG) | 18-24 | **A river stone** | Ch. 3: the river bottom by the pier is covered with sharp stones where the old women dance to say good-bye, and Mother says "This river, this dirt, this is their home." A sharp stone stays a useful tool later: Isaac and Luke carve darts with one (Ch. 5), Isaac cuts blanket pieces for Nita's feet with one (Ch. 9), and Joseph cuts ropes with his cutting stone (Ch. 14-21). The river is not named in Ch. 1-4, so don't call it the Pearl River on the page. |
 | *By the Great Horn Spoon!* (BTGHS) | 25-30 | **A horn spoon** | Chosen 2 Dec 2026 (Bethany: use the recommendations). From the saying in the book's title, "By the Great Horn Spoon!" (Quartz Jackson says it in Ch. 8). Art: `token_spoon`. |
-| Weeks 31-32 (comparing sources, fluency and portfolio) | 31-32 | **An expedition compass** | Bethany, 2 Dec 2026: make a new token to fit the material and wrap up the year. The compass closes the Story Expedition year. Art: `token_compass`. |
+| Weeks 31-32 (comparing sources, fluency and portfolio) | 31-32 | **A trail compass** | Bethany, 2 Dec 2026: make a new token to fit the material and wrap up the year. The compass closes the Story Expedition year (named "trail compass" so the page reads "earn a trail compass"). Art: `token_compass`. |
 
 No-headset path earns a **field notes stamp** (never "bonus").
 
@@ -77,7 +77,7 @@ No-headset path earns a **field notes stamp** (never "bonus").
 |-------|------|------------------|
 | 18-24 | *How I Became a Ghost* | `planning docs/hbg_ocr.txt` (all 29 chapters) |
 | 25-30 | *By the Great Horn Spoon!* | **No novel text in the repo (checked 2 Dec 2026).** Until a text is added, every BTGHS detail comes from that week's lessons (`lesson-<W>-*-btghs-*.html`) and `planning docs/Week<W>_CheckIn_Answer_Key.md`, which quote and summarize the chapters. Use nothing those pages do not say. |
-| 31-32 | comparison sources / fluency draft | no novel; build from the Day 2 lesson itself |
+| 31-32 | comparison sources / fluency draft | no novel; build from the Day 2 lesson itself (31.2's real primary sources and its background on the year's five novels) |
 
 Nothing on a VR page is invented. Every quote, every game card, every build detail is checked against the book text.
 

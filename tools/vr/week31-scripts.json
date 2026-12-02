@@ -1,0 +1,24 @@
+{
+ "pre": "g5ela-31-vr",
+ "voice": "1Mx54eW85zYpnx1WfIdU",
+ "folder": "mason",
+ "model": "eleven_v4",
+ "status": "deferred until Bethany says to add clips",
+ "clips": {
+  "brief": {
+   "file": "assets/audio/guide/mason/g5ela-31-vr-brief.mp3",
+   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mason. This week we leave the novels for a moment and visit a real place: the sawmill where gold was found in 1848. A man named Henry Bigler wrote about it in his diary that same day. [curious] Today you’ll build the real place beside the story place. Then tell me what each one can teach you.",
+   "transcript": "Welcome to your Story Expedition. I’m Mason. This week we leave the novels for a moment and visit a real place: the sawmill where gold was found in 1848. A man named Henry Bigler wrote about it in his diary that same day. Today you’ll build the real place beside the story place. Then tell me what each one can teach you."
+  },
+  "alt": {
+   "file": "assets/audio/guide/mason/g5ela-31-vr-alt.mp3",
+   "prompt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each sentence about this week’s sources is missing a word. Remember: a primary source is made by someone who was there. Pick the right word, then plan your 2 sentences.",
+   "transcript": "No headset today? That’s fine. Field Notes Day works just as well. Each sentence about this week’s sources is missing a word. Remember: a primary source is made by someone who was there. Pick the right word, then plan your 2 sentences."
+  },
+  "saved": {
+   "file": "assets/audio/guide/mason/g5ela-31-vr-saved.mp3",
+   "prompt": "[pleased] Video submitted! You built the real gold rush beside the story one and compared them. That trail compass is yours. [softly] One more week to go.",
+   "transcript": "Video submitted! You built the real gold rush beside the story one and compared them. That trail compass is yours. One more week to go."
+  }
+ }
+}
