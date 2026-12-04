@@ -208,6 +208,332 @@ footer{font-size:12.5px;color:#7A6A55;padding:14px 22px 26px;border-top:1px soli
     <div class="hd-sub"><span class="wk">WEEK 19</span><span>How I Became a Ghost, Chapter 9 · Guide: <b>Mason</b></span></div>
   </div>
 </header>
+
+<!-- ═══════════════════════════════════════════════════════════════════════
+     OPTIMA READ-ALOUD PLAYER — drop-in snippet for GitHub-hosted lesson pages
+     ═══════════════════════════════════════════════════════════════════════ -->
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<style id="g5kit-v1">
+.g5-sel{outline:3px solid #8B3A20;outline-offset:2px;}
+.g5-bad{background:#FBE3E3 !important;border-color:#D9534F !important;}
+.g5-fb{display:none;margin-top:12px;padding:10px 14px;border-radius:10px;background:#E9F8F0;color:#1E7A47;border:1px solid #34B76F;font-weight:700;}
+.g5-task{background:#FFFCF0;border:1px solid #F5E6C8;border-left:4px solid #8B3A20;border-radius:10px;padding:12px 16px;margin:12px 0;font-family:Georgia,serif;}
+.g5-match .root-match-item{cursor:pointer;}
+</style>
+<script>
+function g5Pick(el){var g=el.closest('.g5-sort');if(!g||el.classList.contains('placed'))return;
+g.querySelectorAll('.sort-chip').forEach(function(c){c.classList.remove('g5-sel');});
+el.classList.add('g5-sel');}
+function g5Drop(col){var g=col.closest('.g5-sort');if(!g)return;
+var sel=g.querySelector('.sort-chip.g5-sel');if(!sel)return;
+if(sel.getAttribute('data-group')!==col.getAttribute('data-col')){
+sel.classList.add('g5-bad');var s=sel;setTimeout(function(){s.classList.remove('g5-bad');},500);return;}
+sel.classList.remove('g5-sel');sel.classList.add('placed');col.appendChild(sel);
+if(g.querySelectorAll('.sort-chip:not(.placed)').length===0){
+var sc=g.querySelector('.sort-score');if(sc){sc.classList.add('show');sc.style.display='block';}}
+g5Save(g);}
+function g5Spot(el,sid){var s=document.getElementById(sid);if(!s||s.getAttribute('data-done')==='true')return;
+var r=document.getElementById(sid+'-result');
+if(el.getAttribute('data-correct')==='true'){el.classList.add('correct-reveal');
+if(r){r.innerHTML=el.getAttribute('data-explain')||'\u2705 Correct.';r.className='spotter-result show win';r.style.display='block';}
+var need=s.querySelectorAll('.spotter-word[data-correct="true"]').length;
+var got=s.querySelectorAll('.spotter-word.correct-reveal').length;
+if(got>=need)s.setAttribute('data-done','true');g5SaveSpot(s);}
+else{el.classList.add('wrong-reveal');
+if(r){r.innerHTML=el.getAttribute('data-explain')||'Not quite \u2014 try again.';r.className='spotter-result show miss';r.style.display='block';}
+var w=el;setTimeout(function(){w.classList.remove('wrong-reveal');},1200);}}
+function g5Match(el){var g=el.closest('.g5-match');if(!g||el.classList.contains('matched'))return;
+var sel=g.querySelector('.root-match-item.g5-sel');
+if(!sel){el.classList.add('g5-sel');return;}
+if(sel===el){el.classList.remove('g5-sel');return;}
+if(sel.getAttribute('data-match')===el.getAttribute('data-match')&&sel.classList.contains('is-word')!==el.classList.contains('is-word')){
+sel.classList.remove('g5-sel');sel.classList.add('matched');el.classList.add('matched');
+if(g.querySelectorAll('.root-match-item:not(.matched)').length===0){
+var f=g.querySelector('.g5-fb');if(f)f.style.display='block';}
+g5Save(g);}
+else{el.classList.add('g5-bad');sel.classList.add('g5-bad');var a=sel,b=el;
+setTimeout(function(){a.classList.remove('g5-bad','g5-sel');b.classList.remove('g5-bad');},500);}}
+function g5Fill(btn){var g=btn.closest('.g5-fill');if(!g)return;var ok=true;
+g.querySelectorAll('.fillin-input').forEach(function(i){
+var a=(i.getAttribute('data-answer')||'').trim().toLowerCase();
+if(i.value.trim().toLowerCase()===a){i.classList.add('correct');i.classList.remove('wrong');i.disabled=true;}
+else{i.classList.add('wrong');i.classList.remove('correct');ok=false;
+setTimeout(function(){i.classList.remove('wrong');},600);}});
+if(ok){var f=g.querySelector('.g5-fb');if(f)f.style.display='block';}g5Save(g);}
+/* ---- per-game save / restore. Keyed by this page and this game's own id,
+   so no game can ever be handed another game's state. ---- */
+function g5MatchAny(el){var g=el.closest('.match-game')||el.closest('.match-grid');if(!g)return;
+if(el.classList.contains('matched'))return;
+var sel=g.querySelector('.match-item.selected');
+if(!sel){el.classList.add('selected');return;}
+if(sel===el){el.classList.remove('selected');return;}
+if(sel.getAttribute('data-match')===el.getAttribute('data-match')&&sel.classList.contains('is-word')!==el.classList.contains('is-word')){
+sel.classList.remove('selected');sel.classList.add('matched');el.classList.add('matched');
+if(g.querySelectorAll('.match-item:not(.matched)').length===0){
+var fb=g.querySelector('.match-feedback');
+if(!fb){var gg=g.closest('.match-game');if(gg)fb=gg.querySelector('.match-feedback');}
+if(fb){fb.classList.add('show');fb.style.display='block';}}
+g5SaveAny(g);}
+else{el.classList.add('g5-bad');sel.classList.add('g5-bad');var a=sel,b=el;
+setTimeout(function(){a.classList.remove('g5-bad','selected');b.classList.remove('g5-bad');},500);}}
+function g5AnyKey(g){var t=(document.title||'ela').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
+var grid=g.querySelector('.match-grid')||g;
+return 'g5kit-'+t+'-any-'+(g.id||grid.id||(grid.textContent||'').slice(0,24).replace(/[^a-zA-Z0-9]+/g,''));}
+function g5SaveAny(g){try{localStorage.setItem(g5AnyKey(g),JSON.stringify(
+[].map.call(g.querySelectorAll('.match-item.matched'),function(c){return c.getAttribute('data-match')+'|'+(c.classList.contains('is-word')?'w':'l');})));}catch(e){}}
+function g5RestoreAny(){document.querySelectorAll('.match-game').forEach(function(g){
+if(!g.querySelector('.match-item[onclick*="g5MatchAny"]'))return;
+var v;try{v=JSON.parse(localStorage.getItem(g5AnyKey(g))||'null');}catch(e){v=null;}
+if(!v||!v.length)return;
+v.forEach(function(k){var p=k.split('|');
+var it=[].filter.call(g.querySelectorAll('.match-item'),function(x){
+return x.getAttribute('data-match')===p[0]&&(x.classList.contains('is-word')?'w':'l')===p[1];})[0];
+if(it)it.classList.add('matched');});
+if(g.querySelectorAll('.match-item:not(.matched)').length===0){
+var fb=g.querySelector('.match-feedback');if(fb){fb.classList.add('show');fb.style.display='block';}}});}
+function g5Key(g){var t=(document.title||'ela').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
+return 'g5kit-'+t+'-'+(g.id||'');}
+function g5Save(g){if(!g||!g.id)return;var st={};
+if(g.classList.contains('g5-sort'))st.placed=[].map.call(g.querySelectorAll('.sort-chip.placed'),function(c){return c.textContent;});
+if(g.classList.contains('g5-match'))st.matched=[].map.call(g.querySelectorAll('.root-match-item.matched'),function(c){return c.getAttribute('data-match')+'|'+(c.classList.contains('is-word')?'w':'l');});
+if(g.classList.contains('g5-fill'))st.vals=[].map.call(g.querySelectorAll('.fillin-input'),function(i){return i.value;});
+try{localStorage.setItem(g5Key(g),JSON.stringify(st));}catch(e){}}
+function g5Restore(){document.querySelectorAll('.g5-sort,.g5-match,.g5-fill').forEach(function(g){
+var st;try{st=JSON.parse(localStorage.getItem(g5Key(g))||'null');}catch(e){st=null;}
+if(!st)return;
+if(st.placed)st.placed.forEach(function(txt){
+var c=[].filter.call(g.querySelectorAll('.sort-chip'),function(x){return x.textContent===txt&&!x.classList.contains('placed');})[0];
+if(!c)return;var col=g.querySelector('.sort-col-drop[data-col="'+c.getAttribute('data-group')+'"]');
+if(col){c.classList.add('placed');col.appendChild(c);}});
+if(st.matched)st.matched.forEach(function(k){var p=k.split('|');
+var it=[].filter.call(g.querySelectorAll('.root-match-item'),function(x){
+return x.getAttribute('data-match')===p[0]&&(x.classList.contains('is-word')?'w':'l')===p[1];})[0];
+if(it)it.classList.add('matched');});
+if(st.vals){var ins=g.querySelectorAll('.fillin-input');
+st.vals.forEach(function(v,i){if(ins[i]&&v)ins[i].value=v;});}
+if(g.classList.contains('g5-sort')&&g.querySelectorAll('.sort-chip:not(.placed)').length===0){
+var sc=g.querySelector('.sort-score');if(sc){sc.classList.add('show');sc.style.display='block';}}
+if(g.classList.contains('g5-match')&&g.querySelectorAll('.root-match-item:not(.matched)').length===0){
+var f=g.querySelector('.g5-fb');if(f)f.style.display='block';}});}
+function g5SaveSpot(s){if(!s.id)return;
+var t=(document.title||'ela').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
+try{localStorage.setItem('g5kit-'+t+'-'+s.id,JSON.stringify(
+[].map.call(s.querySelectorAll('.spotter-word.correct-reveal'),function(w){return w.textContent;})));}catch(e){}}
+function g5RestoreSpot(){var t=(document.title||'ela').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
+document.querySelectorAll('.spotter-sentence').forEach(function(s){
+if(!s.id||!s.querySelector('.spotter-word[onclick*="g5Spot"]'))return;
+var v;try{v=JSON.parse(localStorage.getItem('g5kit-'+t+'-'+s.id)||'null');}catch(e){v=null;}
+if(!v||!v.length)return;
+v.forEach(function(txt){var w=[].filter.call(s.querySelectorAll('.spotter-word'),function(x){
+return x.textContent===txt&&x.getAttribute('data-correct')==='true'&&!x.classList.contains('correct-reveal');})[0];
+if(w)w.classList.add('correct-reveal');});
+var need=s.querySelectorAll('.spotter-word[data-correct="true"]').length;
+var got=s.querySelectorAll('.spotter-word.correct-reveal').length;
+if(got>=need){s.setAttribute('data-done','true');
+var r=document.getElementById(s.id+'-result');
+if(r){r.innerHTML='\u2705 Answered.';r.className='spotter-result show win';r.style.display='block';}}});}
+function g5RestoreAll(){g5Restore();g5RestoreSpot();g5RestoreAny();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',g5RestoreAll);else g5RestoreAll();
+</script>
+
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/[\u{1F600}-\u{1F64F}\u{1F300}-\u{1F5FF}\u{1F680}-\u{1F6FF}\u{1F1E0}-\u{1F1FF}\u{1F900}-\u{1F9FF}\u{1FA00}-\u{1FA6F}\u{1FA70}-\u{1FAFF}\u{2600}-\u{27BF}\u{2300}-\u{23FF}\u{2B50}\u{2B55}\u{25A0}-\u{25FF}\u{2702}-\u{27B0}\u{FE00}-\u{FE0F}\u{200D}\u{20E3}\u{E0020}-\u{E007F}]/gu, "").replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+["”’')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+
 <div class="banner" aria-hidden="true"><svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An icy forest camp with four blankets and a pot of corn soup"><defs><linearGradient id="skcampoak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7D93B2"/><stop offset=".45" stop-color="#A9BAD0"/><stop offset=".8" stop-color="#D9E2EC"/><stop offset="1" stop-color="#EEF2F6"/></linearGradient></defs><rect width="920" height="260" fill="url(#skcampoak)"/><g class="bf-drift" fill="#E8EDF3" opacity="0.85"><ellipse cx="220" cy="50" rx="110" ry="35"/><ellipse cx="165" cy="56" rx="61" ry="30"/><ellipse cx="281" cy="58" rx="66" ry="28"/></g><path d="M0 150 L0 157 80 137 160 161 240 164 320 152 400 139 480 152 560 142 640 148 720 147 800 152 880 145 960 154 L920 260 L0 260Z" fill="#8C9BB0"/><path d="M23 129 L2 171 L43 171 Z M23 148 L-4 194 L50 194 Z" fill="#3D5A52"/><rect x="21" y="194" width="4" height="7" fill="#4A3325"/><path d="M72 114 L47 164 L96 164 Z M72 137 L39 192 L104 192 Z" fill="#3D5A52"/><rect x="70" y="192" width="4" height="9" fill="#4A3325"/><path d="M110 144 L93 178 L126 178 Z M110 159 L87 197 L132 197 Z" fill="#3D5A52"/><rect x="108" y="197" width="4" height="6" fill="#4A3325"/><path d="M110 144 L92 179 L127 179 Z M110 160 L87 198 L132 198 Z" fill="#3D5A52"/><rect x="108" y="198" width="4" height="6" fill="#4A3325"/><path d="M116 141 L99 174 L132 174 Z M116 156 L94 192 L137 192 Z" fill="#3D5A52"/><rect x="114" y="192" width="4" height="6" fill="#4A3325"/><path d="M151 118 L128 162 L173 162 Z M151 138 L122 187 L179 187 Z" fill="#3D5A52"/><rect x="149" y="187" width="4" height="8" fill="#4A3325"/><path d="M206 133 L185 174 L226 174 Z M206 152 L179 197 L232 197 Z" fill="#3D5A52"/><rect x="204" y="197" width="4" height="7" fill="#4A3325"/><path d="M207 120 L182 170 L231 170 Z M207 143 L174 198 L239 198 Z" fill="#3D5A52"/><rect x="205" y="198" width="4" height="9" fill="#4A3325"/><path d="M266 127 L245 169 L286 169 Z M266 146 L238 192 L293 192 Z" fill="#3D5A52"/><rect x="264" y="192" width="4" height="7" fill="#4A3325"/><path d="M267 136 L247 175 L286 175 Z M267 154 L241 196 L292 196 Z" fill="#3D5A52"/><rect x="265" y="196" width="4" height="7" fill="#4A3325"/><path d="M274 115 L248 167 L299 167 Z M274 139 L240 195 L307 195 Z" fill="#3D5A52"/><rect x="272" y="195" width="4" height="9" fill="#4A3325"/><path d="M318 117 L293 167 L342 167 Z M318 140 L285 194 L350 194 Z" fill="#3D5A52"/><rect x="316" y="194" width="4" height="9" fill="#4A3325"/><path d="M333 112 L308 161 L357 161 Z M333 134 L301 188 L364 188 Z" fill="#3D5A52"/><rect x="331" y="188" width="4" height="9" fill="#4A3325"/><path d="M335 115 L309 167 L360 167 Z M335 139 L300 196 L369 196 Z" fill="#3D5A52"/><rect x="333" y="196" width="4" height="9" fill="#4A3325"/><path d="M421 134 L402 171 L439 171 Z M421 151 L396 192 L445 192 Z" fill="#3D5A52"/><rect x="419" y="192" width="4" height="6" fill="#4A3325"/><path d="M582 130 L560 174 L603 174 Z M582 150 L553 198 L610 198 Z" fill="#3D5A52"/><rect x="580" y="198" width="4" height="8" fill="#4A3325"/><path d="M609 121 L585 169 L632 169 Z M609 143 L577 195 L640 195 Z" fill="#3D5A52"/><rect x="607" y="195" width="4" height="8" fill="#4A3325"/><path d="M632 111 L607 160 L656 160 Z M632 133 L600 187 L663 187 Z" fill="#3D5A52"/><rect x="630" y="187" width="4" height="9" fill="#4A3325"/><path d="M791 126 L770 166 L811 166 Z M791 144 L764 189 L817 189 Z" fill="#3D5A52"/><rect x="789" y="189" width="4" height="7" fill="#4A3325"/><path d="M854 134 L836 169 L871 169 Z M854 150 L830 189 L877 189 Z" fill="#3D5A52"/><rect x="852" y="189" width="4" height="6" fill="#4A3325"/><path d="M900 117 L877 163 L922 163 Z M900 138 L870 188 L929 188 Z" fill="#3D5A52"/><rect x="898" y="188" width="4" height="8" fill="#4A3325"/><path d="M918 139 L900 174 L935 174 Z M918 155 L895 193 L940 193 Z" fill="#3D5A52"/><rect x="916" y="193" width="4" height="6" fill="#4A3325"/><path d="M0 214 Q230 206 460 216 T920 210 V260 H0Z" fill="#F4F7FA"/><path d="M640 222 L640 117" stroke="#4A3B33" stroke-width="5" stroke-linecap="round"/><path d="M640 185 Q661 175 677 162" stroke="#4A3B33" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M640 172 Q619 161 603 148" stroke="#4A3B33" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M640 158 Q661 147 677 135" stroke="#4A3B33" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M640 144 Q661 134 677 121" stroke="#4A3B33" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M640 131 Q619 120 603 108" stroke="#4A3B33" stroke-width="2.5" fill="none" stroke-linecap="round"/><g transform="translate(560 224)"><rect x="0" y="0" width="44" height="14" rx="4" fill="#8A2F2F"/><path d="M4 4 H40 M4 9 H40" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"/></g><g transform="translate(612 230)"><rect x="0" y="0" width="44" height="14" rx="4" fill="#2F5F8A"/><path d="M4 4 H40 M4 9 H40" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"/></g><g transform="translate(668 226)"><rect x="0" y="0" width="44" height="14" rx="4" fill="#7A5C2F"/><path d="M4 4 H40 M4 9 H40" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"/></g><g transform="translate(720 232)"><rect x="0" y="0" width="44" height="14" rx="4" fill="#2F7A55"/><path d="M4 4 H40 M4 9 H40" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"/></g><g transform="translate(470 232)"><path d="M-22 -18 H22 L18 4 Q0 12 -18 4Z" fill="#3A3A3A"/><rect x="-25" y="-22" width="50" height="6" rx="3" fill="#555"/><g class="bf-steam" stroke="#FFFFFF" stroke-width="2.5" fill="none" opacity=".7" stroke-linecap="round"><path d="M-8 -28 q-6 -10 0 -20 t0 -20"/><path d="M8 -30 q6 -10 0 -20 t0 -20"/></g></g><g class="bf-rain" stroke="#C8D6E6" stroke-width="1.6" opacity=".7"><path d="M532 122 l-5 14"/><path d="M844 128 l-5 14"/><path d="M505 94 l-5 14"/><path d="M438 229 l-5 14"/><path d="M554 221 l-5 14"/><path d="M187 227 l-5 14"/><path d="M2 62 l-5 14"/><path d="M93 6 l-5 14"/><path d="M477 96 l-5 14"/><path d="M462 29 l-5 14"/><path d="M692 180 l-5 14"/><path d="M668 67 l-5 14"/><path d="M131 121 l-5 14"/><path d="M290 115 l-5 14"/><path d="M413 75 l-5 14"/><path d="M753 43 l-5 14"/><path d="M472 112 l-5 14"/><path d="M308 78 l-5 14"/><path d="M693 195 l-5 14"/><path d="M46 19 l-5 14"/><path d="M214 79 l-5 14"/><path d="M703 192 l-5 14"/><path d="M430 25 l-5 14"/><path d="M474 17 l-5 14"/><path d="M479 129 l-5 14"/><path d="M462 168 l-5 14"/><path d="M16 44 l-5 14"/><path d="M447 166 l-5 14"/><path d="M281 19 l-5 14"/><path d="M87 32 l-5 14"/><path d="M175 110 l-5 14"/><path d="M292 226 l-5 14"/><path d="M478 212 l-5 14"/><path d="M114 51 l-5 14"/><path d="M635 120 l-5 14"/><path d="M899 175 l-5 14"/><path d="M830 17 l-5 14"/><path d="M439 166 l-5 14"/><path d="M649 39 l-5 14"/><path d="M8 224 l-5 14"/><path d="M393 158 l-5 14"/><path d="M668 74 l-5 14"/><path d="M652 10 l-5 14"/><path d="M583 139 l-5 14"/><path d="M602 91 l-5 14"/><path d="M259 53 l-5 14"/><path d="M270 130 l-5 14"/><path d="M325 15 l-5 14"/><path d="M25 198 l-5 14"/><path d="M287 167 l-5 14"/><path d="M876 53 l-5 14"/><path d="M65 50 l-5 14"/><path d="M300 134 l-5 14"/><path d="M477 192 l-5 14"/><path d="M514 34 l-5 14"/><path d="M331 205 l-5 14"/><path d="M525 205 l-5 14"/><path d="M267 143 l-5 14"/><path d="M905 183 l-5 14"/><path d="M742 188 l-5 14"/><path d="M313 164 l-5 14"/><path d="M763 174 l-5 14"/><path d="M541 73 l-5 14"/><path d="M661 129 l-5 14"/><path d="M582 109 l-5 14"/><path d="M845 122 l-5 14"/><path d="M63 223 l-5 14"/><path d="M870 57 l-5 14"/><path d="M158 10 l-5 14"/><path d="M469 218 l-5 14"/><path d="M118 131 l-5 14"/><path d="M605 222 l-5 14"/><path d="M103 66 l-5 14"/><path d="M734 119 l-5 14"/><path d="M712 97 l-5 14"/><path d="M702 83 l-5 14"/><path d="M337 94 l-5 14"/><path d="M191 113 l-5 14"/><path d="M880 215 l-5 14"/><path d="M339 184 l-5 14"/><path d="M96 162 l-5 14"/><path d="M683 168 l-5 14"/><path d="M541 115 l-5 14"/><path d="M423 158 l-5 14"/><path d="M41 223 l-5 14"/><path d="M370 23 l-5 14"/><path d="M324 111 l-5 14"/><path d="M375 117 l-5 14"/><path d="M607 187 l-5 14"/><path d="M375 11 l-5 14"/></g></svg></div>
 <main>
   <section class="media">

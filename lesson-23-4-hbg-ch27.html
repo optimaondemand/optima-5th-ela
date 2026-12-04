@@ -3657,7 +3657,7 @@ function downloadJournal() {
   html += '.games{margin-top:28px;padding-top:12px;border-top:2px solid #E2E8F4;}';
   html += '.games-title{font-size:16px;font-weight:bold;color:#2C5F2E;margin-bottom:8px;}';
   html += '.game-line{font-size:14px;margin-bottom:4px;}';
-  html += '</style></head><body>';
+  html += '</style></head><\u0062ody>';
   html += '<h1>📓 My Work &mdash; Lesson 23.4</h1>';
   html += '<h2>How I Became a Ghost &mdash; Ch. 27</h2>';
 
@@ -3690,7 +3690,7 @@ function downloadJournal() {
   html += '<div class="game-line">' + (sortPlaced >= sortTotal ? '✅' : '⬜') + ' Spelling Word Sort</div>';
   html += '</div>';
 
-  html += '</body></html>';
+  html += '<\/body></html>';
 
   var win = window.open('', '_blank');
   win.document.write(html);
