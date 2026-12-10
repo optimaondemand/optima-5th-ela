@@ -478,6 +478,18 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
 
 
+  <!-- QUARTER 4 PREVIEW VIDEO -->
+  <section class="card" id="q4-preview" hidden>
+    <div class="card-head"><span class="ico">🎬</span><h2>Coming Up in Quarter 4</h2><span class="tag">2-minute preview · Weeks 25 to 32</span></div>
+    <video controls preload="metadata" playsinline poster="videos/5ela-q4-coming-up-poster.jpg" style="display:block;width:100%;border-radius:12px;background:#2E3D6B" aria-label="Preview of Quarter 4 in 5th Grade ELA, Weeks 25 to 32">
+      <source src="videos/5ela-q4-coming-up.mp4" type="video/mp4">
+    </video>
+  </section>
+  <script>
+  (function () { var card = document.getElementById('q4-preview'); var v = card && card.querySelector('video'); if (!v) return;
+    function show() { card.hidden = false; } if (v.readyState >= 1) show(); else v.addEventListener('loadedmetadata', show); })();
+  </script>
+
   <section class="howto">
     <h2>🧭 How the Lesson Pages Work</h2>
     <ul>
