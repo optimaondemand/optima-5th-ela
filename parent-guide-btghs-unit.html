@@ -478,6 +478,24 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
 
 
+  <!-- UNIT PREVIEW VIDEO: stays hidden until the video file loads -->
+  <section class="card" id="unit-preview" hidden>
+    <div class="card-head"><span class="ico">🎬</span><h2>By the Great Horn Spoon! in 2 Minutes</h2><span class="tag">2:27 preview · Weeks 25 to 30</span></div>
+    <p>What your student reads, thinks about and practices each week, the words to know, and how the weeks connect, with a question to ask at dinner for every week.</p>
+    <video controls preload="metadata" playsinline style="display:block;width:100%;margin-top:10px;border-radius:12px;background:#2E3D6B" aria-label="Preview of By the Great Horn Spoon! for families, Weeks 25 to 30">
+      <source src="videos/5ela-btghs-unit-preview.mp4" type="video/mp4">
+    </video>
+  </section>
+  <script>
+  (function () {
+    var card = document.getElementById('unit-preview');
+    var v = card && card.querySelector('video');
+    if (!v) return;
+    function show() { card.hidden = false; }
+    if (v.readyState >= 1) show(); else v.addEventListener('loadedmetadata', show);
+  })();
+  </script>
+
   <!-- QUARTER 4 PREVIEW VIDEO -->
   <section class="card" id="q4-preview" hidden>
     <div class="card-head"><span class="ico">🎬</span><h2>Coming Up in Quarter 4</h2><span class="tag">2-minute preview · Weeks 25 to 32</span></div>
