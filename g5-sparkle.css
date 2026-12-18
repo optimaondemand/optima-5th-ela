@@ -71,7 +71,7 @@ html.g5-on .g5-pg-h { font-family: 'Libre Baskerville', Georgia, serif; }
 }
 .g5-quote {
   margin: 10px 0; padding: 10px 16px; border-left: 4px solid var(--g5-gold);
-  background: #FFFDF6; font-family: 'Libre Baskerville', Georgia, serif; font-size: 18px; font-style: italic;
+  background: #FFFDF6; color: var(--g5-ink, #0E1C42); font-family: 'Libre Baskerville', Georgia, serif; font-size: 18px; font-style: italic;
 }
 .g5-quote cite { display: block; margin-top: 4px; font: 600 14px/1.3 'Nunito', system-ui, sans-serif; font-style: normal; color: var(--g5-ink2); }
 .g5-note { font-size: 15px; color: var(--g5-ink2); }
@@ -636,11 +636,11 @@ html.g5-top:not([data-g5-tab="warmup"]) .quote-strip { display: none !important;
 .g5-spine-lit{background:#C8862A;color:#fff;box-shadow:0 0 0 2px #F5D27A,0 0 12px rgba(200,134,42,.55);}
 .g5-pairs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:620px;margin:6px auto;}
 @media (max-width:520px){.g5-pairs{grid-template-columns:repeat(2,minmax(0,1fr));}}
-.g5-card{min-height:70px;border-radius:10px;border:2px solid #C9B48A;background:linear-gradient(135deg,#2B4C7E,#1D365C);color:#fff;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px;}
-.g5-card:focus-visible{outline:3px solid #F9A825;outline-offset:2px;}
+.g5-pairs .g5-card{min-height:70px;border-radius:10px;border:2px solid #C9B48A;background:linear-gradient(135deg,#2B4C7E,#1D365C);color:#fff;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px;}
+.g5-pairs .g5-card:focus-visible{outline:3px solid #F9A825;outline-offset:2px;}
 .g5-card-back{font-size:22px;font-weight:800;color:#F5D27A;}
-.g5-card-up,.g5-card-done{background:#FFFBF1;color:#0E1C42;border-color:#C8862A;}
-.g5-card-done{opacity:.85;cursor:default;box-shadow:inset 0 0 0 2px #F5D27A;}
+.g5-pairs .g5-card-up,.g5-pairs .g5-card-done{background:#FFFBF1;color:#0E1C42;border-color:#C8862A;}
+.g5-pairs .g5-card-done{opacity:.85;cursor:default;box-shadow:inset 0 0 0 2px #F5D27A;}
 .g5-card-w{font-family:'Libre Baskerville',Georgia,serif;font-size:16px;font-weight:700;}
 .g5-card-at{font-size:11px;color:#7A5A2A;margin-top:3px;}
 .g5-threads{list-style:none;margin:8px auto;padding:0;max-width:620px;font-size:14px;color:#0E1C42;}
