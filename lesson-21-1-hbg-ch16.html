@@ -2301,6 +2301,8 @@ body {
  "miss": {
   "capital": "A capital is a city where a government meets. It names a place.",
   "council": "A council is a group of leaders. It names a thing.",
+  "capitol": "A capitol is the building where lawmakers meet. It names a place.",
+  "counsel": "Counsel is advice. It names a thing.",
   "it's": "It's is two words squeezed: it is. Try saying it is in the sentence.",
   "its": "Its shows ownership, with no apostrophe: the wagon and its wheels.",
   "their": "Their shows ownership: their wagon.",
@@ -3040,22 +3042,26 @@ body {
 <p>These words sound alike. That is exactly the problem.</p>
 </div>
 
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><p><strong>Look at the words below, then work through these before you read on:</strong></p>
+<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><div style="flex:1;"><p><strong>Look at the words below, then work through these before you read on:</strong></p>
+<p class="look-words" style="margin:10px 0;font-family:Georgia,serif;font-size:19px;line-height:1.9;color:#0E1C42;">its &nbsp;&middot;&nbsp; it&rsquo;s<br>their &nbsp;&middot;&nbsp; there &nbsp;&middot;&nbsp; they&rsquo;re<br>whose &nbsp;&middot;&nbsp; who&rsquo;s<br>capital &nbsp;&middot;&nbsp; capitol<br>council &nbsp;&middot;&nbsp; counsel</p>
 <ul style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
 <li>What does each one mean?</li>
 <li>Which letters actually differ?</li>
 <li>What decides which one you write &mdash; sound, or meaning?</li>
-</ul></div>
+</ul></div></div>
 <button class="dol-check-btn" onclick="document.getElementById('spellNotice').classList.toggle('show')">&#x1F440; Now name the pattern</button>
 <div class="dol-answer" id="spellNotice">
 <p>A spell-checker will not save you here. Every word in this list is spelled correctly &mdash; just not always in the right sentence. And when you write about history, the confusable pairs get harder: <em>council</em> and <em>counsel</em>, <em>capital</em> and <em>capitol</em>, <em>principal</em> and <em>principle</em>.</p>
+<p>A <em>capital</em> is a city where a government meets. A <em>capitol</em> is the building where lawmakers meet. A <em>council</em> is a group of leaders. <em>Counsel</em> is advice.</p>
 </div>
 
 <div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">🎮</span><p><strong>Sort by the job the word does.</strong> Tap a word, then tap the column it belongs in.</p></div>
       <div class="sort-game" id="spellSort">
         <div class="sort-bank" id="sortBank">
           <span class="sort-chip" data-group="thing" onclick="pickSortChip(this)">capital</span>
+          <span class="sort-chip" data-group="thing" onclick="pickSortChip(this)">capitol</span>
           <span class="sort-chip" data-group="thing" onclick="pickSortChip(this)">council</span>
+          <span class="sort-chip" data-group="thing" onclick="pickSortChip(this)">counsel</span>
           <span class="sort-chip" data-group="con" onclick="pickSortChip(this)">it's</span>
           <span class="sort-chip" data-group="own" onclick="pickSortChip(this)">its</span>
           <span class="sort-chip" data-group="own" onclick="pickSortChip(this)">their</span>
@@ -3163,6 +3169,14 @@ body {
 <a href="https://optima-curriculum-development.github.io/optima-spatial/app/?world=g5-ela-q3-w21-plan-the-play&amp;lesson=21.1#k=pilot-1bffa4e8d433" target="_blank" rel="noopener" style="color:#52c8ea;font-size:14px">or open it in a new tab</a>
 </div>
 </div>
+<script>/* The 3D room shows only when its files are published; an unpublished room gave students an error. */
+(function () {
+  var parts = document.querySelectorAll('.optima-3d-intro, .optima-3d');
+  function show(v) { for (var i = 0; i < parts.length; i++) parts[i].style.display = v; }
+  show('none');
+  fetch('https://optima-curriculum-development.github.io/optima-spatial/worlds/g5-ela-q3-w21-plan-the-play/assets.json').then(function (r) { if (r.ok) show(''); }).catch(function () {});
+})();
+</script>
 
 </div><!-- /tab-reading -->
 
@@ -3228,8 +3242,8 @@ body {
       <div class="turn-in-checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 chapter questions with evidence from the book.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Word Study Grammar response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Read Like a Writer answers on the Reading tab.</div></div>
-        <div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Read Like a Writer answers on the Reading tab.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied or downloaded my work and submitted it to Canvas.</div></div>
       </div>
     </div>
@@ -3524,7 +3538,7 @@ function fireConfetti() {
 /* ───── WORD SORT GAME ───── */
 var sortSelected = null;
 var sortPlaced = 0;
-var sortTotal = 9;
+var sortTotal = 11;
 
 function pickSortChip(chip) {
   if (chip.classList.contains('placed')) return;

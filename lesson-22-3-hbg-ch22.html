@@ -3057,6 +3057,14 @@ body {
 <a href="https://optima-curriculum-development.github.io/optima-spatial/app/?world=g5-ela-q3-w22-safe-place&amp;lesson=22.3#k=pilot-1bffa4e8d433" target="_blank" rel="noopener" style="color:#52c8ea;font-size:14px">or open it in a new tab</a>
 </div>
 </div>
+<script>/* The 3D room shows only when its files are published; an unpublished room gave students an error. */
+(function () {
+  var parts = document.querySelectorAll('.optima-3d-intro, .optima-3d');
+  function show(v) { for (var i = 0; i < parts.length; i++) parts[i].style.display = v; }
+  show('none');
+  fetch('https://optima-curriculum-development.github.io/optima-spatial/worlds/g5-ela-q3-w22-safe-place/assets.json').then(function (r) { if (r.ok) show(''); }).catch(function () {});
+})();
+</script>
 
 </div><!-- /tab-reading -->
 
