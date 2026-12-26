@@ -64,7 +64,7 @@ for key, spec in V.items():
     WT = None
     try:
         from trim import align, words as _w
-        al = align(f, text); ws = list(re.finditer(r"[A-Za-z0-9']+", text.replace('-', ' ')))
+        tx = text.replace('’', "'"); al = align(f, tx); ws = list(re.finditer(r"[A-Za-z0-9']+", tx.replace('-', ' ')))   # curly apostrophes (G5 week 1)
         if [a[0] for a in al] == [_w(m.group(0))[0] for m in ws]:
             WT = [(m.start(), a[1]) for m, a in zip(ws, al)]
     except SystemExit as e: print('  (no forced alignment:', e, ')')

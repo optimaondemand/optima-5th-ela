@@ -1,0 +1,174 @@
+{
+ "id": "g5-ela-wk01-checkin",
+ "title": "Week 1 Check-In · The Witch of Blackbird Pond",
+ "chapters": "Ch. 1–4",
+ "description": "This week you read Chapters 1–4 and met Kit. You worked on complete sentences, word parts, syllables and ship words. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 1",
+  "text": "Kit climbed back into the boat, dripping wet and laughing. She had the doll. Then she looked around, and she stopped laughing. Everyone was staring at her. Some of them looked angry.\nKit told them that her grandfather had taught her to swim when she was very small. That only made it worse. Nobody said another word, and the men pulled harder on the oars.\nKit pulled her cloak around her and tried to keep her teeth from chattering. Then she saw the little girl. The girl was holding her wet doll tight, and she was looking at Kit as if Kit were a hero.",
+  "cite": "Retold from The Witch of Blackbird Pond by Elizabeth George Speare, Chapter 1"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which one is a fragment?",
+   "options": [
+    "The fog lifted at last.",
+    "Behind the stack of old barrels.",
+    "Mercy smiled and shook her head.",
+    "The men rowed, and the boat moved."
+   ],
+   "answer": 1,
+   "status": "changed (the old answer began with an -ing phrase, which wasn’t taught)",
+   "from": "1.1–1.2 Grammar"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Fix this run-on sentence. Write it as two sentences, or join it with a comma and a joining word.",
+   "excerpt": "The storm ended the sailors cheered.",
+   "key": "The storm ended. The sailors cheered. OR The storm ended, and the sailors cheered.",
+   "status": "changed (new sentence)",
+   "from": "1.3 Grammar"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write one complete sentence about Kit. Tell who, and tell what she did.",
+   "key": "Any complete sentence about Kit with a subject and an action, a capital letter and an end mark.",
+   "status": "kept (plainer words)",
+   "from": "1.1–1.4 Grammar"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Break the word unbreakable into its prefix, base word and suffix.",
+   "key": "un / break / able",
+   "status": "changed (the old word was already worked out on the page)",
+   "from": "1.1–1.4 Morphology"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does fortification mean?",
+   "excerpt": "The soldiers stood on top of the fortification and watched for enemy ships.",
+   "options": [
+    "a tall church",
+    "a strong wall that protects a place",
+    "a small rowboat",
+    "a road into town"
+   ],
+   "answer": 1,
+   "status": "fixed (the old sentence was in quotation marks but isn’t in the book)",
+   "from": "1.1 Vocabulary"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word threshold in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses threshold for the place where you step into a house or room, with a clue. Ex.: She stopped on the threshold and wiped her feet before she came in.",
+   "status": "changed (deliberation wasn’t taught)",
+   "from": "1.3 Vocabulary"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Syllable Sort",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Look at the first syllable in each word. Write the two words that start with an open syllable. Then write the two that start with a closed syllable.",
+   "excerpt": "rabbit     tiger     basin     ribbon",
+   "key": "Open: tiger, basin. Closed: rabbit, ribbon.",
+   "status": "kept (one word changed)",
+   "from": "1.1 Spelling and word game"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How can you tell if a syllable is open or closed? Explain it in your own words.",
+   "key": "Open: ends in a vowel, and the vowel is long (says its name). Closed: ends in a consonant, and the vowel is short.",
+   "status": "kept (plainer words)",
+   "from": "1.1 Spelling"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "excerpt": "settlement     uncomfertable     disagreement",
+   "key": "uncomfortable",
+   "status": "changed (instinctively wasn’t taught)",
+   "from": "1.3 Morphology and Vocabulary"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How do the people in the boat act after Kit comes back with the doll? Use one detail from the passage.",
+   "key": "They’re shocked and angry. Any one: they stare, some look angry, nobody says another word, the men row harder.",
+   "status": "changed (new passage)",
+   "from": "1.1 Reading"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "What It Shows",
+   "type": "essay_question",
+   "points": 2,
+   "text": "What does this passage show you about Kit? What does it show you about the people in Connecticut? Use one detail for each.",
+   "key": "2 pts: something true about Kit with a detail (brave, kind or quick to act; she isn’t used to being judged) AND something true about the people with a detail (they don’t trust a girl who can swim; they don’t like anything different). 1 pt: only one side, or no details.",
+   "status": "changed (new passage; now compares two worlds)",
+   "from": "1.1 and 1.4 Reading; What Good Readers Do"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "In the model, a place causes a problem. Write your own sentence that works the same way.",
+   "excerpt": "The fog hid the rocks, and the captain had to guess.",
+   "key": "A sentence where something about a place causes a problem for someone. Ex.: The wind blew out the candle, and we couldn’t find the stairs.",
+   "status": "changed (the -ing pattern wasn’t taught; the question had no number)",
+   "from": "1.2 Read Like a Writer"
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "First Impression",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What is your first impression of Uncle Matthew’s house? Write 2 or 3 sentences. Give one detail from Chapter 3 or 4, and tell what it shows.",
+   "key": "States a first impression, gives a true detail from Ch. 3 or 4, and says what it shows. Ex.: It’s strict. Matthew makes Judith take off the blue dress. This shows that fancy clothes aren’t allowed there.",
+   "status": "changed (matches this week’s writing)",
+   "from": "1.2–1.3 Writer’s Workshop"
+  }
+ ]
+}

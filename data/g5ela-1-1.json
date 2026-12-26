@@ -1,0 +1,409 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Hi, I’m Mason. This year I’ll read along with you. Our first book starts on a ship in sixteen eighty-seven. A girl named Kit looks at America for the first time, and she isn’t impressed. Choose a reading lens before you meet her."
+  },
+  "words": {
+   "text": "A long word is really small pieces stuck together. Take the word unlucky. Luck is the base word. Add a y, and lucky means you have luck. Put un in front, and now you don’t. In Word Study today, find the base word first. The other pieces only change it."
+  },
+  "reading": {
+   "text": "Read Chapter 1 in your book. Kit does something kind, and people get angry. When you get there, stop and ask yourself why. What do they know that she doesn’t? Then come back for the Virtue Watch at the end of this tab."
+  },
+  "assignment": {
+   "text": "You have three questions about the chapter. Go back to the book and find the exact spot for each one. After that, you’ll stand on the deck and write as Kit. Alex will share some writing first, and ask you for help."
+  }
+ },
+ "hook": {
+  "q": "You move to a place you’ve never seen. What do you think you’d notice first?",
+  "options": [
+   {
+    "t": "How it looks",
+    "reply": "That’s the first thing Kit notices, too."
+   },
+   {
+    "t": "How it smells",
+    "reply": "Kit would understand. The ship she’s on smells terrible."
+   },
+   {
+    "t": "How people look at me",
+    "reply": "Kit finds out about that very quickly."
+   }
+  ],
+  "reveal": {
+   "line": "How does it look to you?",
+   "cite": "Nat, Chapter 1",
+   "then": "Nat asks Kit this about Connecticut. She doesn’t want to tell him the truth. Find out why when you read Chapter 1."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The setting of this book causes most of Kit’s problems. Watching it closely helps you see trouble coming."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll use this comma again when you write about the book."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the three words.",
+    "Tap See if you cracked it.",
+    "Sort the word parts.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "This book uses a lot of long words. Taking them apart helps you read them."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These five words are in Chapter 1. Knowing them first makes the ship easy to picture."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the three examples.",
+    "Tap Now check your thinking.",
+    "Tap what each one is."
+   ],
+   "why": "Readers get lost when a sentence is missing a piece or never stops."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Clap the words.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "When you know the kind of syllable, you know how the vowel sounds."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 1.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 1 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "A detail from the book shows your reader where your idea came from."
+  },
+  {
+   "match": "Writing Connection",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write as Kit in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Writing as Kit helps you see the harbor the way she does."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "conflict",
+   "in": "What Good Readers Do",
+   "meaning": "a problem or a fight between people, or inside one person"
+  }
+ ],
+ "virtue": {
+  "name": "compassion",
+  "kind": "sort",
+  "title": "Compassion or not?",
+  "intro": "Compassion means you notice that someone is hurting, and you do something kind about it. Read each moment from Chapter 1. Then tap your answer.",
+  "items": [
+   {
+    "t": "A little girl drops her doll in the harbor and cries. Kit jumps in to get it.",
+    "ok": true,
+    "why": "Kit sees how upset the girl is, and she does something about it right away."
+   },
+   {
+    "t": "The girl begs the grown-ups to turn the boat around. Nobody answers her.",
+    "ok": false,
+    "why": "They can hear her crying, but nobody helps."
+   },
+   {
+    "t": "Goodwife Cruff hits her daughter for making a fuss about the doll.",
+    "ok": false,
+    "why": "Her daughter is already sad. Hitting her only makes it worse."
+   },
+   {
+    "t": "John Holbrook comes to find Kit and says he’s sorry for the way everyone acted.",
+    "ok": true,
+    "why": "He knows she was treated badly, so he goes to her and says so."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "title": "Haul the Dolphin",
+  "sub": "This week’s word game · 6 pulls today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "When there’s no wind, a sailing ship can’t move. So sailors row ahead in a small boat, drop an anchor, and pull the ship up to it with a long rope. Each word you get right is one pull. By Day 4, you’ll reach Wethersfield.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Look at the gold syllable.",
+    "Tap what kind of syllable it is.",
+    "Tap Next pull."
+   ],
+   "why": "You’re using the same six kinds of syllables from Spelling, with new words."
+  },
+  "doneLine": "Come back tomorrow, and you’ll pull the ship farther up the river.",
+  "items": [
+   {
+    "w": "napkin",
+    "parts": [
+     "nap",
+     "kin"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed"
+    ],
+    "a": 1,
+    "yes": "Nap ends in p, and the a is short.",
+    "no": {
+     "0": "An open syllable ends in a vowel. What letter does nap end with?"
+    }
+   },
+   {
+    "w": "robot",
+    "parts": [
+     "ro",
+     "bot"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed"
+    ],
+    "a": 0,
+    "yes": "Ro ends in o, and the o says its name.",
+    "no": {
+     "1": "A closed syllable ends in a consonant. What’s the last letter of ro?"
+    }
+   },
+   {
+    "w": "velvet",
+    "parts": [
+     "vel",
+     "vet"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed"
+    ],
+    "a": 1,
+    "yes": "Vel ends in l, and the e is short.",
+    "no": {
+     "0": "Listen to the e in vel. Does it say its name?"
+    }
+   },
+   {
+    "w": "spider",
+    "parts": [
+     "spi",
+     "der"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed"
+    ],
+    "a": 0,
+    "yes": "Spi ends in i, and the i says its name.",
+    "no": {
+     "1": "Nothing comes after the i in spi. So is anything closing it?"
+    }
+   },
+   {
+    "w": "basket",
+    "parts": [
+     "bas",
+     "ket"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed"
+    ],
+    "a": 1,
+    "yes": "Bas ends in s, and the a is short.",
+    "no": {
+     "0": "Look at the end of bas. Is that letter a vowel?"
+    }
+   },
+   {
+    "w": "tulip",
+    "parts": [
+     "tu",
+     "lip"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed"
+    ],
+    "a": 0,
+    "yes": "Tu ends in u, and the u is long.",
+    "no": {
+     "1": "Tu stops right on the u. Is u a consonant?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/van-de-velde-calm.jpg",
+  "title": "Calm: Dutch Ships Coming to Anchor",
+  "alt": "A painting of tall wooden sailing ships with gray sails on smooth water, with small rowboats beside them.",
+  "look": "Willem van de Velde painted these Dutch ships about twenty years before Kit’s story. The small boats carry people between the ships and the shore. Kit’s ship has a boat like that, too. Watch for what happens in it.",
+  "lookBtn": "Tap to learn about these ships",
+  "creator": "Willem van de Velde the Younger",
+  "date": "about 1665–1670",
+  "license": "Public domain, via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Willem_van_de_Velde_(II)_-_Calm_-_Dutch_Ships_Coming_to_Anchor_-_WGA24523.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes as the family dog",
+   "doc": "Biscuit got to the new house. It was big. He was scared.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "We moved last summer. I’m writing about it as my dog, Biscuit. This is my first try."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Who’s talking here? It sounds like you’re watching Biscuit from across the street.",
+     "find": "Biscuit got to"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Right. Biscuit wouldn’t say Biscuit. I’ll say I. I jumped out of the car at the new house.",
+     "find": "Biscuit got to the new house.",
+     "text": "I jumped out of the car at the new house."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Big doesn’t tell me much. What would a dog notice first?",
+     "find": "It was big."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The smell! The grass smelled like somebody else’s dog.",
+     "find": "It was big.",
+     "text": "The grass smelled like somebody else’s dog."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I can show he’s scared. I pressed against Alex’s leg and didn’t move.",
+     "find": "He was scared.",
+     "text": "I pressed against Alex’s leg and didn’t move."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You never used the word scared, and I still know. A dog who won’t leave your leg is scared.",
+     "find": "pressed against Alex’s leg"
+    }
+   ],
+   "end": "Now it’s your turn. Stand on the deck and look out as Kit.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you start with?",
+    "opts": [
+     {
+      "t": "What Kit sees",
+      "reply": "Good. Look back at Chapter 1. What does the shore look like to her?"
+     },
+     {
+      "t": "What Kit smells or hears",
+      "reply": "I like that. There’s one smell on that ship she can’t stand."
+     },
+     {
+      "t": "How Kit feels",
+      "reply": "Okay. Then add what she sees that makes her feel that way."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Close your eyes and pretend you’re on the deck. What’s the first thing you see?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is Goldilocks talking as herself?",
+    "opts": [
+     {
+      "t": "I took one bite, and the porridge burned my tongue.",
+      "ok": true,
+      "why": "She says I, and you can feel the hot porridge."
+     },
+     {
+      "t": "Goldilocks tasted the porridge, and it was hot.",
+      "ok": false,
+      "why": "That’s someone else telling about her. If she were talking, she wouldn’t say her own name."
+     },
+     {
+      "t": "She thinks the porridge is too hot.",
+      "ok": false,
+      "why": "She means we’re watching from outside. Look for the word I."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Kit sees Connecticut",
+   "items": [
+    "I wrote as Kit, using I.",
+    "I used one detail from Chapter 1.",
+    "I told what she sees, hears, smells or feels."
+   ],
+   "next": "Next time, you’ll write your own first impression of Kit’s new world.",
+   "min": 40
+  }
+ }
+}
