@@ -868,3 +868,6 @@ mark.g5w-sw { background: transparent; border-bottom: 3px dotted #3B6EA5; cursor
 .gx-fill .fillin-input.correct{border:2px solid #4CAF50;background:#E8F5E9;color:#1B5E20}.gx-fill .fillin-input.wrong{border-color:#E57373;background:#FFEBEE}
 .gx-fill .fillin-check-btn{display:block;margin:14px auto 0;padding:12px 26px;background:#6B4F9A;color:#fff;border:0;border-radius:24px;font-size:17px;font-weight:800;cursor:pointer}
 @media(max-width:480px){.os-bar{flex-wrap:wrap}.os-bar .os-next{margin-left:auto}}
+/* Back to Top: a small round arrow, so it never covers the Next button (Dec 26 2026) */
+html.g5-top .back-to-top { width: 40px; height: 40px; min-width: 0; padding: 0; right: 6px; border-radius: 50%; font-size: 0; }
+html.g5-top .back-to-top::before { content: '\25B2'; font-size: 17px; line-height: 1; }

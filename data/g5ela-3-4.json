@@ -1,0 +1,387 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "There’s a party tonight, and somebody’s heart is going to break. I wanted to yell at the page when I read this one. Read a poem about missing the sea, and then get ready to know something that Judith doesn’t."
+  },
+  "words": {
+   "text": "Try this. The floor squeaked. He froze. Now this. The floor squeaked. He freezes. The second one loses you, and it isn’t scary anymore. You’re busy wondering when it happened. That’s why tense matters. It keeps your reader inside the story with you."
+  },
+  "reading": {
+   "text": "Read Chapter 13. When John goes to speak to Uncle Matthew, slow down and read every word. It all happens in less than a minute. After that, go to the Virtue Watch and pick the bravest moment of the whole week."
+  },
+  "assignment": {
+   "text": "For the third question, flip back through all five chapters. Which moment made you hold your breath? You can use the same one for your writing. Alex is explaining how a movie closet can be scary, so you can start there."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "When you know more than the characters do, the author did that on purpose."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Almost everybody writes should of at least once."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "The speaker misses the sea, and Kit might, too."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look for the root.",
+    "Match the word to its meaning.",
+    "Explain one out loud."
+   ],
+   "why": "Even when a root is hiding, you can find it."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all four words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These words tell you how Kit feels about her future."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the two examples.",
+    "Tap the best answer.",
+    "Explain it out loud."
+   ],
+   "why": "You’ll stay in one tense when you write today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the base word.",
+    "Type the -ive word.",
+    "Tap Check My Work."
+   ],
+   "why": "All three rules are here."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 13.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 13 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at the week."
+   ],
+   "why": "Question 3 helps you get ready to write."
+  },
+  {
+   "match": "Writing Connection",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Explain one moment in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Once you see how an author does it, you can do it, too."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "tension",
+   "meaning": "the feeling that something is about to go wrong"
+  }
+ ],
+ "virtue": {
+  "name": "courage",
+  "kind": "best",
+  "title": "Courage this week",
+  "intro": "You’ve watched for courage in five chapters. Here are three moments from Chapter 13. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "John warns Kit about visiting a “witch.” Kit tells him plainly that Hannah is her friend."
+   },
+   {
+    "t": "Mercy’s heart is breaking. She walks over with her head up and tells Judith and John she’s glad."
+   },
+   {
+    "t": "William wants to talk to Uncle Matthew about marriage. Kit asks him to wait."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "thatch",
+  "icon": "🏠",
+  "unit": [
+   "bundle",
+   "bundles"
+  ],
+  "allDone": "That’s all of today’s thatch.",
+  "aria": "A small house with a bare roof. Each right answer adds a bundle of thatch.",
+  "title": "Thatch the Roof",
+  "sub": "This week’s word game · the last 6 bundles",
+  "after": "Spelling",
+  "total": 24,
+  "look": "This is the top of the roof. Kit and Nat sat right about here and looked at the river.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letter.",
+    "Tap the right spelling.",
+    "Tap Next bundle."
+   ],
+   "why": "You’re using the -ive rule with new words."
+  },
+  "ask": "Add -ive. Which spelling is right?",
+  "doneLine": "If you’ve done all four days, the roof is finished, and Hannah’s house is dry.",
+  "items": [
+   {
+    "show": "persuade + ive",
+    "full": "persuasive",
+    "opts": [
+     "persuadive",
+     "persuasive",
+     "persuaisive"
+    ],
+    "a": 1,
+    "yes": "Persuade, persuasion, persuasive.",
+    "no": {
+     "0": "Think of the word persuasion. What happened to the d?",
+     "2": "Persuasion has only u-a there. No i."
+    }
+   },
+   {
+    "show": "impress + ive",
+    "full": "impressive",
+    "opts": [
+     "impressive",
+     "impresive",
+     "impressative"
+    ],
+    "a": 0,
+    "yes": "Impress ends in s. Just add -ive.",
+    "no": {
+     "1": "Count the s’s in impress.",
+     "2": "That one grew an extra syllable."
+    }
+   },
+   {
+    "show": "relate + ive",
+    "full": "relative",
+    "opts": [
+     "relateive",
+     "relitive",
+     "relative"
+    ],
+    "a": 2,
+    "yes": "Drop the silent e. Then add -ive.",
+    "no": {
+     "0": "Take the silent e off first.",
+     "1": "Look at the middle. Relate has an a there."
+    }
+   },
+   {
+    "show": "receive + ive",
+    "full": "receptive",
+    "opts": [
+     "receiveive",
+     "receptive",
+     "receivive"
+    ],
+    "a": 1,
+    "yes": "Receive, reception, receptive.",
+    "no": {
+     "0": "That’s a lot of v’s. Think of the word reception.",
+     "2": "Think of the word reception. How does the ending change?"
+    }
+   },
+   {
+    "show": "prevent + ive",
+    "full": "preventive",
+    "opts": [
+     "preventive",
+     "preventeive",
+     "prevenive"
+    ],
+    "a": 0,
+    "yes": "Prevent ends in t. Just add -ive.",
+    "no": {
+     "1": "Where did that extra e come from?",
+     "2": "You lost a letter from prevent."
+    }
+   },
+   {
+    "show": "expand + ive",
+    "full": "expansive",
+    "opts": [
+     "expandive",
+     "expantive",
+     "expansive"
+    ],
+    "a": 2,
+    "yes": "Expand, expansion, expansive.",
+    "no": {
+     "0": "Think of the word expansion. What happened to the d?",
+     "1": "You’re close. Is it a t or an s in expansion?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/johnson-husking-bee.jpg",
+  "title": "Husking Bee, Island of Nantucket",
+  "alt": "A wide painting of a long double line of people sitting in a yellow field full of corn stalks, with barns and haystacks behind them.",
+  "look": "Eastman Johnson painted this husking bee in 1876. It’s outdoors, and the one in the book is in a barn at night, but the work is the same. The people sit in two long rows and peel corn together. Look at how close they’re sitting. What do you think they’re talking about?",
+  "lookBtn": "Tap to learn about this party",
+  "creator": "Eastman Johnson",
+  "date": "1876",
+  "license": "Public domain (Art Institute of Chicago, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Eastman_Johnson_-_Husking_Bee,_Island_of_Nantucket_-_1922.444_-_Art_Institute_of_Chicago.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex studies a scary movie",
+   "doc": "In the movie there was a scary part with a closet. It was really good.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m explaining how a movie scared me. It’s about a boy and his closet."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good doesn’t tell me how they did it. What did the movie show you?",
+     "find": "It was really good."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It showed the doorknob turning. Really slowly.",
+     "find": "In the movie there was a scary part with a closet. It was really good.",
+     "text": "In the closet scene, the movie shows the doorknob turning slowly."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And what didn’t it show you?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Who was turning it! We never saw.",
+     "find": "turning slowly.",
+     "text": " It doesn’t show who is turning it."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "So I kept thinking the boy should run.",
+     "find": "who is turning it.",
+     "text": " The viewer wants to tell the boy to run."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know what they showed, what they hid and what it did to you. That’s all three parts.",
+     "find": "It doesn’t show who is turning it."
+    }
+   ],
+   "end": "Now it’s your turn. Find the moment that made you hold your breath.",
+   "ask": {
+    "who": "writer",
+    "q": "Which moment will you choose?",
+    "opts": [
+     {
+      "t": "The school play",
+      "reply": "Good. When did you first think it would go wrong?"
+     },
+     {
+      "t": "John in the doorway",
+      "reply": "That one hurts. What do we know that Judith doesn’t?"
+     },
+     {
+      "t": "The walk home with Nat",
+      "reply": "Look at how happy Kit is right before it. Why did Speare do that?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Which part made you say oh no? Use that one."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "How does the author build tension in Cinderella?",
+    "opts": [
+     {
+      "t": "Cinderella goes to a ball and dances.",
+      "ok": false,
+      "why": "That’s what happens. How does the author make you worry?"
+     },
+     {
+      "t": "The author keeps telling us how close it is to midnight, so we worry she won’t leave in time.",
+      "ok": true,
+      "why": "It names the move, and it tells what the move does to you."
+     },
+     {
+      "t": "It is a very exciting story.",
+      "ok": false,
+      "why": "That’s how you feel. What did the author do to cause it?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "How Speare builds tension",
+   "items": [
+    "I named one moment and its chapter.",
+    "I told what Speare shows or hides.",
+    "I told what it makes a reader worry about."
+   ],
+   "next": "Next week, you’ll spend all four days on one paragraph about how a character sees things.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "3.3",
+    "title": "A tense scene, revised"
+   }
+  ]
+ }
+}

@@ -22,6 +22,9 @@ def F(*c): return ['ELA.K12.' + x if x.startswith('EE') else 'ELA.5.' + x for x 
 #            WGRD + reading blocks        thinking / response blocks         writing blocks
 WEEKS = {
   1: dict(read=F('R.1.1'),          think=F('R.1.1'),                    write=F('C.1.2')),   # Semester 1 refresh (Dec 26 2026)
+  2: dict(read=F('R.1.3'),          think=F('R.1.3'),                    write=F('C.1.2')),
+  3: dict(read=F('R.1.1'),          think=F('R.1.1', 'EE.1.1'),          write=F('C.1.2', 'C.1.3')),
+  4: dict(read=F('R.1.3'),          think=F('R.1.3', 'EE.1.1'),          write=F('C.1.4', 'C.1.5')),
  17: dict(read=F('C.1.2'),          think=F('C.1.2'),                    write=F('C.1.2', 'C.1.5')),   # Writer's Bridge: mentor-text story week, no novel
  18: dict(read=F('R.1.3'),          think=F('R.1.3'),                    write=F('C.1.2')),
  19: dict(read=F('R.1.3'),          think=F('R.1.3', 'EE.1.1'),          write=F('C.1.2')),
@@ -39,7 +42,7 @@ WEEKS = {
  31: dict(read=F('R.3.3', 'R.2.4'), think=F('R.3.3', 'R.2.4', 'EE.1.1'), write=F('C.1.3', 'C.1.5')),
  32: dict(read=F('EE.1.1'),         think=F('EE.1.1', 'C.1.5'),          write=F('C.1.5')),   # bar has no R code; synthesis = cite evidence across texts
 }
-CHECKIN_Q = {(1, 5): F('V.1.3'), (19, 5): F('V.1.3'), (20, 5): F('V.1.3'), (21, 5): F('V.1.3'), (22, 5): F('V.1.3'), (23, 5): F('V.1.3'), (24, 5): F('V.1.3'), (25, 5): F('V.1.3'), (26, 5): F('V.1.3'), (27, 5): F('V.1.3'), (27, 13): F('R.1.4'), (28, 6): F('V.1.3'), (28, 13): F('R.1.4'), (29, 6): F('V.1.3'), (29, 13): F('R.1.4'), (30, 6): F('V.1.3'), (30, 13): F('R.1.4'), (31, 12): F('R.1.4'), (32, 10): F('EE.1.1'), (32, 11): F('EE.1.1'), (32, 12): F('EE.1.1'), (32, 13): F('R.1.4')}   # Q5 is a context-clue item each week
+CHECKIN_Q = {(1, 5): F('V.1.3'), (2, 5): F('V.1.3'), (3, 5): F('V.1.3'), (4, 5): F('V.1.3'), (19, 5): F('V.1.3'), (20, 5): F('V.1.3'), (21, 5): F('V.1.3'), (22, 5): F('V.1.3'), (23, 5): F('V.1.3'), (24, 5): F('V.1.3'), (25, 5): F('V.1.3'), (26, 5): F('V.1.3'), (27, 5): F('V.1.3'), (27, 13): F('R.1.4'), (28, 6): F('V.1.3'), (28, 13): F('R.1.4'), (29, 6): F('V.1.3'), (29, 13): F('R.1.4'), (30, 6): F('V.1.3'), (30, 13): F('R.1.4'), (31, 12): F('R.1.4'), (32, 10): F('EE.1.1'), (32, 11): F('EE.1.1'), (32, 12): F('EE.1.1'), (32, 13): F('R.1.4')}   # Q5 is a context-clue item each week
 
 def rule(t, tab, W, bar):
     t = t.lower()

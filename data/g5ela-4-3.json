@@ -1,0 +1,371 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Has anyone ever told you “I’m fine” when they weren’t? People do that a lot in this chapter. The narrator won’t let them get away with it, though. Fix some talking first, pick a lens, and then listen for what they aren’t saying."
+  },
+  "words": {
+   "text": "Say procession and reaction. The endings sound the same, and they’re spelled two ways. Your ear can’t help you here, so use your eyes. Take off the ending and look at the base word. Does it end in t? In d? In s? That’s the clue you need."
+  },
+  "reading": {
+   "text": "Read Chapter 16. It has pumpkins and a prank, and then it gets very quiet and cozy. Enjoy that part. I read it slowly, because I knew it wouldn’t last. The Virtue Watch at the end of this tab is about Kit and Nat."
+  },
+  "assignment": {
+   "text": "For the first question, don’t believe everything Nat says. Then go to Writer’s Workshop, where your draft is already in the box. Today you’ll let somebody else have a turn. Alex is starting to feel sorry for Jack’s mom now."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The narrator can tell you things the characters won’t."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Your and you’re sound the same, so check them every time."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Decide if it’s an action or a thing.",
+    "Type the word that fits.",
+    "Tap Check My Work.",
+    "Try one out loud."
+   ],
+   "why": "If you can use the word, you know it."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read today’s words.",
+    "Type the word that fits.",
+    "Tap Check My Work."
+   ],
+   "why": "These words are about getting caught."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the four rules.",
+    "Tap where the new paragraph starts.",
+    "Write two lines in your journal."
+   ],
+   "why": "New lines keep your reader from getting mixed up."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the rule.",
+    "Tap the right spelling.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Now you’re the one building the words."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 16.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 16 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re comparing what people say with what’s true."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Adding the other side makes your point stronger."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "narrator",
+   "meaning": "the voice that tells the story"
+  }
+ ],
+ "virtue": {
+  "name": "loyalty",
+  "kind": "meter",
+  "title": "How much loyalty?",
+  "intro": "",
+  "moment": "The whole town is looking at Nat in the stocks. It’s no place for a girl alone. He tells Kit to get away. She walks closer and asks if there’s anything she can do.",
+  "ask": "How much loyalty does Kit show here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as she can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I’d put it at a lot. She knows people will talk about her, and she goes anyway. I didn’t go all the way up, because she gets mad and leaves when he teases her. Then again, he’s trying to protect her, too. They’re both being loyal, and they’re both bad at saying so."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "lanterns",
+  "icon": "🎃",
+  "unit": [
+   "window",
+   "windows"
+  ],
+  "allDone": "That’s all of today’s windows.",
+  "aria": "A big wooden house at night with dark window frames. Each right answer lights a pumpkin lantern in one of them.",
+  "title": "Light the Windows",
+  "sub": "This week’s word game · 6 windows today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Row three. By now you may be able to tell just by looking. Check the base word anyway.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letters.",
+    "Tap the right spelling.",
+    "Tap Next window."
+   ],
+   "why": "You’re using the -tion and -sion rule with new words."
+  },
+  "ask": "Turn it into the name of a thing. Which spelling is right?",
+  "doneLine": "Only one row is left in the dark.",
+  "items": [
+   {
+    "show": "subtract → ?",
+    "full": "subtraction",
+    "opts": [
+     "subtraction",
+     "subtracsion"
+    ],
+    "a": 0,
+    "yes": "Subtract ends in t, so it takes -tion.",
+    "no": {
+     "1": "Look at the last letter of subtract."
+    }
+   },
+   {
+    "show": "intrude → ?",
+    "full": "intrusion",
+    "opts": [
+     "intrution",
+     "intrusion"
+    ],
+    "a": 1,
+    "yes": "Intrude ends in de, so it takes -sion.",
+    "no": {
+     "0": "Look at the last two letters of intrude."
+    }
+   },
+   {
+    "show": "illustrate → ?",
+    "full": "illustration",
+    "opts": [
+     "illustration",
+     "illustrasion"
+    ],
+    "a": 0,
+    "yes": "Illustrate ends in te, so it takes -tion.",
+    "no": {
+     "1": "Look at the last two letters of illustrate."
+    }
+   },
+   {
+    "show": "profess → ?",
+    "full": "profession",
+    "opts": [
+     "profetion",
+     "profession"
+    ],
+    "a": 1,
+    "yes": "Profess ends in ss, so it takes -sion.",
+    "no": {
+     "0": "Look at the last two letters of profess. Do they stay?"
+    }
+   },
+   {
+    "show": "suspend → ?",
+    "full": "suspension",
+    "opts": [
+     "suspension",
+     "suspention"
+    ],
+    "a": 0,
+    "yes": "Suspend ends in d, so it takes -sion.",
+    "no": {
+     "1": "Look at the last letter of suspend. Think of expand."
+    }
+   },
+   {
+    "show": "migrate → ?",
+    "full": "migration",
+    "opts": [
+     "migrasion",
+     "migration"
+    ],
+    "a": 1,
+    "yes": "Migrate ends in te, so it takes -tion.",
+    "no": {
+     "0": "Look at the last two letters of migrate."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/hogarth-stocks.jpg",
+  "title": "Hudibras in Tribulation",
+  "alt": "An old black-and-white print of two men sitting with their legs locked in heavy wooden boards while a crowd of people looks at them.",
+  "look": "William Hogarth made this print in England in 1726. It’s a scene from a funny poem, and it shows what the stocks looked like. The boards lock around a person’s legs. The worst part was the crowd. Look at all the people who came to stare.",
+  "lookBtn": "Tap to learn about the stocks",
+  "creator": "William Hogarth",
+  "date": "1726",
+  "license": "Public domain (British Museum, via Wikimedia Commons); cropped",
+  "url": "https://commons.wikimedia.org/wiki/File:Hudibras_in_Tribulation_(BM_1847,0508.13).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex checks each sentence",
+   "doc": "When Jack comes home without the cow, his mother sees five beans and nothing else. She is scared because they have no food. She throws the beans out the window. To her, that cow was their last chance. Jack sees magic. She sees an empty table.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I already have the other side. Jack sees magic. So am I done?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’re close. Look at this one. Does it show she’s scared, or tell me?",
+     "find": "She is scared because they have no food."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It tells. I could say what’s in the cupboard.",
+     "find": "She is scared because they have no food.",
+     "text": "The cupboard is empty, and so is the barn."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That gave me a chill. Now check your proof. How does she throw them?",
+     "find": "She throws the beans out the window."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Hard! Without even looking.",
+     "find": "She throws the beans out the window.",
+     "text": "She throws the beans out the window without even looking where they land."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Read it to me from the top."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It’s better. I kind of want to give her a hug."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s how you know it worked. You used to think she was just a mean mom.",
+     "find": "an empty table"
+    }
+   ],
+   "end": "Now it’s your turn. Your draft is waiting in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What does your draft need?",
+    "opts": [
+     {
+      "t": "The other side",
+      "reply": "Who else was there? Write one sentence about how that person saw it."
+     },
+     {
+      "t": "More showing",
+      "reply": "Find a feeling word like sad or mad. Swap it for something they do or see."
+     },
+     {
+      "t": "Better proof",
+      "reply": "Go back to the chapter and look at the exact words. Is there a detail you missed?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it out loud. Stop at the first sentence that sounds flat, and start there."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "To the wolf, the brick house is a problem. Which sentence adds the other side?",
+    "opts": [
+     {
+      "t": "To the third pig, it’s the smartest thing he ever built.",
+      "ok": true,
+      "why": "It’s the same house, and he feels completely different about it."
+     },
+     {
+      "t": "The wolf is very angry about the house.",
+      "ok": false,
+      "why": "That’s still the wolf. Who else has feelings about this house?"
+     },
+     {
+      "t": "The house is made of red bricks.",
+      "ok": false,
+      "why": "That’s a fact about the house. How does somebody else see it?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A perspective paragraph, revised",
+   "items": [
+    "I added how someone else sees it.",
+    "I changed one sentence from telling to showing.",
+    "I made my changes right in the box."
+   ],
+   "next": "Next time, you’ll fix the small things and turn it in.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "4.2",
+    "title": "A perspective paragraph"
+   }
+  ],
+  "fill": true
+ }
+}

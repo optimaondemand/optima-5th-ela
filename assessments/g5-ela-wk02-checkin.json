@@ -1,0 +1,175 @@
+{
+ "id": "g5-ela-wk02-checkin",
+ "title": "Week 2 Check-In · The Witch of Blackbird Pond",
+ "chapters": "Ch. 5–8",
+ "description": "This week you read Chapters 5–8. You worked on what characters are like, prefixes that mean not, the schwa sound, and joining sentences. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 8",
+  "text": "Kit was in a bad mood. She had chores all morning, and now she had to pull weeds all afternoon. She walked behind Judith and didn’t say a word.\nThen the trees ended, and Kit stopped. Green grass went on and on, all the way to the sky. Nobody was scolding. Nobody was even there. Kit thought of the ocean back home.\nJudith told her to hurry up. The field was farther on. Kit followed her, but she kept looking back. She made up her mind to come here again someday, by herself.",
+  "cite": "Retold from The Witch of Blackbird Pond by Elizabeth George Speare, Chapter 8"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence has a compound subject?",
+   "options": [
+    "The goat kicked the bucket and ran.",
+    "The goat and the pig got out of the barn.",
+    "The gate was wide open.",
+    "The farmer whistled and waited."
+   ],
+   "answer": 1,
+   "from": "2.1–2.2 Grammar",
+   "status": "changed (new sentences)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Join Them",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Join these into one sentence with a compound predicate.",
+   "excerpt": "The boy climbed the wall. The boy waved to us.",
+   "key": "The boy climbed the wall and waved to us.",
+   "from": "2.2–2.4 Grammar",
+   "status": "changed (new sentences)"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write one sentence about Kit and Judith. Give it a compound subject.",
+   "key": "One complete sentence with Kit and Judith (or both names joined with and) as the subject. Ex.: Kit and Judith weeded the onions.",
+   "from": "2.1–2.4 Grammar",
+   "status": "changed (plainer words)"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Add the prefix that means not to each word. Use in-, im-, il- or ir-.",
+   "key": "inaccurate, impractical, irrelevant",
+   "from": "2.1–2.4 Morphology",
+   "status": "changed (the old question tested -ation, which wasn’t taught)",
+   "excerpt": "accurate     practical     relevant"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does conspicuous mean?",
+   "excerpt": "The bright orange tent was so conspicuous in the green woods that we found it right away.",
+   "options": [
+    "easy to notice",
+    "very small",
+    "brand new",
+    "hard to open"
+   ],
+   "answer": 0,
+   "from": "2.2 Vocabulary",
+   "status": "fixed (the old sentence wasn’t in the book)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word endure in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses endure to mean put up with something hard, with a clue. Ex.: She had to endure the long, cold walk home without her coat.",
+   "from": "2.1 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Missing Letter",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Each word is missing the letter that says uh. Write all three words the right way.",
+   "key": "lemon, sudden, extra",
+   "from": "2.1–2.2 Spelling and word game",
+   "status": "changed (new words)",
+   "excerpt": "lem_n     sudd_n     extr_"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What is a schwa, and why does it make words hard to spell? Explain it in your own words.",
+   "key": "A schwa is the uh sound in a soft beat. Any vowel can make it, so you can’t hear which letter to write.",
+   "from": "2.1–2.3 Spelling",
+   "status": "kept (plainer words)"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "president",
+   "from": "2.3 word game",
+   "status": "changed (new words)",
+   "excerpt": "celebrate     presadent     memory"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does Kit do that shows how much she likes this place? Use one detail from the passage.",
+   "key": "Any one: she stops, she keeps looking back, she decides to come again by herself.",
+   "from": "2.4 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "How She Changes",
+   "type": "essay_question",
+   "points": 2,
+   "text": "How does Kit feel at the start of the passage? How does she feel at the end? Use one detail for each.",
+   "key": "2 pts: a feeling at the start with a detail (cross or tired: she won’t talk, more chores) AND a feeling at the end with a detail (happy or hopeful: she looks back, she plans to return). 1 pt: only one side, or no details.",
+   "from": "2.3–2.4 Reading; What Good Readers Do",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model uses two actions to show what someone is like. It never says the trait. Write your own sentence that works the same way.",
+   "key": "One sentence with two actions by one person that show a trait without naming it. Ex.: Sam gave away his mittens and put his hands in his pockets.",
+   "from": "2.2 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "Lena counted the money twice and hid the jar."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Name a Trait",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Choose one character from Chapters 5 to 8. Name one trait, and prove it with a detail from the book. Write 2 or 3 sentences.",
+   "key": "Names a trait, gives a true detail from Ch. 5–8 and tells what it shows. Ex.: Mercy is wise. She stops an argument by asking John to read. This shows she knows how to calm people down.",
+   "from": "2.2–2.3 Writer’s Workshop",
+   "status": "changed (matches this week’s writing)"
+  }
+ ]
+}

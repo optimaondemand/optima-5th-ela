@@ -2,7 +2,7 @@
 """Builders for the Semester 1 refresh (weeks 1-17). A week's words live in tools/g5sparkle/wkNN.py; this file only knows markup.
 Reads the pre-sparkle page from git (or a folder), keeps its head, banner, tabs and scripts, and writes new tab panels:
 exactly 5 graded boxes, page games with a reason on every wrong tap, the Writer's Workshop routine, one gather list."""
-import html, io, json, re, subprocess, sys
+import html, io, json, os, re, subprocess, sys
 
 def esc(t): return html.escape(t, quote=False)
 def att(t): return html.escape(t, quote=True)
@@ -21,7 +21,14 @@ def ACT(color, num, title, sub, body):
     if num in ('1', '2', '3', '4') and body.startswith('      <p>'): body = SEC(sub) + body
     return ('  <div class="activity %s">\n    <div class="activity-head"><div class="activity-num">%s</div><div style="flex:1;"><div class="activity-title">%s</div><div class="activity-sub">%s</div></div></div>\n'
     '    <div class="activity-body">\n%s    </div>\n  </div>\n\n') % (color, num, title, sub, body)
+LABELS = {'Complete sentence', 'Open', 'Closed', 'Vowel team', 'Consonant-le', 'Compound subject', 'It needs a capital letter'}
+_turn = {'pick': 0, 'guess': 0}
+def spread(kind, opts, right):   # the right answer must not always come first
+    if len(opts) != 3 or not right(opts[0]): return list(opts)
+    k = (1, 2, 0)[_turn[kind] % 3]; _turn[kind] += 1
+    r = list(opts[1:]); r.insert(k, opts[0]); return r
 def PICK(q, *opts):
+    if ' · ' not in q and not any(o[0] in LABELS or o[0][0] == '-' or o[0][-1] == '-' for o in opts): opts = spread('pick', opts, lambda o: o[1])
     assert sum(1 for o in opts if o[1]) == 1 and all(len(o[2]) > 12 for o in opts), q
     return '        <div class="gx-pick" id="%s">\n          <p class="gx-q">%s</p>\n          <div class="gx-opts">%s</div>\n          <p class="gx-fb" aria-live="polite"></p>\n        </div>\n' % (
         nid('p'), q, ''.join('<button type="button" class="gx-opt" data-ok="%d" data-why="%s">%s</button>' % (1 if ok else 0, att(why), esc(t)) for t, ok, why in opts))
@@ -58,11 +65,12 @@ def DOL(model, taps, fix, right, note):
         return x.group(0) if why is None else '<span class="dol-highlight-word" onclick="dolWordClick(this,\'%s\')">%s</span>' % (att(why.replace("'", '’')), x.group(0))
     m = re.sub('|'.join(r'(?<!\w)' + re.escape(w) for w in sorted(taps, key=len, reverse=True)), tap, m)
     assert not left, left
+    m = m.replace('\n', '<br>')
     lab = '      <p style="font-size:16px;color:#5B6785;font-weight:800;margin:%s 0 6px;">%s</p>\n'
     return (lab % ('0', 'Sentence 1: the correct model') + P('Tap each gold word to see why it’s right.') +
         '      <div class="dol-gold"><div class="dol-model-sentence" id="dolModel">%s</div><div class="dol-explanation" id="dolExplanation"></div></div>\n' % m +
         lab % ('16px', 'Sentence 2: fix it') + '      <div class="task-box" style="background:none;border:0;padding:0;margin:0;">\n        <p>Find the mistakes. Type the sentence the right way.</p>\n        <div class="dol-fix-sentence">%s</div>\n' % esc(fix) +
-        '        <button class="dol-check-btn" onclick="document.getElementById(\'dolAns\').classList.toggle(\'show\')">🔍 Check My Work</button>\n        <div class="dol-answer" id="dolAns"><p><strong>Corrected:</strong> %s</p><p>%s</p></div>\n      </div>\n' % (esc(right), note))
+        '        <button class="dol-check-btn" onclick="document.getElementById(\'dolAns\').classList.toggle(\'show\')">🔍 Check My Work</button>\n        <div class="dol-answer" id="dolAns"><p><strong>Corrected:</strong> %s</p><p>%s</p></div>\n      </div>\n' % (esc(right).replace('\n', '<br>'), note))
 def WGRD(intro, lenses, sub): return ACT('bl-plum', '📚', 'What Good Readers Do', sub, P(intro) + KC('🔍 How to Do It', '<ol style="margin:6px 0 6px 20px;">%s</ol>' % ''.join('<li><strong>%s:</strong> %s</li>' % l for l in lenses)))
 def POEM(title, by, lines, q): return ACT('bl-gold', '🪶', 'Poetry Corner', 'A poem to notice and wonder about',
     CALL('Read the poem two times. Read it out loud the second time.', '🎧') + '      <div class="poem-block" style="background:#FFFBF2;border-left:5px solid #C7922C;border-radius:10px;padding:16px 20px;">\n        <p style="font:700 20px \'Libre Baskerville\',Georgia,serif;margin:0;">%s</p>\n        <p style="margin:2px 0 10px;">%s</p>\n        <p style="font:18px/1.8 \'Libre Baskerville\',Georgia,serif;margin:0;">%s</p>\n      </div>\n' % (title, by, '<br>'.join(lines)) +
@@ -109,7 +117,9 @@ def M(who, act, say, find=None, text=None):
 def A(act, say, find=None, text=None): return M('writer', act, say, find, text)
 def G(act, say, find=None, text=None): return M('guide', act, say, find, text)
 def ASK(q, *o): return dict(who='writer', q=q, opts=[dict(t=t, reply=r) for t, r in o])
-def GUESS(q, *o): return dict(q=q, opts=[dict(t=t, ok=ok, why=w) for t, ok, w in o])
+def GUESS(q, *o):
+    o = spread('guess', o, lambda x: x[1])
+    return dict(q=q, opts=[dict(t=t, ok=ok, why=w) for t, ok, w in o])
 
 # ---- the assignment tab's fixed parts
 def FINISH(checks): return '''  <div class="gathered-card">
@@ -162,9 +172,14 @@ def build(src, dst, L):
     for tab in ('assignment', 'reading', 'words', 'warmup'):
         i, j = panel_span(s, tab)
         body = L['panels'][tab]
+        v = s[i:j].find('<div class="video-placeholder-wrap">')
+        if v >= 0: body = s[i:j][v:balanced(s[i:j], v)] + '\n\n' + body   # the teacher's video slot stays where it was
         body = re.sub(r'(\n      </div>\n)(      <div class="spotter-game">)', lambda m: m.group(1) + SEC('Try the next ones') + m.group(2), body)  # one short step at a time
         if tab == 'reading': body = '  ' + tracker + '\n\n' + body
         s = s[:i] + '<div class="tab-panel%s" id="tab-%s">\n\n%s</div>' % (' active' if tab == 'warmup' else '', tab, body) + s[j:]
+    if L.get('objs'):
+        o = list(re.finditer(r'(<div class="obj-line">.*?<strong>[^<]*</strong>)(.*?)(</span></div>)', s, re.S)); assert len(o) == len(L['objs']), len(o)
+        for m, t in reversed(list(zip(o, L['objs']))): s = s[:m.start(2)] + ' ' + t + s[m.end(2):]
     q, who = L['quote']
     s, n = re.subn(r'(<div class="quote-strip-text">).*?(</div>)', lambda m: m.group(1) + '“' + q + '”' + m.group(2), s, count=1, flags=re.S); assert n == 1, 'quote'
     s, n = re.subn(r'(<div class="quote-strip-(?:source|attr|cite)[^"]*">).*?(</div>)', lambda m: m.group(1) + who + m.group(2), s, count=1, flags=re.S); assert n == 1, 'quote source'
@@ -182,3 +197,36 @@ def build(src, dst, L):
     allids = re.findall(r'\bid="([^"]+)"', body); dup = {x for x in allids if allids.count(x) > 1}; assert not dup, dup
     open(dst, 'w', encoding='utf8', newline='').write(s.replace('\n', '\r\n') if crlf else s)
     return s
+
+# ---- shared week runner (week 2 on)
+WLENS = ['Read the three lenses.', 'Tap the one you will use today.', 'Keep it in mind as you read. You will use it at the end.']
+C = 'https://commons.wikimedia.org/wiki/File:'
+def ART(f, title, alt, look, btn, who, date, lic, url): return dict(tab='top', file='assets/art/witch/' + f, title=title, alt=alt, look=look, lookBtn=btn, creator=who, date=date, license=lic, url=C + url)
+def HOW(m, do, why=None):
+    d = dict(match=m, do=do)
+    if why: d['why'] = why
+    return d
+def HREAD(ch): return HOW('Chapter Introduction', ['Read the chapter introduction below.', 'Open your book and read %s.' % ch, 'Then do the Virtue Watch at the end of this tab.'])
+def HDOL(why): return HOW('Daily Oral Language', ['Tap each gold word.', 'Type the second sentence with every mistake fixed.', 'Tap Check My Work.'], why)
+def HPOEM(why): return HOW('Poetry Corner', ['Read the poem two times.', 'Think about the question.', 'Say your answer out loud.'], why)
+SWN = {'journal-morph': 'MORPHOLOGY', 'journal-grammar': 'GRAMMAR', 'journal-spelling': 'SPELLING', 'journal-vocab': 'VOCABULARY'}
+def run(week, PG, D, PATH, SRC, OUT):
+    os.makedirs(os.path.join(OUT, 'data'), exist_ok=True); bad = False
+    for d in sorted(PG):
+        p, X = PG[d], PG[d]['ww']; title = p.get('wwtitle', 'Part C: Writing Connection')
+        panels = dict(warmup=p['warmup'], words=p['words'], reading=p['reading'],
+            assignment=ACT('bl-teal', 'A', 'Part A: Chapter Thinking', 'Answer in complete sentences. Use evidence from the text.', p['qs']) + WW(title, p['wwsub'], PATH, d, X) + FINISH(p['checks']))
+        build(os.path.join(SRC, p['file']), os.path.join(OUT, p['file']), dict(panels=panels, quote=p['quote'], objs=p.get('objs'), boxes=[p['swyk'], 'journal-q1', 'journal-q2', 'journal-q3', 'journal-writing'],
+            gather=('LESSON %d.%d: THE WITCH OF BLACKBIRD POND, %s' % (week, d, p['chapters']), [('SHOW WHAT YOU KNOW: ' + SWN[p['swyk']], [p['swyk']]), ('CHAPTER THINKING', ['journal-q1', 'journal-q2', 'journal-q3']), (title.split(': ', 1)[1].upper(), ['journal-writing'])]), subs=p.get('subs', [])))
+        D[d]['ww'] = ww_data(X)
+        for k in D[d]['how']:   # every "what to do" line must find its activity on the page
+            assert k['match'] in re.sub('<[^>]+>', '', ''.join(panels.values())), (d, k['match'])
+        json.dump(D[d], open(os.path.join(OUT, 'data', 'g5ela-%d-%d.json' % (week, d)), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+        lt = D[d]['listen']; T = [lt[k]['text'] for k in ('warmup', 'words', 'reading', 'assignment')]; lc = [len(t) for t in T]
+        wc = len(X['example']) + sum(len(m['say']) for m in X['demo']['moves']) + len(X['demo']['end']) + len(X['demo']['ask']['q']) + sum(len(o['reply']) for o in X['demo']['ask']['opts'])
+        print('%d.%d ok; Mason %s = %d; words %s; workshop %d' % (week, d, lc, sum(lc), [len(t.split()) for t in T], wc))
+        if sum(lc) > 950 or min(len(t.split()) for t in T) < 40: bad = True; print('   ^^ CARD LENGTH')
+    if bad: sys.exit('fix the card lengths')
+def ITEM(show, full, opts, a, yes, hint, **k):   # word-game item with one gap; hint is shown on any wrong tap
+    no = hint if isinstance(hint, dict) else {str(i): hint for i in range(len(opts)) if i != a}
+    return dict(show=show, full=full, opts=opts, a=a, yes=yes, no=no, **k)

@@ -363,11 +363,6 @@
     "q": "My first impression of the three bears’ house is that it’s tidy. Which detail proves it?",
     "opts": [
      {
-      "t": "The bowls are lined up from biggest to smallest.",
-      "ok": true,
-      "why": "You can see how neat it is, so your reader believes you."
-     },
-     {
       "t": "The house is in the woods.",
       "ok": false,
       "why": "That tells where the house is. It doesn’t show that it’s tidy."
@@ -376,6 +371,11 @@
       "t": "I would like to live there.",
       "ok": false,
       "why": "That’s how you feel about it. Proof has to come from the story."
+     },
+     {
+      "t": "The bowls are lined up from biggest to smallest.",
+      "ok": true,
+      "why": "You can see how neat it is, so your reader believes you."
      }
     ]
    }

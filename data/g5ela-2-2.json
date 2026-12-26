@@ -1,0 +1,386 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Company’s coming, and the whole family has been cooking and scrubbing for four days. Then the guests start to argue. As you read, keep asking what each person at that table really wants. Fix a sentence first, and read two lines of a poem."
+  },
+  "words": {
+   "text": "The dog barked. The dog ran. That sounds like a robot. Join them: The dog barked and ran. Now one dog does two things. Try the other way. The dog and the cat ran. This time, two animals do one thing. Look at what the word and is joining."
+  },
+  "reading": {
+   "text": "Read Chapter 6. It’s mostly people talking, so notice how they talk. Who shouts? Who changes the subject? Who says nothing at all? When you’re done with the chapter, the Virtue Watch is waiting at the end of this tab."
+  },
+  "assignment": {
+   "text": "First, you’ll answer three questions about that dinner. Use people’s own words for proof. Then you’ll pick just one character and prove what that person is like. Alex is writing about a swim coach, and could really use some help."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "When people argue, you find out what they care about."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Their and there trick almost everyone."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "The poem is about picking a side, and so is this chapter."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the first letter of the base word.",
+    "Tap the right spelling."
+   ],
+   "why": "You’re checking that you know the four spellings."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You’ll hear these words at the dinner table."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rule.",
+    "Tap what each one is.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Joining sentences makes your writing smoother."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Clap each word.",
+    "Tap the softest beat."
+   ],
+   "why": "You can’t fix a schwa until you find it."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 6.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 6 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "What people say in an argument is good proof."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your paragraph in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "You’ll make this same paragraph stronger next time."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "evidence",
+   "meaning": "proof; details from the book that show you’re right"
+  }
+ ],
+ "virtue": {
+  "name": "respect",
+  "kind": "log",
+  "title": "The most respectful moment",
+  "intro": "Here are three small moments from Chapter 6. Tap the one that shows the most respect.",
+  "options": [
+   {
+    "t": "The two men are glaring at each other. Mercy gently says she’d hoped to hear some reading."
+   },
+   {
+    "t": "Kit thinks about how much Mercy does for her family, and how little Dr. Bulkeley notices."
+   },
+   {
+    "t": "Uncle Matthew is furious with Dr. Bulkeley. Aunt Rachel tells him that Gershom is a good man."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It shows respect because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "onions",
+  "icon": "🧅",
+  "unit": [
+   "weed",
+   "weeds"
+  ],
+  "allDone": "Your row is clean.",
+  "aria": "A field with four rows of onions. Each right answer pulls one weed.",
+  "title": "Weed the Onion Rows",
+  "sub": "This week’s word game · 6 weeds today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "You’re on row two. Today the soft beat is in the middle of the word, where it’s easy to miss.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Say it again like a robot.",
+    "Tap the missing letter.",
+    "Tap Next weed."
+   ],
+   "why": "Talking like a robot makes every beat loud, so the schwa can’t hide."
+  },
+  "ask": "The missing letter says uh. Which one is it?",
+  "doneLine": "That’s two rows. You’re halfway across the field when both are clean.",
+  "items": [
+   {
+    "show": "an_mal",
+    "full": "animal",
+    "opts": [
+     "a",
+     "e",
+     "i"
+    ],
+    "a": 2,
+    "yes": "You can hear the i in animation.",
+    "no": {
+     "0": "Think of the word animation. You can hear the letter there.",
+     "1": "Think of the word animation. You can hear the letter there."
+    }
+   },
+   {
+    "show": "buff_lo",
+    "full": "buffalo",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 0,
+    "yes": "Robot voice: BUFF-AL-OH.",
+    "no": {
+     "1": "Say it like a robot: BUFF-AL-OH. What letter starts the middle beat?",
+     "2": "Say it like a robot: BUFF-AL-OH. What letter starts the middle beat?"
+    }
+   },
+   {
+    "show": "cel_ry",
+    "full": "celery",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 1,
+    "yes": "Robot voice: SELL-ER-EE.",
+    "no": {
+     "0": "Say it like a robot: SELL-ER-EE. What letter starts the middle beat?",
+     "2": "Say it like a robot: SELL-ER-EE. What letter starts the middle beat?"
+    }
+   },
+   {
+    "show": "hol_day",
+    "full": "holiday",
+    "opts": [
+     "a",
+     "e",
+     "i"
+    ],
+    "a": 2,
+    "yes": "A holiday was a holy day. The y turned into i.",
+    "no": {
+     "0": "It used to be two words, holy day. What does y turn into?",
+     "1": "It used to be two words, holy day. What does y turn into?"
+    }
+   },
+   {
+    "show": "oct_pus",
+    "full": "octopus",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 2,
+    "yes": "Robot voice: OCT-OH-PUS.",
+    "no": {
+     "0": "Say it like a robot: OCT-OH-PUS. What letter do you hear in the middle?",
+     "1": "Say it like a robot: OCT-OH-PUS. What letter do you hear in the middle?"
+    }
+   },
+   {
+    "show": "gas_line",
+    "full": "gasoline",
+    "opts": [
+     "a",
+     "i",
+     "o"
+    ],
+    "a": 2,
+    "yes": "Robot voice: GAS-OH-LEEN.",
+    "no": {
+     "0": "Say it like a robot: GAS-OH-LEEN. What letter do you hear in the middle?",
+     "1": "Say it like a robot: GAS-OH-LEEN. What letter do you hear in the middle?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/heda-gilt-cup.jpg",
+  "title": "Still Life with a Gilt Cup",
+  "alt": "A painting of a table with a white cloth, gray metal plates and jugs, a tall gold cup, a green glass, bread and a peeled lemon.",
+  "look": "Willem Heda painted this table in the Netherlands in 1635. The gray plates and the big jug are pewter, the same metal the Wood family scrubs for company. The gold cup is much fancier than anything they own. Look at the cloth. It seems like someone just got up and left.",
+  "lookBtn": "Tap to learn about this table",
+  "creator": "Willem Claesz. Heda",
+  "date": "1635",
+  "license": "Public domain (Rijksmuseum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Stilleven_met_vergulde_bokaal_Rijksmuseum_SK-A-4830.jpeg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes about Coach Dee",
+   "doc": "Coach Dee is nice. She helps us.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m writing about my swim coach. I said what she’s like, and I proved it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Nice could be anybody. What’s a word that’s only about Coach Dee?",
+     "find": "nice"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Patient. She never gets mad when we mess up. Coach Dee is patient.",
+     "find": "nice",
+     "text": "patient"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good word. Now show me one time she was patient.",
+     "find": "She helps us."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I was scared to dive, so she sat on the edge with me for ten minutes.",
+     "find": "She helps us.",
+     "text": "When I was scared to dive, she sat on the edge of the pool with me for ten minutes."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And here’s what it shows. She cares more about us than about being fast.",
+     "find": "for ten minutes.",
+     "text": " This shows that she cares more about her swimmers than about winning."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’ve never met her, and I believe you. Ten minutes on the edge of a pool did that.",
+     "find": "for ten minutes"
+    }
+   ],
+   "end": "Now it’s your turn. Pick someone from the book and prove what they’re like.",
+   "ask": {
+    "who": "writer",
+    "q": "Who will you write about?",
+    "opts": [
+     {
+      "t": "Mercy",
+      "reply": "She stops a whole argument with one sentence. What kind of person can do that?"
+     },
+     {
+      "t": "Uncle Matthew",
+      "reply": "He’s easy to call mean. Look for a word that’s more exact than that."
+     },
+     {
+      "t": "Kit",
+      "reply": "You’ve got six chapters of proof. Pick the moment that shows her best."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Think of who surprised you in this chapter. Start with that person."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Cinderella is hopeful. Which sentence proves it?",
+    "opts": [
+     {
+      "t": "She has two stepsisters.",
+      "ok": false,
+      "why": "That’s a fact about her family. It doesn’t show what she’s like."
+     },
+     {
+      "t": "She is really, really hopeful.",
+      "ok": false,
+      "why": "That says the trait again. What does she do that shows it?"
+     },
+     {
+      "t": "She saves scraps of cloth, just in case she gets to go to the ball.",
+      "ok": true,
+      "why": "It’s something she does, and only a hopeful person would do it."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A trait paragraph",
+   "items": [
+    "I named one trait.",
+    "I used something the person does or says.",
+    "I told what it shows."
+   ],
+   "next": "Next time, you’ll make your proof stronger.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "2.1",
+    "title": "Kit at Meeting"
+   }
+  ]
+ }
+}

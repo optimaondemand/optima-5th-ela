@@ -1,0 +1,411 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Welcome back. It’s Kit’s first Sunday with her new family, and she’s wearing the wrong dress. It’s also the only kind she has. Pick a reading lens, and watch what she does when a whole room full of people turns and stares."
+  },
+  "words": {
+   "text": "Try to say inperfect. Your mouth trips, doesn’t it? Now say imperfect. It’s much easier. That’s why the prefix that means not keeps changing. It copies the letter that comes next. So look at the first letter of the base word before you choose."
+  },
+  "reading": {
+   "text": "Read Chapter 5. Kit has to sit through a very long sermon on a very hard bench. Notice what she does with her chin, her toes and her smile. Then come back and do the Virtue Watch at the end of this tab."
+  },
+  "assignment": {
+   "text": "Three questions first. Go back to the book and find your details. Then you’ll be Kit again, and this time you’re stuck on that bench. Alex wrote as a very grumpy parrot. Go and see how that one turned out."
+  }
+ },
+ "hook": {
+  "q": "You walk into a new class in the wrong clothes, and everyone turns around. What do you do?",
+  "options": [
+   {
+    "t": "Look at the floor",
+    "reply": "Lots of people would. Kit doesn’t."
+   },
+   {
+    "t": "Hold my head up",
+    "reply": "You and Kit might get along."
+   },
+   {
+    "t": "Turn around and leave",
+    "reply": "Kit would love to. She isn’t allowed."
+   }
+  ],
+  "reveal": {
+   "line": "She held her head high under the feathered bonnet.",
+   "cite": "Chapter 5",
+   "then": "Everyone in the Meeting House goes quiet when Kit walks in. See how long she can keep her chin up."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You learn more about Kit from what she does than from what people say about her."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll use a comma and but when you compare two people."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the four words.",
+    "Tap See the reason.",
+    "Sort the base words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Once you know this trick, you can spell a lot of long words."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "All five words are in Chapter 5."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the two sentences.",
+    "Tap Now check your thinking.",
+    "Tap what each one is."
+   ],
+   "why": "You’ll use this all week to fix choppy writing."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Say the words out loud.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "This one sound causes more spelling mistakes than any other."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 5.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 5 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re using what people do to work out what they’re like."
+  },
+  {
+   "match": "Writing Connection",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write as Kit in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Being Kit for a minute helps you understand her."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perspective",
+   "meaning": "the way one person sees things"
+  }
+ ],
+ "virtue": {
+  "name": "respect",
+  "kind": "sort",
+  "title": "Respect or not?",
+  "intro": "Respect means you treat people as if they matter, even when you don’t agree with them or like what they’re doing. Read each moment from Chapter 5. Then tap your answer.",
+  "items": [
+   {
+    "t": "Kit thinks the service is far too long. She still stands quietly for the final prayer.",
+    "ok": true,
+    "why": "She doesn’t like it, but she can tell it matters to the people around her."
+   },
+   {
+    "t": "Goodwife Cruff and other women huddle together, whisper and glare at Kit.",
+    "ok": false,
+    "why": "They’re treating her like a problem, and they’ve never even talked to her."
+   },
+   {
+    "t": "Aunt Rachel says that Kit looks pretty and that she’s proud to have her along.",
+    "ok": true,
+    "why": "Rachel is nervous around her husband, and she speaks up for Kit anyway."
+   },
+   {
+    "t": "On the walk home, Judith tells Kit that she isn’t exactly pretty.",
+    "ok": false,
+    "why": "It’s true that Judith is honest. She isn’t thinking about how it feels to hear that."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "onions",
+  "icon": "🧅",
+  "unit": [
+   "weed",
+   "weeds"
+  ],
+  "allDone": "Your row is clean.",
+  "aria": "A field with four rows of onions. Each right answer pulls one weed.",
+  "title": "Weed the Onion Rows",
+  "sub": "This week’s word game · 6 weeds today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "In Chapter 8, Uncle Matthew sends Kit and Judith to pull weeds from the onion field. This is that field. Every letter you get right pulls one weed. There are four rows, one for each day.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Find the letter that says uh.",
+    "Tap the missing letter.",
+    "Tap Next weed."
+   ],
+   "why": "Your ear can’t tell you which vowel it is, so you have to know what the word looks like."
+  },
+  "ask": "The missing letter says uh. Which one is it?",
+  "doneLine": "Come back tomorrow for row two.",
+  "items": [
+   {
+    "show": "zebr_",
+    "full": "zebra",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 0,
+    "yes": "Zebra ends in a, like soda.",
+    "no": {
+     "1": "Picture the word on a sign at the zoo. What’s the last letter?",
+     "2": "Picture the word on a sign at the zoo. What’s the last letter?"
+    }
+   },
+   {
+    "show": "sev_n",
+    "full": "seven",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 1,
+    "yes": "S-e-v-e-n has the same vowel two times.",
+    "no": {
+     "0": "The first vowel in this word is also the second one.",
+     "2": "The first vowel in this word is also the second one."
+    }
+   },
+   {
+    "show": "mel_n",
+    "full": "melon",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 2,
+    "yes": "Melon ends like lesson: o-n.",
+    "no": {
+     "0": "It ends the same way lesson and wagon do.",
+     "1": "It ends the same way lesson and wagon do."
+    }
+   },
+   {
+    "show": "sof_",
+    "full": "sofa",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 0,
+    "yes": "Sofa ends in a.",
+    "no": {
+     "1": "Think of other words that end with this sound, like panda.",
+     "2": "Think of other words that end with this sound, like panda."
+    }
+   },
+   {
+    "show": "ov_n",
+    "full": "oven",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 1,
+    "yes": "Oven ends like open: e-n.",
+    "no": {
+     "0": "It ends the same way open does.",
+     "2": "It ends the same way open does."
+    }
+   },
+   {
+    "show": "cott_n",
+    "full": "cotton",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 2,
+    "yes": "Cotton has two o’s.",
+    "no": {
+     "0": "The vowel in the first beat comes back in the second beat.",
+     "1": "The vowel in the first beat comes back in the second beat."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/boughton-puritans-going-to-church.jpg",
+  "title": "Puritans Going to Church (part of the print)",
+  "alt": "A black-and-white picture of a man in a tall hat and a woman in a white cap and apron, walking on snowy ground with trees behind them.",
+  "look": "This print was made about 200 years after Kit’s story, from a picture by George Henry Boughton. The artist imagined what Puritans wore to church. Look at the plain dress and the white apron. Then picture flowered silk and a feathered hat walking beside them.",
+  "lookBtn": "Tap to learn about these clothes",
+  "creator": "Print after a picture by George Henry Boughton",
+  "date": "1885",
+  "license": "Public domain (Library of Congress, via Wikimedia Commons); cropped",
+  "url": "https://commons.wikimedia.org/wiki/File:Puritans_going_to_church)_-_G.H._Boughton_%2784_LCCN2006678318.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes as Grandpa’s parrot",
+   "doc": "I was at the birthday party. It was loud. I did not like it.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is Pepper, my grandpa’s parrot. He came to my birthday party. I remembered to say I this time."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You did. But I don’t hear a party yet. What was loud?",
+     "find": "It was loud."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The balloons! Every time one popped, everybody screamed.",
+     "find": "It was loud.",
+     "text": "Every time a balloon popped, everybody screamed."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I’m jumpy, too. What does a parrot do when he doesn’t like something?",
+     "find": "I did not like it."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He turns his back! And he puts one foot up.",
+     "find": "I did not like it.",
+     "text": "I turned my back on the cake and pulled up one foot."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And he’d complain, in his own way.",
+     "find": "pulled up one foot.",
+     "text": " Nobody asked me if I wanted to come."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s Pepper talking, all right. I know just how he feels.",
+     "find": "Nobody asked me"
+    }
+   ],
+   "end": "Now it’s your turn. Sit down on that hard bench, and be Kit.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part of Meeting will you write about?",
+    "opts": [
+     {
+      "t": "The walk in",
+      "reply": "Good. Everybody goes quiet and stares. What does she do with her chin?"
+     },
+     {
+      "t": "The hard bench",
+      "reply": "I like it. Two hours is a long time. What hurts?"
+     },
+     {
+      "t": "The boy and the fly",
+      "reply": "That’s the funny part. Can Kit laugh out loud in there?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Go back to the middle of Chapter 5. Find one thing Kit notices that nobody else seems to mind."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Red Riding Hood is nervous. Which one lets you feel it?",
+    "opts": [
+     {
+      "t": "I was very nervous in the woods.",
+      "ok": false,
+      "why": "That tells the feeling. What would her hands or feet be doing?"
+     },
+     {
+      "t": "I held my basket with both hands and walked a little faster.",
+      "ok": true,
+      "why": "She never says nervous. Her hands and feet tell you."
+     },
+     {
+      "t": "The woods had many tall trees.",
+      "ok": false,
+      "why": "You can see the place, but not how she feels about it."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Kit at Meeting",
+   "items": [
+    "I wrote as Kit, using I.",
+    "I used 2 details from Chapter 5.",
+    "My details show how she feels."
+   ],
+   "next": "Next time, you’ll write a paragraph that proves what someone is like.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "1.1",
+    "title": "Kit sees Connecticut"
+   }
+  ]
+ }
+}

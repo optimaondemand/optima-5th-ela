@@ -1,0 +1,387 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Is there a place where you feel like you can finally breathe? Kit finds hers today, and it’s only a field. Read a very short poem first. The whole thing is five lines, and one of them is only two words long."
+  },
+  "words": {
+   "text": "Read these the way they look. The bell rang. We ran. We hid. It’s jumpy, right? Now try this. The bell rang, and we ran and hid. That one just keeps moving. Neither one is wrong. Short sentences make people stop. Joined ones carry them along."
+  },
+  "reading": {
+   "text": "Read Chapter 8, the last one this week. Kit goes out to pull weeds, and she comes home with two reasons to hope. Look for both of them. Then finish your Virtue Watch, and choose the best moment of the whole week."
+  },
+  "assignment": {
+   "text": "The third question looks back over the whole week, so open up Chapter 5 again. Then you’ll help Kit choose between two hopes. Alex had a lot of trouble picking just one thing. Maybe you’ll be better at it than that."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Turning points help you see where a story is headed."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Through, threw, to and two all trick people."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "The poem and the chapter are both about an open field."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Cover up the prefix.",
+    "Match the word to its meaning.",
+    "Explain one out loud."
+   ],
+   "why": "When you can explain it, you know it."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all four words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These words are about how it feels to do hard work."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the two examples.",
+    "Tap the best answer.",
+    "Explain it out loud."
+   ],
+   "why": "Good writers choose long or short for a reason."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Say the helper word.",
+    "Type the whole word.",
+    "Tap Check My Work."
+   ],
+   "why": "Helper words will work for you all year."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 8.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 8 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "Question 3 brings the week together."
+  },
+  {
+   "match": "Writing Connection",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your choice in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Choosing makes you think harder than listing."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "turning point",
+   "meaning": "a moment when the story starts to go a new way"
+  }
+ ],
+ "virtue": {
+  "name": "respect",
+  "kind": "best",
+  "title": "Respect this week",
+  "intro": "You’ve watched for respect in four chapters. Here are three moments from Chapter 8. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Kit is ruining her good dresses with housework. Rachel and Mercy sew her a plain one that’s right for the job."
+   },
+   {
+    "t": "Mercy tells Kit about the two boys the family lost. She trusts her with something that still hurts."
+   },
+   {
+    "t": "Kit forgets her own hurt feelings. She promises herself that she’ll try harder to understand Uncle Matthew."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "onions",
+  "icon": "🧅",
+  "unit": [
+   "weed",
+   "weeds"
+  ],
+  "allDone": "Your row is clean.",
+  "aria": "A field with four rows of onions. Each right answer pulls one weed.",
+  "title": "Weed the Onion Rows",
+  "sub": "This week’s word game · the last 6 weeds",
+  "after": "Spelling",
+  "total": 24,
+  "look": "This is the last row. Uncle Matthew said three rows before dinner, and you’re doing four.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Use a robot voice or a helper word.",
+    "Tap the missing letter.",
+    "Tap Next weed."
+   ],
+   "why": "Today you pick the trick that works best."
+  },
+  "ask": "The missing letter says uh. Which one is it?",
+  "doneLine": "If you’ve done all four days, the whole field is clean.",
+  "items": [
+   {
+    "show": "sal_d",
+    "full": "salad",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 0,
+    "yes": "Salad has two a’s.",
+    "no": {
+     "1": "The first vowel comes back.",
+     "2": "The first vowel comes back."
+    }
+   },
+   {
+    "show": "trav_l",
+    "full": "travel",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 1,
+    "yes": "Travel ends in e-l.",
+    "no": {
+     "0": "It ends the same way as level and camel.",
+     "2": "It ends the same way as level and camel."
+    }
+   },
+   {
+    "show": "hospit_l",
+    "full": "hospital",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 0,
+    "yes": "Hospitality lets you hear the a.",
+    "no": {
+     "1": "Its helper word is hospitality: hos-pi-TAL-i-tee. What vowel is in the loud beat?",
+     "2": "Its helper word is hospitality: hos-pi-TAL-i-tee. What vowel is in the loud beat?"
+    }
+   },
+   {
+    "show": "choc_late",
+    "full": "chocolate",
+    "opts": [
+     "a",
+     "e",
+     "o"
+    ],
+    "a": 2,
+    "yes": "Robot voice: CHOC-OH-LATE.",
+    "no": {
+     "0": "Say it like a robot: CHOC-OH-LATE.",
+     "1": "Say it like a robot: CHOC-OH-LATE."
+    }
+   },
+   {
+    "show": "env_lope",
+    "full": "envelope",
+    "opts": [
+     "a",
+     "e",
+     "i"
+    ],
+    "a": 1,
+    "yes": "Envelope has three e’s.",
+    "no": {
+     "0": "This letter is in the word two more times.",
+     "2": "This letter is in the word two more times."
+    }
+   },
+   {
+    "show": "cinn_mon",
+    "full": "cinnamon",
+    "opts": [
+     "a",
+     "e",
+     "i"
+    ],
+    "a": 0,
+    "yes": "Robot voice: SIN-NAM-MON.",
+    "no": {
+     "1": "Say it like a robot: SIN-NAM-MON.",
+     "2": "Say it like a robot: SIN-NAM-MON."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/heade-newburyport-meadows.jpg",
+  "title": "Newburyport Meadows",
+  "alt": "A wide painting of flat green meadows with a few round haystacks and a big gray sky with sunlight breaking through.",
+  "look": "Martin Johnson Heade painted these wet, flat meadows in Massachusetts almost 200 years after Kit’s story. The Great Meadows in Wethersfield are a real place, and they flood in the spring like this one. Look at how much of the painting is sky.",
+  "lookBtn": "Tap to learn about these meadows",
+  "creator": "Martin Johnson Heade",
+  "date": "about 1876–1881",
+  "license": "CC0 (The Metropolitan Museum of Art, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Newburyport_Meadows_MET_DT2050.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex picks one",
+   "doc": "I like art club and I like swimming. They are both good.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I had to write about which one matters more to me. This is what I’ve got."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You told me about two things, and you didn’t pick. What if you could only keep one?",
+     "find": "They are both good."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Then art club. Art club matters more to me than swimming.",
+     "find": "I like art club and I like swimming. They are both good.",
+     "text": "Art club matters more to me than swimming."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Okay. Why?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Because nobody times you. I can mess up and keep going.",
+     "find": "than swimming.",
+     "text": " Nobody times you in art club, so I can mess up and keep going."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And swimming still counts. It makes me strong, but art makes me calm.",
+     "find": "and keep going.",
+     "text": " Swimming makes me strong, but art makes me calm."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You were fair to swimming, and I still know which one you’d keep.",
+     "find": "but art makes me calm"
+    }
+   ],
+   "end": "Now it’s your turn. Kit found two good things in one day. Which one does she need more?",
+   "ask": {
+    "who": "writer",
+    "q": "Which way are you leaning?",
+    "opts": [
+     {
+      "t": "The Meadows",
+      "reply": "Look at what she feels the first time she sees them. What does she get there that she can’t get at home?"
+     },
+     {
+      "t": "The dame school",
+      "reply": "Think about what she tells Mercy at the end. What does earning money change?"
+     },
+     {
+      "t": "Both of them",
+      "reply": "That’s fair, but pick one. If she had to give one up, which would hurt more?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Reread the two parts. Notice which one makes Kit happier."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which matters more to the Little Mermaid: her home or her voice?",
+    "opts": [
+     {
+      "t": "Her home and her voice are both important.",
+      "ok": false,
+      "why": "That doesn’t pick. Which would she miss more?"
+     },
+     {
+      "t": "Her voice matters more, because without it she can’t tell anyone who she is.",
+      "ok": true,
+      "why": "It picks one, and because gives the reason."
+     },
+     {
+      "t": "She has a nice voice.",
+      "ok": false,
+      "why": "That’s true, but it doesn’t say which one matters more."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Two hopes",
+   "items": [
+    "I picked one and said it first.",
+    "I used a detail from Chapter 8.",
+    "I told why it matters more to Kit."
+   ],
+   "next": "Next week, Kit starts teaching, and you’ll decide if she did the right thing.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "1.4",
+    "title": "What surprised Kit most"
+   }
+  ]
+ }
+}

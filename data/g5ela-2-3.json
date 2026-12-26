@@ -1,0 +1,378 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Did you ever like something and not like it at the same time? That’s Kit in this chapter. A young man keeps coming to visit, and she can’t decide how she feels. Fix one sentence, and then pick your lens for today."
+  },
+  "words": {
+   "text": "How do you spell medicine? The middle goes soft and says uh, so you can’t hear the letter. Find a word from the same family where that beat is loud. Think of medicinal. Now you can hear the i. When a vowel hides from you, go find its relatives."
+  },
+  "reading": {
+   "text": "Read Chapter 7. For a while, nobody says much, and that’s the problem. Then someone makes popcorn, and things get better. Then they get worse again. When you finish, there’s a Virtue Watch about William at the end of this tab."
+  },
+  "assignment": {
+   "text": "Look for more than one feeling when you answer the questions today. Then go to Writer’s Workshop. Your trait paragraph is already in the box. Alex thinks the one about Coach Dee is finished. I don’t. See what you think."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Real people have mixed feelings, and so do good characters."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll need this when you write about two people who don’t agree."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read each sentence.",
+    "Type the word that means not.",
+    "Tap Check My Work.",
+    "Explain one out loud."
+   ],
+   "why": "If you can use them in a sentence, you know them."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read today’s words.",
+    "Type the word that fits.",
+    "Tap Check My Work."
+   ],
+   "why": "Two of these words tell you how Kit’s days feel."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read each pair.",
+    "Tap the best way to join them.",
+    "Join one in your journal."
+   ],
+   "why": "You’ll do this when you revise today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the hint about helper words.",
+    "Tap the best helper.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "A helper word works when your ear can’t."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 7.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 7 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re tracking how feelings change in one chapter."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Strong proof is what makes a reader believe you."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "courting",
+   "meaning": "visiting someone you hope to marry"
+  }
+ ],
+ "virtue": {
+  "name": "respect",
+  "kind": "meter",
+  "title": "How much respect?",
+  "intro": "",
+  "moment": "Uncle Matthew is shouting about the king. William is his guest. He turns to him, calls him sir, and calmly tells him why he sees it another way.",
+  "ask": "How much respect does William show here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as he can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I’d put it high. It’s easy to be polite when you agree. William disagrees with a man twice his age, in that man’s own house, and he doesn’t raise his voice. Uncle Matthew can’t say the same."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "onions",
+  "icon": "🧅",
+  "unit": [
+   "weed",
+   "weeds"
+  ],
+  "allDone": "Your row is clean.",
+  "aria": "A field with four rows of onions. Each right answer pulls one weed.",
+  "title": "Weed the Onion Rows",
+  "sub": "This week’s word game · 6 weeds today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Row three. Today every word comes with a helper word in the hint. If you’re stuck, tap your best guess and listen for the letter.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Think of a helper word.",
+    "Tap the missing letter.",
+    "Tap Next weed."
+   ],
+   "why": "You’re using the helper-word trick from Spelling."
+  },
+  "ask": "The missing letter says uh. Which one is it?",
+  "doneLine": "Three rows are clean when you’ve done all three days.",
+  "items": [
+   {
+    "show": "rel_tive",
+    "full": "relative",
+    "opts": [
+     "a",
+     "e",
+     "i"
+    ],
+    "a": 0,
+    "yes": "Relate lets you hear the a.",
+    "no": {
+     "1": "Its helper word is relate. What vowel do you hear in the loud beat?",
+     "2": "Its helper word is relate. What vowel do you hear in the loud beat?"
+    }
+   },
+   {
+    "show": "pres_dent",
+    "full": "president",
+    "opts": [
+     "a",
+     "e",
+     "i"
+    ],
+    "a": 2,
+    "yes": "Preside lets you hear the i.",
+    "no": {
+     "0": "Its helper word is preside, which rhymes with ride.",
+     "1": "Its helper word is preside, which rhymes with ride."
+    }
+   },
+   {
+    "show": "opp_site",
+    "full": "opposite",
+    "opts": [
+     "a",
+     "i",
+     "o"
+    ],
+    "a": 2,
+    "yes": "Oppose lets you hear the o.",
+    "no": {
+     "0": "Its helper word is oppose, which rhymes with nose.",
+     "1": "Its helper word is oppose, which rhymes with nose."
+    }
+   },
+   {
+    "show": "def_nite",
+    "full": "definite",
+    "opts": [
+     "a",
+     "e",
+     "i"
+    ],
+    "a": 2,
+    "yes": "Finish is hiding in the family, and it has an i.",
+    "no": {
+     "0": "Its helper word is finish. Lots of people get this one wrong. What’s the first vowel in finish?",
+     "1": "Its helper word is finish. Lots of people get this one wrong. What’s the first vowel in finish?"
+    }
+   },
+   {
+    "show": "inv_tation",
+    "full": "invitation",
+    "opts": [
+     "a",
+     "e",
+     "i"
+    ],
+    "a": 2,
+    "yes": "Invite lets you hear the i.",
+    "no": {
+     "0": "Its helper word is invite. What vowel says its name?",
+     "1": "Its helper word is invite. What vowel says its name?"
+    }
+   },
+   {
+    "show": "nat_ral",
+    "full": "natural",
+    "opts": [
+     "a",
+     "o",
+     "u"
+    ],
+    "a": 2,
+    "yes": "Nature lets you see the u.",
+    "no": {
+     "0": "Its helper word is nature. What vowel comes after the t?",
+     "1": "Its helper word is nature. What vowel comes after the t?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/edmonds-courtship-new-amsterdam.jpg",
+  "title": "Courtship in New Amsterdam (part of the painting)",
+  "alt": "A painting of a young woman in a red jacket sitting beside a door, looking down at her knitting.",
+  "look": "Francis Edmonds painted this in 1850, and he set it in the 1600s. In the rest of the painting, a young man is standing nearby, and she won’t look up at him. In Chapter 7, Kit learns to knit for exactly that reason.",
+  "lookBtn": "Tap to learn about her knitting",
+  "creator": "Francis William Edmonds",
+  "date": "1850",
+  "license": "Public domain, via Wikimedia Commons; cropped",
+  "url": "https://commons.wikimedia.org/wiki/File:Courtship_in_New_Amsterdam_painting_by_Francis_W_Edmonds_1850.png"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex checks the proof",
+   "doc": "Coach Dee is patient. When I was scared to dive, she sat on the edge of the pool with me for ten minutes. This shows that she cares more about her swimmers than about winning. She is a good coach.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my paragraph about Coach Dee. I think it’s done."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like the ten minutes. But read me your last sentence. Does it prove anything?",
+     "find": "She is a good coach."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Not really. I just didn’t know how to stop. I’ll take it out.",
+     "find": " She is a good coach."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What did she say while you sat there?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She said, the water will wait. That sounds just like her!",
+     "find": "for ten minutes.",
+     "text": " “The water will wait,” she said."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I can hear her. A person’s own words are strong proof.",
+     "find": "The water will wait"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I can join these. She sat on the edge of the pool with me and waited for ten minutes.",
+     "find": "she sat on the edge of the pool with me for ten minutes",
+     "text": "she sat on the edge of the pool with me and waited for ten minutes"
+    }
+   ],
+   "end": "Now it’s your turn. Your paragraph is waiting in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What does your paragraph need?",
+    "opts": [
+     {
+      "t": "Better proof",
+      "reply": "Go back to the book. Find something only that person would do or say."
+     },
+     {
+      "t": "A better trait word",
+      "reply": "If it’s nice, mean or good, you can find a closer one. Try stubborn, gentle or proud."
+     },
+     {
+      "t": "A better ending",
+      "reply": "Finish this: This shows that. Then say something you haven’t said yet."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it out loud. If a sentence could be about anybody, fix that one."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Goldilocks is bold. Which proof is the strongest?",
+    "opts": [
+     {
+      "t": "She walks into a stranger’s house and tries every chair.",
+      "ok": true,
+      "why": "Nobody else in that story would do it."
+     },
+     {
+      "t": "She goes for a walk.",
+      "ok": false,
+      "why": "Anybody could go for a walk. What does she do that’s bold?"
+     },
+     {
+      "t": "She is brave and bold and not scared.",
+      "ok": false,
+      "why": "That’s the trait three times. What does she do?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A trait paragraph, revised",
+   "items": [
+    "I changed at least one thing right in the box.",
+    "My proof could only be about this person.",
+    "I joined two short sentences."
+   ],
+   "next": "Next time, you’ll help Kit choose between two hopes.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "2.2",
+    "title": "A trait paragraph"
+   }
+  ],
+  "fill": true
+ }
+}

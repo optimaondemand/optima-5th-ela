@@ -365,14 +365,14 @@
     "q": "Cinderella was surprised when her coach turned back into a pumpkin. Which sentence tells why it matters?",
     "opts": [
      {
-      "t": "It mattered because now she had to walk home in the dark.",
-      "ok": true,
-      "why": "It tells what the surprise did to her."
-     },
-     {
       "t": "The pumpkin was orange and round.",
       "ok": false,
       "why": "That tells what a pumpkin looks like. What did it change for Cinderella?"
+     },
+     {
+      "t": "It mattered because now she had to walk home in the dark.",
+      "ok": true,
+      "why": "It tells what the surprise did to her."
      },
      {
       "t": "She was very surprised.",

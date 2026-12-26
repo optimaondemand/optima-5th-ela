@@ -1,0 +1,381 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Everybody in the house is upset tonight, and it’s all about one piece of paper. But they aren’t upset about the same thing. See if you can work out what each one is afraid of. There’s a short poem first, about farmers and a bridge."
+  },
+  "words": {
+   "text": "You bake cookies when company comes. How do you write that? “Have a cookie,” said Nana. “Thank you,” said Leo. Each person gets a new line. If you put them both on one line, your reader can’t tell who’s eating. Every new voice starts a new paragraph."
+  },
+  "reading": {
+   "text": "Read Chapter 15. This one has some real history in it. The candles go out, and something very important goes missing. See if you can guess who knows where it is. When you’re done, the Virtue Watch is at the end of this tab."
+  },
+  "assignment": {
+   "text": "You’ll compare how people see things in all three questions. That’s good practice, because your paragraph is about the same thing. Your plan is right above the box. Alex is still thinking about those beans, so go and have a look."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "In an argument, everyone is protecting something."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Sir and other names for people need a comma."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "The poem is about farmers who stood up to a king."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the roots.",
+    "Look at the prefix.",
+    "Tap the meaning."
+   ],
+   "why": "The prefix tells you what kind of writing it is."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You’ll need these words for the governor’s visit."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the four rules.",
+    "Tap what’s wrong.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Finding other people’s mistakes helps you find your own."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the rule.",
+    "Think of the base word.",
+    "Sort the eight words."
+   ],
+   "why": "The base word tells you which ending to use."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 15.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 15 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "Every question compares two ways of seeing."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your draft in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A first draft only has to get your ideas down."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "charter",
+   "meaning": "a paper that gave Connecticut the right to make its own laws"
+  }
+ ],
+ "virtue": {
+  "name": "loyalty",
+  "kind": "log",
+  "title": "The most loyal moment",
+  "intro": "Here are three moments from Chapter 15. Tap the one that shows the most loyalty.",
+  "options": [
+   {
+    "t": "Uncle Matthew is angry about the governor, but he won’t let the men start shooting. He doesn’t want anyone in Connecticut to die."
+   },
+   {
+    "t": "William rides through the night to tell Uncle Matthew that the charter is safe."
+   },
+   {
+    "t": "It’s the middle of the night. Aunt Rachel is still dressed and awake, waiting with her husband."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It shows loyalty because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "lanterns",
+  "icon": "🎃",
+  "unit": [
+   "window",
+   "windows"
+  ],
+  "allDone": "That’s all of today’s windows.",
+  "aria": "A big wooden house at night with dark window frames. Each right answer lights a pumpkin lantern in one of them.",
+  "title": "Light the Windows",
+  "sub": "This week’s word game · 6 windows today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six windows are lit if you played last time. Here come the next six. Keep looking at the end of the base word.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letters.",
+    "Tap the right spelling.",
+    "Tap Next window."
+   ],
+   "why": "You’re using the -tion and -sion rule with new words."
+  },
+  "ask": "Turn it into the name of a thing. Which spelling is right?",
+  "doneLine": "Half of the house is glowing when both days are done.",
+  "items": [
+   {
+    "show": "attract → ?",
+    "full": "attraction",
+    "opts": [
+     "attraction",
+     "attracsion"
+    ],
+    "a": 0,
+    "yes": "Attract ends in t, so it takes -tion.",
+    "no": {
+     "1": "Look at the last letter of attract."
+    }
+   },
+   {
+    "show": "collide → ?",
+    "full": "collision",
+    "opts": [
+     "collition",
+     "collision"
+    ],
+    "a": 1,
+    "yes": "Collide ends in de, so it takes -sion.",
+    "no": {
+     "0": "Look at the last two letters of collide."
+    }
+   },
+   {
+    "show": "operate → ?",
+    "full": "operation",
+    "opts": [
+     "operation",
+     "operasion"
+    ],
+    "a": 0,
+    "yes": "Operate ends in te, so it takes -tion.",
+    "no": {
+     "1": "Look at the last two letters of operate."
+    }
+   },
+   {
+    "show": "possess → ?",
+    "full": "possession",
+    "opts": [
+     "possetion",
+     "possession"
+    ],
+    "a": 1,
+    "yes": "Possess ends in ss, so it takes -sion.",
+    "no": {
+     "0": "Look at the last two letters of possess. Do they stay?"
+    }
+   },
+   {
+    "show": "televise → ?",
+    "full": "television",
+    "opts": [
+     "television",
+     "televition"
+    ],
+    "a": 0,
+    "yes": "Televise has an s, so it takes -sion.",
+    "no": {
+     "1": "Take off the silent e. What letter is left at the end?"
+    }
+   },
+   {
+    "show": "connect → ?",
+    "full": "connection",
+    "opts": [
+     "connecsion",
+     "connection"
+    ],
+    "a": 1,
+    "yes": "Connect ends in t, so it takes -tion.",
+    "no": {
+     "0": "Look at the last letter of connect."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/brownell-charter-oak.jpg",
+  "title": "The Charter Oak",
+  "alt": "A painting of a very old, wide oak tree with a hollow in its trunk, standing by a wooden fence.",
+  "look": "Charles De Wolf Brownell painted this famous tree in Hartford. People in Connecticut have told a story about it for a long time. They say that when the candles went out, someone ran and hid the charter inside this tree. Nobody can prove it, and our book doesn’t say where it went.",
+  "lookBtn": "Tap to learn about this tree",
+  "creator": "Charles De Wolf Brownell",
+  "date": "1857",
+  "license": "Public domain, via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Charles_De_Wolf_Brownell_-_The_Charter_Oak_(1857).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes the first draft",
+   "doc": "Jack’s mother sees five beans. She is scared because they have no food. She throws the beans out the window.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I just turned my plan into sentences. Is that a paragraph?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s a good start. But somebody who missed the story would be lost. What’s happening?",
+     "find": "Jack’s mother sees five beans."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Oh, right. Jack comes home without the cow.",
+     "find": "Jack’s mother sees five beans.",
+     "text": "When Jack comes home without the cow, his mother sees five beans and nothing else."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like nothing else. Now, why do the beans fly out the window?",
+     "find": "She throws the beans out the window."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She thinks he got tricked. That cow was their last chance.",
+     "find": "out the window.",
+     "text": " To her, that cow was their last chance."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And how does Jack see it?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He thinks he did great! So they’re looking at the same beans, and only one of them is scared.",
+     "find": "their last chance.",
+     "text": " Jack sees magic. She sees an empty table."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those last two sentences are short, and they say everything.",
+     "find": "Jack sees magic. She sees an empty table."
+    }
+   ],
+   "end": "Now it’s your turn. Your plan is right above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will you start?",
+    "opts": [
+     {
+      "t": "With what’s happening",
+      "reply": "Good. Tell us where they are and what they’re looking at."
+     },
+     {
+      "t": "With how they see it",
+      "reply": "Try starting with To Matthew, or To Nat. Then finish the sentence."
+     },
+     {
+      "t": "With my proof",
+      "reply": "You can. Just make sure we know who’s doing it, and when."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Say your plan out loud to somebody, like you’re telling a story. Then write what you said."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Cinderella’s stepmother says no to the ball. Which sentence explains why?",
+    "opts": [
+     {
+      "t": "She says that Cinderella can’t go.",
+      "ok": false,
+      "why": "That’s what she does. What’s she worried about?"
+     },
+     {
+      "t": "She is a mean person.",
+      "ok": false,
+      "why": "That’s how we see her. How does she see it?"
+     },
+     {
+      "t": "She’s afraid the prince will notice Cinderella and not her own daughters.",
+      "ok": true,
+      "why": "Now you can see it from her side, even if you don’t like it."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A perspective paragraph",
+   "items": [
+    "I told what’s happening, so nobody is lost.",
+    "I used proof from the book.",
+    "I explained why this person sees it that way."
+   ],
+   "next": "Next time, you’ll add the other side.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "4.1",
+    "title": "A perspective plan"
+   }
+  ]
+ }
+}

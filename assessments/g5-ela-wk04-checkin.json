@@ -1,0 +1,175 @@
+{
+ "id": "g5-ela-wk04-checkin",
+ "title": "Week 4 Check-In · The Witch of Blackbird Pond",
+ "chapters": "Ch. 14–17",
+ "description": "This week you read Chapters 14–17. You worked on how different people see things, writing what people say, scribe and script, and -tion and -sion. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 14",
+  "text": "Kit came out the back door with her arms full of laundry. Then she stopped. Her uncle was standing in the garden, and he hadn’t seen her.\nKit was used to being afraid of him. He was always working, and he was usually angry. But now he wasn’t doing anything at all. He was only looking at his fields. He bent down, picked up some dirt and held it as if it were gold.\nThen he let it fall, and his hand closed into a fist. Kit stepped back inside and shut the door without a sound. She felt as if she had seen something private.",
+  "cite": "Retold from The Witch of Blackbird Pond by Elizabeth George Speare, Chapter 14"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which one has all the marks in the right places?",
+   "options": [
+    "“The bus is here”, said Jade.",
+    "“The bus is here,” said Jade.",
+    "“the bus is here,” said Jade.",
+    "“The bus is here, said Jade.”"
+   ],
+   "answer": 1,
+   "from": "4.1–4.2 Grammar",
+   "status": "changed (new sentences)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write this the right way. Add the marks and capital letters it needs.",
+   "excerpt": "we found the trail shouted omar",
+   "key": "“We found the trail!” shouted Omar.",
+   "from": "4.1–4.3 Grammar",
+   "status": "changed (the old sentence used the book’s words)"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Two friends are lost in the woods. Write one thing that each of them says. Start a new line for the second person.",
+   "key": "Two speakers, two lines, quotation marks around only what’s said, end marks inside. ",
+   "from": "4.2–4.4 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Finish each sentence with describe or description. Then tell what the root means.",
+   "excerpt": "1. Can you ___ your dog?     2. Give me a good ___ of your dog.",
+   "key": "1. describe. 2. description. The root means write.",
+   "from": "4.1–4.4 Morphology",
+   "status": "changed (now checks scribe for actions and script for things)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does somber mean?",
+   "excerpt": "After they lost the last game, the team was somber, and nobody talked on the ride home.",
+   "options": [
+    "loud and silly",
+    "hungry",
+    "serious and sad",
+    "proud"
+   ],
+   "answer": 2,
+   "from": "4.2 Vocabulary",
+   "status": "fixed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word banished in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses banished to mean sent away, with a clue. Ex.: The dog was banished from the kitchen after he ate the pie, and he wasn’t allowed back in.",
+   "from": "4.3 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Build It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Turn each action into the name of a thing. Use -tion or -sion.",
+   "key": "rejection, rotation, explosion",
+   "from": "4.1–4.4 Spelling and word game",
+   "status": "changed (new words)",
+   "excerpt": "reject     rotate     explode"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How can the end of a base word help you choose -tion or -sion? Explain it in your own words.",
+   "key": "t or te usually takes -tion. d, de, s or ss usually takes -sion.",
+   "from": "4.1–4.3 Spelling",
+   "status": "changed (plainer words)"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "confusion",
+   "from": "4.1 word game",
+   "status": "changed (the old word was suddon, a schwa word from week 2)",
+   "excerpt": "invasion     decoration     confution"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does Uncle Matthew do that shows how much he loves his land? Use one detail from the passage.",
+   "key": "Any one: he picks up the dirt and holds it like gold, he stops work to look at his fields, his hand closes into a fist.",
+   "from": "4.1 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "Her Perspective",
+   "type": "essay_question",
+   "points": 2,
+   "text": "How did Kit see her uncle before this moment? How does she see him now? Use one detail for each.",
+   "key": "2 pts: before (she’s afraid of him; he’s angry, always working) AND now (she sees he cares deeply or is hurting; she shuts the door quietly, feels it’s private). 1 pt: only one side, or no details.",
+   "from": "4.1 Reading; What Good Readers Do",
+   "status": "changed (the old questions asked about theme, which wasn’t taught)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model shows one thing in two ways. Write your own sentences that work the same way.",
+   "key": "Two short sentences (or one) that show how two people see the same thing. Ex.: To Grandpa, it was a treasure. To Mom, it was a broken radio.",
+   "from": "4.2 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "To the cat, the box was a castle. To Mom, it was trash."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Whose Side?",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Choose one character and one moment from Chapters 14 to 17. Tell how that person sees the moment, and why. Write 2 or 3 sentences with a detail from the book.",
+   "key": "Names a person and a real moment, tells how that person sees it, gives a true detail and says why.",
+   "from": "4.1–4.4 Writer’s Workshop",
+   "status": "changed (matches this week’s writing)"
+  }
+ ]
+}

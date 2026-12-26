@@ -377,14 +377,14 @@
     "q": "Which one is Goldilocks talking as herself?",
     "opts": [
      {
-      "t": "I took one bite, and the porridge burned my tongue.",
-      "ok": true,
-      "why": "She says I, and you can feel the hot porridge."
-     },
-     {
       "t": "Goldilocks tasted the porridge, and it was hot.",
       "ok": false,
       "why": "That’s someone else telling about her. If she were talking, she wouldn’t say her own name."
+     },
+     {
+      "t": "I took one bite, and the porridge burned my tongue.",
+      "ok": true,
+      "why": "She says I, and you can feel the hot porridge."
      },
      {
       "t": "She thinks the porridge is too hot.",

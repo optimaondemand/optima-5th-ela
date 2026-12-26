@@ -3426,22 +3426,52 @@
     });
   }
 
+  /* Pictures for the week-long word game. Each takes the share done (0-1) and the count done (0-24). Week 1 is the river (in buildHaul). */
+  var HAUL_SCENES = {
+    onions: function (p, n) {   // week 2, Chapter 8: 24 onion plants, one weed each
+      var o = '<svg viewBox="0 0 900 260" aria-hidden="true"><rect width="900" height="66" fill="#CFE3EE"/><path d="M0,66 q220,-26 450,-6 t450,-4 v40 H0z" fill="#8FB58A"/><path d="M700,58 q60,-10 130,0 v12 H700z" fill="#86AFC2"/><g><rect x="770" y="34" width="40" height="22" fill="#7A6248"/><path d="M762,36 l28,-18 l28,18z" fill="#A98F5B"/></g><rect y="70" width="900" height="16" fill="#8FB58A"/><rect y="84" width="900" height="176" fill="#8A6443"/>';
+      for (var r = 0; r < 4; r++) { o += '<path d="M0,' + (118 + r * 42) + ' h900" stroke="#6E4D31" stroke-width="9" opacity=".55"/>';
+        for (var c = 0; c < 6; c++) { var k = r * 6 + c, x = 80 + c * 148, y = 118 + r * 42;
+          o += '<g transform="translate(' + x + ',' + y + ')"><ellipse cx="0" cy="-2" rx="9" ry="7" fill="#F1E3C4" stroke="#C9AE78"/><path d="M0,-6 q-2,-16 -8,-26 M0,-6 q0,-18 1,-30 M0,-6 q4,-14 10,-24" stroke="#3F8A4B" stroke-width="4" fill="none" stroke-linecap="round"/>';
+          if (k >= n) o += '<g><path d="M26,0 q-10,-14 -20,-12 M26,0 q0,-18 -6,-26 M26,0 q6,-16 16,-20 M26,0 q12,-6 22,-6" stroke="#5B6B2A" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="20" cy="-26" r="5" fill="#D9C64A"/></g>';
+          o += '</g>'; } }
+      return o + '</svg>'; },
+    thatch: function (p, n) {   // week 3, Chapter 12: 24 bundles on Hannah's roof
+      var o = '<svg viewBox="0 0 900 270" aria-hidden="true"><rect width="900" height="270" fill="#DCEAF0"/><path d="M0,176 q230,-22 450,-4 t450,-6 v104 H0z" fill="#93B47E"/><ellipse cx="760" cy="218" rx="118" ry="20" fill="#7FA6B8"/><rect x="250" y="160" width="400" height="86" fill="#A58A66"/><rect x="418" y="182" width="58" height="64" fill="#5A4129"/><rect x="300" y="182" width="50" height="34" fill="#F6DF9C" stroke="#5A4129" stroke-width="4"/><rect x="560" y="26" width="32" height="50" fill="#8C6E58"/><path d="M300,48 H600 L684,166 H216z" fill="#6B5136"/>';
+      for (var r = 0; r < 4; r++) for (var c = 0; c < 6; c++) { var k = (3 - r) * 6 + c; if (k >= n) continue;
+        var y = 48 + r * 29.5, l = 300 - r * 21, w = (300 + r * 42) / 6, x = l + c * w;
+        o += '<path d="M' + x + ',' + y + ' h' + w + ' l' + (c - 2.5) * 2 + ',34 h-' + w + 'z" fill="' + (k % 2 ? '#D8B65E' : '#C9A24A') + '" stroke="#A9843A"/><path d="M' + (x + w * .3) + ',' + (y + 4) + ' v24 M' + (x + w * .6) + ',' + (y + 4) + ' v24" stroke="#A9843A" stroke-width="2"/>'; }
+      return o + '<path d="M660,246 l40,-150 M684,250 l40,-150 M668,214 h26 M678,178 h26 M688,142 h26" stroke="#5A4129" stroke-width="6"/></svg>'; },
+    lanterns: function (p, n) {   // week 4, Chapter 16: a dark new house, 24 pumpkin lanterns
+      var o = '<svg viewBox="0 0 900 280" aria-hidden="true"><rect width="900" height="280" fill="#1B2440"/><circle cx="806" cy="50" r="24" fill="#F2E6BE"/><path d="M0,244 q300,-16 900,0 v36 H0z" fill="#121A2E"/><path d="M196,64 L450,12 L704,64z" fill="#3B2B22"/><rect x="214" y="62" width="472" height="190" fill="#5B4635"/>';
+      for (var i = 0; i < 9; i++) o += '<path d="M214,' + (82 + i * 19) + ' h472" stroke="#4A3829" stroke-width="2"/>';
+      for (var r = 0; r < 4; r++) for (var c = 0; c < 6; c++) { var k = r * 6 + c, x = 234 + c * 75, y = 70 + r * 45, on = k < n;
+        o += '<rect x="' + x + '" y="' + y + '" width="54" height="38" fill="' + (on ? '#FFD979' : '#1A1712') + '" stroke="#2C2018" stroke-width="3"/>';
+        if (on) o += '<g transform="translate(' + (x + 27) + ',' + (y + 23) + ')"><ellipse rx="17" ry="12" fill="#E0812B"/><path d="M-6,-12 q0,-5 4,-6" stroke="#4E6B2C" stroke-width="3" fill="none"/><path d="M-9,-3 l4,-4 l3,5z M9,-3 l-4,-4 l-3,5z M-8,4 q8,6 16,0 q-8,2 -16,0z" fill="#FFF3B8"/></g>'; }
+      return o + '</svg>'; }
+  };
   /* ══ WORD GAME: Haul the Dolphin (week 1). game = {type:'haul', title, sub, after, look, how, doneLine, total, items:[{w, parts:[..], hot:i, opts:[..], a:i, yes, no:{type:why}}]}
+     Other weeks: scene:'onions'|'thatch'|'lanterns', icon, aria, unit:[one, many], ask, allDone, and items with show (word with _ for the gap) and full (the finished word) in place of parts.
      In Chapter 2 the crew rows an anchor ahead and pulls the becalmed ship to it. Each right answer is one pull; the week's pulls add up. */
   function buildHaul() {
     var G = D.game; if (!G || G.type !== 'haul') return;
     var wk = 'haul.wk' + L.week, st = store(wk) || {}, mine = st[L.day] || { done: [] }, N = G.items.length, idx = 0;
     while (idx < N && mine.done.indexOf(idx) >= 0) idx++;
     var wrap = h('div', { 'class': 'activity g5-game g5-haul' });
-    wrap.innerHTML = '<div class="activity-head"><div class="activity-num g5-game-num" aria-hidden="true">⛵</div><div><div class="activity-title">' + esc(G.title) + '</div><div class="activity-sub">' + esc(G.sub) + '</div></div></div>';
+    wrap.innerHTML = '<div class="activity-head"><div class="activity-num g5-game-num" aria-hidden="true">' + esc(G.icon || '⛵') + '</div><div><div class="activity-title">' + esc(G.title) + '</div><div class="activity-sub">' + esc(G.sub) + '</div></div></div>';
     var body = h('div', { 'class': 'activity-body' }); wrap.appendChild(body);
     var look = h('details', { 'class': 'g5-look' }, [h('summary', { text: '👀 What am I looking at?' }), h('p', { text: G.look })]); if (!mine.done.length) look.open = true;
     body.appendChild(look); if (G.how) body.appendChild(howLine(G.how));
-    var scene = h('div', { 'class': 'g5-haul-scene', role: 'img', 'aria-label': 'A sailing ship on a calm river between Saybrook and Wethersfield. Each right answer pulls it upriver.' });
+    var scene = h('div', { 'class': 'g5-haul-scene', role: 'img', 'aria-label': G.aria || 'A sailing ship on a calm river between Saybrook and Wethersfield. Each right answer pulls it upriver.' });
     var q = h('div', { 'class': 'g5-stone-step', 'aria-live': 'polite' }), word = h('div', { 'class': 'g5-haul-word' }), ctrl = h('div', { 'class': 'g5-stone-ctrl' }), fb = h('p', { 'class': 'g5-stone-fb', 'aria-live': 'polite' }), tally = h('p', { 'class': 'g5-stone-tally' });
     [scene, q, word, ctrl, fb, tally].forEach(function (n) { body.appendChild(n); });
     function pulls() { var t = 0; Object.keys(st).forEach(function (k) { t += (st[k].done || []).length; }); return t; }
+    var U = G.unit || ['pull', 'pulls'];
     function draw() {
+      if (HAUL_SCENES[G.scene]) {
+        scene.innerHTML = HAUL_SCENES[G.scene](Math.min(1, pulls() / 24), pulls());
+        tally.textContent = 'Today: ' + mine.done.length + ' of ' + N + ' ' + U[1] + '. This week: ' + pulls() + ' of ' + (G.total || 24) + '.'; return;
+      }
       var T = G.total || 24, p = Math.min(1, pulls() / T), x = 120 + p * 610, pines = '';
       for (var i = 0; i < 26; i++) { var px = i * 37 - 6, ph = 34 + (i * 53 % 26); pines += '<path d="M' + px + ',78 l11,-' + ph + ' l11,' + ph + 'z" fill="' + (i % 3 ? '#3F5B45' : '#33503C') + '"/>'; }
       scene.innerHTML = '<svg viewBox="0 0 900 220" aria-hidden="true"><defs><linearGradient id="g5hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FB9BC"/><stop offset="1" stop-color="#5F8288"/></linearGradient></defs>' +
@@ -3458,18 +3488,19 @@
     function show() {
       draw(); fb.textContent = ''; ctrl.innerHTML = ''; word.innerHTML = '';
       if (idx >= N) {
-        q.innerHTML = '<b>That’s all of today’s pulls.</b> ' + esc(G.doneLine);
+        q.innerHTML = '<b>' + esc(G.allDone || 'That’s all of today’s pulls.') + '</b> ' + esc(G.doneLine);
         var again = h('button', { type: 'button', 'class': 'g5-btn g5-btn-ghost' }, ['↺ Play again']); again.addEventListener('click', function () { mine.done = []; idx = 0; save(); show(); }); ctrl.appendChild(again); return;
       }
       var S = G.items[idx];
-      q.innerHTML = '<span class="g5-stepn">Pull ' + (idx + 1) + ' of ' + N + '</span> Say the word. Look at the gold syllable. What kind is it?';
-      S.parts.forEach(function (t, i) { if (i) word.appendChild(h('i', { text: '·' })); word.appendChild(h('span', { 'class': i === S.hot ? 'hot' : '', text: t })); });
+      q.innerHTML = '<span class="g5-stepn">' + esc(U[0].charAt(0).toUpperCase() + U[0].slice(1)) + ' ' + (idx + 1) + ' of ' + N + '</span> ' + esc(S.ask || G.ask || 'Say the word. Look at the gold syllable. What kind is it?');
+      if (S.show) S.show.split('_').forEach(function (t, i) { if (i) word.appendChild(h('span', { 'class': 'hot', text: ' ? ' })); if (t) word.appendChild(h('span', { text: t })); });
+      (S.parts || []).forEach(function (t, i) { if (i) word.appendChild(h('i', { text: '·' })); word.appendChild(h('span', { 'class': i === S.hot ? 'hot' : '', text: t })); });
       S.opts.forEach(function (o, i) {
         var b = h('button', { type: 'button', 'class': 'g5-btn g5-btn-choice' }, [o]);
         b.addEventListener('click', function () {
           if (i !== S.a) { fb.textContent = S.no[i] || S.no[String(i)]; b.classList.add('g5-shake'); setTimeout(function () { b.classList.remove('g5-shake'); }, 450); return; }
-          if (mine.done.indexOf(idx) < 0) mine.done.push(idx); save(); draw(); fb.textContent = '✓ ' + S.yes;
-          var nx = h('button', { type: 'button', 'class': 'g5-btn' }, [idx + 1 < N ? 'Next pull →' : 'Finish →']);
+          if (mine.done.indexOf(idx) < 0) mine.done.push(idx); save(); draw(); fb.textContent = '✓ ' + S.yes; if (S.full) { word.innerHTML = ''; word.appendChild(h('span', { text: S.full })); }
+          var nx = h('button', { type: 'button', 'class': 'g5-btn' }, [idx + 1 < N ? 'Next ' + U[0] + ' →' : 'Finish →']);
           nx.addEventListener('click', function () { idx++; while (idx < N && mine.done.indexOf(idx) >= 0) idx++; show(); setTimeout(function () { var f = ctrl.querySelector('button'); if (f) f.focus({ preventScroll: true }); }, 30); });
           ctrl.innerHTML = ''; ctrl.appendChild(nx);
         });
