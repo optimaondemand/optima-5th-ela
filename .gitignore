@@ -14,3 +14,7 @@ Thumbs.db
 *.bak2
 *.bak3
 ~$*
+
+# copyrighted novel copies: keep on this computer only, never in the repo
+planning docs/Johnny tremain novel copy/
+planning docs/The witch of blackbird pond novel/
