@@ -2853,7 +2853,7 @@
     try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {}
   }
   function g5wFace(who, size) {
-    var pic = who === 'guide' ? 'assets/companions/mason-v2.jpg' : (D.ww && D.ww.who && D.ww.who.writer && D.ww.who.writer.pic);
+    var pic = who === 'guide' ? 'assets/companions/mason-v2.jpg' : (D.ww && D.ww.who && D.ww.who.writer && D.ww.who.writer.pic) || (((D.ww && D.ww.who && D.ww.who.writer && D.ww.who.writer.name) || 'Alex') === 'Alex' ? 'assets/companions/alex.jpg' : '');
     return '<span class="g5w-face g5w-face-' + who + '" style="width:' + size + 'px;height:' + size + 'px" aria-hidden="true">' +
       (pic ? '<img src="' + esc(pic) + '" alt="">' : esc(G5W_WHO[who].name.charAt(0))) + '</span>';
   }
