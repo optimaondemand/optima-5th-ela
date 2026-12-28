@@ -1569,7 +1569,7 @@ function gatherAnswers(){
   if(sw){o+='WORD STUDY SWYK (Vocabulary Choice Board)\n'+'\u2500'.repeat(36)+'\n';o+='\n'+sw.getAttribute('data-label')+'\n'+(sw.value.trim()||'(no answer)')+'\n\n';}
   o+='CHAPTER THINKING\n'+'\u2500'.repeat(36)+'\n';
   ['journal-q1','journal-q2','journal-q3'].forEach(id=>{var el=document.getElementById(id);if(!el)return;o+='\n'+el.getAttribute('data-label')+'\n'+(el.value.trim()||'(no answer)')+'\n';});
-  o+='\nWRITING CONNECTION\n'+'\u2500'.repeat(36)+'\n';
+  o+='\nWRITER’S WORKSHOP\n'+'\u2500'.repeat(36)+'\n';
   var w=document.getElementById('journal-writing');
   if(w){o+='\n'+w.getAttribute('data-label')+'\n'+(w.value.trim()||'(no answer)')+'\n';}
   var g=document.getElementById('gatheredOutput');if(g)g.value=o;

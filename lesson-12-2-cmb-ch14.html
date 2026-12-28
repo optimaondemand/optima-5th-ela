@@ -1433,7 +1433,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 comprehension questions with evidence from Chapter 14.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed the Grammar SWYK (commas after introductory phrases) in Word Study.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I practiced varied transitions in my reading journal.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote the Writing Connection (body paragraph with phrases and transitions).</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote the Writer’s Workshop piece (body paragraph with phrases and transitions).</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas or downloaded the PDF.</div></div>
       </div>
     </div>
@@ -1628,7 +1628,7 @@ function gatherAnswers(){
   if(sw){o+='WORD STUDY SWYK (Grammar SWYK)\n'+'\u2500'.repeat(36)+'\n';o+='\n'+sw.getAttribute('data-label')+'\n'+(sw.value.trim()||'(no answer)')+'\n\n';}
   o+='CHAPTER THINKING\n'+'\u2500'.repeat(36)+'\n';
   ['journal-q1','journal-q2','journal-q3'].forEach(id=>{var el=document.getElementById(id);if(!el)return;o+='\n'+el.getAttribute('data-label')+'\n'+(el.value.trim()||'(no answer)')+'\n';});
-  o+='\nRWM \u2014 READ, WRITE, MIMIC\n'+'\u2500'.repeat(36)+'\n';['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'].forEach(function(id){var el=document.getElementById(id);if(!el)return;o+='\n'+el.getAttribute('data-label')+'\n'+(el.value.trim()||'(no answer)')+'\n';});o+='\nWRITING CONNECTION\n'+'\u2500'.repeat(36)+'\n';
+  o+='\nRWM \u2014 READ, WRITE, MIMIC\n'+'\u2500'.repeat(36)+'\n';['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'].forEach(function(id){var el=document.getElementById(id);if(!el)return;o+='\n'+el.getAttribute('data-label')+'\n'+(el.value.trim()||'(no answer)')+'\n';});o+='\nWRITER’S WORKSHOP\n'+'\u2500'.repeat(36)+'\n';
   var w=document.getElementById('journal-writing');
   if(w){o+='\n'+w.getAttribute('data-label')+'\n'+(w.value.trim()||'(no answer)')+'\n';}
   var g=document.getElementById('gatheredOutput');if(g)g.value=o;

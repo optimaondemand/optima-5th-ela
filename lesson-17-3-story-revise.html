@@ -1022,7 +1022,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
     <div class="activity-body">
       <p>Revise one paragraph of your draft. Rewrite it here with at least one improvement to sensory detail, dialogue, or voice.</p>
       <div class="textbox-prompt">Rewrite one full paragraph from your draft, improving at least one sensory detail, one line of dialogue, or your overall voice.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: Revised paragraph" style="min-height:260px;"
+      <textarea class="journal-box" id="journal-writing" data-label="Writer’s Workshop: Revised paragraph" style="min-height:260px;"
         placeholder="Rewrite your paragraph here, with at least one clear improvement..."
         oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
     </div>
@@ -1181,11 +1181,11 @@ function gatherAnswers(){
     output+=(el.value.trim()||'(no answer)')+'\n';
   });
   output+='\n';
-  output+='🪶 WRITING CONNECTION — REVISED PARAGRAPH\n';
+  output+='🪶 WRITER’S WORKSHOP — REVISED PARAGRAPH\n';
   output+='────────────────────────────────\n';
   var wc=document.getElementById('journal-writing');
   if(wc){
-    output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';
+    output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';
     output+=(wc.value.trim()||'(no answer)')+'\n';
   }
   output+='\n';

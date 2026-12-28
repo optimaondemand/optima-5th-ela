@@ -1341,7 +1341,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <!-- RWM — Day 3 -->
     <div class="callout callout-submit" style="margin-bottom:18px;"><span class="callout-icon">&#x1F4D3;</span><p><strong>Reading Journal Reminder:</strong> Before submitting, make sure you completed this week&rsquo;s Read &bull; Write &bull; Make It Yours exercise in your <strong>reading journal</strong>. That work is collected in person or photographed and submitted separately.</p></div>
 
-  <!-- Writing Connection -->
+  <!-- Writer’s Workshop -->
     <!-- Part C: Writer's Workshop -->
   <div class="activity bl-gold" id="writers-workshop" style="margin-top:18px;">
     <div class="activity-head" style="background:linear-gradient(135deg,#FFF8F0,#FFF3DC);border-bottom:2px solid #F5E6C8;">
@@ -1421,7 +1421,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 comprehension questions with evidence from Chapter 7.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed the Spelling Show What You Know (-er and -or doers) in Word Study.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I organized my research notes into categories A and B in my reading journal.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writing Connection research note from Chapter 7.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writer’s Workshop research note from Chapter 7.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas or downloaded the PDF.</div></div>
       </div>
     </div>
@@ -1698,7 +1698,7 @@ function gatherAnswers(){
     var el=document.getElementById(id);if(!el)return;
     o+='\n'+el.getAttribute('data-label')+'\n'+(el.value.trim()||'(no answer)')+'\n';
   });
-  o+='\n WRITING CONNECTION\n'+'\u2500'.repeat(36)+'\n';
+  o+='\n WRITER’S WORKSHOP\n'+'\u2500'.repeat(36)+'\n';
   var w=document.getElementById('journal-writing');
   if(w){o+='\n'+w.getAttribute('data-label')+'\n'+(w.value.trim()||'(no answer)')+'\n';}
   document.getElementById('gatheredOutput').value=o;

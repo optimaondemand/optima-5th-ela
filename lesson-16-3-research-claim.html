@@ -1105,11 +1105,11 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   </div>
 
   <div class="activity bl-sage">
-    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writing Connection</div><div class="activity-sub">Today's writing product</div></div></div>
+    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writer’s Workshop</div><div class="activity-sub">Today's writing product</div></div></div>
     <div class="activity-body">
       <p>Write a claim sentence about why perspective matters when studying history, with one piece of supporting evidence from this week's reading.</p>
       <div class="textbox-prompt">Write your claim and evidence below. You may use the model paragraph as a guide, but write your own sentence.</div>
-      <textarea class="journal-box" style="min-height:200px" id="journal-writing" data-label="Writing Connection: Claim + evidence about perspective"
+      <textarea class="journal-box" style="min-height:200px" id="journal-writing" data-label="Writer’s Workshop: Claim + evidence about perspective"
         placeholder="Claim: Understanding more than one perspective matters when studying history because...&#10;Evidence: ..."
         rows="10"
         oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
@@ -1276,11 +1276,11 @@ function gatherAnswers(){
     output+=(el.value.trim()||'(no answer)')+'\n';
   });
   output+='\n';
-  output+='🪶 WRITING CONNECTION\n';
+  output+='🪶 WRITER’S WORKSHOP\n';
   output+='────────────────────────────────\n';
   var wc=document.getElementById('journal-writing');
   if(wc){
-    output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';
+    output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';
     output+=(wc.value.trim()||'(no answer)')+'\n';
   }
   output+='\n';

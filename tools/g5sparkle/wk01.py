@@ -93,7 +93,7 @@ PG[1] = dict(file='lesson-1-1-witch-ch1.html', chapters='Chapter 1', ch='Ch. 1',
  qs=Q(1, 'Kit is disappointed by her first sight of Connecticut. How does the author show that Saybrook isn’t like Barbados?', 'Use at least 2 details from Chapter 1. Tell what each one shows.', 'Q1: Barbados and Saybrook', 'The author shows the difference by...')
   + Q(2, 'Kit jumps into the water to rescue a little girl’s doll. The people in the boat are shocked and angry. Why? What does that tell you about the world Kit is entering?', 'Write at least 2 sentences. Think about what they believe about swimming.', 'Q2: Why people were shocked', 'The people in the boat are shocked because...')
   + Q(3, 'By the end of Chapter 1, Kit has heard warnings from Nat and John Holbrook, and she knows what Goodwife Cruff is saying about her. What might Kit face in Connecticut?', 'Choose at least 2 of these people. Tell what each one’s words warn us about.', 'Q3: Warnings', 'These warnings tell me that Kit will...'),
- wwsub='Write from Kit’s perspective', checks=['I answered all 3 chapter questions with details from the book.', 'I finished the Morphology Show What You Know.', 'I wrote my Writing Connection as Kit.', 'I copied my work and pasted it in Canvas.'])
+ wwsub='Write from Kit’s perspective', checks=['I answered all 3 chapter questions with details from the book.', 'I finished the Morphology Show What You Know.', 'I wrote as Kit in Writer’s Workshop.', 'I copied my work and pasted it in Canvas.'])
 D[1] = dict(
  listen=dict(warmup=dict(text='Hi, I’m Mason. This year I’ll read along with you. Our first book starts on a ship in sixteen eighty-seven. A girl named Kit looks at America for the first time, and she isn’t impressed. Choose a reading lens before you meet her.'),
   words=dict(text='A long word is really small pieces stuck together. Take the word unlucky. Luck is the base word. Add a y, and lucky means you have luck. Put un in front, and now you don’t. In Word Study today, find the base word first. The other pieces only change it.'),
@@ -109,7 +109,7 @@ D[1] = dict(
   dict(match='Spelling', do=['Clap the words.', 'Tap Now name the pattern.', 'Sort the eight words.'], why='When you know the kind of syllable, you know how the vowel sounds.'),
   dict(match='Chapter Introduction', do=['Read the chapter introduction below.', 'Open your book and read Chapter 1.', 'Then do the Virtue Watch at the end of this tab.']),
   dict(match='Chapter Thinking', do=['Read Chapter 1 first.', 'Answer each question in 2 or more sentences.', 'Use details from the book.'], why='A detail from the book shows your reader where your idea came from.'),
-  dict(match='Writing Connection', do=['Listen to today’s goal.', 'Play Alex’s demo and answer the question.', 'Try the practice question.', 'Write as Kit in the box.', 'Tap the three check lines.'], why='Writing as Kit helps you see the harbor the way she does.')],
+  dict(match='Writer’s Workshop', do=['Listen to today’s goal.', 'Play Alex’s demo and answer the question.', 'Try the practice question.', 'Write as Kit in the box.', 'Tap the three check lines.'], why='Writing as Kit helps you see the harbor the way she does.')],
  glossary=[dict(word='conflict', **{'in': 'What Good Readers Do'}, meaning='a problem or a fight between people, or inside one person')],
  virtue=dict(name='compassion', kind='sort', title='Compassion or not?', intro='Compassion means you notice that someone is hurting, and you do something kind about it. Read each moment from Chapter 1. Then tap your answer.', items=[
   dict(t='A little girl drops her doll in the harbor and cries. Kit jumps in to get it.', ok=True, why='Kit sees how upset the girl is, and she does something about it right away.'),
@@ -383,7 +383,7 @@ PG[4] = dict(file='lesson-1-4-witch-ch4.html', subs=[('utilize syllable types in
  qs=Q(1, 'Matthew makes Judith give back the dress. He uses the words “frippery” and “vanity.” What does this tell you about what matters in this house?', 'Use at least 2 details from the chapter.', 'Q1: What matters in the Wood house', 'Matthew’s words show that...')
   + Q(2, 'Kit tells Mercy the real reason she left Barbados. Why does she trust Mercy and not the others?', 'Use at least 1 detail that shows what Mercy is like.', 'Q2: Why Kit trusts Mercy', 'Kit trusts Mercy because...')
   + Q(3, '<strong>Look back at the week.</strong> How have Kit’s ideas about Connecticut changed from Chapter 1 to Chapter 4?', 'Use 1 detail from an earlier chapter and 1 from Chapter 4.', 'Q3: How Kit’s ideas changed', 'At first, Kit thought...'),
- wwsub='A reflective response tied to the reading', checks=['I answered all 3 chapter questions with details from the book.', 'I finished the Vocabulary Show What You Know.', 'I wrote my Writing Connection about Kit’s surprise.', 'I copied my work and pasted it in Canvas.'])
+ wwsub='A reflective response tied to the reading', checks=['I answered all 3 chapter questions with details from the book.', 'I finished the Vocabulary Show What You Know.', 'I wrote about Kit’s surprise in Writer’s Workshop.', 'I copied my work and pasted it in Canvas.'])
 D[4] = dict(
  listen=dict(warmup=dict(text='It’s the last lesson of the week. You’ll read part of a poem by someone who misses the sea. Kit might know that feeling. Think about what she left behind when she got on that ship. What would you miss most?'),
   words=dict(text='Which one sounds more surprised? There is a mouse on my pillow. Or this: A mouse! On my pillow! The second one isn’t a complete sentence, and that’s why it jumps out at you. Writers do that on purpose sometimes. In Grammar today, you’ll decide when it works.'),
@@ -398,7 +398,7 @@ D[4] = dict(
   dict(match='Spelling', do=['Tap the kind of each bold syllable.', 'Type the first syllable.', 'Tap Check My Work.'], why='You can read a very long word one syllable at a time.'),
   dict(match='Chapter Introduction', do=['Read the chapter introduction below.', 'Open your book and read Chapter 4.', 'Then do the Virtue Watch at the end of this tab.']),
   dict(match='Chapter Thinking', do=['Read Chapter 4 first.', 'Answer each question in 2 or more sentences.', 'For Question 3, look back at an earlier chapter.'], why='Question 3 brings the whole week together.'),
-  dict(match='Writing Connection', do=['Listen to today’s goal.', 'Play Alex’s demo and answer the question.', 'Try the practice question.', 'Write about Kit’s surprise in the box.', 'Tap the three check lines.'], why='A surprise shows you what a character expected.')],
+  dict(match='Writer’s Workshop', do=['Listen to today’s goal.', 'Play Alex’s demo and answer the question.', 'Try the practice question.', 'Write about Kit’s surprise in the box.', 'Tap the three check lines.'], why='A surprise shows you what a character expected.')],
  glossary=[dict(word='expects', **{'in': 'What Good Readers Do'}, meaning='thinks something should happen')],
  virtue=dict(name='compassion', kind='best', title='Compassion this week', intro='You’ve watched for compassion in four chapters. Here are three moments from Chapter 4. Tap the one you’d put at the top.', options=[dict(t='Rachel stops her own work to take corn bread to a sick widow.'), dict(t='Kit finds a soft blue shawl in her trunk and puts it on Mercy’s shoulders.'), dict(t='Kit asks if she was wrong to come. Mercy tells her she did exactly right.')],
   line='What makes it stand out? Finish the sentence.', placeholder='This one stands out because...'),
@@ -428,7 +428,7 @@ os.makedirs(os.path.join(OUT, 'data'), exist_ok=True)
 SW = {'journal-morph': 'MORPHOLOGY', 'journal-grammar': 'GRAMMAR', 'journal-spelling': 'SPELLING', 'journal-vocab': 'VOCABULARY'}
 for d in (1, 2, 3, 4):
     p, X = PG[d], PG[d]['ww']
-    title = p.get('wwtitle', 'Part C: Writing Connection')
+    title = p.get('wwtitle', 'Part C: Writer’s Workshop')
     panels = dict(warmup=p['warmup'], words=p['words'], reading=p['reading'],
         assignment=ACT('bl-teal', 'A', 'Part A: Chapter Thinking', 'Answer in complete sentences. Use evidence from the text.', p['qs']) + WW(title, p['wwsub'], PATH, d, X) + FINISH(p['checks']))
     ww = title.split(': ')[1].upper()

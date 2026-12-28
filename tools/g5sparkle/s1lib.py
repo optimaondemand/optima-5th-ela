@@ -213,7 +213,7 @@ SWN = {'journal-morph': 'MORPHOLOGY', 'journal-grammar': 'GRAMMAR', 'journal-spe
 def run(week, PG, D, PATH, SRC, OUT):
     os.makedirs(os.path.join(OUT, 'data'), exist_ok=True); bad = False
     for d in sorted(PG):
-        p, X = PG[d], PG[d]['ww']; title = p.get('wwtitle', 'Part C: Writing Connection')
+        p, X = PG[d], PG[d]['ww']; title = p.get('wwtitle', 'Part C: Writer’s Workshop')
         panels = dict(warmup=p['warmup'], words=p['words'], reading=p['reading'],
             assignment=ACT('bl-teal', 'A', 'Part A: Chapter Thinking', 'Answer in complete sentences. Use evidence from the text.', p['qs']) + WW(title, p['wwsub'], PATH, d, X) + FINISH(p['checks']))
         build(os.path.join(SRC, p['file']), os.path.join(OUT, p['file']), dict(panels=panels, quote=p['quote'], objs=p.get('objs'), boxes=[p['swyk'], 'journal-q1', 'journal-q2', 'journal-q3', 'journal-writing'],

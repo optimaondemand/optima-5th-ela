@@ -1119,7 +1119,7 @@ you would rather run from.</div>
     <div class="activity-body">
       <p>Draft the next section of your story. Build the conflict and include at least one line of dialogue, the way Ms. Birchum's mentor model does.</p>
       <div class="textbox-prompt">Write 6-10 sentences. Build your external and/or internal conflict, and include at least one line of dialogue.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: Draft conflict and dialogue" style="min-height:230px;"
+      <textarea class="journal-box" id="journal-writing" data-label="Writer’s Workshop: Draft conflict and dialogue" style="min-height:230px;"
         placeholder="Continue your story here. Show the obstacle your character faces, and let at least one character speak..."
         oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
     </div>
@@ -1278,11 +1278,11 @@ function gatherAnswers(){
     output+=(el.value.trim()||'(no answer)')+'\n';
   });
   output+='\n';
-  output+='🪶 WRITING CONNECTION — DRAFT\n';
+  output+='🪶 WRITER’S WORKSHOP — DRAFT\n';
   output+='────────────────────────────────\n';
   var wc=document.getElementById('journal-writing');
   if(wc){
-    output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';
+    output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';
     output+=(wc.value.trim()||'(no answer)')+'\n';
   }
   output+='\n';

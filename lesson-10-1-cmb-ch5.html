@@ -1459,7 +1459,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     </div>
   </div>
 
-  <!-- Part B: Writing Connection -->
+  <!-- Part B: Writer’s Workshop -->
     <!-- Part C: Writer's Workshop -->
   <div class="activity bl-gold" id="writers-workshop" style="margin-top:18px;">
     <div class="activity-head" style="background:linear-gradient(135deg,#FFF8F0,#FFF3DC);border-bottom:2px solid #F5E6C8;">
@@ -1535,7 +1535,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 comprehension questions with evidence from Chapter 5.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed the Morphology Show What You Know (graph/gram/scribe) in Word Study.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote syllable divisions for the four technical words in my reading journal.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writing Connection research note from Chapter 5.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writer’s Workshop research note from Chapter 5.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas <strong>or</strong> downloaded the PDF.</div></div>
       </div>
     </div>
@@ -1692,10 +1692,10 @@ function gatherAnswers(){
     var el=document.getElementById(id);if(!el)return;
     output+='\n'+(el.getAttribute('data-label')||id)+'\n';output+=(el.value.trim()||'(no answer)')+'\n';
   });
-  output+='\n\u{1FAB6} WRITING CONNECTION\n';
+  output+='\n\u{1FAB6} WRITER’S WORKSHOP\n';
   output+='\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n';
   var wc=document.getElementById('journal-writing');
-  if(wc){output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';output+=(wc.value.trim()||'(no answer)')+'\n';}
+  if(wc){output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';output+=(wc.value.trim()||'(no answer)')+'\n';}
   output+='\n\u{1F3AE} MINI-GAME STATUS\n';
   output+='\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n';
   output+=(window._fillinDone?'\u2705':'\u2B1C')+' Fill-in-the-Root (Morphology)\n';

@@ -1244,7 +1244,7 @@ I know what the caged bird feels!</div>
       <div class="turn-in-checklist" id="checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 research questions with evidence from the passage.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed the Grammar Show What You Know response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writing Connection response.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writer’s Workshop response.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas <strong>or</strong> downloaded the PDF.</div></div>
       </div>
     </div>
@@ -1374,9 +1374,9 @@ function gatherAnswers(){
   var wc=document.getElementById('journal-writing');
   if(wc){
     output+='\n';
-      output+='🪶 WRITING CONNECTION\n';
+      output+='🪶 WRITER’S WORKSHOP\n';
       output+='────────────────────────────────\n';
-    output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';
+    output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';
     output+=(wc.value.trim()||'(no answer)')+'\n';
   }
   output+='\n';

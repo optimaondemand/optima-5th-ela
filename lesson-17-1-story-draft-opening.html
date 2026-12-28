@@ -1199,7 +1199,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
     <div class="activity-body">
       <p>Draft the opening paragraph of your historical fiction story. Include your setting, your character, and one sensory detail, the way Ms. Birchum's mentor model does.</p>
       <div class="textbox-prompt">Write 5-8 sentences. Include your setting, your character, and at least one sensory detail.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: Draft opening paragraph" style="min-height:190px;"
+      <textarea class="journal-box" id="journal-writing" data-label="Writer’s Workshop: Draft opening paragraph" style="min-height:190px;"
         placeholder="The [sensory detail] hung over [setting] as [character name]..."
         oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
     </div>
@@ -1358,11 +1358,11 @@ function gatherAnswers(){
     output+=(el.value.trim()||'(no answer)')+'\n';
   });
   output+='\n';
-  output+='🪶 WRITING CONNECTION — DRAFT\n';
+  output+='🪶 WRITER’S WORKSHOP — DRAFT\n';
   output+='────────────────────────────────\n';
   var wc=document.getElementById('journal-writing');
   if(wc){
-    output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';
+    output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';
     output+=(wc.value.trim()||'(no answer)')+'\n';
   }
   output+='\n';

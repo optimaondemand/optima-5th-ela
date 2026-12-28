@@ -1276,13 +1276,13 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
     </div>
   </div>
 
-  <!-- Part C: Writing Connection -->
+  <!-- Part C: Writer’s Workshop -->
   <div class="activity bl-sage">
-    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writing Connection &mdash; Your Journal Entry</div><div class="activity-sub">This is today's real piece of writing</div></div></div>
+    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writer’s Workshop &mdash; Your Journal Entry</div><div class="activity-sub">This is today's real piece of writing</div></div></div>
     <div class="activity-body">
       <p>Write a historical journal entry (5&ndash;7 sentences) from the perspective of a young person living in 1773 Boston, waking up on an ordinary morning.</p>
       <div class="textbox-prompt">Write in first person, as if you are there. Include at least 2 sensory details (something you see, hear, or smell) and 1 line of dialogue with correct punctuation.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: 1773 Boston morning journal entry" rows="10" style="min-height:220px;"
+      <textarea class="journal-box" id="journal-writing" data-label="Writer’s Workshop: 1773 Boston morning journal entry" rows="10" style="min-height:220px;"
         placeholder="The bells were ringing before I even opened my eyes..."
         oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
     </div>
@@ -1323,7 +1323,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
       <div class="turn-in-checklist" id="checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 craft questions with evidence from the mentor text.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed the Morphology Show What You Know response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my journal entry Writing Connection.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my journal entry in Writer’s Workshop.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas <strong>or</strong> downloaded the PDF.</div></div>
       </div>
     </div>
@@ -1453,9 +1453,9 @@ function gatherAnswers(){
   var wc=document.getElementById('journal-writing');
   if(wc){
     output+='\n';
-      output+='🪶 WRITING CONNECTION\n';
+      output+='🪶 WRITER’S WORKSHOP\n';
       output+='────────────────────────────────\n';
-    output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';
+    output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';
     output+=(wc.value.trim()||'(no answer)')+'\n';
   }
   output+='\n';

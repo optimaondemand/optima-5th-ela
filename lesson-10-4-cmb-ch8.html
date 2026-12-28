@@ -1349,7 +1349,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     </div>
   </div>
 
-  <!-- Writing Connection -->
+  <!-- Writer’s Workshop -->
     <!-- Part C: Writer's Workshop -->
   <div class="activity bl-gold" id="writers-workshop" style="margin-top:18px;">
     <div class="activity-head" style="background:linear-gradient(135deg,#FFF8F0,#FFF3DC);border-bottom:2px solid #F5E6C8;">
@@ -1424,7 +1424,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       <div class="turn-in-checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 comprehension questions, including the reflective question spanning Chs. 5&ndash;8.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed the Vocabulary Choice Board Show What You Know in Word Study.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my working research claim as the Writing Connection.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my working research claim in Writer’s Workshop.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas or downloaded the PDF.</div></div>
       </div>
     </div>
@@ -1701,7 +1701,7 @@ function gatherAnswers(){
     var el=document.getElementById(id);if(!el)return;
     o+='\n'+el.getAttribute('data-label')+'\n'+(el.value.trim()||'(no answer)')+'\n';
   });
-  o+='\nWRITING CONNECTION\n'+'\u2500'.repeat(36)+'\n';
+  o+='\nWRITER’S WORKSHOP\n'+'\u2500'.repeat(36)+'\n';
   var w=document.getElementById('journal-writing');
   if(w){o+='\n'+w.getAttribute('data-label')+'\n'+(w.value.trim()||'(no answer)')+'\n';}
   document.getElementById('gatheredOutput').value=o;

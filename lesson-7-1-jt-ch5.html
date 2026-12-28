@@ -1520,9 +1520,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     </div>
   </div>
 
-  <!-- Part C: Writing Connection — Argument Writing -->
+  <!-- Part C: Writer’s Workshop — Argument Writing -->
   <div class="activity bl-sage">
-    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writing Connection</div><div class="activity-sub">Argument Writing &mdash; Step 3 of 6: Body Paragraph 1</div></div></div>
+    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writer’s Workshop</div><div class="activity-sub">Argument Writing &mdash; Step 3 of 6: Body Paragraph 1</div></div></div>
     <div class="activity-body">
 
       <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:16px;">
@@ -1563,7 +1563,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
       <p style="font-size:16px;color:#0E1C42;font-weight:700;margin-bottom:6px;">&#x1F4DD; Now you try: Write Body Paragraph 1 from Reason 1 on your Argument Map.</p>
       <div class="textbox-prompt">4&ndash;6 sentences. Use all four moves. Name the chapter in your evidence.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: Body Paragraph 1" style="min-height:220px;"
+      <textarea class="journal-box" id="journal-writing" data-label="Writer’s Workshop: Body Paragraph 1" style="min-height:220px;"
         placeholder="One reason Johnny&rsquo;s pride is... is that...&#10;In Chapter ___, ...&#10;This shows that...&#10;That is why..."
         oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
     </div>
@@ -1735,9 +1735,9 @@ function gatherAnswers(){
   var wc=document.getElementById('journal-writing');
   if(wc){
     output+='\n';
-      output+='🪶 WRITING CONNECTION\n';
+      output+='🪶 WRITER’S WORKSHOP\n';
       output+='────────────────────────────────\n';
-    output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';
+    output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';
     output+=(wc.value.trim()||'(no answer)')+'\n';
   }
   output+='\n';

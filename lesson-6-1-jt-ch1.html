@@ -1446,9 +1446,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     </div>
   </div>
 
-  <!-- Part C: Writing Connection — Argument Writing -->
+  <!-- Part C: Writer’s Workshop — Argument Writing -->
   <div class="activity bl-sage">
-    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writing Connection</div><div class="activity-sub">Argument Writing &mdash; Step 1 of 6: What Is a Claim?</div></div></div>
+    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writer’s Workshop</div><div class="activity-sub">Argument Writing &mdash; Step 1 of 6: What Is a Claim?</div></div></div>
     <div class="activity-body">
 
       <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:16px;">
@@ -1488,7 +1488,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
       <p style="font-size:16px;color:#0E1C42;font-weight:700;margin-bottom:6px;">&#x1F4DD; Now you try: Write your claim. Then write one more sentence about what in Chapter 1 made you think so.</p>
       <div class="textbox-prompt">Two sentences: (1) your claim, (2) one thing from Chapter 1 that led you there.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: My claim about Johnny&rsquo;s pride" style="min-height:200px;"
+      <textarea class="journal-box" id="journal-writing" data-label="Writer’s Workshop: My claim about Johnny&rsquo;s pride" style="min-height:200px;"
         placeholder="My claim: Johnny&rsquo;s pride is more of a...&#10;In Chapter 1, I noticed..."
         oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
     </div>
@@ -1530,7 +1530,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 comprehension questions with evidence from the text.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed the morphology Show What You Know (dict root).</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed the morphology root match game.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my claim about Johnny&rsquo;s pride in the Writing Connection.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my claim about Johnny&rsquo;s pride in the Writer’s Workshop.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas <strong>or</strong> downloaded the PDF.</div></div>
       </div>
     </div>
@@ -1660,9 +1660,9 @@ function gatherAnswers(){
   var wc=document.getElementById('journal-writing');
   if(wc){
     output+='\n';
-      output+='🪶 WRITING CONNECTION\n';
+      output+='🪶 WRITER’S WORKSHOP\n';
       output+='────────────────────────────────\n';
-    output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';
+    output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';
     output+=(wc.value.trim()||'(no answer)')+'\n';
   }
   output+='\n';

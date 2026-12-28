@@ -1370,9 +1370,9 @@ For you they call, the swaying mass, their eager faces turning;
     </div>
   </div>
 
-  <!-- Part C: Writing Connection — Argument Writing -->
+  <!-- Part C: Writer’s Workshop — Argument Writing -->
   <div class="activity bl-sage">
-    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writing Connection</div><div class="activity-sub">Argument Writing &mdash; Step 6 of 6: Conclusion &amp; Publish</div></div></div>
+    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writer’s Workshop</div><div class="activity-sub">Argument Writing &mdash; Step 6 of 6: Conclusion &amp; Publish</div></div></div>
     <div class="activity-body">
 
       <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:16px;">
@@ -1412,7 +1412,7 @@ For you they call, the swaying mass, their eager faces turning;
 
       <p style="font-size:16px;color:#0E1C42;font-weight:700;margin-bottom:6px;">&#x1F4DD; Now you try: Write your conclusion. Then put your whole essay together below: introduction, Body Paragraph 1, Body Paragraph 2, conclusion. Fix anything the checklist catches.</p>
       <div class="textbox-prompt">Your finished essay: four paragraphs. You can copy your earlier paragraphs from your saved work and improve them as you paste.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: My finished argument essay" style="min-height:360px;"
+      <textarea class="journal-box" id="journal-writing" data-label="Writer’s Workshop: My finished argument essay" style="min-height:360px;"
         placeholder="Introduction...&#10;&#10;Body Paragraph 1...&#10;&#10;Body Paragraph 2...&#10;&#10;Conclusion..."
         oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
     </div>
@@ -1584,9 +1584,9 @@ function gatherAnswers(){
   var wc=document.getElementById('journal-writing');
   if(wc){
     output+='\n';
-      output+='🪶 WRITING CONNECTION\n';
+      output+='🪶 WRITER’S WORKSHOP\n';
       output+='────────────────────────────────\n';
-    output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';
+    output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';
     output+=(wc.value.trim()||'(no answer)')+'\n';
   }
   output+='\n';

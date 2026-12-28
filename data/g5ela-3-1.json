@@ -109,7 +109,7 @@
    "why": "You’re finding what caused the trouble."
   },
   {
-   "match": "Writing Connection",
+   "match": "Writer’s Workshop",
    "do": [
     "Listen to today’s goal.",
     "Play Alex’s demo and answer the question.",

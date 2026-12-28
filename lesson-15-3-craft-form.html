@@ -1186,13 +1186,13 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
     </div>
   </div>
 
-  <!-- Part C: Writing Connection -->
+  <!-- Part C: Writer’s Workshop -->
   <div class="activity bl-sage">
-    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writing Connection &mdash; Choose Your Form</div><div class="activity-sub">This is today's real piece of writing</div></div></div>
+    <div class="activity-head"><div class="activity-num" style="background:#52B788;">C</div><div style="flex:1;"><div class="activity-title">Part C: Writer’s Workshop &mdash; Choose Your Form</div><div class="activity-sub">This is today's real piece of writing</div></div></div>
     <div class="activity-body">
       <p>Choose ONE form &mdash; a newspaper article, a field notebook entry, or a letter &mdash; and write a short piece (6&ndash;8 sentences) about a historical event. Choose details appropriate to the form you pick.</p>
       <div class="textbox-prompt">Tell us which form you chose at the top of your writing, then write 6&ndash;8 sentences using details that fit that form's purpose and audience.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writing Connection: Choose a form (newspaper article, field notebook entry, or letter)" rows="12" style="min-height:260px;"
+      <textarea class="journal-box" id="journal-writing" data-label="Writer’s Workshop: Choose a form (newspaper article, field notebook entry, or letter)" rows="12" style="min-height:260px;"
         placeholder="Form I chose: ...&#10;&#10;Now write your 6-8 sentences here..."
         oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
     </div>
@@ -1233,7 +1233,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
       <div class="turn-in-checklist" id="checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 craft questions with evidence from the mentor text.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed the Spelling Show What You Know response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I chose ONE form and wrote my Writing Connection piece.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I chose ONE form and wrote my Writer’s Workshop piece.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas <strong>or</strong> downloaded the PDF.</div></div>
       </div>
     </div>
@@ -1363,9 +1363,9 @@ function gatherAnswers(){
   var wc=document.getElementById('journal-writing');
   if(wc){
     output+='\n';
-      output+='🪶 WRITING CONNECTION\n';
+      output+='🪶 WRITER’S WORKSHOP\n';
       output+='────────────────────────────────\n';
-    output+='\n'+(wc.getAttribute('data-label')||'Writing Connection')+'\n';
+    output+='\n'+(wc.getAttribute('data-label')||'Writer’s Workshop')+'\n';
     output+=(wc.value.trim()||'(no answer)')+'\n';
   }
   output+='\n';
