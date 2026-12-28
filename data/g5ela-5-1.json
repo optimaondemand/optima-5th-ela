@@ -1,0 +1,409 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "This is our last week with Kit. She’s been keeping a secret for months, and now somebody is holding it in his hand. Fix a sentence, pick a lens, and get ready. I had to stop once in this chapter and just breathe for a minute."
+  },
+  "words": {
+   "text": "At noon, the whistle blew. Which part could stand up by itself? The whistle blew. That’s the main part. At noon only gets us ready for it. So we put a comma between them, and the reader takes one small step before the news comes."
+  },
+  "reading": {
+   "text": "Read Chapter 18. Please read the yellow note in the introduction first. This week’s virtue is honesty. Kit tells the truth about one thing, and she hides another. While you read, think about whether those two things are really so different."
+  },
+  "assignment": {
+   "text": "The second question is about a secret, and I think it’s the best one today. After that, you’ll plan a paragraph about what this whole book teaches. Alex is working on a very old story about a race. Even his plan needed a second try."
+  }
+ },
+ "hook": {
+  "q": "Someone finds something of yours in a place you weren’t supposed to be. What do you say?",
+  "options": [
+   {
+    "t": "That’s mine. I was there.",
+    "reply": "That takes nerve. Kit has about two seconds to decide."
+   },
+   {
+    "t": "I’ve never seen it before.",
+    "reply": "It might work for a while. Then you’d have to remember what you said."
+   },
+   {
+    "t": "Somebody must have taken it.",
+    "reply": "In this chapter, somebody hands Kit that very excuse."
+   }
+  ],
+  "reveal": {
+   "line": "No sir. I knew it was there.",
+   "cite": "Kit, Chapter 18",
+   "then": "Find out what she’s talking about, and who’s listening."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You find a theme by watching what people choose."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll use this comma all week."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the three words.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Struct is in many words you use for buildings and ideas."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words are about rules, and people who break them."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the three sentences.",
+    "Tap Now check your thinking.",
+    "Tap the one that’s right."
+   ],
+   "why": "This comma makes long sentences easier to read."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the three groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "You need words like these to talk about a theme."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 18.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 18 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "A hard choice usually points to a theme."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fill in your plan in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A clear lesson makes the whole paragraph easier."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "theme",
+   "meaning": "a lesson that a whole story teaches"
+  },
+  {
+   "word": "hornbook",
+   "meaning": "a small board with letters on it, used to teach reading"
+  }
+ ],
+ "virtue": {
+  "name": "honesty",
+  "kind": "sort",
+  "title": "Honest or not?",
+  "intro": "Honesty means you tell the truth and don’t trick people, even when the truth might get you in trouble. Read each moment from Chapter 18. Then tap your answer.",
+  "items": [
+   {
+    "t": "Uncle Matthew tells Kit that he didn’t welcome her at first, and that she’s proved him wrong.",
+    "ok": true,
+    "why": "It isn’t easy to say that you were wrong about someone. He says it to her face."
+   },
+   {
+    "t": "Kit tells the men that she took the hornbook to Hannah’s house herself.",
+    "ok": true,
+    "why": "Everyone in the room is waiting to blame her, and she says it anyway."
+   },
+   {
+    "t": "Rachel knew that Kit was visiting Hannah. She never told Matthew.",
+    "ok": false,
+    "why": "She kept quiet to be kind. She still feels awful about hiding it, and she says so."
+   },
+   {
+    "t": "Kit tells Rachel that she isn’t frightened now.",
+    "ok": false,
+    "why": "The book says that Kit lied. She did it so her aunt wouldn’t worry. You might forgive her for that one."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ice",
+  "icon": "🧊",
+  "unit": [
+   "piece of ice",
+   "pieces of ice"
+  ],
+  "allDone": "That’s all of today’s ice.",
+  "aria": "A river covered with floating blocks of ice, and a small sailing ship waiting. Each right answer melts one block.",
+  "title": "Clear the River",
+  "sub": "This week’s word game · 6 pieces today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "All winter, the Connecticut River is frozen, and no ships can come. Then spring starts to break up the ice. Every word you spell right melts one piece. It takes all four days to clear the way for a ship.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letters.",
+    "Tap the right spelling.",
+    "Tap Next piece of ice."
+   ],
+   "why": "You’re using all three -ity rules with new words."
+  },
+  "ask": "Add -ity. Which spelling is right?",
+  "doneLine": "Come back next lesson and melt some more.",
+  "items": [
+   {
+    "show": "formal → ?",
+    "full": "formality",
+    "opts": [
+     "formalty",
+     "formality"
+    ],
+    "a": 1,
+    "yes": "Formal has no silent e, so you just add -ity.",
+    "no": {
+     "0": "Say it slowly. How many letters are in -ity?"
+    }
+   },
+   {
+    "show": "dense → ?",
+    "full": "density",
+    "opts": [
+     "density",
+     "denseity"
+    ],
+    "a": 0,
+    "yes": "Dense ends in a silent e, so the e goes away.",
+    "no": {
+     "1": "What happens to a silent e before -ity?"
+    }
+   },
+   {
+    "show": "stable → ?",
+    "full": "stability",
+    "opts": [
+     "stablity",
+     "stability"
+    ],
+    "a": 1,
+    "yes": "Stable ends in ble, so it changes to bil.",
+    "no": {
+     "0": "Look at the last three letters of stable. What do they turn into?"
+    }
+   },
+   {
+    "show": "intense → ?",
+    "full": "intensity",
+    "opts": [
+     "intensity",
+     "intenseity"
+    ],
+    "a": 0,
+    "yes": "Intense ends in a silent e. Drop it.",
+    "no": {
+     "1": "Look at the last letter of intense."
+    }
+   },
+   {
+    "show": "electric → ?",
+    "full": "electricity",
+    "opts": [
+     "electrisity",
+     "electricity"
+    ],
+    "a": 1,
+    "yes": "You just add -ity. The c is still there, but it sounds like s now.",
+    "no": {
+     "0": "The sound changed, but did the letter? Look at the end of electric."
+    }
+   },
+   {
+    "show": "flexible → ?",
+    "full": "flexibility",
+    "opts": [
+     "flexibility",
+     "flexiblity"
+    ],
+    "a": 0,
+    "yes": "Flexible ends in ble, so it changes to bil.",
+    "no": {
+     "1": "Look at the last three letters of flexible. What do they turn into?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/pyle-arresting-a-witch.jpg",
+  "title": "Arresting a Witch",
+  "alt": "A black-and-white drawing of an old woman with a basket being led down a snowy road by a crowd of men in tall hats.",
+  "look": "Howard Pyle drew this in 1883, about 200 years after our story. He was thinking about real arrests like Kit’s. Count how many people came for one old woman. Look at who’s smiling, too.",
+  "lookBtn": "Tap to learn about this arrest",
+  "creator": "Howard Pyle",
+  "date": "1883",
+  "license": "Public domain, via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:ArrestingAWitch-Pyle.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex plans",
+   "doc": "Word: slow\nLesson: The tortoise is slow.\nMoment 1:\nMoment 2:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m using the Tortoise and the Hare. My word is slow."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I know that story. Is this line true for people who aren’t tortoises?",
+     "find": "The tortoise is slow."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No. It’s only about him. Let me try it again.",
+     "find": "The tortoise is slow.",
+     "text": "If you keep going, you can beat someone faster."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now it’s a lesson. I could use that one myself. Does your word still fit?",
+     "find": "Word: slow"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Not really. It’s more like not quitting.",
+     "find": "Word: slow",
+     "text": "Word: not quitting"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. Now find two moments that prove it. Get one from early in the story."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The hare laughs at him, and he starts walking anyway.",
+     "find": "Moment 1:",
+     "text": " The hare laughs, and the tortoise starts walking anyway."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And he walks right past the hare, who’s asleep.",
+     "find": "Moment 2:",
+     "text": " He walks past the hare, who is asleep."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You changed your word in the middle. That’s what plans are for.",
+     "find": "not quitting"
+    }
+   ],
+   "end": "Now it’s your turn. Pick a word, and turn it into a lesson.",
+   "ask": {
+    "who": "writer",
+    "q": "Which word will you start with?",
+    "opts": [
+     {
+      "t": "Friendship",
+      "reply": "Good. What does this book say a friend should do when it isn’t safe?"
+     },
+     {
+      "t": "Honesty",
+      "reply": "Good. What happens to Kit when she hides the truth? What happens when she tells it?"
+     },
+     {
+      "t": "Belonging",
+      "reply": "Good. What does this book say about fitting in with a new place?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Think of the scene you remember best. What was somebody brave, kind or wrong about?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Here are three sentences about The Three Little Pigs. Which one is a theme?",
+    "opts": [
+     {
+      "t": "The third pig builds with bricks.",
+      "ok": false,
+      "why": "That happens in the story. What does it teach?"
+     },
+     {
+      "t": "Hard work at the start can save you later.",
+      "ok": true,
+      "why": "It’s true for the pigs, and it’s true for you."
+     },
+     {
+      "t": "Pigs",
+      "ok": false,
+      "why": "That’s only a topic. A theme is a whole sentence."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A theme plan",
+   "items": [
+    "My lesson is a whole sentence.",
+    "My lesson is true for people outside the book.",
+    "I have two moments and their chapter numbers."
+   ],
+   "next": "Next time, you’ll turn this plan into a paragraph.",
+   "min": 30
+  }
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "If you only remember one chapter from this book, it might be this one. A whole room is against one girl. Watch for the people who tell the truth when it would be easier to sit still. The poem is short, and you’ll hear it again very soon."
+  },
+  "words": {
+   "text": "Try this. My soup got cold. Now I’ll add where I was. In the long line at the post office, my soup got cold. That’s eight extra words, and they all sit in front of one comma. The introduction can be any size. The comma still goes at the end of it."
+  },
+  "reading": {
+   "text": "Read Chapter 19. There’s a yellow note about the hard parts, so start there. Read the last few pages slowly, because a lot happens at once. Then do the Virtue Watch at the end of this tab. You’ll have plenty to choose from."
+  },
+  "assignment": {
+   "text": "Question three asks you for a lesson, and that’s the same thing you’re doing in your paragraph. Use one to help the other. Your plan is above the box. If Prudence gave you better proof than you had before, go ahead and trade it."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A trial puts everyone’s choices out in the open."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Find the main part, and you’ll find the comma."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "This verse is important in today’s chapter."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the root.",
+    "Look at the prefix.",
+    "Tap the meaning."
+   ],
+   "why": "The prefix tells you what kind of building it is."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You’ll hear most of these words in a courtroom."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rule.",
+    "Tap the introduction.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Once you can see the introduction, the comma is easy."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the three ways.",
+    "Think of the base word.",
+    "Sort the eight words."
+   ],
+   "why": "Knowing the base word helps you spell the long one."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 19.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 19 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "Each answer here could be proof for your paragraph."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your draft in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "You’re telling how the proof fits the lesson."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "theme",
+   "meaning": "a lesson that a whole story teaches"
+  },
+  {
+   "word": "copybook",
+   "meaning": "a small book for practicing handwriting"
+  }
+ ],
+ "virtue": {
+  "name": "honesty",
+  "kind": "log",
+  "title": "The most honest moment",
+  "intro": "Here are three moments from Chapter 19. Tap the one that shows the most honesty.",
+  "options": [
+   {
+    "t": "The judge asks Matthew if he knew about the visits. It would help Kit if he said yes. He says that he had no knowledge of them."
+   },
+   {
+    "t": "Prudence’s mother is screaming at her. Prudence tells the judge that Kit taught her to read."
+   },
+   {
+    "t": "Goodman Cruff stands up in front of everyone and says that he’s always wished he could read."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It shows honesty because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ice",
+  "icon": "🧊",
+  "unit": [
+   "piece of ice",
+   "pieces of ice"
+  ],
+  "allDone": "That’s all of today’s ice.",
+  "aria": "A river covered with floating blocks of ice, and a small sailing ship waiting. Each right answer melts one block.",
+  "title": "Clear the River",
+  "sub": "This week’s word game · 6 pieces today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six pieces are gone if you played last time. You can see a little water now. Here come six more words.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letters.",
+    "Tap the right spelling.",
+    "Tap Next piece of ice."
+   ],
+   "why": "You’re using all three -ity rules with new words."
+  },
+  "ask": "Add -ity. Which spelling is right?",
+  "doneLine": "The ice is half gone when both days are done.",
+  "items": [
+   {
+    "show": "popular → ?",
+    "full": "popularity",
+    "opts": [
+     "popularity",
+     "popularty"
+    ],
+    "a": 0,
+    "yes": "Popular has no silent e, so you just add -ity.",
+    "no": {
+     "1": "Say it slowly. How many letters are in -ity?"
+    }
+   },
+   {
+    "show": "mobile → ?",
+    "full": "mobility",
+    "opts": [
+     "mobileity",
+     "mobility"
+    ],
+    "a": 1,
+    "yes": "Mobile ends in a silent e. Drop it.",
+    "no": {
+     "0": "Look at the last letter of mobile."
+    }
+   },
+   {
+    "show": "probable → ?",
+    "full": "probability",
+    "opts": [
+     "probability",
+     "probablity"
+    ],
+    "a": 0,
+    "yes": "Probable ends in ble, so it changes to bil.",
+    "no": {
+     "1": "Look at the last three letters of probable."
+    }
+   },
+   {
+    "show": "sensitive → ?",
+    "full": "sensitivity",
+    "opts": [
+     "sensitiveity",
+     "sensitivity"
+    ],
+    "a": 1,
+    "yes": "Sensitive ends in a silent e. Drop it.",
+    "no": {
+     "0": "What happens to a silent e before -ity?"
+    }
+   },
+   {
+    "show": "tranquil → ?",
+    "full": "tranquility",
+    "opts": [
+     "tranquilty",
+     "tranquility"
+    ],
+    "a": 1,
+    "yes": "Tranquil means calm. It has no silent e, so you just add -ity.",
+    "no": {
+     "0": "Count the letters in -ity. Are they all there?"
+    }
+   },
+   {
+    "show": "agile → ?",
+    "full": "agility",
+    "opts": [
+     "agility",
+     "agileity"
+    ],
+    "a": 0,
+    "yes": "Agile means quick and light on your feet. Drop the silent e.",
+    "no": {
+     "1": "Look at the last letter of agile."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/matteson-trial-george-jacobs.jpg",
+  "title": "Trial of George Jacobs, August 5, 1692",
+  "alt": "A crowded painting of a courtroom. An old man kneels with his arms out while people point at him, shout and fall down around him.",
+  "look": "T. H. Matteson painted this in 1855. It shows a real trial in Salem, Massachusetts, five years after our story takes place. George Jacobs is the old man in red on the right. Look at the people pointing at him. Nobody there had real proof. Sadly, no one listened to him.",
+  "lookBtn": "Tap to learn about this trial",
+  "creator": "Tompkins Harrison Matteson",
+  "date": "1855",
+  "license": "Public domain (Peabody Essex Museum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Matteson-jacobs.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes the first draft",
+   "doc": "If you keep going, you can beat someone faster. The hare laughs, and the tortoise starts walking anyway. He walks past the hare, who is asleep.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’ve got my lesson and both my moments. It’s only three sentences, though."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s a strong start. What does this moment have to do with not quitting?",
+     "find": "the tortoise starts walking anyway."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He knows he’s slow. He goes anyway!",
+     "find": "starts walking anyway.",
+     "text": " He knows he is slow, and he doesn’t let that stop him."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s the part I was missing. What about this one?",
+     "find": "He walks past the hare, who is asleep."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The hare was faster, but he stopped.",
+     "find": "who is asleep.",
+     "text": " The hare was faster, but he stopped, and the tortoise didn’t."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now put a few words in front, so I know when it happens."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Near the end of the race. And that needs a comma!",
+     "find": "He walks past the hare",
+     "text": "Near the end of the race, he walks past the hare"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It does, and you put it in the right spot.",
+     "find": "Near the end of the race,"
+    }
+   ],
+   "end": "Now it’s your turn. Your plan is right above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you start?",
+    "opts": [
+     {
+      "t": "With my lesson",
+      "reply": "Good. Then your reader knows what you’re going to prove."
+     },
+     {
+      "t": "With a moment",
+      "reply": "That can work. Just make sure you say the lesson soon after."
+     },
+     {
+      "t": "With a question",
+      "reply": "You could. Try answering it in the very next sentence."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at your plan. Read the lesson line out loud. That’s your first sentence."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The lesson is: Hard work at the start can save you later. The third pig stacks bricks all day. What comes next?",
+    "opts": [
+     {
+      "t": "The bricks are red and heavy.",
+      "ok": false,
+      "why": "That’s a detail about the bricks. How do they save him?"
+     },
+     {
+      "t": "The other two pigs are his brothers.",
+      "ok": false,
+      "why": "That’s true. Does it have anything to do with hard work?"
+     },
+     {
+      "t": "Because he took his time, the wolf can’t blow his house down.",
+      "ok": true,
+      "why": "It tells why the bricks matter. That’s the connection."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A theme paragraph",
+   "items": [
+    "My first sentences tell the lesson.",
+    "I used two moments from the book.",
+    "I told how each moment proves the lesson."
+   ],
+   "next": "Next time, you’ll make your proof stronger.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "5.1",
+    "title": "A theme plan"
+   }
+  ]
+ }
+}

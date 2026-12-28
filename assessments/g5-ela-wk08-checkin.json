@@ -1,0 +1,174 @@
+{
+ "id": "g5-ela-wk08-checkin",
+ "title": "Week 8 Check-In · Johnny Tremain",
+ "chapters": "Ch. 9–12",
+ "description": "This week you finished Johnny Tremain. You worked on following an idea through a whole book, connecting words, the root dict, and words that sound the same. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 10",
+  "text": "Dove was polishing a saddle and feeling sorry for himself. The colonel had hit him for cleaning the wrong one.\nJohnny picked up a rag and helped. He didn’t ask any questions, because he didn’t want to scare Dove. He only listened. The colonel had two saddles, Dove said, and this was the one he used in a war. He wanted it ready by eight o’clock that night.\nHe wasn’t taking Nan, his favorite horse, because she didn’t like drums and shooting, and she’d fuss if she had to get on a boat. He was taking old Sandy. The horse doctor said that Sandy could still go thirty miles.\nJohnny kept polishing. Now he knew nearly everything.",
+  "cite": "Retold from Johnny Tremain by Esther Forbes, Chapter 10"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence uses the right connecting word?",
+   "options": [
+    "It was freezing. As a result, we wore shorts.",
+    "It was freezing. However, we wore shorts.",
+    "It was freezing because we wore shorts.",
+    "It was freezing, so we wore shorts."
+   ],
+   "answer": 1,
+   "from": "8.1–8.2 Grammar",
+   "status": "changed (the old question tested possessive nouns, which aren’t in the scope this week)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write this the right way. It should be two sentences. Add the marks and capital letters it needs.",
+   "excerpt": "the lake was cold however we went swimming",
+   "key": "The lake was cold. However, we went swimming.",
+   "from": "8.2–8.3 Grammar",
+   "status": "changed (matches this week’s grammar)"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write one sentence with although and one sentence with because. Make them both about school.",
+   "key": "Two complete sentences. Although shows a surprise, because shows a reason. If either word comes first, there’s a comma after the introduction.",
+   "from": "8.3–8.4 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does the root dict mean? Use the meaning to explain the word contradict.",
+   "key": "Dict means say. When you contradict someone, you say the opposite of what they said.",
+   "from": "8.1–8.4 Morphology",
+   "status": "changed (now checks this week’s root)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does persistent mean?",
+   "excerpt": "She was so persistent that she called the radio station 40 times until she won.",
+   "options": [
+    "shy",
+    "not giving up",
+    "very lucky",
+    "confused"
+   ],
+   "answer": 1,
+   "from": "8.1 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word jubilant in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses jubilant to mean very happy, with a clue. Ex.: The jubilant team jumped up and down and hugged the coach.",
+   "from": "8.4 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Build It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write a short sentence with each of these words.",
+   "key": "Each word is used with the right meaning: their = belongs to them, there = a place, they’re = they are.",
+   "from": "8.1–8.4 Spelling",
+   "status": "changed (matches this week’s spelling)",
+   "excerpt": "their     there     they’re"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How can you tell when to write its and when to write it’s? Explain it in your own words.",
+   "key": "It’s is short for it is (or it has). If you can say it is, use the apostrophe. Its means it belongs to it.",
+   "from": "8.2–8.3 Spelling",
+   "status": "changed (plainer words)"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One word in this sentence sounds right, but it’s the wrong word. Find it, and write the right one.",
+   "excerpt": "The principle of our school let us hear the whole song.",
+   "key": "principal",
+   "from": "8.2 word game",
+   "status": "changed"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Why doesn’t Johnny ask Dove any questions? Use one detail from the passage.",
+   "key": "He doesn’t want to scare Dove or make him stop talking. He only listens.",
+   "from": "8.2 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "From Clues to Ideas",
+   "type": "essay_question",
+   "points": 2,
+   "text": "What can Johnny figure out from what Dove says? Give two clues, and tell what each one means.",
+   "key": "2 pts: two clues, each with what it shows (Ex.: the war saddle shows the colonel is going to fight; eight o’clock shows it’s tonight; Sandy instead of Nan shows there will be shooting or a boat; thirty miles shows how far). 1 pt: one clue explained, or two clues with no meaning.",
+   "from": "8.2 Reading; What Good Readers Do",
+   "status": "changed (evidence and reasoning)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model goes from facts to what they mean. Write your own sentence that works the same way.",
+   "key": "One sentence that gives one or two facts and then a conclusion that makes sense. If ___, then ___ is fine.",
+   "from": "8.2 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "If the lights are off and the car is gone, then nobody’s home."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "A Strong Ending",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Pretend you wrote an essay that says, Rab is a good friend to Johnny. Write a conclusion that’s 2 or 3 sentences long. Say the claim in new words, and tell why it matters to people today.",
+   "key": "Restates the idea in new words (not a copy of the claim) and says why it matters outside the book.",
+   "from": "8.4 Writer’s Workshop",
+   "status": "changed (a new claim, so students can’t reuse their essay)"
+  }
+ ]
+}

@@ -6,6 +6,8 @@ rd = lambda f: open(os.path.join(SRC, f), encoding='utf8', newline='').read()
 def wr(f, s, crlf=False):
     os.makedirs(os.path.dirname(os.path.join(OUT, f)) or '.', exist_ok=True)
     open(os.path.join(OUT, f), 'w', encoding='utf8', newline='').write(s.replace('\r\n', '\n').replace('\n', '\r\n') if crlf else s)
+BK = dict(key='witch', title='The Witch of Blackbird Pond', by='Elizabeth George Speare')
+def book(key, title, by): BK.update(key=key, title=title, by=by)
 e = lambda t: html.escape(t, quote=False)
 def load(f):
     raw = rd(f); return raw.replace('\r\n', '\n').replace('Florida B.E.S.T.', 'CPALMS'), '\r\n' in raw
@@ -13,8 +15,31 @@ def clean(f, s, crlf):
     assert s.count('<div') == s.count('</div>'), (f, s.count('<div'), s.count('</div>'))
     wr(f, s, crlf)
 
+LOGO_URL = 'https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png'
+def logo(s): return re.sub(r'(<div class="header-logo">\s*)<svg.*?</svg>', lambda m: m.group(1) + '<img src="%s" alt="Optima Academy" style="width:40px;height:40px;border-radius:50%%;object-fit:cover;" />' % LOGO_URL, s, count=1, flags=re.S)
+def header(s):   # the owl logo, and the standards bar under the header (it used to sit inside the brand row and push the name aside)
+    s = logo(s); i = s.find('<div class="standards-toggle-bar"'); h = s.find('<div class="header">')
+    if i < 0 or h < 0: return s
+    def end(k):
+        d = 0
+        for m in re.finditer(r'<div\b|</div>', s[k:]):
+            d += 1 if m.group(0) == '<div' else -1
+            if d == 0: return k + m.end()
+    he = end(h)
+    if not h < i < he: return s
+    j = end(s.index('<div class="standards-panel">', i)); bar = s[i:j]
+    return s[:i].rstrip('\n ') + s[j:he] + '\n\n' + bar + s[he:]
+def from5(kind, week, s, chapters):   # week 5's page as the frame, with this page's own standards bar
+    own = [re.search(r'<div class="standards-codes"><span class="%s-code">.*?</div>' % k, s, re.S).group(0) for k in ('fl', 'tx')]
+    s, crlf = load('lesson-5-%s.html' % kind)
+    for k, o in zip(('fl', 'tx'), own): s, n = re.subn(r'<div class="standards-codes"><span class="%s-code">.*?</div>' % k, lambda m: o, s, count=1, flags=re.S); assert n == 1
+    for x, y in (('Week 5', 'Week %d' % week), ('Lesson 5', 'Lesson %d' % week), ('The Witch of Blackbird Pond', BK['title']), ('Elizabeth George Speare', BK['by']), ('Chapters 18–21', chapters.replace('Ch.', 'Chapters')), ('Ch. 18–21', chapters), ('🕊️', '⚒️')): s = s.replace(x, y)
+    return s, crlf
+
 def fluency(week, intro, chapter, where, start, stop, words, steps, checks):
     f = 'lesson-%d-fluency.html' % week; s, crlf = load(f)
+    if week in (7, 8): s, crlf = from5('fluency', week, s, chapter)
+    s = header(s)
     a = s.index('  <!-- Intro -->'); b = s.index('<!-- ═══════════ FOOTER', a)
     st = ''.join('    <div class="step">\n      <div class="step-num">%d</div>\n      <div class="step-content">\n        <div class="step-label">%s</div>\n        <div class="step-detail">%s</div>\n      </div>\n    </div>\n' % (i + 1, t, d) for i, (t, d) in enumerate(steps + [('Record it and turn it in', 'Record yourself one time all the way through. Then upload your recording to this assignment in Canvas.')]))
     ck = ''.join('    <div class="check-item">\n      <span class="check-icon">%s</span>\n      <span>%s</span>\n    </div>\n' % c for c in checks)
@@ -31,7 +56,7 @@ def fluency(week, intro, chapter, where, start, stop, words, steps, checks):
       <p style="margin:0 0 10px;"><strong>Start reading at:</strong> “%s”</p>
       <p style="margin:0;"><strong>Stop reading after:</strong> “%s”</p>
     </div>
-    <div class="fluency-passage-source">— Elizabeth George Speare, <em>The Witch of Blackbird Pond</em>, %s</div>
+    <div class="fluency-passage-source">— %s, <em>%s</em>, %s</div>
   </div>
 
   <!-- Words to say first -->
@@ -51,7 +76,7 @@ def fluency(week, intro, chapter, where, start, stop, words, steps, checks):
 
 </div>
 
-''' % (intro, chapter, where, start, stop, chapter, words, st, ck) + s[b:]
+''' % (intro, chapter, where, start, stop, BK['by'], BK['title'], chapter, words, st, ck) + s[b:]
     if s.count('<div') == s.count('</div>') + 1:
         i = s.rindex('</body>'); s = s[:i].rstrip('\n') + '\n\n</div>\n</body>' + s[i + 7:]   # the old page never closed .page-wrap
     clean(f, s, crlf); json.dump({}, open(os.path.join(OUT, 'data', 'g5ela-%d-fluency.json' % week), 'w'))
@@ -64,7 +89,7 @@ def q(n, section, label, typ, text, key=None, frm='', status='', points=1, **k):
     d['from'] = frm; d['status'] = status; return d
 def checkin(week, chapters, desc, passage, qs, heads, old_chapters):
     """heads: {section: page heading}. Section order is the order of the questions. passage shows before question 10."""
-    Q = dict(id='g5-ela-wk%02d-checkin' % week, title='Week %d Check-In · The Witch of Blackbird Pond' % week, chapters=chapters, description=desc, passage=dict(before=10, title=passage[0], text=passage[1], cite='Retold from The Witch of Blackbird Pond by Elizabeth George Speare, ' + passage[2]), questions=qs)
+    Q = dict(id='g5-ela-wk%02d-checkin' % week, title='Week %d Check-In · %s' % (week, BK['title']), chapters=chapters, description=desc, passage=dict(before=10, title=passage[0], text=passage[1], cite=passage[3] if len(passage) > 3 else 'Retold from %s by %s, %s' % (BK['title'], BK['by'], passage[2])), questions=qs)
     assert len(qs) == 13 and sum(x['points'] for x in qs) == 14 and qs[4]['label'] == 'Context Clues'
     pub = json.loads(json.dumps(Q))
     for x in pub['questions']:
@@ -80,6 +105,8 @@ def checkin(week, chapters, desc, passage, qs, heads, old_chapters):
     wr('assessments/g5-ela-wk%02d-checkin-key.html' % week, '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>G5 Week %d Check-In Key</title>' % week + '<style>body{font:16px/1.5 system-ui,sans-serif;max-width:820px;margin:0 auto;padding:16px;background:#F0F2F8;color:#24324F}h1{font-size:22px;color:#0E1C42}.q,.psg{background:#fff;border:1px solid #D9E0F0;border-radius:10px;padding:12px 16px;margin:12px 0}.q.new{border-left:5px solid #2B5BA8}.psg{background:#FFF8E6}.h{font-weight:700;color:#0E1C42}.n{display:inline-block;background:#0E1C42;color:#fff;border-radius:50%;width:26px;height:26px;text-align:center;line-height:26px;margin-right:6px}.ok{color:#24502A;font-weight:700}.m{font-size:14px;color:#55617E;margin-top:6px}</style></head><body><h1>' + e(Q['title']) + '</h1><p>' + e(desc) + '</p><p><b>' + chapters + ' · 13 questions · 14 points.</b> Blue edge = changed or fixed from the old Check-In.</p>' + rows + '</body></html>')
 
     f = 'lesson-%d-checkin.html' % week; s, crlf = load(f)
+    if week in (6, 7, 8): s, crlf = from5('checkin', week, s, chapters); old_chapters = chapters   # these three pages each had a different build, and week 6 had no place to copy answers
+    s = header(s)
     CLS = {'Grammar': ('grammar', '📝'), 'Morphology & Vocabulary': ('morph', '🔬'), 'Spelling': ('spelling', '🔤'), 'Reading': ('reading', '📖'), 'Writing': ('writing', '✍️')}
     out, ids, mcs, sec = [], [], [], None
     for x in qs:
@@ -87,7 +114,7 @@ def checkin(week, chapters, desc, passage, qs, heads, old_chapters):
             if sec: out.append('  </div>\n\n')
             sec = x['section']; c, ic = CLS[sec]
             out.append('  <div class="section">\n    <div class="section-head">\n      <div class="section-icon %s">%s</div>\n      <div>\n        <div class="section-title">%s</div>\n        <div class="section-pts">%d points</div>\n      </div>\n    </div>\n\n' % (c, ic, heads[sec], sum(y['points'] for y in qs if y['section'] == sec)))
-        if x['n'] == 10: out.append('    <div class="excerpt" style="font-style:normal;">\n      %s\n      <div class="excerpt-source">Retold from <em>The Witch of Blackbird Pond</em>, %s</div>\n    </div>\n\n' % (e(passage[1]).replace('\n', '<br><br>'), passage[2]))
+        if x['n'] == 10: out.append('    <div class="excerpt" style="font-style:normal;">\n      %s\n      <div class="excerpt-source">%s</div>\n    </div>\n\n' % (e(passage[1]).replace('\n', '<br><br>'), passage[3] if len(passage) > 3 else 'Retold from <em>%s</em>, %s' % (BK['title'], passage[2])))
         b = '    <div class="question">\n      <div class="q-label">%s <span class="pts">%d pt%s</span></div>\n' % (e(x['label']), x['points'], 's' if x['points'] > 1 else '')
         if 'model' in x: b += '      <div class="rwm-model">\n        <div class="rwm-model-label">Model Sentence</div>\n        <div class="rwm-model-text">%s</div>\n      </div>\n' % e(x['model'])
         txt = e(x['text'])
@@ -103,7 +130,7 @@ def checkin(week, chapters, desc, passage, qs, heads, old_chapters):
             b += '      <textarea oninput="gatherAnswers()" data-label="Q%d: %s" id="%s" class="response-box%s" placeholder="Write your answer here..."></textarea>\n' % (x['n'], e(x['label']), i, '' if x['n'] in (3, 11, 12, 13) else ' short')
         out.append(b + '    </div>\n\n')
     out.append('  </div>\n\n')
-    a = s.index('  <!-- ═══════════ SECTION 1'); b = s.index('</div>\n\n<!-- ═══════════ FOOTER', a); s = s[:a] + ''.join(out) + s[b:]
+    a = re.search(r' *<!-- ═══════════ SECTION 1', s).start(); b = s.index('<!-- ═══════════ FOOTER', a); b -= 8 if s[:b].endswith('  </div>\n\n</div>\n\n') else 0; s = s[:a] + ''.join(out) + s[b:]
     s, n = re.subn(r'(<div class="intro">\s*<p>).*?</p>', r'\1Show what you learned this week. Answer in complete sentences when you write.</p>', s, count=1, flags=re.S); assert n == 1
     s, n = re.subn(r'var ids = \[[^\]]*\];', lambda m: 'var ids = %s;' % json.dumps(ids), s); assert n == 2, n
     s, n = re.subn(r'var mcGroups = \[[^\]]*\];', lambda m: 'var mcGroups = %s;' % json.dumps(mcs), s); assert n == 2, n
@@ -132,14 +159,14 @@ def page(title, h1, sub_, chips, art, alt, body, foot):
       <div class="chips">%s</div>
       <button class="print-btn" onclick="window.print()">🖨️ Print this guide</button>
     </div>
-    <div class="hero-art" style="background-image:url('assets/art/witch/%s');background-position:center 60%%;" role="img" aria-label="%s"></div>
+    <div class="hero-art" style="background-image:url('assets/art/%s/%s');background-position:center 60%%;" role="img" aria-label="%s"></div>
   </header>
 
 %s  <p class="foot">%s</p>
 </div>
 </body>
 </html>
-''' % (LOGO, h1, sub_, ''.join('<span class="chip">%s</span>' % c for c in chips), art, alt, body, foot)
+''' % (LOGO, h1, sub_, ''.join('<span class="chip">%s</span>' % c for c in chips), BK['key'], art, alt, body, foot)
 HOW = '''  <section class="howto">
     <h2>🧭 How the Lesson Pages Work</h2>
     <ul>
@@ -158,13 +185,13 @@ ask = lambda q, l: '      <li><span class="q">%s</span><span class="listen">List
 
 FOOT = 'Optima Academy Online · 5th Grade ELA · %s<br>Questions? Reach out to your student’s teacher anytime.'
 def guide(week, title, chapters, cover, alt, story, headsup, skill, idea, quote, qcite, days, flu, chk, words, parts, game, virtue, wtitle, wdays, wtext, asks, tries, nxt):
-    W = HOW + card('🧭', 'This Week at a Glance', '    <p>%s</p>\n    <div class="box b-rose" style="margin-bottom:12px;"><div class="box-label">💛 A heads-up for families</div>%s</div>\n    <div class="glance">\n' % (story, headsup) + box('sky', 'Reading skill', skill) + box('green', 'Big idea', idea) + '    </div>\n    <p class="quote">“%s”<small>%s</small></p>' % (quote, qcite))
+    W = (HOW if flu else re.sub(r'      <li><span>🎙️</span>.*?</li>\n', '', HOW)) + card('🧭', 'This Week at a Glance', '    <p>%s</p>\n    <div class="box b-rose" style="margin-bottom:12px;"><div class="box-label">💛 A heads-up for families</div>%s</div>\n    <div class="glance">\n' % (story, headsup) + box('sky', 'Reading skill', skill) + box('green', 'Big idea', idea) + '    </div>\n    <p class="quote">“%s”<small>%s</small></p>' % (quote, qcite))
     W += card('📅', 'Day by Day', '    <table class="days">\n      <thead><tr><th>Lesson</th><th>Reading</th><th>Big question</th></tr></thead>\n      <tbody>\n' + ''.join(row('%d.%d' % (week, i + 1), 'Day %d' % (i + 1), c, t, ([('poem', 'Poetry Corner')] if i in (1, 3) else []) + [('museum', a)], b) for i, (c, t, a, b) in enumerate(days))
-        + '        <tr class="extra-row"><td class="day-n">🎙️<span>Fluency</span></td><td colspan="2">%s Then your student <strong>records it and turns it in in Canvas.</strong></td></tr>\n        <tr class="extra-row"><td class="day-n">📋<span>Check-In</span></td><td colspan="2">13 questions for 14 points: %s</td></tr>\n      </tbody>\n    </table>' % (flu, chk))
+        + ('        <tr class="extra-row"><td class="day-n">🎙️<span>Fluency</span></td><td colspan="2">%s Then your student <strong>records it and turns it in in Canvas.</strong></td></tr>\n' % flu if flu else '') + '        <tr class="extra-row"><td class="day-n">📋<span>Check-In</span></td><td colspan="2">13 questions for 14 points: %s</td></tr>\n      </tbody>\n    </table>' % chk)
     W += card('🔤', 'Words to Know', '    <div class="words">\n' + ''.join('      <div class="word"><b>%s</b><span>%s</span></div>\n' % w for w in words) + '    </div>\n    <div class="skills">\n' + ''.join(box(c, l, '%s<span class="eg">%s</span>' % (t, x)) for c, (l, t, x) in zip(('sky', 'gold', 'green'), parts)) + '    </div>', 'Use them at home!')
     W += card('✨', 'On the Page This Week', '    <div class="extras">\n' + box('plum', *game) + box('gold', '🏮 Virtue Watch: ' + virtue[0], virtue[1]) + box('sky', '🎧 Mason', 'Mason is the guide. He has something short to say on each tab, and “Read the words instead” shows his words.') + '    </div>')
     W += card('✍️', 'Your Student’s Writing: ' + wtitle, '    <div class="essay">%s</div>\n    <p>%s</p>\n    <p>Writing from an earlier lesson only shows up on the same computer and browser. If it’s missing, your student can open it in Canvas.</p>' % (''.join('<span class="now">Day %d · %s</span>' % (i + 1, t) for i, t in enumerate(wdays)), wtext), 'Writer’s Workshop')
     W += card('💬', 'Ask at Home', '    <ol class="ask">\n' + ''.join(ask(*a) for a in asks) + '    </ol>', 'Better than “How was school?”')
-    W += '  <div class="two">\n' + card('📬', 'What Gets Turned In', '      <ul class="check">\n' + li('<strong>Each lesson:</strong> five typed answers, copied and pasted into Canvas', '<strong>Fluency:</strong> one recording', '<strong>Check-In:</strong> at the end of the week') + '      </ul>') + card('🏡', 'Try at Home', '      <ul class="check">\n' + li(*tries) + '      </ul>', '5 minutes') + '  </div>\n\n' + card('🔭', 'Coming Up in Week %d' % (week + 1), '    <p>%s</p>' % nxt, '', ' next')
-    wr('parent-guide-week-%02d.html' % week, page('Week %d Parent Guide' % week, 'Week %d: %s' % (week, title), '<em>The Witch of Blackbird Pond</em> by Elizabeth George Speare, ' + chapters, ['4 lessons', '1 fluency recording', chapters.replace('Chapters', 'Ch.'), 'Check-In at week’s end'], cover, alt, W, '<a href="parent-guide-witch-unit.html" style="color:#1F6FA8;font-weight:700;">See the whole Witch of Blackbird Pond unit →</a><br><br>' + FOOT % ('Week %d Family Guide' % week)))
+    W += '  <div class="two">\n' + card('📬', 'What Gets Turned In', '      <ul class="check">\n' + li(*(['<strong>Each lesson:</strong> five typed answers, copied and pasted into Canvas'] + (['<strong>Fluency:</strong> one recording'] if flu else []) + ['<strong>Check-In:</strong> at the end of the week'])) + '      </ul>') + card('🏡', 'Try at Home', '      <ul class="check">\n' + li(*tries) + '      </ul>', '5 minutes') + '  </div>\n\n' + card('🔭', 'Coming Up in Week %d' % (week + 1), '    <p>%s</p>' % nxt, '', ' next')
+    wr('parent-guide-week-%02d.html' % week, page('Week %d Parent Guide' % week, 'Week %d: %s' % (week, title), '<em>%s</em> by %s, ' % (BK['title'], BK['by']) + chapters, ['4 lessons'] + (['1 fluency recording'] if flu else ['No fluency this week']) + [chapters.replace('Chapters', 'Ch.'), 'Check-In at week’s end'], cover, alt, W, '<a href="parent-guide-%s-unit.html" style="color:#1F6FA8;font-weight:700;">See the whole %s unit →</a><br><br>' % (BK['key'], BK['title'].replace('The ', '', 1)) + FOOT % ('Week %d Family Guide' % week)))
     print('week %d extras ok' % week)

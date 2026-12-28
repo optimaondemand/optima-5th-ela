@@ -1,0 +1,392 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Johnny has one thing left, and it’s a silver cup. He’s sure it’s going to fix everything. I had a bad feeling about it from the start. There’s a poem today, too, about staying calm when people lie about you. He’s going to need it."
+  },
+  "words": {
+   "text": "My birthday is in May. I may have cake. Did you hear a difference? No, because there isn’t one. You have to see it. The month has a capital letter, and the other one doesn’t. Your voice can’t tell a reader which is which. Only your pencil can."
+  },
+  "reading": {
+   "text": "Read Chapter 4. It has a mansion, a jail and a courtroom, and it moves fast. Watch the clock when Johnny is in court, because he’s watching it, too. At the end of this tab, choose the humblest moment of the week."
+  },
+  "assignment": {
+   "text": "You’ve read four chapters now, so you’ve got lots to choose from. Find two reasons for your claim, and one piece of proof for each. Alex is going to show you what that looks like. Next week, those five lines will turn into real paragraphs."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You’ve seen what this time and place can do to people."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "It has quotation marks and a title in it."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "The poem is about staying calm when people treat you badly."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Tap a word.",
+    "Tap what’s being broken.",
+    "Answer the question out loud."
+   ],
+   "why": "The root helps you, even when nothing real is broken."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You’ll need these words for the courtroom."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the two sentences.",
+    "Tap the best answer.",
+    "Think of one more out loud."
+   ],
+   "why": "A capital letter tells the reader that it’s a name."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the sentence.",
+    "Type the whole word.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ve practiced this all week."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 4.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 4 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "You’re putting four chapters together."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fill in your map in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "If your map is clear, your paragraphs will be easier to write."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "evidence",
+   "meaning": "something in the book that proves your point"
+  },
+  {
+   "word": "claim",
+   "meaning": "an opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "humility",
+  "kind": "best",
+  "title": "Humility this week",
+  "intro": "You’ve watched for humility in four chapters. Here are three moments from Chapter 4. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Johnny is in jail. He doesn’t even know Rab’s last name, but he asks the sheriff to tell him."
+   },
+   {
+    "t": "In court, Johnny admits that he disobeyed his mother and showed the cup to Cilla."
+   },
+   {
+    "t": "Johnny always thought that Cilla was plain and shy. He watches her speak to the judge, and he knows he was wrong."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "spoons",
+  "icon": "🥄",
+  "unit": [
+   "spoon",
+   "spoons"
+  ],
+  "allDone": "That’s all of today’s spoons.",
+  "aria": "A wooden rack in a silver shop with rows of dark, dull spoons. Each right answer polishes one until it shines.",
+  "title": "Polish the Silver",
+  "sub": "This week’s word game · the last 6 spoons",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six dark spoons are left. These are the last words of the week.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letter.",
+    "Tap the right spelling.",
+    "Tap Next spoon."
+   ],
+   "why": "You’re using all three -ous rules with new words."
+  },
+  "ask": "Add -ous. Which spelling is right?",
+  "doneLine": "If you’ve done all four days, the whole rack shines.",
+  "items": [
+   {
+    "show": "carnivore → ?",
+    "full": "carnivorous",
+    "opts": [
+     "carnivoreous",
+     "carnivorous"
+    ],
+    "a": 1,
+    "yes": "A carnivore eats meat. Drop the silent e.",
+    "no": {
+     "0": "Look at the last letter of carnivore."
+    }
+   },
+   {
+    "show": "felony → ?",
+    "full": "felonious",
+    "opts": [
+     "felonious",
+     "felonyous"
+    ],
+    "a": 0,
+    "yes": "A felony is a serious crime. The y turns into an i.",
+    "no": {
+     "1": "Look at the last letter of felony."
+    }
+   },
+   {
+    "show": "slander → ?",
+    "full": "slanderous",
+    "opts": [
+     "slanderious",
+     "slanderous"
+    ],
+    "a": 1,
+    "yes": "You know slander from the last book. Just add -ous.",
+    "no": {
+     "0": "Look at the last letter of slander. Does anything need to change?"
+    }
+   },
+   {
+    "show": "zeal → ?",
+    "full": "zealous",
+    "opts": [
+     "zealous",
+     "zealious"
+    ],
+    "a": 0,
+    "yes": "Zeal means strong, eager energy. Just add -ous.",
+    "no": {
+     "1": "Is there a y at the end of zeal?"
+    }
+   },
+   {
+    "show": "vapor → ?",
+    "full": "vaporous",
+    "opts": [
+     "vaporeous",
+     "vaporous"
+    ],
+    "a": 1,
+    "yes": "Vapor means mist or steam. Just add -ous.",
+    "no": {
+     "0": "Count the letters you’re adding. Is there an extra one?"
+    }
+   },
+   {
+    "show": "rigor → ?",
+    "full": "rigorous",
+    "opts": [
+     "rigorous",
+     "rigorious"
+    ],
+    "a": 0,
+    "yes": "Rigor means being strict. Just add -ous.",
+    "no": {
+     "1": "Look at the last letter of rigor. Does anything need to change?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/copley-john-hancock.jpg",
+  "title": "John Hancock",
+  "alt": "A painting of a slim man in a dark blue coat with gold trim, sitting at a desk with a quill pen and a big open book.",
+  "look": "This is the real John Hancock, painted in Boston in 1765 by John Singleton Copley. He was one of the richest men in the city, and he’s writing in his account book. In the story, he and Mr. Lyte are both rich. Think about how each one treats Johnny.",
+  "lookBtn": "Tap to learn about this merchant",
+  "creator": "John Singleton Copley",
+  "date": "1765",
+  "license": "Public domain (Museum of Fine Arts, Boston, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:John_Hancock_painting.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex finds the proof",
+   "doc": "Claim: Mr. Lapham isn’t a careful master, but he’s a good one.\nReason 1: He is nice.\nEvidence 1:\nReason 2:\nEvidence 2:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’ve got the claim. My first reason is that he’s nice."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Nice is a small word. What does he do for Johnny?",
+     "find": "He is nice."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He tries to teach him not to be so proud.",
+     "find": "He is nice.",
+     "text": "He tries to teach Johnny more than silver."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Where does that happen?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "In Chapter 1. He makes him read the Bible verse about pride.",
+     "find": "Evidence 1:",
+     "text": " In Chapter 1, he has Johnny read Bible verses about pride."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. You gave the chapter number, too. What’s your second reason?",
+     "find": "In Chapter 1,"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He doesn’t throw him out after he gets hurt.",
+     "find": "Reason 2:",
+     "text": " He doesn’t throw Johnny out when he can’t work."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He tells him he can stay as long as he wants.",
+     "find": "Evidence 2:",
+     "text": " In Chapter 2, he says that Johnny can stay as long as he wishes."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those are two different reasons, and each one has its own proof. You’re ready for a paragraph.",
+     "find": "when he can’t work."
+    }
+   ],
+   "end": "Now it’s your turn. Fill in your map.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will you look for evidence?",
+    "opts": [
+     {
+      "t": "In what Johnny does",
+      "reply": "Good. What does his pride make him do, or keep him from doing?"
+     },
+     {
+      "t": "In what Johnny says",
+      "reply": "Good. Look at what he calls people. Does it help him or hurt him?"
+     },
+     {
+      "t": "In how others act",
+      "reply": "Good. How do Dove, Rab or Mr. Tweedie treat him because of it?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look back at your answers from this week. You’ve already found some proof."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The reason is: Dogs help people stay healthy. Which evidence fits?",
+    "opts": [
+     {
+      "t": "My neighbor’s dog has brown spots.",
+      "ok": false,
+      "why": "It’s a real detail. Does it have anything to do with staying healthy?"
+     },
+     {
+      "t": "My neighbor walks two miles a day with her dog.",
+      "ok": true,
+      "why": "Walking is healthy, and she does it because of the dog."
+     },
+     {
+      "t": "Dogs are very friendly.",
+      "ok": false,
+      "why": "That might be another reason. It isn’t proof for this one."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My reasons and evidence",
+   "items": [
+    "I have two different reasons.",
+    "Each reason has its own evidence.",
+    "I wrote the chapter for each piece of evidence."
+   ],
+   "next": "You’ve got a claim, two reasons and the proof. Next week, you’ll turn them into paragraphs.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "6.3",
+    "title": "My claim, tested"
+   }
+  ]
+ }
+}

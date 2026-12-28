@@ -1,5 +1,5 @@
 <!-- Lesson 6 Check-In — Johnny Tremain -->
-<!-- Week 6, Chapters 1–4, Weekly Check-In -->
+<!-- Week 6, Chapters 1–4, Weekly Check-In (designed for Canvas quiz conversion) -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,16 +13,16 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 }
 
 /* ═══════════ HEADER ═══════════ */
-.header{background:linear-gradient(135deg,#8B2500 0%,#A83820 60%,#6B1A00 100%);border-bottom:6px solid #D4A843;padding:20px 28px 18px;position:relative;overflow:hidden;}
-.header::after{content:'';position:absolute;bottom:6px;left:0;right:0;height:3px;background:linear-gradient(90deg,#D4A843,#8B6914,#D4A843);}
+.header{background:linear-gradient(135deg,#0E1C42 0%,#1A2D5A 60%,#243868 100%);border-bottom:6px solid #00695C;padding:20px 28px 18px;position:relative;overflow:hidden;}
+.header::after{content:'';position:absolute;bottom:6px;left:0;right:0;height:3px;background:linear-gradient(90deg,#00695C,#F9A825,#00695C);}
 .header-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
 .header-logo{width:52px;height:52px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,.15);}
-.header-logo img{width:40px;height:40px;border-radius:50%;object-fit:cover;}
+.header-logo svg{width:36px;height:36px;}
 .header-org{font-size:22px;color:#fff;font-weight:800;line-height:1.15;}
-.header-sub{font-size:11px;color:#D4A843;letter-spacing:.5px;}
+.header-sub{font-size:11px;color:#00897B;letter-spacing:.5px;}
 .header-title{font-family:Georgia,serif;font-size:28px;color:#fff;font-weight:700;line-height:1.2;margin-bottom:10px;}
-.header-title em{color:#D4A843;font-style:italic;}
-.header-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(212,168,67,.15);border:1.5px solid rgba(212,168,67,.4);border-radius:28px;padding:6px 16px;}
+.header-title em{color:#F9A825;font-style:italic;}
+.header-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,105,92,.2);border:1.5px solid rgba(0,137,123,.4);border-radius:28px;padding:6px 16px;}
 .header-badge-icon{font-size:22px;}
 .header-badge-text{font-size:18px;color:#fff;font-weight:800;}
 
@@ -54,7 +54,8 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 .section-head{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid #E2E8F4;}
 .section-icon{width:42px;height:42px;border-radius:14px;color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
 .section-icon.morph{background:#7B5EA7;}
-.section-icon.grammar{background:#8B2500;}
+.section-icon.vocab{background:#3B5998;}
+.section-icon.grammar{background:#3B5998;}
 .section-icon.spelling{background:#00796B;}
 .section-icon.reading{background:#C7922C;}
 .section-icon.writing{background:#52B788;}
@@ -76,23 +77,29 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 .opt-letter{width:26px;height:26px;border-radius:50%;background:#E2E8F4;color:#0E1C42;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
 
 /* Excerpt box */
-.excerpt{background:#F8F6F0;border-left:4px solid #8B2500;border-radius:0 12px 12px 0;padding:16px 20px;margin-bottom:14px;font-family:Georgia,serif;font-size:16px;color:#3A4A6B;line-height:1.75;font-style:italic;}
+.excerpt{background:#F8F6F0;border-left:4px solid #C7922C;border-radius:0 12px 12px 0;padding:16px 20px;margin-bottom:14px;font-family:Georgia,serif;font-size:16px;color:#3A4A6B;line-height:1.75;font-style:italic;}
+.excerpt-source{font-size:11px;color:#7A88A8;font-style:normal;margin-top:8px;}
 
 /* Response box */
 .response-box{width:100%;min-height:80px;border:2px solid #E2E8F4;border-radius:12px;padding:14px 16px;font-family:system-ui,sans-serif;font-size:16px;color:#0E1C42;line-height:1.6;resize:vertical;background:#FAFBFE;}
-.response-box:focus{outline:none;border-color:#8B2500;box-shadow:0 0 0 3px rgba(139,37,0,.12);}
+.response-box:focus{outline:none;border-color:#3B5998;box-shadow:0 0 0 3px rgba(59,89,152,.15);}
 .response-box.short{min-height:50px;}
 
+/* RWM model */
+.rwm-model{background:linear-gradient(135deg,#E0F2F1,#F0FBF9);border:2px solid #B2DFDB;border-radius:14px;padding:16px 20px;margin-bottom:12px;}
+.rwm-model-label{font-size:11px;color:#00695C;text-transform:uppercase;letter-spacing:.8px;font-weight:800;margin-bottom:6px;}
+.rwm-model-text{font-family:Georgia,serif;font-size:17px;color:#0E1C42;line-height:1.7;font-style:italic;}
+
 /* Points chip */
-.pts{display:inline-flex;align-items:center;gap:4px;background:#FFF3DC;border:1.5px solid #F5E6C8;border-radius:20px;padding:3px 10px;font-size:12px;color:#8B6914;font-weight:800;margin-left:8px;}
+.pts{display:inline-flex;align-items:center;gap:4px;background:#E0F2F1;border:1.5px solid #B2DFDB;border-radius:20px;padding:3px 10px;font-size:12px;color:#00695C;font-weight:800;margin-left:8px;}
 
 /* Hint */
 .hint{font-size:14px;color:#7A88A8;font-style:italic;margin-top:8px;}
 
 /* ═══════════ TOTAL ═══════════ */
-.total-bar{background:linear-gradient(135deg,#8B2500,#6B1A00);border-radius:18px;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;}
-.total-label{font-size:14px;color:#D4A843;text-transform:uppercase;letter-spacing:1px;font-weight:800;}
-.total-value{font-size:24px;color:#fff;font-weight:800;}
+.total-bar{background:linear-gradient(135deg,#0E1C42,#1A2D5A);border-radius:18px;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;}
+.total-label{font-size:14px;color:#00897B;text-transform:uppercase;letter-spacing:1px;font-weight:800;}
+.total-value{font-size:24px;color:#F9A825;font-weight:800;}
 
 /* ═══════════ FOOTER ═══════════ */
 .footer{background:#0E1C42;padding:16px 28px;text-align:center;}
@@ -102,6 +109,60 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   .content{padding:20px 16px;}
   .question{padding:16px;}
 }
+
+/* ─── GATHERED ANSWERS ─── */
+.gathered-card {
+  background:#fff; border:2px solid #E2E8F4; border-radius:18px;
+  overflow:hidden; box-shadow:0 2px 10px rgba(14,28,66,.04); margin-top:28px;
+}
+.gathered-header {
+  display:flex; align-items:center; gap:14px;
+  background:linear-gradient(135deg,#4A2C6E,#2D1A44);
+  padding:16px 22px; border-bottom:2px solid rgba(180,140,220,.3);
+}
+.gathered-header-icon { font-size:28px; line-height:1; }
+.gathered-header-label {
+  font-size:11px; color:#C8A8E8; font-weight:800;
+  text-transform:uppercase; letter-spacing:1px; margin-bottom:2px;
+}
+.gathered-header-title {
+  font-family:Georgia,serif; font-size:20px; color:#fff; font-weight:700;
+}
+.gathered-body { padding:18px 22px 20px; }
+.gathered-intro { font-size:15px; color:#3A4A6B; margin-bottom:14px; line-height:1.55; }
+.gathered-output {
+  width:100%; min-height:280px; padding:16px 18px;
+  border:2px solid #E2E8F4; border-radius:12px;
+  font-family:system-ui,sans-serif; font-size:14px; color:#0E1C42;
+  line-height:1.65; background:#FAFBFF; resize:vertical; white-space:pre-wrap;
+}
+.gathered-actions { display:flex; gap:12px; margin-top:14px; flex-wrap:wrap; }
+.gathered-btn {
+  flex:1; min-width:190px; display:flex; align-items:center;
+  justify-content:center; gap:8px; padding:14px 20px;
+  border:none; border-radius:14px; font-size:15px; font-weight:800;
+  cursor:pointer; transition:transform .2s,box-shadow .2s;
+}
+.gathered-btn:hover { transform:translateY(-2px); }
+.gathered-btn-copy {
+  background:linear-gradient(135deg,#C8A8E8,#A880D0); color:#2D1A44;
+  box-shadow:0 4px 14px rgba(180,140,220,.3);
+}
+.gathered-btn-pdf {
+  background:linear-gradient(135deg,#4A2C6E,#2D1A44); color:#fff;
+  border:2px solid #C8A8E8; box-shadow:0 4px 14px rgba(74,44,110,.25);
+}
+.gathered-copied {
+  text-align:center; font-size:14px; font-weight:700;
+  color:#34B76F; margin-top:8px; display:none;
+}
+.gathered-copied.show { display:block; }
+/* MC clickable options */
+.options li { cursor:pointer; transition:background .15s,border-color .15s; }
+.options li:hover { background:#F5EEFF; border-color:#C8A8E8; }
+.options li.selected { background:#EEE0FF; border-color:#9B6FC0; }
+.options li.selected .opt-letter { background:#4A2C6E; color:#fff; }
+
 /* ═══ VIDEO PLACEHOLDER ═══ */
 .video-placeholder-wrap {
   display: none;
@@ -342,25 +403,8 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 <div class="header">
   <div class="header-brand">
     <div class="header-logo">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:40px;height:40px;border-radius:50%;object-fit:cover;" />
     </div>
-
-<div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
-  <span class="standards-toggle-label">Standards Alignment</span>
-  <span class="standards-toggle-arrow">&#x25BC;</span>
-</div>
-<div class="standards-panel">
-  <div class="standards-panel-inner">
-    <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
-      <div class="standards-codes"><span class="fl-code">ELA.5.R.1.1</span> &middot; <span class="fl-code">ELA.5.R.1.4</span> &middot; <span class="fl-code">ELA.5.C.1.3</span> &middot; <span class="fl-code">ELA.5.C.3.1</span> &middot; <span class="fl-code">ELA.5.F.1.3</span> &middot; <span class="fl-code">ELA.5.V.1.2</span> &middot; <span class="fl-code">ELA.5.V.1.3</span> &middot; <span class="fl-code">ELA.K12.EE.1.1</span></div>
-    </div>
-    <div class="standards-group">
-      <div class="standards-group-label">Texas TEKS</div>
-      <div class="standards-codes"><span class="tx-code">5.8.B</span> &middot; <span class="tx-code">5.8.C</span> &middot; <span class="tx-code">5.8.D</span> &middot; <span class="tx-code">5.12.C</span> &middot; <span class="tx-code">5.3.C</span> &middot; <span class="tx-code">5.10.B</span> &middot; <span class="tx-code">5.11.D</span></div>
-    </div>
-  </div>
-</div>
 
     <div>
       <div class="header-org">Optima Academy Online</div>
@@ -370,7 +414,24 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   <div class="header-title"><em>Johnny Tremain</em></div>
   <div class="header-badge">
     <span class="header-badge-icon">⚒️</span>
-    <span class="header-badge-text">Week 6 &middot; Check-In</span>
+    <span class="header-badge-text">Week 6 · Check-In</span>
+  </div>
+</div>
+
+<div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
+  <span class="standards-toggle-label">Standards Alignment</span>
+  <span class="standards-toggle-arrow">&#x25BC;</span>
+</div>
+<div class="standards-panel">
+  <div class="standards-panel-inner">
+    <div class="standards-group">
+      <div class="standards-group-label">CPALMS</div>
+      <div class="standards-codes"><span class="fl-code">ELA.5.R.1.1</span> &middot; <span class="fl-code">ELA.5.R.1.4</span> &middot; <span class="fl-code">ELA.5.C.1.3</span> &middot; <span class="fl-code">ELA.5.C.3.1</span> &middot; <span class="fl-code">ELA.5.F.1.3</span> &middot; <span class="fl-code">ELA.5.V.1.2</span> &middot; <span class="fl-code">ELA.5.V.1.3</span> &middot; <span class="fl-code">ELA.K12.EE.1.1</span></div>
+    </div>
+    <div class="standards-group">
+      <div class="standards-group-label">Texas TEKS</div>
+      <div class="standards-codes"><span class="tx-code">5.8.B</span> &middot; <span class="tx-code">5.8.C</span> &middot; <span class="tx-code">5.8.D</span> &middot; <span class="tx-code">5.12.C</span> &middot; <span class="tx-code">5.3.C</span> &middot; <span class="tx-code">5.10.B</span> &middot; <span class="tx-code">5.11.D</span></div>
+    </div>
   </div>
 </div>
 
@@ -379,7 +440,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 
   <!-- Intro -->
   <div class="intro">
-    <p>This check-in covers what you learned this week &mdash; Chapters 1&ndash;4 of <em>Johnny Tremain</em>, appositives and commas, the roots <strong>dict</strong> and <strong>scrib/script</strong>, Latin root spelling patterns, and how Johnny&rsquo;s path changes across the first four chapters. Take your time and show your best thinking!</p>
+    <p>Show what you learned this week. Answer in complete sentences when you write.</p>
   </div>
 
   <!-- Total Points -->
@@ -388,224 +449,405 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
     <div class="total-value">14 points</div>
   </div>
 
-<!-- ═══════════ SECTION 1: GRAMMAR ═══════════ -->
   <div class="section">
     <div class="section-head">
       <div class="section-icon grammar">📝</div>
       <div>
-        <div class="section-title">Grammar: Appositives and Commas</div>
+        <div class="section-title">Grammar: Names, Titles and Places</div>
         <div class="section-pts">3 points</div>
       </div>
     </div>
 
-    <!-- Q1 -->
-    <div class="question">
-      <div class="q-label">Identification <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">1</span>Which sentence correctly uses an appositive with commas?</div>
-      <ul class="options">
-        <li><span class="opt-letter">A</span>Rab the printer's apprentice helped Johnny at the trial.</li>
-        <li><span class="opt-letter">B</span>Rab, the printer's apprentice, helped Johnny at the trial.</li>
-        <li><span class="opt-letter">C</span>Rab, the printer's apprentice helped Johnny at the trial.</li>
-        <li><span class="opt-letter">D</span>Rab the printer's apprentice, helped Johnny at the trial.</li>
+    <div class="question" data-std="ELA.5.C.3.1" data-std-id="6.checkin-01">
+      <div class="q-label">Find It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">1</span>Which sentence has all the right capital letters?</div>
+      <ul class="options" data-qid="mcq1">
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">A</span>My sister met captain Ruiz at Lake Erie.</li>
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">B</span>My Sister met Captain Ruiz at Lake erie.</li>
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">C</span>My sister met Captain Ruiz at Lake Erie.</li>
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">D</span>My sister met Captain ruiz at lake erie.</li>
       </ul>
     </div>
 
-    <!-- Q2 -->
-    <div class="question">
-      <div class="q-label">Identification <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">2</span>Read the sentence below. Which part is the appositive?</div>
-      <div class="excerpt">
-        Merchant Lyte, a cold and powerful man, refused to accept Johnny as a relative.
-      </div>
-      <ul class="options">
-        <li><span class="opt-letter">A</span>Merchant Lyte</li>
-        <li><span class="opt-letter">B</span>a cold and powerful man</li>
-        <li><span class="opt-letter">C</span>refused</li>
-        <li><span class="opt-letter">D</span>a relative</li>
-      </ul>
+    <div class="question" data-std="ELA.5.C.3.1" data-std-id="6.checkin-02">
+      <div class="q-label">Fix It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">2</span>Write this the right way. Fix all the capital letters.</div>
+      <div class="excerpt">on tuesday, doctor chen drove across the green river.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q2: Fix It" id="resp1" class="response-box short" placeholder="Write your answer here..."></textarea>
     </div>
 
-    <!-- Q3 -->
-    <div class="question">
-      <div class="q-label">Sentence Application <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">3</span>Add commas to correctly set off the appositive. Rewrite the sentence below.</div>
-      <div class="excerpt">
-        Johnny Tremain an apprentice silversmith hoped his skill would give him a future.
-      </div>
-      <textarea class="response-box short" placeholder="Rewrite the sentence with the commas in the correct place..."></textarea>
+    <div class="question" data-std="ELA.5.C.3.1" data-std-id="6.checkin-03">
+      <div class="q-label">Write It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">3</span>Write two sentences about a trip, real or made up. Use the name of one person with a title, and the names of two places.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q3: Write It" id="resp2" class="response-box" placeholder="Write your answer here..."></textarea>
     </div>
+
   </div>
 
-  <!-- ═══════════ SECTION 2: MORPHOLOGY ═══════════ -->
   <div class="section">
     <div class="section-head">
       <div class="section-icon morph">🔬</div>
       <div>
-        <div class="section-title">Morphology: Roots dict / scrib / script</div>
-        <div class="section-pts">2 points</div>
-      </div>
-    </div>
-
-    <!-- Q4 -->
-    <div class="question">
-      <div class="q-label">Match Meaning <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">4</span>The root <strong>dict</strong> means &ldquo;to say.&rdquo; The roots <strong>scrib</strong> and <strong>script</strong> mean &ldquo;to write.&rdquo; Match each word to its meaning.</div>
-      <div class="excerpt" style="font-style:normal;font-family:system-ui,sans-serif;">
-        <strong>Words:</strong> dictate &nbsp; inscribe &nbsp; predict &nbsp; manuscript &nbsp; prescription<br><br>
-        <strong>A.</strong> a document written by hand &rarr; <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u><br>
-        <strong>B.</strong> to say what will happen before it does &rarr; <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u><br>
-        <strong>C.</strong> to say aloud so someone else writes it down &rarr; <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u><br>
-        <strong>D.</strong> a written order for medicine or instructions &rarr; <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u><br>
-        <strong>E.</strong> to write or carve into a surface &rarr; <u>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</u>
-      </div>
-      <textarea class="response-box short" placeholder="Write each letter and the matching word (e.g., A = manuscript)..."></textarea>
-    </div>
-
-    <!-- Q5 -->
-    <div class="question">
-      <div class="q-label">Use It <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">5</span>Choose one word from the list above. Write a sentence that shows you understand its meaning. Try to connect it to <em>Johnny Tremain</em> if you can.</div>
-      <textarea class="response-box" placeholder="Write your sentence here..."></textarea>
-    </div>
-  </div>
-
-  <!-- ═══════════ SECTION 3: SPELLING ═══════════ -->
-  <div class="section">
-    <div class="section-head">
-      <div class="section-icon spelling">🔤</div>
-      <div>
-        <div class="section-title">Spelling: Latin Root Patterns</div>
+        <div class="section-title">Word Parts &amp; Vocabulary</div>
         <div class="section-pts">3 points</div>
       </div>
     </div>
 
-    <!-- Q6 -->
-    <div class="question">
-      <div class="q-label">Correct Spelling <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">6</span>Which is the correct spelling of the word that means &ldquo;a statement given under oath in court&rdquo;?</div>
-      <ul class="options">
-        <li><span class="opt-letter">A</span>testamony</li>
-        <li><span class="opt-letter">B</span>testemony</li>
-        <li><span class="opt-letter">C</span>testimony</li>
-        <li><span class="opt-letter">D</span>testimoney</li>
+    <div class="question" data-std="ELA.5.V.1.2" data-std-id="6.checkin-04">
+      <div class="q-label">Word Parts <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">4</span>What does the root <strong>rupt</strong> mean? Use the meaning to explain the word <strong>interrupt</strong>.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q4: Word Parts" id="resp3" class="response-box short" placeholder="Write your answer here..."></textarea>
+    </div>
+
+    <div class="question" data-std="ELA.5.V.1.3" data-std-id="6.checkin-05">
+      <div class="q-label">Context Clues <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">5</span>Read the sentence. What does <strong>diligent</strong> mean?</div>
+      <div class="excerpt">Sofia was so diligent that she checked every problem twice and never skipped a step.</div>
+      <ul class="options" data-qid="mcq2">
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">A</span>sleepy</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">B</span>hardworking and careful</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">C</span>loud</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">D</span>easily bored</li>
       </ul>
     </div>
 
-    <!-- Q7 -->
-    <div class="question">
-      <div class="q-label">Correct Spelling <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">7</span>Which word correctly uses the Latin root <strong>dict</strong> and means &ldquo;to say words aloud for someone else to write&rdquo;?</div>
-      <ul class="options">
-        <li><span class="opt-letter">A</span>dictater</li>
-        <li><span class="opt-letter">B</span>diktate</li>
-        <li><span class="opt-letter">C</span>dictate</li>
-        <li><span class="opt-letter">D</span>dictait</li>
-      </ul>
+    <div class="question" data-std="ELA.5.V.1.2" data-std-id="6.checkin-06">
+      <div class="q-label">Use It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">6</span>Use the word <strong>humiliate</strong> in a sentence. Put in a clue that shows what it means.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q6: Use It" id="resp4" class="response-box short" placeholder="Write your answer here..."></textarea>
     </div>
 
-    <!-- Q8 -->
-    <div class="question">
-      <div class="q-label">Correct Spelling <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">8</span>Which word contains the root <strong>script</strong> and means &ldquo;a document written by hand&rdquo;?</div>
-      <ul class="options">
-        <li><span class="opt-letter">A</span>maniscript</li>
-        <li><span class="opt-letter">B</span>manuscript</li>
-        <li><span class="opt-letter">C</span>manuscrip</li>
-        <li><span class="opt-letter">D</span>manuskript</li>
-      </ul>
-    </div>
   </div>
 
-  <!-- ═══════════ SECTION 4: READING COMPREHENSION ═══════════ -->
+  <div class="section">
+    <div class="section-head">
+      <div class="section-icon spelling">🔤</div>
+      <div>
+        <div class="section-title">Spelling: The Ending -ous</div>
+        <div class="section-pts">3 points</div>
+      </div>
+    </div>
+
+    <div class="question" data-std="ELA.5.F.1.3 ELA.5.C.3.1" data-std-id="6.checkin-07">
+      <div class="q-label">Build It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">7</span>Add -ous to each word. Write the new words.</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;"><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">marvel</span><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">ridicule</span><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">mystery</span></div>
+      <textarea oninput="gatherAnswers()" data-label="Q7: Build It" id="resp5" class="response-box short" placeholder="Write your answer here..."></textarea>
+    </div>
+
+    <div class="question" data-std="ELA.5.F.1.3 ELA.5.C.3.1" data-std-id="6.checkin-08">
+      <div class="q-label">Explain It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">8</span>Why does <strong>courageous</strong> keep the e, when <strong>famous</strong> drops it? Explain it in your own words.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q8: Explain It" id="resp6" class="response-box short" placeholder="Write your answer here..."></textarea>
+    </div>
+
+    <div class="question" data-std="ELA.5.F.1.3 ELA.5.C.3.1" data-std-id="6.checkin-09">
+      <div class="q-label">Spelling Fix <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">9</span>One of these words is spelled wrong. Find it, and write it the right way.</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;"><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">nervous</span><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">gloryous</span><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">poisonous</span></div>
+      <textarea oninput="gatherAnswers()" data-label="Q9: Spelling Fix" id="resp7" class="response-box short" placeholder="Write your answer here..."></textarea>
+    </div>
+
+  </div>
+
   <div class="section">
     <div class="section-head">
       <div class="section-icon reading">📖</div>
       <div>
-        <div class="section-title">Reading Comprehension: Chapters 1&ndash;4</div>
-        <div class="section-pts">4 points</div>
+        <div class="section-title">Reading</div>
+        <div class="section-pts">3 points</div>
       </div>
     </div>
 
-    <!-- Q9 -->
-    <div class="question">
-      <div class="q-label">Key Event <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">9</span>What happens when Johnny visits Merchant Lyte&rsquo;s house with the silver cup?</div>
-      <ul class="options">
-        <li><span class="opt-letter">A</span>Lyte welcomes Johnny as a relative and invites him to live in the Beacon Hill mansion.</li>
-        <li><span class="opt-letter">B</span>Lyte accuses Johnny of stealing the cup and has him arrested in front of his guests.</li>
-        <li><span class="opt-letter">C</span>Lyte agrees to look at the cup but asks for more proof before making any decision.</li>
-        <li><span class="opt-letter">D</span>Lyte denies that the cup is his and tells Johnny to take it and leave.</li>
-      </ul>
+    <div class="excerpt" style="font-style:normal;">
+      It was noon, and Johnny was hungry. He walked into a small print shop, even though he was sure they wouldn’t want him.<br><br>A tall boy was listening to an old woman who had lost her pig. He asked her good questions, and he didn’t hurry her. When she was gone, he took a basket out from under the counter and pulled up two stools. He told Johnny to sit down and eat.<br><br>Johnny kept his bad hand in his pocket until he had to use it to hold the bread. The boy, Rab, looked at it and said that the burn must be a new one. He didn’t make a face, and he didn’t say that he was sorry. He offered him some more cheese.<br><br>Johnny hadn’t told anyone his story before. Now he told all of it.
+      <div class="excerpt-source">Retold from <em>Johnny Tremain</em>, Chapter 3</div>
     </div>
 
-    <!-- Q10 -->
-    <div class="question">
-      <div class="q-label">Character Analysis <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">10</span>How does Rab help Johnny after his arrest? Write 1&ndash;2 sentences using at least one detail from the text.</div>
-      <textarea class="response-box" placeholder="Explain what Rab does for Johnny, with a specific detail from the story..."></textarea>
+    <div class="question" data-std="ELA.5.R.1.1 ELA.K12.EE.1.1" data-std-id="6.checkin-10">
+      <div class="q-label">Find a Detail <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">10</span>What does Rab do that shows he can tell Johnny is hungry? Use one detail from the passage.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q10: Find a Detail" id="resp8" class="response-box short" placeholder="Write your answer here..."></textarea>
     </div>
 
-    <!-- Q11 -->
-    <div class="question">
-      <div class="q-label">Inference <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">11</span>Why does Johnny keep the silver cup a secret for so long, even though it might help him?</div>
-      <ul class="options">
-        <li><span class="opt-letter">A</span>He is afraid that someone will try to steal it from him.</li>
-        <li><span class="opt-letter">B</span>His mother told him to use it only in desperate circumstances, and he honors her instructions.</li>
-        <li><span class="opt-letter">C</span>He plans to sell it for money once he becomes a master silversmith.</li>
-        <li><span class="opt-letter">D</span>He is waiting until he is old enough to make a legal claim against the Lyte family.</li>
-      </ul>
+    <div class="question" data-std="ELA.5.R.1.1 ELA.K12.EE.1.1" data-std-id="6.checkin-11">
+      <div class="q-label">Time and Place <span class="pts">2 pts</span></div>
+      <div class="q-text"><span class="q-number">11</span>How does living in Boston in 1773 make life harder for Johnny after he hurts his hand? Give two details from Chapters 1 to 4.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q11: Time and Place" id="resp9" class="response-box" placeholder="Write your answer here..."></textarea>
     </div>
 
-    <!-- Q12 -->
-    <div class="question">
-      <div class="q-label">Theme Connection <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">12</span>Johnny starts Chapter 1 as a proud, self-reliant boy. By the end of Chapter 4, he has been helped by Rab, Cilla, and Isannah. How does this change connect to a theme of the novel? Write 2&ndash;3 sentences.</div>
-      <div class="hint">Think about: pride, community, loyalty, or what it means to need others</div>
-      <textarea class="response-box" placeholder="Explain how Johnny's change connects to a theme..."></textarea>
-    </div>
   </div>
 
-  <!-- ═══════════ SECTION 5: WRITING ═══════════ -->
   <div class="section">
     <div class="section-head">
       <div class="section-icon writing">✍️</div>
       <div>
-        <div class="section-title">Writing: Claim Transfer</div>
+        <div class="section-title">Writing</div>
         <div class="section-pts">2 points</div>
       </div>
     </div>
 
-    <!-- Q13 -->
-    <div class="question">
-      <div class="q-label">Choose the Best Claim <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">13</span>Which of the following is the best <em>claim</em> for an argument essay about Johnny Tremain?</div>
-      <ul class="options">
-        <li><span class="opt-letter">A</span>Johnny Tremain is a boy who lives in Boston in 1773 and works as a silversmith.</li>
-        <li><span class="opt-letter">B</span>Johnny&rsquo;s burned hand changes many things about his life in the story.</li>
-        <li><span class="opt-letter">C</span>Johnny Tremain&rsquo;s suffering teaches him that pride alone cannot save him &mdash; he needs the loyalty of others.</li>
-        <li><span class="opt-letter">D</span>There are many important characters in <em>Johnny Tremain</em>, including Rab, Cilla, and Merchant Lyte.</li>
-      </ul>
+    <div class="question" data-std="ELA.5.C.1.3" data-std-id="6.checkin-12">
+      <div class="q-label">Read Like a Writer <span class="pts">1 pt</span></div>
+      <div class="rwm-model">
+        <div class="rwm-model-label">Model Sentence</div>
+        <div class="rwm-model-text">She blew out the candle and pulled her shawl tight.</div>
+      </div>
+      <div class="q-text"><span class="q-number">12</span>The model slips in two details from long ago without explaining them. Write your own sentence that works the same way.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q12: Read Like a Writer" id="resp10" class="response-box" placeholder="Write your answer here..."></textarea>
     </div>
 
-    <!-- Q14 -->
-    <div class="question">
-      <div class="q-label">Write Your Own Claim <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">14</span>Write your own claim about Johnny Tremain. Your claim should be an opinion about the character that could be supported with evidence from Chapters 1&ndash;4.</div>
-      <div class="hint">A claim is not a fact or a summary. It is a statement that someone could agree or disagree with.</div>
-      <textarea class="response-box" placeholder="Write your claim about Johnny here..."></textarea>
+    <div class="question" data-std="ELA.5.C.1.3" data-std-id="6.checkin-13">
+      <div class="q-label">Claim and Evidence <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">13</span>Is Rab a good friend to Johnny? Write one sentence that answers the question. Then give one piece of evidence from Chapters 1 to 4, and tell which chapter it’s in.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q13: Claim and Evidence" id="resp11" class="response-box" placeholder="Write your answer here..."></textarea>
+    </div>
+
+  </div>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+
+  <!-- Gathered Answers -->
+  <div class="gathered-card">
+    <div class="gathered-header">
+      <div class="gathered-header-icon">&#x1F4CB;</div>
+      <div>
+        <div class="gathered-header-label">Submit to Canvas</div>
+        <div class="gathered-header-title">Copy Your Answers</div>
+      </div>
+    </div>
+    <div class="gathered-body">
+      <p class="gathered-intro">Everything you typed is gathered here. Tap <strong>Copy to Clipboard</strong>. Go back to the Check-In in Canvas. Paste your work in the box, then tap Submit.</p>
+      <textarea class="gathered-output" id="gatheredOutput" readonly placeholder="Your answers will appear here as you type them above..."></textarea>
+      <div class="gathered-actions">
+        <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">&#x1F4CB; Copy to Clipboard</button>
+        <button class="gathered-btn gathered-btn-pdf" onclick="downloadPDF()">&#x1F4C4; Download as PDF</button>
+      </div>
+      <div class="gathered-copied" id="gatheredCopied">&#x2705; Copied to clipboard!</div>
     </div>
   </div>
 
-</div>
-
-<!-- ═══════════ FOOTER ═══════════ -->
 <div class="footer">
-  <p>Optima Academy Online &bull; 5th Grade ELA &bull; Week 6 Check-In &bull; <em>Johnny Tremain</em></p>
+  <p>Optima Academy Online · 5th Grade ELA · Week 6 Check-In</p>
 </div>
 
 </div>
+<script>
+function gatherAnswers() {
+  var ids = ["resp1", "resp2", "resp3", "resp4", "resp5", "resp6", "resp7", "resp8", "resp9", "resp10", "resp11"];
+  var mcGroups = [{"id": "mcq1", "label": "Q1: Find It"}, {"id": "mcq2", "label": "Q5: Context Clues"}];
+  var lines = ['Week 6 Check-In — Johnny Tremain (Ch. 1–4)', '================================================', ''];
+  lines.push('WRITTEN RESPONSES');
+  lines.push('--------------------------------');
+  ids.forEach(function(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var lbl = el.getAttribute('data-label') || id;
+    lines.push('');
+    lines.push(lbl + ':');
+    lines.push(el.value.trim() || '(no answer)');
+  });
+  lines.push('');
+  lines.push('MULTIPLE CHOICE');
+  lines.push('--------------------------------');
+  mcGroups.forEach(function(q) {
+    var sel = document.querySelector('[data-qid="' + q.id + '"].selected');
+    var letter = sel ? sel.querySelector('.opt-letter').textContent.trim() : '?';
+    lines.push('');
+    lines.push(q.label + ': ' + letter);
+  });
+  var el = document.getElementById('gatheredOutput');
+  if (el) el.value = lines.join('\n');
+}
 
+function selectOption(li) {
+  var ul = li.parentElement;
+  ul.querySelectorAll('li').forEach(function(x) { x.classList.remove('selected'); });
+  li.classList.add('selected');
+  gatherAnswers();
+}
+
+function copyGathered() {
+  var el = document.getElementById('gatheredOutput');
+  if (!el) return;
+  el.select();
+  try { document.execCommand('copy'); } catch(e) { navigator.clipboard.writeText(el.value); }
+  var note = document.getElementById('gatheredCopied');
+  if (note) { note.classList.add('show'); setTimeout(function() { note.classList.remove('show'); }, 2500); }
+}
+
+function downloadPDF() {
+  gatherAnswers();
+  var ids = ["resp1", "resp2", "resp3", "resp4", "resp5", "resp6", "resp7", "resp8", "resp9", "resp10", "resp11"];
+  var mcGroups = [{"id": "mcq1", "label": "Q1: Find It"}, {"id": "mcq2", "label": "Q5: Context Clues"}];
+  var css = 'body{font-family:Georgia,serif;max-width:680px;margin:36px auto;padding:0 24px;color:#111;line-height:1.75}';
+  css += 'h1{font-size:19px;border-bottom:3px solid #4A2C6E;padding-bottom:7px;margin-bottom:4px}';
+  css += 'h2{font-size:12px;color:#888;margin-bottom:20px;font-weight:normal}';
+  css += '.sec{margin-top:22px;padding-top:12px;border-top:2px solid #eee}';
+  css += '.sec-title{font-size:13px;font-weight:800;color:#4A2C6E;text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}';
+  css += '.item{margin-top:14px}';
+  css += '.item-label{font-size:11px;font-weight:700;color:#555;text-transform:uppercase;letter-spacing:.4px;margin-bottom:4px}';
+  css += '.item-ans{font-size:14px;padding:8px 12px;background:#f8f8f8;border-left:3px solid #4A2C6E;white-space:pre-wrap;min-height:24px}';
+  css += '.empty{color:#bbb;font-style:italic}';
+  css += '@media print{@page{margin:1.2cm}body{margin:0}}';
+  var body = '<h1>&#x1F4CB; Week 6 Check-In</h1>';
+  body += '<h2>Student: __________________________ &nbsp;&nbsp; Date: __________</h2>';
+  body += '<div class="sec"><div class="sec-title">Written Responses</div>';
+  ids.forEach(function(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var lbl = el.getAttribute('data-label') || id;
+    var val = el.value.trim();
+    body += '<div class="item"><div class="item-label">' + lbl + '</div>';
+    body += val
+      ? '<div class="item-ans">' + val.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;') + '</div>'
+      : '<div class="item-ans empty">(no answer written)</div>';
+    body += '</div>';
+  });
+  body += '</div><div class="sec"><div class="sec-title">Multiple Choice Selections</div>';
+  mcGroups.forEach(function(q) {
+    var sel = document.querySelector('[data-qid="' + q.id + '"].selected');
+    var letter = sel ? sel.querySelector('.opt-letter').textContent.trim() : null;
+    body += '<div class="item"><div class="item-label">' + q.label + '</div>';
+    body += letter
+      ? '<div class="item-ans">Selected: <strong>' + letter + '</strong></div>'
+      : '<div class="item-ans empty">(not selected)</div>';
+    body += '</div>';
+  });
+  body += '</div>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Week 6 Check-In</title><style>' + css + '</style></head><body>' + body + '</body></html>';
+  var win = window.open('', '_blank');
+  if (!win) { alert('Please allow pop-ups to download your PDF.'); return; }
+  win.document.write(html);
+  win.document.close();
+  setTimeout(function() { win.print(); }, 500);
+}
+
+/* ── Append ungraded practice to gathered output ── */
+;(function(){
+  if(typeof gatherAnswers !== 'function') return;
+  var _origGather = gatherAnswers;
+  gatherAnswers = function(){
+    _origGather.apply(this, arguments);
+    var g = document.getElementById('gatheredOutput') || document.getElementById('gathered-output');
+    if(!g) return;
+    var lines = [];
+
+    /* Sort games */
+    var cols = document.querySelectorAll('.sort-col-drop');
+    if(cols.length){
+      var any = false;
+      cols.forEach(function(col){
+        var chips = col.querySelectorAll('.sort-chip.correct, .sort-chip.placed');
+        if(chips.length){
+          if(!any){ lines.push('SPELLING / WORD SORT'); any = true; }
+          var t = col.querySelector('.sort-col-title');
+          var cn = t ? t.textContent.trim() : (col.getAttribute('data-col') || 'Column');
+          var w = []; chips.forEach(function(c){ w.push(c.textContent.trim()); });
+          lines.push(cn + ': ' + w.join(', '));
+        }
+      });
+      if(any) lines.push('');
+    }
+
+    /* Fill-in games */
+    var fins = document.querySelectorAll('.fillin-input');
+    if(fins.length){
+      var any2 = false;
+      fins.forEach(function(inp){
+        var v = inp.value.trim();
+        if(v){
+          if(!any2){ lines.push('FILL-IN ANSWERS'); any2 = true; }
+          var label = inp.getAttribute('data-label') || inp.getAttribute('placeholder') || inp.id || 'blank';
+          lines.push(label + ': ' + v + (inp.classList.contains('correct') ? ' (correct)' : ''));
+        }
+      });
+      if(any2) lines.push('');
+    }
+
+    /* Match games (all variants) */
+    var mgrids = document.querySelectorAll('[class*="match-game"], #matchGrid, #vocabGrid, [id*="atchGrid"]');
+    if(mgrids.length){
+      var any3 = false;
+      mgrids.forEach(function(grid){
+        var pairs = {};
+        grid.querySelectorAll('[data-match].matched').forEach(function(it){
+          var mk = it.getAttribute('data-match');
+          if(!pairs[mk]) pairs[mk] = [];
+          pairs[mk].push(it.textContent.trim());
+        });
+        var keys = Object.keys(pairs);
+        if(keys.length){
+          if(!any3){ lines.push('MATCHING'); any3 = true; }
+          keys.forEach(function(mk){ lines.push(pairs[mk].join(' = ')); });
+        }
+      });
+      if(any3) lines.push('');
+    }
+
+    /* Root-match games */
+    var rg = document.querySelector('.root-match-game, #rootMatchGrid');
+    if(rg){
+      var rpairs = {};
+      rg.querySelectorAll('[data-match].matched').forEach(function(it){
+        var mk = it.getAttribute('data-match');
+        if(!rpairs[mk]) rpairs[mk] = [];
+        rpairs[mk].push(it.textContent.trim());
+      });
+      var rk = Object.keys(rpairs);
+      if(rk.length){
+        lines.push('ROOT MATCHING');
+        rk.forEach(function(mk){ lines.push(rpairs[mk].join(' = ')); });
+        lines.push('');
+      }
+    }
+
+    /* Spotter games */
+    var sents = document.querySelectorAll('.spotter-sentence');
+    if(sents.length){
+      var any4 = false;
+      sents.forEach(function(s){
+        var res = s.querySelector('.spotter-result');
+        if(res && res.classList.contains('show')){
+          if(!any4){ lines.push('WORD SPOTTER'); any4 = true; }
+          lines.push(res.textContent.trim());
+        }
+      });
+      if(any4) lines.push('');
+    }
+
+    /* Comma games */
+    var cg = document.querySelector('.comma-game');
+    if(cg){
+      var cslots = cg.querySelectorAll('.comma-slot.inserted');
+      if(cslots.length){
+        lines.push('COMMA PRACTICE');
+        lines.push(cg.textContent.trim().substring(0, 200));
+        lines.push('');
+      }
+    }
+
+    /* Choice games */
+    var citems = document.querySelectorAll('.choice-item[data-done="true"]');
+    if(citems.length){
+      lines.push('CHOICE ANSWERS');
+      citems.forEach(function(ci){
+        var q = ci.querySelector('.choice-q');
+        var sel = ci.querySelector('.choice-option.selected, .choice-option.correct');
+        if(q && sel) lines.push(q.textContent.trim() + ' -> ' + sel.textContent.trim());
+      });
+      lines.push('');
+    }
+
+    if(lines.length > 0){
+      g.value += '\n\nUNGRADED PRACTICE (for review only)\n';
+      g.value += '========================================\n\n';
+      g.value += lines.join('\n') + '\n';
+    }
+  };
+})();
+
+</script>
 <!-- Video Manifest Loader -->
 <script>
 document.addEventListener('DOMContentLoaded', function() {
@@ -633,5 +875,149 @@ document.addEventListener('DOMContentLoaded', function() {
     .catch(function(err) { console.warn('Video manifest load failed:', err); });
 });
 </script>
+</div>
+<!-- OAO-GATHERED-FIX v1 -->
+<script>
+(function(){
+  if (window.__oaoGatheredFix) return; window.__oaoGatheredFix = true;
+
+  /* ---------- storage that actually works in the Canvas iframe ---------- */
+  function probe(s){ try{ s.setItem('__oao_t','1'); s.removeItem('__oao_t'); return true; }catch(e){ return false; } }
+  function safe(fn){ try{ return fn(); }catch(e){ return null; } }
+  var ls = safe(function(){ return window.localStorage; });
+  var ss = safe(function(){ return window.sessionStorage; });
+  var mem = {}, backend, store;
+  if (ls && probe(ls)) { store = ls; backend = 'local'; }
+  else if (ss && probe(ss)) { store = ss; backend = 'session'; }
+  else {
+    backend = 'memory';
+    store = { getItem:function(k){ return (k in mem) ? mem[k] : null; },
+              setItem:function(k,v){ mem[k] = String(v); },
+              removeItem:function(k){ delete mem[k]; } };
+  }
+  var keyBase = (typeof _lessonKey !== 'undefined' && _lessonKey)
+    ? _lessonKey
+    : (document.title || 'ss-lesson').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
+  function K(id){ return keyBase + '-' + id; }
+
+  function boxes(){
+    var out = [];
+    var all = document.querySelectorAll('textarea[id]');
+    for (var i = 0; i < all.length; i++){
+      var el = all[i];
+      if (el.id === 'gatheredOutput' || el.disabled) continue;
+      out.push(el);
+    }
+    return out;
+  }
+
+  function refreshGatheredSafe(){
+    try {
+      if (typeof window.gatherAnswers === 'function') window.gatherAnswers();
+      else if (typeof window.refreshGathered === 'function') window.refreshGathered();
+    } catch(e){}
+  }
+
+  /* ---------- save on every keystroke, to whichever store works ---------- */
+  var saveTimer = null;
+  document.addEventListener('input', function(e){
+    var el = e.target;
+    if (!el || el.tagName !== 'TEXTAREA' || !el.id || el.id === 'gatheredOutput') return;
+    try { store.setItem(K(el.id), el.value); } catch(err){}
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(refreshGatheredSafe, 200);
+  }, true);
+
+  setInterval(function(){
+    boxes().forEach(function(el){ try { store.setItem(K(el.id), el.value); } catch(e){} });
+  }, 5000);
+
+  /* ---------- restore anything the page's own restore missed ---------- */
+  function restore(){
+    boxes().forEach(function(el){
+      if (el.value && el.value.trim()) return;
+      var v = null;
+      try { v = store.getItem(K(el.id)); } catch(e){}
+      if (!v) return;
+      el.value = v;
+      var oi = el.getAttribute('oninput') || '';
+      var m = oi.match(/['"](dot-[^'"]+)['"]/);
+      if (m){ var d = document.getElementById(m[1]); if (d) d.classList.add('saved'); }
+    });
+    refreshGatheredSafe();
+  }
+
+  /* ---------- tell students when their browser is not saving ---------- */
+  function banner(){
+    if (backend === 'local') return;
+    if (document.getElementById('oaoStorageWarn')) return;
+    var host = document.querySelector('.gathered-card') || document.getElementById('gatheredOutput');
+    if (!host || !host.parentNode) return;
+    var d = document.createElement('div');
+    d.id = 'oaoStorageWarn';
+    d.style.cssText = 'margin:14px 0;padding:12px 16px;border-radius:10px;background:#FFF4D6;'
+      + 'border:1px solid #E8C97A;color:#6B4E00;font-family:system-ui,-apple-system,Segoe UI,sans-serif;'
+      + 'font-size:14px;font-weight:600;line-height:1.5;';
+    d.textContent = (backend === 'session')
+      ? '⚠️ Your browser will not let this page save your work between visits. Your answers stay while this tab is open, but they will be gone once you close it. Copy or download your answers before you leave.'
+      : '⚠️ Your browser is blocking saving on this page. Your answers are only kept while you stay here. Copy or download your answers before you leave.';
+    host.parentNode.insertBefore(d, host);
+  }
+
+  /* ---------- copy that reports failure instead of silently doing nothing ---------- */
+  function note(){ return document.getElementById('gatheredCopied') || document.getElementById('copiedMsg'); }
+  function flash(msg, ok){
+    var n = note();
+    if (!n){ if (!ok && msg) alert(msg); return; }
+    if (n.getAttribute('data-oao-orig') === null) n.setAttribute('data-oao-orig', n.textContent);
+    n.textContent = msg || n.getAttribute('data-oao-orig');
+    n.style.color = ok ? '' : '#A3312B';
+    n.classList.add('show');
+    n.style.display = 'block';
+    clearTimeout(n.__oaoT);
+    n.__oaoT = setTimeout(function(){
+      n.classList.remove('show');
+      n.style.display = '';
+      n.textContent = n.getAttribute('data-oao-orig');
+      n.style.color = '';
+    }, ok ? 2500 : 8000);
+  }
+  var MANUAL = 'Your browser blocked the copy. Click inside the box above, press Ctrl+A (⌘A on Mac), then Ctrl+C (⌘C).';
+
+  window.copyGathered = function(){
+    refreshGatheredSafe();
+    var out = document.getElementById('gatheredOutput');
+    if (!out) return;
+    var text = out.value || '';
+    if (!text.trim()){ flash('Nothing to copy yet — answer a question first.', false); return; }
+    var ok = false;
+    try {
+      var ro = out.readOnly;
+      out.readOnly = false;
+      out.focus();
+      out.select();
+      if (out.setSelectionRange) out.setSelectionRange(0, text.length);
+      ok = document.execCommand('copy');
+      out.readOnly = ro;
+    } catch(e){ ok = false; }
+    if (ok){ flash(null, true); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(
+        function(){ flash(null, true); },
+        function(){ flash(MANUAL, false); }
+      );
+    } else {
+      flash(MANUAL, false);
+    }
+  };
+
+  function init(){ restore(); banner(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+  window.addEventListener('load', function(){ setTimeout(init, 300); });
+})();
+</script>
+
+<script type="application/json" id="oao-standards">{"page": "lesson-6-checkin.html", "lesson": "6.checkin", "week": 6, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.R.1.1", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.5.F.1.3", "ELA.5.R.1.1", "ELA.K12.EE.1.1", "ELA.5.C.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(2)(A)", "110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(7)(C)", "110.7(b)(12)(C)"], "AR": ["5.W.8.P", "5.V.7", "5.V.2", "5.V.3", "5.V.4", "5.FR.1.PD", "5.RC.8.RL", "5.RC.2.RF", "5.W.1.S"], "MO": ["5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.R.1.B.b", "5.RF.3.A.a", "5.R.2.A.b", "5.R.1.A.a", "5.W.2.A"], "AL": ["39", "40", "12e", "R2", "1", "19", "23b", "36"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.FL.PWR.3", "5.RL.CS.5", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.1"], "PR": "pending"}, "blocks": [{"id": "6.checkin-01", "title": "Q1 (grammar)", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "6.checkin-02", "title": "Q2 (grammar)", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "6.checkin-03", "title": "Q3 (grammar)", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "6.checkin-04", "title": "Q4 (morph)", "FL": ["ELA.5.V.1.2"], "TX": ["110.7(b)(3)(C)"], "AR": ["5.V.7"], "MO": ["5.R.1.B.a"], "AL": ["12e"], "TN": ["5.FL.VA.7a.ii"], "PR": "pending"}, {"id": "6.checkin-05", "title": "Q5 (morph)", "FL": ["ELA.5.V.1.3"], "TX": ["110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.b"], "AL": ["R2"], "TN": ["5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "6.checkin-06", "title": "Q6 (morph)", "FL": ["ELA.5.V.1.2"], "TX": ["110.7(b)(3)(C)"], "AR": ["5.V.7"], "MO": ["5.R.1.B.a"], "AL": ["12e"], "TN": ["5.FL.VA.7a.ii"], "PR": "pending"}, {"id": "6.checkin-07", "title": "Q7 (spelling)", "FL": ["ELA.5.F.1.3", "ELA.5.C.3.1"], "TX": ["110.7(b)(2)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.FR.1.PD", "5.W.8.P"], "MO": ["5.RF.3.A.a", "5.L.1.A", "5.L.1.B"], "AL": ["1", "39", "40"], "TN": ["5.FL.PWR.3", "5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "6.checkin-08", "title": "Q8 (spelling)", "FL": ["ELA.5.F.1.3", "ELA.5.C.3.1"], "TX": ["110.7(b)(2)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.FR.1.PD", "5.W.8.P"], "MO": ["5.RF.3.A.a", "5.L.1.A", "5.L.1.B"], "AL": ["1", "39", "40"], "TN": ["5.FL.PWR.3", "5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "6.checkin-09", "title": "Q9 (spelling)", "FL": ["ELA.5.F.1.3", "ELA.5.C.3.1"], "TX": ["110.7(b)(2)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.FR.1.PD", "5.W.8.P"], "MO": ["5.RF.3.A.a", "5.L.1.A", "5.L.1.B"], "AL": ["1", "39", "40"], "TN": ["5.FL.PWR.3", "5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "6.checkin-10", "title": "Q10 (reading)", "FL": ["ELA.5.R.1.1", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(7)(C)"], "AR": ["5.RC.8.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.5", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "6.checkin-11", "title": "Q11 (reading)", "FL": ["ELA.5.R.1.1", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(7)(C)"], "AR": ["5.RC.8.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.5", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "6.checkin-12", "title": "Q12 (writing)", "FL": ["ELA.5.C.1.3"], "TX": ["110.7(b)(12)(C)"], "AR": ["5.W.1.S"], "MO": ["5.W.2.A"], "AL": ["36"], "TN": ["5.W.TTP.1"], "PR": "pending"}, {"id": "6.checkin-13", "title": "Q13 (writing)", "FL": ["ELA.5.C.1.3"], "TX": ["110.7(b)(12)(C)"], "AR": ["5.W.1.S"], "MO": ["5.W.2.A"], "AL": ["36"], "TN": ["5.W.TTP.1"], "PR": "pending"}]}</script>
 </body>
 </html>

@@ -1,0 +1,370 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "It snows today, and Kit sticks her hand out to feel it. I like that part. Then William comes to call. He isn’t a bad person, so listen to him fairly. Sometimes two people are both nice, and they still don’t belong together."
+  },
+  "words": {
+   "text": "The door creaked. It’s a good sentence, but it’s lonely. I’d like to know when. Just after midnight, the door creaked. Now I’m a little nervous, and all I did was add three words and a comma. Try that with one of your own plain sentences."
+  },
+  "reading": {
+   "text": "Read Chapter 20. It covers a whole winter, from the first snow to a day in March. There’s a yellow note about some sad news. And don’t skip the last page. I read it twice, because I didn’t see it coming the first time."
+  },
+  "assignment": {
+   "text": "The first two questions are about the same choice, so you can think about them together. Then go back to your paragraph. It’s already in the box. Alex read his to his sister, and she caught something he’d missed. You could try that, too."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Rereading helps when a character surprises you."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "An introduction can have its own subject and verb."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the sentence.",
+    "Type the missing word.",
+    "Tap Check My Work."
+   ],
+   "why": "You know these words well enough to use them now."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words will help you feel how long the winter is."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rule.",
+    "Tap the best sentence.",
+    "Write one of your own in your journal."
+   ],
+   "why": "You’ll use one of these in your paragraph today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the rules.",
+    "Look at the one new change.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "If you can spell the base word, you can spell the long one."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 20.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 20 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "What a person gives up shows what matters to them."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "One good detail is worth three plain ones."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "theme",
+   "meaning": "a lesson that a whole story teaches"
+  }
+ ],
+ "virtue": {
+  "name": "honesty",
+  "kind": "meter",
+  "title": "How much honesty?",
+  "intro": "",
+  "moment": "William is kind and rich, and he still likes Kit. He says she can make a fresh start. She tells him that it’s no use, and that they’d both spend their lives hoping for the other one to be different.",
+  "ask": "How much honesty does Kit show here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as she can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I’d go all the way up on this one. She doesn’t blame him, and she doesn’t make up an excuse. She even admits that she’d like the big house. Saying a hard thing without being mean takes a lot of honesty, and I’m still working on it."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ice",
+  "icon": "🧊",
+  "unit": [
+   "piece of ice",
+   "pieces of ice"
+  ],
+  "allDone": "That’s all of today’s ice.",
+  "aria": "A river covered with floating blocks of ice, and a small sailing ship waiting. Each right answer melts one block.",
+  "title": "Clear the River",
+  "sub": "This week’s word game · 6 pieces today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Now you can see more water than ice. One word today works like curiosity. Watch for it.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letters.",
+    "Tap the right spelling.",
+    "Tap Next piece of ice."
+   ],
+   "why": "You’re using all three -ity rules with new words."
+  },
+  "ask": "Add -ity. Which spelling is right?",
+  "doneLine": "There’s only one row of ice left.",
+  "items": [
+   {
+    "show": "original → ?",
+    "full": "originality",
+    "opts": [
+     "originality",
+     "originalty"
+    ],
+    "a": 0,
+    "yes": "Original has no silent e, so you just add -ity.",
+    "no": {
+     "1": "Say it slowly. Are all three letters of -ity there?"
+    }
+   },
+   {
+    "show": "fertile → ?",
+    "full": "fertility",
+    "opts": [
+     "fertileity",
+     "fertility"
+    ],
+    "a": 1,
+    "yes": "Fertile soil is good for growing. Drop the silent e.",
+    "no": {
+     "0": "Look at the last letter of fertile."
+    }
+   },
+   {
+    "show": "generous → ?",
+    "full": "generosity",
+    "opts": [
+     "generosity",
+     "generousity"
+    ],
+    "a": 0,
+    "yes": "It works like curious. The u comes out.",
+    "no": {
+     "1": "Think of curiosity. What happened to the u in -ous?"
+    }
+   },
+   {
+    "show": "immune → ?",
+    "full": "immunity",
+    "opts": [
+     "immuneity",
+     "immunity"
+    ],
+    "a": 1,
+    "yes": "If you’re immune to a sickness, you can’t catch it. Drop the silent e.",
+    "no": {
+     "0": "What happens to a silent e before -ity?"
+    }
+   },
+   {
+    "show": "complex → ?",
+    "full": "complexity",
+    "opts": [
+     "complexity",
+     "complexsity"
+    ],
+    "a": 0,
+    "yes": "Complex has no silent e, so you just add -ity.",
+    "no": {
+     "1": "Look at the last letter of complex. Do you need an extra s?"
+    }
+   },
+   {
+    "show": "washable → ?",
+    "full": "washability",
+    "opts": [
+     "washablity",
+     "washability"
+    ],
+    "a": 1,
+    "yes": "Washable ends in ble, so it changes to bil.",
+    "no": {
+     "0": "Look at the last three letters of washable."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/durrie-farmstead-in-winter.jpg",
+  "title": "Farmstead in Winter",
+  "alt": "A painting of a small yellow farmhouse and barn in deep snow at the end of the day, with bare trees and gold light in the sky.",
+  "look": "George Henry Durrie painted this in 1860. He lived in Connecticut, the same place as Kit, and he was famous for painting snow. Find the people. Everyone is close to the house. Would you call this cozy, or lonely? Kit feels both.",
+  "lookBtn": "Tap to learn about this winter",
+  "creator": "George Henry Durrie",
+  "date": "1860",
+  "license": "Public domain (High Museum of Art, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Farmstead_in_Winter_by_George_Henry_Durrie,_1860,_High_Museum_of_Art.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes it stronger",
+   "doc": "If you keep going, you can beat someone faster. The hare laughs, and the tortoise starts walking anyway. He knows he is slow, and he doesn’t let that stop him. Near the end of the race, he walks past the hare, who is asleep. The hare was faster, but he stopped, and the tortoise didn’t.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read it to my sister. She said the end sort of stops."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "She’s a good listener. What’s the last thing you want people to think about?",
+     "find": "and the tortoise didn’t."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "That you don’t have to be the best. You just can’t quit.",
+     "find": "and the tortoise didn’t.",
+     "text": " You don’t have to be the best at something to finish it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That goes back to your lesson, with new words. Now look here. Can I see him walking?",
+     "find": "the tortoise starts walking anyway."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I could tell how he walks. One step at a time.",
+     "find": "the tortoise starts walking anyway.",
+     "text": "the tortoise starts anyway, one slow step at a time."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I see him. Do you need every sentence?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I think so. I checked. Each one has a job."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Then leave them alone. Revising isn’t only adding.",
+     "find": "one slow step at a time"
+    }
+   ],
+   "end": "Now it’s your turn. Your draft is waiting in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What does your draft need?",
+    "opts": [
+     {
+      "t": "A better detail",
+      "reply": "Go back to the chapter. Look for something you can see, hear or touch."
+     },
+     {
+      "t": "A better ending",
+      "reply": "Say your lesson again with different words. Then stop."
+     },
+     {
+      "t": "More about why",
+      "reply": "After each moment, write This shows that. Then finish the sentence."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it out loud to someone. Ask them what your lesson is. If they can’t tell you, start there."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "You’re proving that the third pig works hard. Which sentence is the strongest proof?",
+    "opts": [
+     {
+      "t": "He stacks bricks until dark while his brothers play.",
+      "ok": true,
+      "why": "You can see him doing it, and you can see what he’s missing."
+     },
+     {
+      "t": "He’s a very hard worker.",
+      "ok": false,
+      "why": "That says it again. What does he do that proves it?"
+     },
+     {
+      "t": "He does a lot of work on his house.",
+      "ok": false,
+      "why": "What kind of work? Can you picture it?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A theme paragraph, revised",
+   "items": [
+    "I traded one weak sentence for a stronger detail.",
+    "My last sentence says the lesson in new words.",
+    "I made my changes right in the box."
+   ],
+   "next": "Next time, you’ll finish the book and look back at the whole journey.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "5.2",
+    "title": "A theme paragraph"
+   }
+  ],
+  "fill": true
+ }
+}

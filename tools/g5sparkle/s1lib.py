@@ -13,7 +13,9 @@ def nid(p):
 # ---- small blocks
 def P(t): return '      <p>%s</p>\n' % t
 def KC(label, body, style=''): return '      <div class="key-concept"%s>\n        <div class="key-concept-label">%s</div>\n        %s\n      </div>\n' % (' style="%s"' % style if style else '', label, body)
-def CALL(t, icon='👉'): return '      <div class="callout callout-info"><span class="callout-icon">%s</span><p>%s</p></div>\n' % (icon, t)
+def CALL(t, icon='👉'):
+    if icon == '💛': return '      <div class="callout callout-info" style="background:#FFF6D6;border-color:#E8C65A;"><span class="callout-icon">💛</span><p>%s</p></div>\n' % t   # Mason calls this one the yellow note (week 5 on)
+    return '      <div class="callout callout-info"><span class="callout-icon">%s</span><p>%s</p></div>\n' % (icon, t)
 def SEC(t): return '      <h3 class="chapter-section-title">%s</h3>\n' % t
 def REVEAL(i, btn, body): return ('      <button class="dol-check-btn" onclick="document.getElementById(\'%s\').classList.toggle(\'show\')">%s</button>\n      <div class="dol-answer" id="%s">\n        %s\n      </div>\n') % (i, btn, i, body)
 def ACT(color, num, title, sub, body):
@@ -201,7 +203,9 @@ def build(src, dst, L):
 # ---- shared week runner (week 2 on)
 WLENS = ['Read the three lenses.', 'Tap the one you will use today.', 'Keep it in mind as you read. You will use it at the end.']
 C = 'https://commons.wikimedia.org/wiki/File:'
-def ART(f, title, alt, look, btn, who, date, lic, url): return dict(tab='top', file='assets/art/witch/' + f, title=title, alt=alt, look=look, lookBtn=btn, creator=who, date=date, license=lic, url=C + url)
+BOOK = dict(key='witch', caps='THE WITCH OF BLACKBIRD POND')   # a week file for another novel calls book('tremain', 'JOHNNY TREMAIN')
+def book(key, caps): BOOK.update(key=key, caps=caps)
+def ART(f, title, alt, look, btn, who, date, lic, url): return dict(tab='top', file='assets/art/%s/' % BOOK['key'] + f, title=title, alt=alt, look=look, lookBtn=btn, creator=who, date=date, license=lic, url=C + url)
 def HOW(m, do, why=None):
     d = dict(match=m, do=do)
     if why: d['why'] = why
@@ -217,7 +221,7 @@ def run(week, PG, D, PATH, SRC, OUT):
         panels = dict(warmup=p['warmup'], words=p['words'], reading=p['reading'],
             assignment=ACT('bl-teal', 'A', 'Part A: Chapter Thinking', 'Answer in complete sentences. Use evidence from the text.', p['qs']) + WW(title, p['wwsub'], PATH, d, X) + FINISH(p['checks']))
         build(os.path.join(SRC, p['file']), os.path.join(OUT, p['file']), dict(panels=panels, quote=p['quote'], objs=p.get('objs'), boxes=[p['swyk'], 'journal-q1', 'journal-q2', 'journal-q3', 'journal-writing'],
-            gather=('LESSON %d.%d: THE WITCH OF BLACKBIRD POND, %s' % (week, d, p['chapters']), [('SHOW WHAT YOU KNOW: ' + SWN[p['swyk']], [p['swyk']]), ('CHAPTER THINKING', ['journal-q1', 'journal-q2', 'journal-q3']), (title.split(': ', 1)[1].upper(), ['journal-writing'])]), subs=p.get('subs', [])))
+            gather=('LESSON %d.%d: %s, %s' % (week, d, BOOK['caps'], p['chapters']), [('SHOW WHAT YOU KNOW: ' + SWN[p['swyk']], [p['swyk']]), ('CHAPTER THINKING', ['journal-q1', 'journal-q2', 'journal-q3']), (title.split(': ', 1)[1].upper(), ['journal-writing'])]), subs=p.get('subs', [])))
         D[d]['ww'] = ww_data(X)
         for k in D[d]['how']:   # every "what to do" line must find its activity on the page
             assert k['match'] in re.sub('<[^>]+>', '', ''.join(panels.values())), (d, k['match'])
@@ -229,4 +233,4 @@ def run(week, PG, D, PATH, SRC, OUT):
     if bad: sys.exit('fix the card lengths')
 def ITEM(show, full, opts, a, yes, hint, **k):   # word-game item with one gap; hint is shown on any wrong tap
     no = hint if isinstance(hint, dict) else {str(i): hint for i in range(len(opts)) if i != a}
-    return dict(show=show, full=full, opts=opts, a=a, yes=yes, no=no, **k)
+    return dict(show=show.replace('___', '_'), full=full, opts=opts, a=a, yes=yes, no=no, **k)

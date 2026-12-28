@@ -1,0 +1,174 @@
+{
+ "id": "g5-ela-wk07-checkin",
+ "title": "Week 7 Check-In · Johnny Tremain",
+ "chapters": "Ch. 5–8",
+ "description": "This week you read Chapters 5–8. You worked on perspective and loyalty, clear pronouns, the roots cede, ceed and cess, and -able and -ible. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 7",
+  "text": "The British officer wanted Goblin for his colonel. Johnny told him that the horse wasn’t for sale. The officer said that the army could take him anyway, and he climbed on to try him out.\nJohnny asked the washerwoman if he could borrow a wet sheet. When Goblin came trotting back into the yard, the sheet snapped in the wind like a sail. The horse leaped sideways, and the officer landed in a mud puddle.\nHe got up and looked down at his white breeches. He knew that Johnny had done it on purpose. He could have been furious. In the end, he laughed, and he offered to teach Johnny how to jump.",
+  "cite": "Retold from Johnny Tremain by Esther Forbes, Chapter 7"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence is clear, so that you know who was sick?",
+   "options": [
+    "When Beth called Ivy, she was sick.",
+    "Beth called Ivy because she was sick.",
+    "Beth called Ivy because Ivy was sick.",
+    "She called her because she was sick."
+   ],
+   "answer": 2,
+   "from": "7.1–7.2 Grammar",
+   "status": "changed (the old question tested plural nouns, which aren’t in the scope this week)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The pronoun doesn’t match. Write the sentence the right way.",
+   "excerpt": "The five puppies wagged its tails.",
+   "key": "The five puppies wagged their tails.",
+   "from": "7.1–7.3 Grammar",
+   "status": "changed (matches this week’s grammar)"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write two sentences about two brothers. Use he, him or his at least once, and make sure we can always tell which brother you mean.",
+   "key": "Two complete sentences. At least one pronoun, and each one has only one possible meaning. Ex.: Max lost his shoe. Leo found it under the couch.",
+   "from": "7.3–7.4 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The words proceed and recede have the same root, spelled two ways. What does the root mean? Which way does each word go?",
+   "key": "The root means go. Proceed is go forward. Recede is go back.",
+   "from": "7.1–7.4 Morphology",
+   "status": "changed (now checks this week’s roots)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does oblivious mean?",
+   "excerpt": "He was so oblivious that he walked right past his own surprise party.",
+   "options": [
+    "not noticing",
+    "very excited",
+    "in a hurry",
+    "angry"
+   ],
+   "answer": 0,
+   "from": "7.3 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word wary in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses wary to mean careful because of possible danger, with a clue. Ex.: The deer was wary, and it wouldn’t come near us until we sat very still.",
+   "from": "7.1 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Build It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Add -able or -ible to finish each word. Write the whole word.",
+   "key": "preventable, permissible, noticeable",
+   "from": "7.1–7.4 Spelling and word game",
+   "status": "changed (new words)",
+   "excerpt": "prevent___     permiss___     notice (watch the e)"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How can you figure out whether a word takes -able or -ible? Explain the trick in your own words.",
+   "key": "Take off the ending. If a whole word is left, it’s usually -able. If only a piece is left, it’s usually -ible.",
+   "from": "7.1–7.3 Spelling",
+   "status": "changed (plainer words)"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "horrible",
+   "from": "7.1–7.4 Spelling",
+   "status": "changed",
+   "excerpt": "enjoyable     horrable     visible"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How does Johnny get the officer off the horse? Use one detail from the passage.",
+   "key": "He lets a wet sheet flap in the wind, and it scares Goblin.",
+   "from": "7.3 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "Two Perspectives",
+   "type": "essay_question",
+   "points": 2,
+   "text": "How does the officer see things at the start of the passage? How does he see things at the end? Use one detail for each.",
+   "key": "2 pts: start (he thinks the army can take what it wants; he orders or takes the horse) AND end (he laughs, sees Johnny as clever or as someone worth teaching). 1 pt: only one side, or no details.",
+   "from": "7.3 Reading; What Good Readers Do",
+   "status": "kept the skill (perspective), new passage"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model makes a short claim, and then it proves it with exact things. Write your own two sentences that work the same way.",
+   "key": "A short claim, then at least two exact details that prove it.",
+   "from": "7.3 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "My sister saves everything. She has nine broken watches, a bag of bread ties and every birthday card since she was two."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Reason, Proof, Explanation",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Is Cilla a good sister to Isannah? Write a short answer with a reason, one piece of evidence from Chapters 5 to 8 and a sentence that explains your proof. Tell which chapter it’s in.",
+   "key": "A claim with a reason, one true piece of evidence with a chapter, and a sentence that says what it shows.",
+   "from": "7.1–7.4 Writer’s Workshop",
+   "status": "changed (a new question, so students can’t reuse their essay)"
+  }
+ ]
+}

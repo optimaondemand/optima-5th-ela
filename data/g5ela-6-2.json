@@ -1,0 +1,386 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "This is the chapter where everything changes, so I won’t pretend it’s an easy one. Before that, there’s a poem about a blacksmith, and he’s proud of his work, too. I’d like to know if you think Johnny and he are the same kind of proud."
+  },
+  "words": {
+   "text": "Here’s something odd. My uncle is funny. Lowercase. I called Uncle Ray. Capital. It’s the same word, so what changed? The second one is sitting right in front of his name, like a hat. When a title wears a name, it gets a capital letter."
+  },
+  "reading": {
+   "text": "Read Chapter 2. The yellow note tells you about the accident, so you’ll know it’s coming. Pay attention to small things, like a stool and a shelf. When you’re done, find the humblest moment in the chapter. There are a few."
+  },
+  "assignment": {
+   "text": "Question two doesn’t have one right answer. I’ve changed my own mind about it twice. After that, you’ll explain your claim, so nobody can get it wrong. If this chapter made you see Johnny differently, you’re allowed to switch sides."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You’ll see how much a time and place can do to a person."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "It’s the same word both times, but only one is a name."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "This poem is about another person who’s proud of his work."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the root.",
+    "Look at the prefix.",
+    "Tap the meaning."
+   ],
+   "why": "The prefix tells you which way it breaks."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words will help you follow the accident."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rules.",
+    "Tap how to fix it.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Some capital letters don’t belong."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the three ways.",
+    "Think of the base word.",
+    "Sort the eight words."
+   ],
+   "why": "Watch out for a y that comes after a vowel."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 2.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 2 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "All of these could help you with your claim."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Explain your claim in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "If your reader knows what you mean, they can follow your proof."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "claim",
+   "meaning": "an opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "humility",
+  "kind": "log",
+  "title": "The humblest moment",
+  "intro": "Here are three moments from Chapter 2. Tap the one that shows the most humility.",
+  "options": [
+   {
+    "t": "Johnny knows that his handle doesn’t look right. He takes it to Paul Revere and asks for help."
+   },
+   {
+    "t": "Mr. Lapham once warned Johnny about pride. After the accident, he never brings it up."
+   },
+   {
+    "t": "Paul Revere is a famous silversmith. He talks with Johnny about the handle as if they were equals."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It shows humility because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "spoons",
+  "icon": "🥄",
+  "unit": [
+   "spoon",
+   "spoons"
+  ],
+  "allDone": "That’s all of today’s spoons.",
+  "aria": "A wooden rack in a silver shop with rows of dark, dull spoons. Each right answer polishes one until it shines.",
+  "title": "Polish the Silver",
+  "sub": "This week’s word game · 6 spoons today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six spoons are shining if you played last time. Here are six more dull ones. Keep an eye on the last letter.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letter.",
+    "Tap the right spelling.",
+    "Tap Next spoon."
+   ],
+   "why": "You’re using all three -ous rules with new words."
+  },
+  "ask": "Add -ous. Which spelling is right?",
+  "doneLine": "Half of the rack is clean when both days are done.",
+  "items": [
+   {
+    "show": "study → ?",
+    "full": "studious",
+    "opts": [
+     "studyous",
+     "studious"
+    ],
+    "a": 1,
+    "yes": "Study ends in y, so the y turns into an i.",
+    "no": {
+     "0": "Look at the last letter of study. What does it turn into?"
+    }
+   },
+   {
+    "show": "treason → ?",
+    "full": "treasonous",
+    "opts": [
+     "treasonous",
+     "treasonious"
+    ],
+    "a": 0,
+    "yes": "Treason means turning against your country. Just add -ous.",
+    "no": {
+     "1": "Look at the last letter of treason. Does anything need to change?"
+    }
+   },
+   {
+    "show": "virtue → ?",
+    "full": "virtuous",
+    "opts": [
+     "virtuous",
+     "virtueous"
+    ],
+    "a": 0,
+    "yes": "Virtue ends in a silent e. Drop it.",
+    "no": {
+     "1": "What happens to a silent e before -ous?"
+    }
+   },
+   {
+    "show": "venom → ?",
+    "full": "venomous",
+    "opts": [
+     "venomious",
+     "venomous"
+    ],
+    "a": 1,
+    "yes": "Venom ends in m, so you just add -ous.",
+    "no": {
+     "0": "Is there a y at the end of venom?"
+    }
+   },
+   {
+    "show": "ceremony → ?",
+    "full": "ceremonious",
+    "opts": [
+     "ceremonyous",
+     "ceremonious"
+    ],
+    "a": 1,
+    "yes": "Ceremony ends in y, so the y turns into an i.",
+    "no": {
+     "0": "Look at the last letter of ceremony."
+    }
+   },
+   {
+    "show": "cavern → ?",
+    "full": "cavernous",
+    "opts": [
+     "cavernous",
+     "caverneous"
+    ],
+    "a": 0,
+    "yes": "A cavern is a huge cave. Just add -ous.",
+    "no": {
+     "1": "Count the letters you’re adding. Is there an extra one?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/copley-paul-revere.jpg",
+  "title": "Paul Revere",
+  "alt": "A painting of a man in a white shirt with loose sleeves. He holds a silver teapot in one hand and his chin in the other. Small tools lie on the table.",
+  "look": "John Singleton Copley painted Paul Revere in 1768. Most people wore their best coats for a painting. Revere wore his work clothes, and he’s holding a teapot. The tools in front of him are for cutting pictures into silver. What do you think he wanted people to know about him?",
+  "lookBtn": "Tap to learn about this silversmith",
+  "creator": "John Singleton Copley",
+  "date": "1768",
+  "license": "Public domain (Museum of Fine Arts, Boston, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:J_S_Copley_-_Paul_Revere.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex explains it",
+   "doc": "Mr. Lapham is a good master, because he cares more about Johnny than about silver.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I still like it. What else is there to say?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Tell me what you mean by this. Some people would say that a good master sells a lot of silver.",
+     "find": "good master"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I mean a good master teaches you to be a good person.",
+     "find": "than about silver.",
+     "text": " By good master, I mean someone who teaches a boy how to live, not only how to work."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now I know what to look for. Who would disagree with you?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Mrs. Lapham! She’s always yelling at him because he forgets the orders."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "So I should say that.",
+     "find": "not only how to work.",
+     "text": " Mrs. Lapham might disagree. She’s the one who has to pay for the food."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You were fair to her, and it made me trust you more. Are you giving up your claim?",
+     "find": "Mrs. Lapham might disagree."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Nope!",
+     "find": "pay for the food.",
+     "text": " But I think that how he treats Johnny matters more."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. You let her talk, and then you had the last word.",
+     "find": "But I think"
+    }
+   ],
+   "end": "Now it’s your turn. Your claim is right above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you explain first?",
+    "opts": [
+     {
+      "t": "What I mean by pride",
+      "reply": "Good. Is it being sure of yourself, or is it looking down on people?"
+     },
+     {
+      "t": "What I mean by strength or weakness",
+      "reply": "Good. Does it help him, or does it get him in trouble?"
+     },
+     {
+      "t": "Who would disagree",
+      "reply": "Good. Think about Dove, Mrs. Lapham or Cilla. What would they say?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this sentence: When I say pride, I mean ___. That’s a fine place to start."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The claim is: Summer is the best season. Which sentence comes next?",
+    "opts": [
+     {
+      "t": "Summer starts in June.",
+      "ok": false,
+      "why": "That’s a fact about summer. What does this writer mean by best?"
+     },
+     {
+      "t": "Summer is really, really the best season.",
+      "ok": false,
+      "why": "That says it again, only louder. Does it explain anything?"
+     },
+     {
+      "t": "By best, I mean that you have the most time to do what you like.",
+      "ok": true,
+      "why": "Now we know what best means to this writer."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My claim, explained",
+   "items": [
+    "I explained what I mean by one important word.",
+    "I told what someone else might say.",
+    "I said why I still think I’m right."
+   ],
+   "next": "Next time, you’ll test your claim to see if it’s strong enough.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "6.1",
+    "title": "My claim"
+   }
+  ]
+ }
+}

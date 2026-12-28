@@ -3448,10 +3448,36 @@
       for (var r = 0; r < 4; r++) for (var c = 0; c < 6; c++) { var k = r * 6 + c, x = 234 + c * 75, y = 70 + r * 45, on = k < n;
         o += '<rect x="' + x + '" y="' + y + '" width="54" height="38" fill="' + (on ? '#FFD979' : '#1A1712') + '" stroke="#2C2018" stroke-width="3"/>';
         if (on) o += '<g transform="translate(' + (x + 27) + ',' + (y + 23) + ')"><ellipse rx="17" ry="12" fill="#E0812B"/><path d="M-6,-12 q0,-5 4,-6" stroke="#4E6B2C" stroke-width="3" fill="none"/><path d="M-9,-3 l4,-4 l3,5z M9,-3 l-4,-4 l-3,5z M-8,4 q8,6 16,0 q-8,2 -16,0z" fill="#FFF3B8"/></g>'; }
-      return o + '</svg>'; }
+      return o + '</svg>'; },
+    ice: function (p, n) {   // week 5, Chapter 21: 24 pieces of river ice melt, and the ketch comes in
+      var o = '<svg viewBox="0 0 900 280" aria-hidden="true"><rect width="900" height="280" fill="#CFE4EF"/><path d="M0,62 q200,-34 420,-12 t480,-14 v40 H0z" fill="' + (p > .5 ? '#9DBB84' : '#DDE6EA') + '"/><rect y="66" width="900" height="214" fill="#5E93AE"/><path d="M0,104 q225,10 450,0 t450,0 M0,164 q225,10 450,0 t450,0 M0,226 q225,10 450,0 t450,0" stroke="#7FB0C6" stroke-width="3" fill="none"/>';
+      for (var r = 0; r < 4; r++) for (var c = 0; c < 6; c++) { var k = r * 6 + c; if (k < n) continue; var x = 78 + c * 128 + (r % 2) * 40, y = 96 + r * 47;
+        o += '<g transform="translate(' + x + ',' + y + ')"><path d="M-50,-8 l24,-14 l44,2 l30,14 l-12,18 l-52,6z" fill="#F4FAFD" stroke="#A9C7D6" stroke-width="3" stroke-linejoin="round"/><path d="M-36,12 l50,2 l22,-4" stroke="#C6DCE6" stroke-width="5" fill="none"/></g>'; }
+      if (n >= 24) o += '<g transform="translate(450,190)"><path d="M-120,0 H124 l-26,42 H-88z" fill="#6B4A30"/><path d="M-120,0 H124 l-4,8 H-116z" fill="#C7922C"/><path d="M-24,0 V-150 M66,0 V-112" stroke="#4E3621" stroke-width="7"/><path d="M-32,-140 q-62,60 -70,124 h70z M-14,-140 q56,60 60,124 h-60z M74,-104 q40,44 44,88 h-44z" fill="#FBF6E8" stroke="#C9BFA4" stroke-width="2"/></g>';
+      return o + '</svg>'; },
+    spoons: function (p, n) {   // week 6, Mr. Lapham's shop: 24 dull spoons, polished one by one
+      var o = '<svg viewBox="0 0 900 300" aria-hidden="true"><rect width="900" height="300" fill="#6B4A30"/><path d="M0,60 h900 M0,130 h900 M0,205 h900 M0,275 h900" stroke="#5A3D27" stroke-width="3"/>';
+      for (var r = 0; r < 2; r++) o += '<rect x="24" y="' + (14 + r * 144) + '" width="852" height="16" rx="6" fill="#A87A4E" stroke="#3E2A1A" stroke-width="2"/>';
+      for (var k = 0; k < 24; k++) { var c = k % 12, w = Math.floor(k / 12), x = 62 + c * 70.5, y = 30 + w * 144, on = k < n, a = on ? '#EEF2F6' : '#4B463F', b = on ? '#A9B4C0' : '#2F2B26';
+        o += '<g transform="translate(' + x + ',' + y + ')"><path d="M-5,0 h10 l-2,58 h-6z" fill="' + a + '" stroke="' + b + '" stroke-width="2"/><ellipse cx="0" cy="80" rx="17" ry="25" fill="' + a + '" stroke="' + b + '" stroke-width="3"/>' + (on ? '<ellipse cx="-5" cy="73" rx="4" ry="10" fill="#fff"/><path d="M14,52 l3,7 l7,3 l-7,3 l-3,7 l-3,-7 l-7,-3 l7,-3z" fill="#FFF3B8"/>' : '') + '</g>'; }
+      return o + '</svg>'; },
+    tea: function (p, n) {   // week 7, Chapter 6: 24 chests of tea go over the side
+      var o = '<svg viewBox="0 0 900 300" aria-hidden="true"><rect width="900" height="300" fill="#1B2745"/><circle cx="96" cy="46" r="22" fill="#F2E6BE"/><path d="M0,150 h210 v-34 h22 v-16 h26 v16 h34 v34z" fill="#111A30"/><path d="M430,150 V14 M640,150 V26" stroke="#3E2C1C" stroke-width="10"/><path d="M340,44 h180 M356,84 h148 M560,56 h160" stroke="#3E2C1C" stroke-width="7"/><path d="M345,46 q85,18 170,0 v12 q-85,14 -170,0z M565,58 q75,16 150,0 v11 q-75,13 -150,0z" fill="#CFC4A4"/><path d="M250,136 H846 l-44,78 H306z" fill="#5E3F27"/><path d="M250,136 H846 l-7,12 H258z" fill="#8A6239"/><rect y="206" width="900" height="94" fill="#2C4A68"/><path d="M0,232 q225,12 450,0 t450,0 M0,266 q225,12 450,0 t450,0" stroke="#4A6C8C" stroke-width="3" fill="none"/>';
+      function chest(x, y, t) { return '<g transform="translate(' + x + ',' + y + ') rotate(' + t + ')"><rect x="-19" y="-13" width="38" height="26" rx="2" fill="#C99A5B" stroke="#5B3C1E" stroke-width="2"/><path d="M-19,-4 h38 M-8,-13 v26 M8,-13 v26" stroke="#5B3C1E" stroke-width="1.6"/></g>'; }
+      for (var k = 0; k < 24; k++) {
+        if (k < n) o += chest(40 + Math.round((k * .618 % 1) * 820), 234 + (k * 29) % 52, (k * 47) % 60 - 30);
+        else { var i = k; o += chest(326 + (i % 12) * 41, 122 - Math.floor(i / 12) * 27, 0); } }
+      return o + '</svg>'; },
+    ride: function (p, n) {   // week 8, Chapter 11: 24 farmhouses along the road to Lexington wake up
+      var o = '<svg viewBox="0 0 900 300" aria-hidden="true"><rect width="900" height="300" fill="#18213D"/><circle cx="450" cy="30" r="18" fill="#F2E6BE"/><path d="M0,92 q180,-40 380,-12 t520,-22 V300 H0z" fill="#223152"/><path d="M0,120 C260,96 640,120 900,104 M0,190 C260,166 640,190 900,174 M0,264 C260,240 640,264 900,248" stroke="#8B7A58" stroke-width="10" fill="none" opacity=".75"/>';
+      function pt(k) { var r = Math.floor(k / 8), c = r % 2 ? 7 - k % 8 : k % 8; return [66 + c * 110, 106 + r * 72 - (c > 1 && c < 5 ? 2 : 0)]; }
+      for (var k = 0; k < 24; k++) { var q = pt(k), on = k < n;
+        o += '<g transform="translate(' + q[0] + ',' + q[1] + ')"><rect x="-24" y="-34" width="48" height="30" fill="' + (on ? '#7A5B3E' : '#2B2A33') + '"/><path d="M-30,-34 L0,-56 L30,-34z" fill="' + (on ? '#4E3725' : '#1D1D27') + '"/><rect x="-16" y="-26" width="12" height="13" fill="' + (on ? '#FFD979' : '#12141F') + '"/><rect x="4" y="-26" width="12" height="13" fill="' + (on ? '#FFD979' : '#12141F') + '"/></g>'; }
+      var h = pt(Math.min(23, Math.max(0, n - 1))), flip = Math.floor(Math.max(0, n - 1) / 8) % 2;
+      return o + '<g transform="translate(' + (h[0] + (flip ? -34 : 34)) + ',' + (h[1] + 6) + ') scale(' + (flip ? -1 : 1) + ',1)"><path d="M-22,-8 q8,-10 24,-8 l10,-10 l8,2 l-2,7 l-6,2 l-4,10 l6,12 l-4,1 l-8,-11 h-10 l-10,11 l-4,-2 l5,-10z" fill="#F3EBDA"/><path d="M-6,-16 l2,-13 l8,0 l3,9z" fill="#B4532A"/><circle cx="1" cy="-33" r="5" fill="#E9C9A6"/><path d="M-6,-36 h14 l-5,-6 h-5z" fill="#0F1424"/></g></svg>'; }
   };
   /* ══ WORD GAME: Haul the Dolphin (week 1). game = {type:'haul', title, sub, after, look, how, doneLine, total, items:[{w, parts:[..], hot:i, opts:[..], a:i, yes, no:{type:why}}]}
-     Other weeks: scene:'onions'|'thatch'|'lanterns', icon, aria, unit:[one, many], ask, allDone, and items with show (word with _ for the gap) and full (the finished word) in place of parts.
+     Other weeks: scene:'onions'|'thatch'|'lanterns'|'ice'|'spoons'|'tea'|'ride', icon, aria, unit:[one, many], ask, allDone, and items with show (word with _ for the gap) and full (the finished word) in place of parts.
      In Chapter 2 the crew rows an anchor ahead and pulls the becalmed ship to it. Each right answer is one pull; the week's pulls add up. */
   function buildHaul() {
     var G = D.game; if (!G || G.type !== 'haul') return;

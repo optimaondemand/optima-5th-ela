@@ -1,0 +1,374 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Johnny used to run that whole shop, and now nobody wants to hire him. I felt bad for him, and I also wanted to shake him once or twice. See if you feel that way, too. And keep your eye on the boy in the print shop."
+  },
+  "words": {
+   "text": "Somebody ate a sandwich near a bridge. That’s a pretty dull story. Watch this. Mayor Dunn ate a sandwich near the Brooklyn Bridge. Now it’s news! I traded two plain words for two names, and each name brought its own capital letters with it."
+  },
+  "reading": {
+   "text": "Read Chapter 3. It’s a long one, so take a break halfway if you’d like. The yellow note tells you about a sad part near the end. My favorite part is about a missing pig. You’ll see why, and you’ll like Rab right away."
+  },
+  "assignment": {
+   "text": "The first question might help your essay, because it’s about Johnny’s pride. In Writer’s Workshop, try to prove yourself wrong. It sounds strange, but it works. Your writing is already in the box, so you can change it right there."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The same place can treat two people very differently."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Look for the names, and then look for two complete thoughts."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the sentence.",
+    "Type the missing word.",
+    "Tap Check My Work."
+   ],
+   "why": "You know these words well enough to use them now."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Two of these words show how different Johnny and Rab are."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rules.",
+    "Tap the best sentence.",
+    "Write one of your own in your journal."
+   ],
+   "why": "Real names make your writing easier to picture."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the rules.",
+    "Look at the one to watch out for.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Once you know why the e stays, you won’t forget it."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 3.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 3 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You can use any of these as proof later."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "It’s better if you find the weak spot before your reader does."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "trade",
+   "meaning": "a job that takes skill, such as making clocks"
+  },
+  {
+   "word": "claim",
+   "meaning": "an opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "humility",
+  "kind": "meter",
+  "title": "How much humility?",
+  "intro": "",
+  "moment": "Johnny wants a job in John Hancock’s office. He has to write a sentence, and it comes out terribly. The clerk laughs. Johnny looks at the paper and tells them that it’s the best he can do.",
+  "ask": "How much humility does Johnny show here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as he can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I’d say some. He tells the truth in front of people who are laughing at him, and that’s very hard. But he only says it after he’s caught. He could have told Mr. Hancock about his hand at the start, and he didn’t. I think he’s learning, and it hurts."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "spoons",
+  "icon": "🥄",
+  "unit": [
+   "spoon",
+   "spoons"
+  ],
+  "allDone": "That’s all of today’s spoons.",
+  "aria": "A wooden rack in a silver shop with rows of dark, dull spoons. Each right answer polishes one until it shines.",
+  "title": "Polish the Silver",
+  "sub": "This week’s word game · 6 spoons today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "More than half of the rack is shining now. One word today works like courage. Watch for it.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letter.",
+    "Tap the right spelling.",
+    "Tap Next spoon."
+   ],
+   "why": "You’re using all three -ous rules with new words."
+  },
+  "ask": "Add -ous. Which spelling is right?",
+  "doneLine": "There are only six dark spoons left.",
+  "items": [
+   {
+    "show": "herbivore → ?",
+    "full": "herbivorous",
+    "opts": [
+     "herbivorous",
+     "herbivoreous"
+    ],
+    "a": 0,
+    "yes": "A herbivore eats only plants. Drop the silent e.",
+    "no": {
+     "1": "Look at the last letter of herbivore."
+    }
+   },
+   {
+    "show": "advantage → ?",
+    "full": "advantageous",
+    "opts": [
+     "advantagous",
+     "advantageous"
+    ],
+    "a": 1,
+    "yes": "It ends in -ge, so the e stays to keep the g soft.",
+    "no": {
+     "0": "Think of courageous. What did the e do there?"
+    }
+   },
+   {
+    "show": "clamor → ?",
+    "full": "clamorous",
+    "opts": [
+     "clamorous",
+     "clamorious"
+    ],
+    "a": 0,
+    "yes": "A clamor is a loud noise. Just add -ous.",
+    "no": {
+     "1": "Look at the last letter of clamor. Does anything need to change?"
+    }
+   },
+   {
+    "show": "injury → ?",
+    "full": "injurious",
+    "opts": [
+     "injuryous",
+     "injurious"
+    ],
+    "a": 1,
+    "yes": "Injury ends in y, so the y turns into an i.",
+    "no": {
+     "0": "Look at the last letter of injury."
+    }
+   },
+   {
+    "show": "desire → ?",
+    "full": "desirous",
+    "opts": [
+     "desirous",
+     "desireous"
+    ],
+    "a": 0,
+    "yes": "Desire ends in a silent e. Drop it.",
+    "no": {
+     "1": "What happens to a silent e before -ous?"
+    }
+   },
+   {
+    "show": "prosper → ?",
+    "full": "prosperous",
+    "opts": [
+     "prosperious",
+     "prosperous"
+    ],
+    "a": 1,
+    "yes": "To prosper means to do well. Just add -ous.",
+    "no": {
+     "0": "Is there a y at the end of prosper?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/copley-boy-flying-squirrel.jpg",
+  "title": "A Boy with a Flying Squirrel",
+  "alt": "A painting of a boy in a blue coat with a pink collar, sitting at a shiny table. He holds a gold chain that’s fastened to a tiny squirrel.",
+  "look": "John Singleton Copley painted this in Boston in 1765. The boy is his half brother, Henry Pelham, who was about sixteen. Look at his clean white cuffs and his gold chain. He lived in the same town as Johnny’s story. Do you think their days were anything alike?",
+  "lookBtn": "Tap to learn about this boy",
+  "creator": "John Singleton Copley",
+  "date": "1765",
+  "license": "Public domain (Museum of Fine Arts, Boston, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:John_Singleton_Copley_-_A_Boy_with_a_Flying_Squirrel_(Henry_Pelham)_-_Google_Art_Project.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex tests it",
+   "doc": "Mr. Lapham is a good master, because he cares more about Johnny than about silver. By good master, I mean someone who teaches a boy how to live, not only how to work. Mrs. Lapham might disagree. She’s the one who has to pay for the food. But I think that how he treats Johnny matters more.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I tried to prove myself wrong, like you said. And I kind of did."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What did you find?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "He doesn’t know what’s going on in his own shop. If he’d been watching, Johnny might not have been hurt."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a real problem. Do you need to throw this out?",
+     "find": "Mr. Lapham is a good master,"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No. But I can be more careful.",
+     "find": "Mr. Lapham is a good master,",
+     "text": "Mr. Lapham isn’t a careful master, but he’s a good one,"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s stronger, because it’s fair. Now look at this sentence. Do you need it?",
+     "find": "She’s the one who has to pay for the food."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I could make it about the orders. That’s what she really gets mad about.",
+     "find": "She’s the one who has to pay for the food.",
+     "text": "She’s tired of orders that are never finished."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. A claim that has been tested can carry a whole essay.",
+     "find": "isn’t a careful master, but he’s a good one"
+    }
+   ],
+   "end": "Now it’s your turn. Your writing is waiting in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you test your claim?",
+    "opts": [
+     {
+      "t": "Look for proof against it",
+      "reply": "Good. Find one moment that doesn’t fit your claim. Can you explain it?"
+     },
+     {
+      "t": "Look for a word that’s too big",
+      "reply": "Good. Words like always, never and everyone are easy to prove wrong."
+     },
+     {
+      "t": "Ask someone else",
+      "reply": "Smart. Read it to someone, and ask them to argue with you."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Pretend you’re on the other side. What would you say to win? Now answer that."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Three people wrote claims about homework. Which one is the strongest?",
+    "opts": [
+     {
+      "t": "Reading for 20 minutes a night helps most students.",
+      "ok": true,
+      "why": "It’s careful. It says how long, and it says most, not all."
+     },
+     {
+      "t": "Homework is always bad.",
+      "ok": false,
+      "why": "Always is a big word. Can you think of one time when it helped?"
+     },
+     {
+      "t": "Everyone loves homework.",
+      "ok": false,
+      "why": "You only need one person to prove that wrong."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My claim, tested",
+   "items": [
+    "I found one moment that doesn’t fit, and I dealt with it.",
+    "I checked for words like always and never.",
+    "I made my changes right in the box."
+   ],
+   "next": "Next time, you’ll find two reasons and the proof for each one.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "6.2",
+    "title": "My claim, explained"
+   }
+  ],
+  "fill": true
+ }
+}

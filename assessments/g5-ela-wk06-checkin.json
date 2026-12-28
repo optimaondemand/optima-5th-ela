@@ -1,0 +1,174 @@
+{
+ "id": "g5-ela-wk06-checkin",
+ "title": "Week 6 Check-In · Johnny Tremain",
+ "chapters": "Ch. 1–4",
+ "description": "This week you started Johnny Tremain. You worked on setting, capital letters for names and titles, the root rupt, and words that end in -ous. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 3",
+  "text": "It was noon, and Johnny was hungry. He walked into a small print shop, even though he was sure they wouldn’t want him.\nA tall boy was listening to an old woman who had lost her pig. He asked her good questions, and he didn’t hurry her. When she was gone, he took a basket out from under the counter and pulled up two stools. He told Johnny to sit down and eat.\nJohnny kept his bad hand in his pocket until he had to use it to hold the bread. The boy, Rab, looked at it and said that the burn must be a new one. He didn’t make a face, and he didn’t say that he was sorry. He offered him some more cheese.\nJohnny hadn’t told anyone his story before. Now he told all of it.",
+  "cite": "Retold from Johnny Tremain by Esther Forbes, Chapter 3"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence has all the right capital letters?",
+   "options": [
+    "My sister met captain Ruiz at Lake Erie.",
+    "My Sister met Captain Ruiz at Lake erie.",
+    "My sister met Captain Ruiz at Lake Erie.",
+    "My sister met Captain ruiz at lake erie."
+   ],
+   "answer": 2,
+   "from": "6.1–6.2 Grammar",
+   "status": "changed (the old question was about appositives, which weren’t taught this week)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write this the right way. Fix all the capital letters.",
+   "excerpt": "on tuesday, doctor chen drove across the green river.",
+   "key": "On Tuesday, Doctor Chen drove across the Green River.",
+   "from": "6.1–6.3 Grammar",
+   "status": "changed (matches this week’s grammar)"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write two sentences about a trip, real or made up. Use the name of one person with a title, and the names of two places.",
+   "key": "Two complete sentences. A title and a name with capitals (Ex.: Coach Bell), and two place names with capitals.",
+   "from": "6.3–6.4 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does the root rupt mean? Use the meaning to explain the word interrupt.",
+   "key": "Rupt means break. When you interrupt someone, you break into what they’re saying or doing.",
+   "from": "6.1–6.4 Morphology",
+   "status": "changed (now checks this week’s root)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does diligent mean?",
+   "excerpt": "Sofia was so diligent that she checked every problem twice and never skipped a step.",
+   "options": [
+    "sleepy",
+    "hardworking and careful",
+    "loud",
+    "easily bored"
+   ],
+   "answer": 1,
+   "from": "6.1 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word humiliate in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses humiliate to mean make someone feel ashamed in front of others, with a clue. Ex.: He read her diary out loud to humiliate her, and her face turned red.",
+   "from": "6.2 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Build It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Add -ous to each word. Write the new words.",
+   "key": "marvelous, ridiculous, mysterious",
+   "from": "6.1–6.4 Spelling and word game",
+   "status": "changed (new words, one for each rule)",
+   "excerpt": "marvel     ridicule     mystery"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Why does courageous keep the e, when famous drops it? Explain it in your own words.",
+   "key": "The e in courage stays to keep the g soft. Fame has no g, so the silent e goes away.",
+   "from": "6.3 Spelling",
+   "status": "changed (plainer words)"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "glorious",
+   "from": "6.1–6.4 Spelling",
+   "status": "changed",
+   "excerpt": "nervous     gloryous     poisonous"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does Rab do that shows he can tell Johnny is hungry? Use one detail from the passage.",
+   "key": "Any one: he gets out the basket and pulls up two stools, he tells Johnny to sit down and eat, he offers more cheese.",
+   "from": "6.3 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "Time and Place",
+   "type": "essay_question",
+   "points": 2,
+   "text": "How does living in Boston in 1773 make life harder for Johnny after he hurts his hand? Give two details from Chapters 1 to 4.",
+   "key": "2 pts: two true details tied to the time and place (Ex.: working on Sunday was against the law, so nobody called a doctor; most trades needed two good hands; a poor boy could be hanged for stealing). 1 pt: one detail.",
+   "from": "6.1–6.4 Reading; What Good Readers Do",
+   "status": "changed (the old question asked about theme)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model slips in two details from long ago without explaining them. Write your own sentence that works the same way.",
+   "key": "One sentence with an action and at least one detail that shows a different time (candle, wagon, quill, well, bonnet).",
+   "from": "6.2–6.3 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "She blew out the candle and pulled her shawl tight."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Claim and Evidence",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Is Rab a good friend to Johnny? Write one sentence that answers the question. Then give one piece of evidence from Chapters 1 to 4, and tell which chapter it’s in.",
+   "key": "A claim that answers the question, and one true piece of evidence with a chapter number.",
+   "from": "6.1–6.4 Writer’s Workshop",
+   "status": "changed (a new question, so students can’t reuse their essay)"
+  }
+ ]
+}
