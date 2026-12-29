@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Weeks 18-32: puts the refreshed Writer's Workshop on pages that are already sparkled. Dec 29 2026.
+It changes only the Writer's Workshop block (same box, same id) and three DATA keys: ww, the Workshop "how" lines, nothing recorded.
+Everything else on the page stays byte for byte. Run std_tag.py for the week afterward.
+    python3 tools/g5sparkle/ww_back.py ww18_20 <folder with the pages> [--apply]      (safe to run again)"""
+import sys, os, re, json, glob, importlib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from s1lib import WW, ww_data, balanced
+START = '  <div class="activity '
+def one(root, w, d, X, path, sub, go):
+    f, = glob.glob(os.path.join(root, 'lesson-%d-%d-*.html' % (w, d))); raw = open(f, encoding='utf8', newline='').read(); crlf = '\r\n' in raw; s = raw.replace('\r\n', '\n')
+    k = s.index('id="writers-workshop"'); a = s.rindex(START, 0, k); b = balanced(s, a + 2)
+    assert s[a:b].count('<textarea') == 1 and 'id="journal-writing"' in s[a:b]
+    n = WW('Writer’s Workshop', sub, path, d, X).rstrip('\n')
+    n = n.replace('<div class="activity bl-sage"', '<div class="activity bl-sage" id="writers-workshop"', 1).replace('>C</div>', '>✍️</div>', 1)
+    n = n.replace('<div class="textbox-prompt">', '<div class="textbox-prompt" style="color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">', 1)   # directions are never green, and never small
+    assert 'id="writers-workshop"' in n and '✍️</div>' in n
+    s = s[:a] + '  ' + n.lstrip() + s[b:]
+    df = os.path.join(root, 'data', 'g5ela-%d-%d.json' % (w, d)); dr = open(df, encoding='utf8', newline='').read(); D = json.loads(dr)
+    D['ww'] = ww_data(X); h, = [i for i, x in enumerate(D['how']) if x['match'] == 'Workshop']
+    D['how'][h] = dict(match='Workshop', do=['Listen to today’s goal.', 'Play Alex’s demo and answer the question.', 'Try the practice question.', X['do'], 'Tap the three check lines.'], why=X['why'])
+    js = json.dumps(D, ensure_ascii=False, indent=1)
+    m = re.search(r'(<script type="application/json" id="oao-data">)(.*?)(</script>)', s, re.S)
+    s = s[:m.start(2)] + '\n' + js.replace('</', '<\\/') + '\n' + s[m.end(2):] if m.group(2).startswith('\n') else s[:m.start(2)] + js.replace('</', '<\\/') + s[m.end(2):]
+    body = re.sub(r'<script.*?</script>', '', s, flags=re.S); assert body.count('<div') == body.count('</div>') and body.count('id="journal-writing"') == 1
+    if go:
+        open(f, 'w', encoding='utf8', newline='').write(s.replace('\n', '\r\n') if crlf else s)
+        js += '\n' * (dr.endswith('\n')); open(df, 'w', encoding='utf8', newline='').write(js.replace('\n', '\r\n') if '\r\n' in dr else js)
+    q = X['demo']; c = len(X['example']) + sum(len(m['say']) for m in q['moves']) + len(q['end']) + len(q['ask']['q']) + sum(len(o['reply']) for o in q['ask']['opts'])
+    doc = q['doc']
+    for m in q['moves']:
+        g = m.get('find'); j = doc.find(g) if g else -1
+        doc = {'type': (doc[:j + len(g)] + m.get('text', '') + doc[j + len(g):]) if g else doc + m.get('text', ''), 'replace': doc[:j] + m.get('text', '') + doc[j + len(g or ''):], 'strike': doc[:j] + doc[j + len(g or ''):]}.get(m['act'], doc)
+    print('%d.%d %s %d credits | Alex ends with: %s' % (w, d, 'saved' if go else 'dry run', c, doc.replace('\n', ' / ')))
+if __name__ == '__main__':
+    S = importlib.import_module(sys.argv[1])
+    for w in sorted(S.WEEKS):
+        for d in (1, 2, 3, 4): one(sys.argv[2], w, d, S.WEEKS[w]['days'][d], S.WEEKS[w]['path'], S.WEEKS[w]['sub'], '--apply' in sys.argv)

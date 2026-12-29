@@ -2240,12 +2240,13 @@ body {
   {
    "match": "Workshop",
    "do": [
-    "Reread your draft with the checklist.",
-    "Fix one thing it shows you.",
-    "Add one sentence where everything is about to break."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Read your scene, and add one sentence right in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Revising means making your draft stronger, not starting over.",
-   "use": "Next lesson you will write the final version."
+   "why": "Revising means making your draft stronger. You don’t have to start over."
   },
   {
    "match": "Virtue Watch",
@@ -2386,6 +2387,130 @@ body {
   "line": "Tell why in one sentence.",
   "placeholder": "He showed this much because…",
   "take": "Mason's take: a lot. The pain did not stop, but Isaac kept walking. He says, “I was stronger than the pain.”"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes it shorter",
+   "doc": "When I saw the open gate, it was already getting dark. I called Biscuit’s name all the way down the street, but all I heard was thunder. Biscuit hates thunder. At home, he hides under the table, and there are no tables out here. Then I saw a paw print in the mud, and it was filling up with rain.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I checked it. You know what the trouble is, it keeps getting worse, and nobody’s found him."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then it’s ready. When were you the most scared?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Right after the paw print. It was pointing at the road, and there was a truck.",
+     "text": " It was pointing at the road and I was so scared because there was a truck coming and it was going really fast and I didn’t know what to do."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "When you heard that truck, were you thinking in long sentences?",
+     "find": "and I was so scared because there was a truck coming and it was going really fast and I didn’t know what to do"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "No. It was like my brain stopped."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then let the sentence stop, too."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "How about this?",
+     "find": " It was pointing at the road and I was so scared because there was a truck coming and it was going really fast and I didn’t know what to do.",
+     "text": " It pointed at the road, and I heard a truck."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s only ten words, and I can’t sit still."
+    }
+   ],
+   "end": "Now it’s your turn. Find the scariest spot, and keep it short.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s about to happen in your scene?",
+    "opts": [
+     {
+      "t": "Something’s about to break or fall",
+      "reply": "Good. What sound does it make right before?"
+     },
+     {
+      "t": "Somebody’s about to find out",
+      "reply": "Good. What do they see first?"
+     },
+     {
+      "t": "Time’s almost up",
+      "reply": "Good. Show us the last few seconds."
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Read your last sentence. What’s the worst thing that could happen next? Stop right before it does."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you add next?",
+    "opts": [
+     {
+      "t": "Then we found the way out, and we had pizza.",
+      "ok": false,
+      "why": "I like pizza, but now nobody’s worried. What could happen before that?"
+     },
+     {
+      "t": "The flashlight blinked. Then it blinked again.",
+      "ok": true,
+      "why": "It’s about to go out, and it hasn’t yet. That’s the worst part."
+     },
+     {
+      "t": "Water makes caves, and it takes a long time.",
+      "ok": false,
+      "why": "That’s good for science. What’s going wrong for you right now?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My tense scene so far",
+   "items": [
+    "You can tell what the trouble is, and it isn’t solved.",
+    "I added one sentence where everything is about to break.",
+    "My whole scene is in the box."
+   ],
+   "next": "Next time, you’ll finish the scene, and you’ll stop at the worst possible second.",
+   "min": 45
+  },
+  "carry": [
+   {
+    "lid": "19.2",
+    "title": "My tense scene: first draft"
+   }
+  ],
+  "fill": true
  }
 }</script>
 </head>
@@ -3028,21 +3153,31 @@ body {
     </div>
   </div>
 
-  <div class="activity bl-gold" data-std="ELA.5.C.1.2" data-std-id="19.3-11" id="writers-workshop">
-    <div class="activity-head" style="background:linear-gradient(135deg,#FFFCF0,#FBF5E6);border-bottom-color:#E5D5B0;">
-      <div class="activity-num" style="background:#8B3A20;">&#9997;&#65039;</div>
-      <div><div class="activity-title">Writer&rsquo;s Workshop: Week 19 &middot; REVISE</div>
-      <div class="activity-sub">Conflict and Rising Action</div></div>
-    </div>
+  <div class="activity bl-sage" data-std="ELA.5.C.1.2" data-std-id="19.3-11" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">A scene where the trouble keeps building</div></div></div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px;">
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Plan</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Draft with Support</span>
-        <span style="background:#8B3A20;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">&#9733; Revise</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Submit</span>
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>add one sentence where everything is about to break</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">Here’s one: I heard the very loud noise of somebody walking slowly up the old wooden stairs. Here’s another one: The stairs creaked. Then they stopped. The second one is shorter, and it’s so much worse. Now somebody’s just standing there.</p></div>
+        <p class="g5w-arc-k">A tense scene</p><ol class="g5w-arc"><li class="done">Plan the trouble</li><li class="done">Let it build</li><li class="now">Almost break</li><li>Finish it</li></ol>
       </div>
-      <div class="textbox-prompt">Today is the <strong>Revise</strong> stage. Reread your draft with this checklist: Is the conflict clear? Does the tension build? Is it still unresolved? Then add ONE rising-tension sentence &mdash; a moment where everything is about to break. Look at Tingle: &ldquo;I took a step. I had been standing for an hour.&rdquo; Simple, short, devastating. Your rising-tension moment should feel like the reader can&rsquo;t breathe.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writer's Workshop: Conflict and Rising Action — Revise" placeholder="My rising-tension sentence: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g5w-h">Alex makes it shorter</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which one makes it worse?</h3>
+      <p class="g5w-ww-say">The sentence is: We walked farther into the cave.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: add your sentence</h3>
+      <p class="g5w-ww-say">Your scene is already in the box. Ask three questions as you read it.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Is the trouble clear? Does it keep getting worse? Is it still not solved? Fix anything that isn’t. Then add <strong>one sentence</strong>, right in the box, where everything is about to break.</p>
+        <div class="textbox-prompt" style="color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">Look at how short Isaac’s are: “I took a step. I had been standing for an hour.” He doesn’t say that he’s in trouble. You know it anyway.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My tense scene so far" rows="8" placeholder="If your scene didn’t show up, paste it here. Then add one sentence." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -4470,6 +4605,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-19-3-hbg-ch10.html", "lesson": "19.3", "week": 19, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.3", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.1.3", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.K12.EE.1.1", "ELA.5.C.1.2"], "TX": ["110.7(b)(10)(E)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(7)(C)", "110.7(b)(12)(A)"], "AR": ["5.RC.12.RL", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.2.RF", "5.W.3.S"], "MO": ["5.R.2.A.c", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.1.A.a", "5.W.2.C"], "AL": ["19", "39", "40", "12e", "1", "R2", "23b", "34"], "TN": ["5.RL.CS.6", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.3"], "PR": "pending"}, "blocks": [{"id": "19.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "19.3-02", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "19.3-03", "title": "🌱 Morphology: Roots anim + spir", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "19.3-04", "title": "🔤 Vocabulary: Use It", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "19.3-05", "title": "✏️ Grammar: Strong Verbs & Active Voice", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "19.3-06", "title": "🔠 Spelling: -ive , -al and -ic in Descriptive Words", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "19.3-07", "title": "✅ Virtue Watch: PERSEVERANCE", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "19.3-08", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "19.3-09", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "19.3-10", "title": "📖 Chapter Thinking: Ch. 10", "FL": ["ELA.5.R.1.3", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(10)(E)", "110.7(b)(7)(C)"], "AR": ["5.RC.12.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.c", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.6", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "19.3-11", "title": "Writer’s Workshop: Week 19 · REVISE", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-19-3-hbg-ch10.html", "lesson": "19.3", "week": 19, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.3", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.1.3", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.K12.EE.1.1", "ELA.5.C.1.2"], "TX": ["110.7(b)(10)(E)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(7)(C)", "110.7(b)(12)(A)"], "AR": ["5.RC.12.RL", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.2.RF", "5.W.3.S"], "MO": ["5.R.2.A.c", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.1.A.a", "5.W.2.C"], "AL": ["19", "39", "40", "12e", "1", "R2", "23b", "34"], "TN": ["5.RL.CS.6", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.3"], "PR": "pending"}, "blocks": [{"id": "19.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "19.3-02", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "19.3-03", "title": "🌱 Morphology: Roots anim + spir", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "19.3-04", "title": "🔤 Vocabulary: Use It", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "19.3-05", "title": "✏️ Grammar: Strong Verbs & Active Voice", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "19.3-06", "title": "🔠 Spelling: -ive , -al and -ic in Descriptive Words", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "19.3-07", "title": "✅ Virtue Watch: PERSEVERANCE", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "19.3-08", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "19.3-09", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "19.3-10", "title": "📖 Chapter Thinking: Ch. 10", "FL": ["ELA.5.R.1.3", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(10)(E)", "110.7(b)(7)(C)"], "AR": ["5.RC.12.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.c", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.6", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "19.3-11", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}]}</script>
 </body>
 </html>

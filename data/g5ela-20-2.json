@@ -90,12 +90,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Write a topic sentence that names your theme.",
-    "Add one piece of evidence from the book.",
-    "Join them with a complex sentence and a comma."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write the first 3 or 4 sentences in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A clear topic sentence tells the reader what the whole paragraph will prove.",
-   "use": "Next lesson you will revise and add more evidence."
+   "why": "A clear first sentence tells your reader what the whole paragraph will prove."
   },
   {
    "match": "Virtue Watch",
@@ -218,5 +219,132 @@
   ],
   "line": "Finish the sentence: This did the most for justice because…",
   "placeholder": "This did the most for justice because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex starts his paragraph",
+   "doc": "This paragraph is about lying. In the story, the boy yells “Wolf!” a lot.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I used my plan. Sort of."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’ve already got a better sentence than this one. Where is it?",
+     "find": "This paragraph is about lying."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s in my plan! It’s my theme.",
+     "find": "This paragraph is about lying.",
+     "text": "In “The Boy Who Cried Wolf,” the lesson is that people won’t believe you if you lie too often."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know where we’re going. What happens when he yells?",
+     "find": "In the story, the boy yells “Wolf!” a lot."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The whole village comes. And he laughs at them.",
+     "find": "In the story, the boy yells “Wolf!” a lot.",
+     "text": "At first, the boy yells “Wolf!” and the whole village comes. There’s no wolf, and he laughs at them."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s what happened. So why does it matter? You could start with because."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Because he tricks them, they stop trusting him.",
+     "text": " Because he tricks them, they stop trusting him."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That one word ties your proof to your lesson. And look, you remembered the comma.",
+     "find": "Because he tricks them,"
+    }
+   ],
+   "end": "Now it’s your turn. Say it, prove it, and tell why.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your first sentence do?",
+    "opts": [
+     {
+      "t": "Name the theme",
+      "reply": "Good. Put the title of the book in there, too."
+     },
+     {
+      "t": "Tell what happened",
+      "reply": "Save that for the second sentence. What does it show?"
+     },
+     {
+      "t": "Say what my paragraph is about",
+      "reply": "You can skip that part. Just say the theme."
+     },
+     {
+      "t": "I’m stuck",
+      "reply": "Start with these words: One theme in How I Became a Ghost is that. Then say your theme."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one tells why the proof matters?",
+    "opts": [
+     {
+      "t": "The net is made of rope.",
+      "ok": false,
+      "why": "That tells me about the net. What about the mouse?"
+     },
+     {
+      "t": "Because his teeth are so small, the mouse can do what the lion can’t.",
+      "ok": true,
+      "why": "Now I see what being small has to do with it."
+     },
+     {
+      "t": "After that, the lion goes home.",
+      "ok": false,
+      "why": "That’s what happens next. What did the mouse prove?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My theme paragraph: first draft",
+   "items": [
+    "My first sentence names the theme.",
+    "I have one piece of evidence and its chapter.",
+    "One complex sentence tells how the evidence proves it."
+   ],
+   "next": "Next time, you’ll add your second piece of evidence.",
+   "min": 35
+  },
+  "carry": [
+   {
+    "lid": "20.1",
+    "title": "My theme plan"
+   }
+  ]
  }
 }

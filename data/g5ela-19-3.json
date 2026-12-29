@@ -80,12 +80,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Reread your draft with the checklist.",
-    "Fix one thing it shows you.",
-    "Add one sentence where everything is about to break."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Read your scene, and add one sentence right in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Revising means making your draft stronger, not starting over.",
-   "use": "Next lesson you will write the final version."
+   "why": "Revising means making your draft stronger. You don’t have to start over."
   },
   {
    "match": "Virtue Watch",
@@ -226,5 +227,129 @@
   "line": "Tell why in one sentence.",
   "placeholder": "He showed this much because…",
   "take": "Mason's take: a lot. The pain did not stop, but Isaac kept walking. He says, “I was stronger than the pain.”"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes it shorter",
+   "doc": "When I saw the open gate, it was already getting dark. I called Biscuit’s name all the way down the street, but all I heard was thunder. Biscuit hates thunder. At home, he hides under the table, and there are no tables out here. Then I saw a paw print in the mud, and it was filling up with rain.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I checked it. You know what the trouble is, it keeps getting worse, and nobody’s found him."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then it’s ready. When were you the most scared?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Right after the paw print. It was pointing at the road, and there was a truck.",
+     "text": " It was pointing at the road and I was so scared because there was a truck coming and it was going really fast and I didn’t know what to do."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "When you heard that truck, were you thinking in long sentences?",
+     "find": "and I was so scared because there was a truck coming and it was going really fast and I didn’t know what to do"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "No. It was like my brain stopped."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then let the sentence stop, too."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "How about this?",
+     "find": " It was pointing at the road and I was so scared because there was a truck coming and it was going really fast and I didn’t know what to do.",
+     "text": " It pointed at the road, and I heard a truck."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s only ten words, and I can’t sit still."
+    }
+   ],
+   "end": "Now it’s your turn. Find the scariest spot, and keep it short.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s about to happen in your scene?",
+    "opts": [
+     {
+      "t": "Something’s about to break or fall",
+      "reply": "Good. What sound does it make right before?"
+     },
+     {
+      "t": "Somebody’s about to find out",
+      "reply": "Good. What do they see first?"
+     },
+     {
+      "t": "Time’s almost up",
+      "reply": "Good. Show us the last few seconds."
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Read your last sentence. What’s the worst thing that could happen next? Stop right before it does."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you add next?",
+    "opts": [
+     {
+      "t": "Then we found the way out, and we had pizza.",
+      "ok": false,
+      "why": "I like pizza, but now nobody’s worried. What could happen before that?"
+     },
+     {
+      "t": "The flashlight blinked. Then it blinked again.",
+      "ok": true,
+      "why": "It’s about to go out, and it hasn’t yet. That’s the worst part."
+     },
+     {
+      "t": "Water makes caves, and it takes a long time.",
+      "ok": false,
+      "why": "That’s good for science. What’s going wrong for you right now?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My tense scene so far",
+   "items": [
+    "You can tell what the trouble is, and it isn’t solved.",
+    "I added one sentence where everything is about to break.",
+    "My whole scene is in the box."
+   ],
+   "next": "Next time, you’ll finish the scene, and you’ll stop at the worst possible second.",
+   "min": 45
+  },
+  "carry": [
+   {
+    "lid": "19.2",
+    "title": "My tense scene: first draft"
+   }
+  ],
+  "fill": true
  }
 }

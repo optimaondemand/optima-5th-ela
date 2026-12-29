@@ -104,12 +104,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Think of a moment where danger and hope came together.",
-    "In the box, note the conflict, what makes it tense, and one small hope.",
-    "A few lines is enough."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write the conflict, the tension and one small hope in the box.",
+    "Tap the three check lines."
    ],
-   "why": "This week you will write a scene where the tension keeps rising. Today you only choose it.",
-   "use": "Tomorrow you will draft this moment."
+   "why": "This week, you’ll write a scene where the trouble keeps building. Today, you only plan it."
   },
   {
    "match": "Virtue Watch",
@@ -273,6 +274,134 @@
     "t": "For three days the family follows the walkers, hiding in the tree shadows, before they step out and ask to join.",
     "ok": true,
     "why": "They keep watching and waiting until it is safe. Patience that keeps going is perseverance."
+   }
+  ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex plans some trouble",
+   "doc": "Conflict: Biscuit ran away.\nTension: It was bad.\nSmall hope: We found him.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is about my dog. Don’t worry, he’s fine. He’s asleep on my foot."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’m glad! So what do you want, and what’s in your way?",
+     "find": "Biscuit ran away."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I want to find him. And there’s a storm coming.",
+     "find": "Biscuit ran away.",
+     "text": "I have to find Biscuit, but a storm is coming."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What made it bad? And then what made it worse?",
+     "find": "It was bad."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It got dark. Then it thundered, and he’s scared of thunder.",
+     "find": "It was bad.",
+     "text": "It’s getting dark. Then it thunders, and he’s scared of thunder."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Is this a small hope, or is it the end of the story?",
+     "find": "We found him."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s the end. It should be something little. I saw his paw print!",
+     "find": "We found him.",
+     "text": "There’s one fresh paw print in the mud."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s just the right size. I feel a little better, and I’m still worried."
+    }
+   ],
+   "end": "Now it’s your turn. Three lines are enough.",
+   "ask": {
+    "who": "writer",
+    "q": "Where’s the trouble in your scene coming from?",
+    "opts": [
+     {
+      "t": "The weather, or a place",
+      "reply": "Good. What does it take away?"
+     },
+     {
+      "t": "Another person",
+      "reply": "Good. What do they want? Why won’t they stop?"
+     },
+     {
+      "t": "Inside my own head",
+      "reply": "Good. What are you afraid is going to happen?"
+     },
+     {
+      "t": "I want to use the book",
+      "reply": "Good. Pick a time when Isaac’s family is in danger. What good thing is still there?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a small hope?",
+    "opts": [
+     {
+      "t": "A helicopter lifts him out and takes him home.",
+      "ok": false,
+      "why": "That’s the end of the story. What would help only a little?"
+     },
+     {
+      "t": "The sky turns black.",
+      "ok": false,
+      "why": "That makes it worse. It would be great for the tension line."
+     },
+     {
+      "t": "He finds a bucket under the seat.",
+      "ok": true,
+      "why": "It helps, and he isn’t safe yet. That’s a small hope."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My scene plan",
+   "items": [
+    "You can tell what somebody wants and what’s in the way.",
+    "Something makes it worse.",
+    "My hope is small, and it doesn’t fix everything."
+   ],
+   "next": "Next time, you’ll write the scene.",
+   "min": 20
+  },
+  "carry": [
+   {
+    "lid": "18.4",
+    "title": "My finished moment"
    }
   ]
  }

@@ -105,12 +105,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Pick one theme you see in the book.",
-    "In the box, name it and note two pieces of evidence.",
-    "A few lines is enough."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write one theme and two pieces of evidence in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A theme paragraph explains a big idea and proves it with the book's own details. Today you only choose.",
-   "use": "Tomorrow you will start writing it."
+   "why": "A theme paragraph explains a big idea and proves it with the book’s own details. Today, you only choose."
   },
   {
    "match": "Virtue Watch",
@@ -242,5 +243,126 @@
     "why": "That is a frightening daydream, not a choice about right and wrong."
    }
   ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex turns a topic into a theme",
+   "doc": "Theme: lying\nEvidence 1: He was bad.\nEvidence 2:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m using “The Boy Who Cried Wolf.” It’s about lying."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s the topic. What does the story say about it?",
+     "find": "lying"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "If you lie too much, nobody believes you. Even when it’s true.",
+     "find": "lying",
+     "text": "If you lie too often, people won’t believe you when it matters."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a theme! Now, is this something that happened?",
+     "find": "He was bad."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No, that’s just what I think. He yelled wolf, and everybody came, and there wasn’t one.",
+     "find": "He was bad.",
+     "text": "He yells “Wolf!” and the whole village comes. There’s no wolf."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I can find that in the story. What about later on?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "There’s a real wolf, and nobody comes.",
+     "find": "Evidence 2:",
+     "text": " A real wolf comes. He yells again, and nobody comes."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "The first one shows the lie. The second one shows what it cost him. They work together."
+    }
+   ],
+   "end": "Now it’s your turn. Pick a big idea, and say something about it.",
+   "ask": {
+    "who": "writer",
+    "q": "Which big idea do you keep seeing in this book?",
+    "opts": [
+     {
+      "t": "Survival or courage",
+      "reply": "Good. Who keeps going? What helps them do it?"
+     },
+     {
+      "t": "Loss or memory",
+      "reply": "Good. When someone is gone, what stays?"
+     },
+     {
+      "t": "Justice",
+      "reply": "Good. Who has the power in these chapters? What do they do with it?"
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Which part can’t you stop thinking about? What do you think it’s trying to say?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one proves it?",
+    "opts": [
+     {
+      "t": "The mouse chews through the net, and the lion gets away.",
+      "ok": true,
+      "why": "It happened in the story, and it shows someone small helping."
+     },
+     {
+      "t": "The mouse is gray and has a long tail.",
+      "ok": false,
+      "why": "That might be true. Does it show that he can help?"
+     },
+     {
+      "t": "I think the mouse is really nice.",
+      "ok": false,
+      "why": "That’s what you think. What did he do that made you think so?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My theme plan",
+   "items": [
+    "My theme is a whole sentence, not one word.",
+    "Both pieces of evidence really happen in the book.",
+    "I wrote the chapter numbers."
+   ],
+   "next": "Next time, you’ll start the paragraph.",
+   "min": 25
+  }
  }
 }

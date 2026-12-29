@@ -110,7 +110,7 @@ def expand(fl):
     return out
 
 STRIP = [(re.compile(r' data-std="[^"]*" data-std-id="[^"]*"'), ''),
-         (re.compile(r'<script type="application/json" id="oao-standards">.*?</script>\n', re.S), '')]
+         (re.compile(r'<script type="application/json" id="oao-standards">.*?</script>\r?\n', re.S), '')]
 
 def tag_page(path, lid, week, W):
     if lid.endswith('.4') and 'day4' in W: W = dict(W, **W['day4'])

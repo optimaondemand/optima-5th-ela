@@ -89,12 +89,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Pick one moment from your Day 1 list.",
-    "Write 3 to 5 sentences with I.",
-    "Put one thought or feeling inside."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Choose one moment, and write it in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Writing from the inside is how Isaac pulls you into his story.",
-   "use": "Next lesson you will revise this draft."
+   "why": "Writing from the inside is how Isaac pulls you into his story."
   },
   {
    "match": "Virtue Watch",
@@ -215,5 +216,132 @@
   ],
   "line": "Finish the sentence: It took courage because…",
   "placeholder": "It took courage because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex goes inside",
+   "doc": "Once there was a kid at the pool who was scared of the high dive. Everybody could see it.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I picked the high dive. This is my first try."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Who’s telling this? It sounds like somebody who’s sitting by the pool.",
+     "find": "a kid at the pool"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It should be me. I was up there!",
+     "find": "Once there was a kid at the pool who was scared of the high dive.",
+     "text": "I was at the top of the high dive."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "There you are. How high is it? Be exact. Isaac doesn’t just say that he can hunt. He says that he could catch a squirrel."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I counted the steps. There were twelve.",
+     "find": "I was at the top of the high dive.",
+     "text": " I had counted twelve steps on the way up."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Can you know what everybody saw? Stay in your own head.",
+     "find": "Everybody could see it."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I can’t. I only know what I was thinking.",
+     "find": "Everybody could see it.",
+     "text": "There was a line behind me, so I couldn’t go back down. I thought, if I count to three, I’ll jump. I counted to three four times."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Nobody by the pool knew that you were counting. That’s what I mean by the inside."
+    }
+   ],
+   "end": "Now it’s your turn. Say I, and stay in your own head.",
+   "ask": {
+    "who": "writer",
+    "q": "What kind of moment did you choose?",
+    "opts": [
+     {
+      "t": "A scary one",
+      "reply": "Good. What did your hands do? What did you tell yourself?"
+     },
+     {
+      "t": "A sad one",
+      "reply": "Good. You can write about one small thing, like a chair or a coat."
+     },
+     {
+      "t": "An amazing one",
+      "reply": "Good. What did you notice first? What did you think it was?"
+     },
+     {
+      "t": "I can’t choose",
+      "reply": "Read your list out loud. Which one makes you want to tell somebody the rest?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Who’s really in the storm?",
+    "opts": [
+     {
+      "t": "The child was afraid of the thunder.",
+      "ok": false,
+      "why": "Somebody’s watching the child. How would the child say it?"
+     },
+     {
+      "t": "Thunderstorms often happen in summer.",
+      "ok": false,
+      "why": "That’s true every year. What happened to you?"
+     },
+     {
+      "t": "I pulled up the blanket, but I left one ear out, so I’d know when it stopped.",
+      "ok": true,
+      "why": "Only the person under the blanket could tell us about that ear."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My moment: first draft",
+   "items": [
+    "I’m the one telling it, and I say I.",
+    "I tell at least one exact thing.",
+    "I put in one thought that was in my own head."
+   ],
+   "next": "Next time, you’ll add one detail that pulls us in closer.",
+   "min": 35
+  },
+  "carry": [
+   {
+    "lid": "18.1",
+    "title": "My moments"
+   }
+  ]
  }
 }

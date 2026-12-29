@@ -79,12 +79,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Reread your Day 2 draft.",
-    "Add one inside detail.",
-    "Write the new version in the box."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Add one inside detail right in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Revising means making your draft better, not starting over.",
-   "use": "Next lesson you will write the final version."
+   "why": "Revising means making your draft better. You don’t have to start over."
   },
   {
    "match": "Virtue Watch",
@@ -262,5 +263,129 @@
   "line": "Tell why in one sentence.",
   "placeholder": "She was this brave because…",
   "take": "Mason's take: very brave. Saying no when everyone else says yes is hard, and her own sons were cold and wanted blankets too. Isaac says, “If my mother hadn't pulled me back, I would have become a ghost.”"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex adds one thing",
+   "doc": "I was at the top of the high dive. I had counted twelve steps on the way up. There was a line behind me, so I couldn’t go back down. I thought, if I count to three, I’ll jump. I counted to three four times.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I like this one. I don’t know what else to say."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’re standing there for a long time. What’s under your feet?",
+     "find": "I was at the top of the high dive."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The board! It was hot. And it’s rough, so you don’t slip.",
+     "find": "I had counted twelve steps on the way up.",
+     "text": " The board was hot and rough under my feet, like sandpaper."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "My toes just curled up. You can’t feel that from a chair by the pool."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Can I add more? I could do the sun, and the whistle, and what I had for lunch."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You could. But if there are ten details, will anybody notice the sandpaper?"
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "I guess not. I’ll keep that one.",
+     "find": "like sandpaper"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good choice. One detail that only you know is worth more than ten that anybody could guess."
+    }
+   ],
+   "end": "Now it’s your turn. Go back there, and find one thing.",
+   "ask": {
+    "who": "writer",
+    "q": "What kind of detail will you add?",
+    "opts": [
+     {
+      "t": "A sound",
+      "reply": "Good. Was it loud, or was it so quiet that you noticed it?"
+     },
+     {
+      "t": "Something I felt",
+      "reply": "Good. Was it hot, cold, sharp or soft? Where did you feel it?"
+     },
+     {
+      "t": "A thought",
+      "reply": "Good. Write it the way that you said it to yourself."
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Close your eyes, and go back. What’s the first thing that you notice?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you add?",
+    "opts": [
+     {
+      "t": "My collar itched, but I kept my hands at my sides.",
+      "ok": true,
+      "why": "Nobody in the seats knows about that collar. Now we do."
+     },
+     {
+      "t": "The stage was built a long time ago.",
+      "ok": false,
+      "why": "That’s about the stage. What did it feel like to stand on it?"
+     },
+     {
+      "t": "I was very, very nervous.",
+      "ok": false,
+      "why": "It names the feeling. What did nervous do to you?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My moment so far",
+   "items": [
+    "I added one inside detail.",
+    "It’s something that only I would know.",
+    "My whole moment is in the box."
+   ],
+   "next": "Next time, you’ll finish it and turn it in.",
+   "min": 45
+  },
+  "carry": [
+   {
+    "lid": "18.2",
+    "title": "My moment: first draft"
+   }
+  ],
+  "fill": true
  }
 }
