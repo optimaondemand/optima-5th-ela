@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Weeks 18-32: brings each lesson to exactly 5 typing boxes, like weeks 1-17 (Bethany, Dec 29 2026). Safe to run again.
+Read Like a Writer, the Day 4 "use the word" sentences and a second Show What You Know become reading journal lines. Nothing is cut from the teaching.
+    python3 tools/g5sparkle/five.py <folder with the pages> 18 19 20 ... [--apply]"""
+import sys, os, re, glob, json
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from s1lib import balanced
+KEEP = ['journal-grammar', 'journal-q1', 'journal-q2', 'journal-q3', 'journal-writing']
+NOTE = '<div class="%s" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div>'
+def boxes(s): return [x for x in re.findall(r'<textarea[^>]*\bid="([^"]+)"', re.sub(r'<script.*?</script>', '', s, flags=re.S)) if x != 'gatheredOutput']
+def rm(s, pat, n=None, flags=re.S):
+    s, c = re.subn(pat, '', s, flags=flags); assert n is None or c in (n if isinstance(n, tuple) else (n,)), (pat, c); return s
+def page(s):
+    B = boxes(s)
+    if 'journal-rwm-reader' in B:
+        s, c = re.subn(r'\n[ \t]*<textarea[^>]*id="journal-rwm-(?:reader|writer)"[^>]*></textarea>', '', s); assert c == 2, c
+        s, c = re.subn(r'<textarea[^>]*id="journal-rwm-mimic"[^>]*></textarea>', NOTE % 'rwm-step-text', s); assert c == 1, c
+    s = rm(s, r"[ \t]*\{ title: '[^'\n]*', ids: \['journal-(?:rwm|vocab)[^\]]*\] \},?\n", None)
+    s = rm(s, r"[ \t]*(?:output|html) \+= [^\n]*getElementById\('journal-vocab-[^\n]*\n", None)
+    v = [b for b in B if b.startswith('journal-vocab-')]
+    if v:
+        s, c = re.subn(r'\n[ \t]*<div class="journal-label">(?:(?!</div>).)*id="dot-vocab-[^"]*"(?:(?!</div>).)*</div>\n[ \t]*<textarea[^>]*id="journal-vocab-[^>]*></textarea>', '', s, flags=re.S); assert c == len(v), (c, v)
+        k = s.index('<div class="vocab-use-item"'); e = k
+        while s[e:].lstrip().startswith('<div class="vocab-use-item"'): e = balanced(s, s.index('<div class="vocab-use-item"', e))
+        assert s[k:e].count('vocab-use-item') == len(v)   # one step on the page: the direction and all the words together
+        s = s[:k] + '<div class="vocab-use-all">\n      <p style="font-size:18px;margin:0 0 14px;">📓 <strong>In your reading journal,</strong> write one sentence for each word.</p>\n      ' + s[k:e].replace('font-size:13px;font-weight:400;color:#7A88A8;', 'font-size:17px;font-weight:400;color:#0E1C42;') + '\n      </div>' + s[e:]
+    for x in [b for b in B if b.startswith('journal-') and b not in KEEP and not b.startswith(('journal-rwm', 'journal-vocab-'))]:
+        k = s.index('id="%s"' % x); a = s.rindex('<div class="swyk"', 0, k); e = s.index('</textarea>', k) + 11; t = s[a:e]
+        t = re.sub(r'(<div class="swyk-label">).*?(</div>)', r'\1📓 Reading Journal\2', t, count=1, flags=re.S)
+        t = re.sub(r'<div class="journal-label">.*?</div>\s*<textarea.*?</textarea>', NOTE % 'swyk-prompt', t, count=1, flags=re.S); assert '<textarea' not in t
+        s = s[:a] + t + s[e:]
+    s = re.sub(r'[ \t]*<div class="turn-in-item"[^>]*><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my (?:three )?Read Like a Writer (?:(?!</div>).)*</div></div>\n', '', s, flags=re.S)
+    assert boxes(s) == KEEP, boxes(s); body = re.sub(r'<script.*?</script>', '', s, flags=re.S); assert body.count('<div') == body.count('</div>') and 'Read Like a Writer answers' not in body and 'Read Like a Writer responses' not in body
+    assert 'journal-rwm' not in s and 'journal-vocab-' not in s; return s
+def how(D):
+    for h in D['how']:
+        if h['match'] == 'Vocabulary': h['do'] = ['In your reading journal, write one sentence for each word.' if x == 'Write one sentence for each word.' else x for x in h['do']]
+    return D
+if __name__ == '__main__':
+    go = '--apply' in sys.argv
+    for w in [int(x) for x in sys.argv[2:] if x.isdigit()]:
+        for d in (1, 2, 3, 4):
+            f, = glob.glob(os.path.join(sys.argv[1], 'lesson-%d-%d-*.html' % (w, d))); raw = open(f, encoding='utf8', newline='').read(); crlf = '\r\n' in raw; s = raw.replace('\r\n', '\n'); n = len(boxes(s)); s = page(s)
+            df = os.path.join(sys.argv[1], 'data', 'g5ela-%d-%d.json' % (w, d)); dr = open(df, encoding='utf8', newline='').read(); js = json.dumps(how(json.loads(dr)), ensure_ascii=False, indent=1)
+            m = re.search(r'(<script type="application/json" id="oao-data">)(\s*)(.*?)(\s*)(</script>)', s, re.S); s = s[:m.start(3)] + js.replace('</', '<\\/') + s[m.end(3):]
+            if go:
+                open(f, 'w', encoding='utf8', newline='').write(s.replace('\n', '\r\n') if crlf else s); js += '\n' * dr.endswith('\n'); open(df, 'w', encoding='utf8', newline='').write(js.replace('\n', '\r\n') if '\r\n' in dr else js)
+            print('%d.%d: %d boxes -> 5' % (w, d, n))

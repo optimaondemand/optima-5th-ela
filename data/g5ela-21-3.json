@@ -81,12 +81,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Check Moment 1 with the checklist.",
-    "Revise Moment 2 with a comparison.",
-    "Make the comparison fit the feeling."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check Moment 1, and add Moment 2 in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Revising means making a moment stronger, not starting over.",
-   "use": "Next lesson you will write the final version."
+   "why": "A comparison brings a feeling with it. You choose which feeling."
   },
   {
    "match": "Virtue Watch",
@@ -250,5 +251,140 @@
   "line": "Tell why in one sentence.",
   "placeholder": "He showed this much because…",
   "take": "Mason's take: a lot. Going back would have felt easier. Isaac kept his eyes on where he was going, the way his father taught him in Chapter 10."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex hears the wrong thunder",
+   "doc": "Before: All I heard was thunder.\nAfter: The thunder sounded like a bowling alley.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It really does sound like bowling. I’m proud of this one."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’re right, it does! How do you feel at a bowling alley?",
+     "find": "a bowling alley"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Happy. They have nachos."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And how did you feel out there on the street?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Really small. Like something huge was up there, and it was coming."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Say that."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The thunder sounded like something huge, walking toward me.",
+     "find": "The thunder sounded like a bowling alley.",
+     "text": "The thunder sounded like something huge, walking toward me."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I’m looking up, too. Save the bowling alley for a happy story.",
+     "find": "walking toward me"
+    }
+   ],
+   "end": "Now it’s your turn. Check your first moment, and then fix the second one.",
+   "ask": {
+    "who": "writer",
+    "q": "What feeling does your second moment have?",
+    "opts": [
+     {
+      "t": "Scary",
+      "reply": "Good. What else is scary in the same way? Is it big, or dark, or too quiet?"
+     },
+     {
+      "t": "Sad",
+      "reply": "Good. Think of something that’s empty, or something that’s been left behind."
+     },
+     {
+      "t": "Happy or exciting",
+      "reply": "Good. What’s bright, or loud, or hard to hold still?"
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Say the sentence, and look at your own face in a window. What’s it doing?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one fits the feeling?",
+    "opts": [
+     {
+      "t": "The door closed like a mouth.",
+      "ok": true,
+      "why": "Now I feel like the house is alive, and I’m inside it."
+     },
+     {
+      "t": "The door closed like a birthday card.",
+      "ok": false,
+      "why": "Birthday cards are nice. Is this a nice moment?"
+     },
+     {
+      "t": "The door closed like a door.",
+      "ok": false,
+      "why": "It’s true! But what did it feel like?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Moments 1 and 2",
+   "items": [
+    "I checked Moment 1.",
+    "I added Moment 2, before and after.",
+    "My comparison fits the feeling."
+   ],
+   "next": "Next time, you’ll put it all back into your story.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "21.2",
+    "title": "Moment 1, before and after"
+   }
+  ],
+  "fill": true,
+  "studio": {
+   "label": "Your story",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true
+  }
  }
 }

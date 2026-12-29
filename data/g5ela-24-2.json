@@ -90,12 +90,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Use your plan from Day 1 and the two sources in the blue box.",
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
     "Write the whole paragraph in the box.",
-    "Start each piece of evidence with a source transition."
+    "Tap the three check lines."
    ],
-   "why": "A first draft gets every idea down. You will revise it tomorrow.",
-   "use": "Next lesson you will revise it."
+   "why": "When readers know where a fact comes from, they can decide if they trust it."
   },
   {
    "match": "Virtue Watch",
@@ -216,5 +217,138 @@
   ],
   "line": "Finish the sentence: This shows the most courage because…",
   "placeholder": "This shows the most courage because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex talks to the principal",
+   "doc": "Johnny Tremain and the Boston Gazette both show that the men were super careful about everything except the tea. Johnny’s brushing the deck. The ships didn’t get hurt.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I used my plan. Does it sound formal?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Almost. Would you say this to the principal?",
+     "find": "super careful"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No. I’ll just say careful.",
+     "find": "super careful",
+     "text": "careful"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now, how does your reader know where this comes from?",
+     "find": "Johnny’s brushing the deck."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I have to tell them. According to the novel.",
+     "find": "Johnny’s brushing the deck.",
+     "text": "According to the novel, Johnny and the other boys brushed the deck until it was clean."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now we know who said it. Do the same thing for the newspaper."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Similarly, because it agrees.",
+     "find": "The ships didn’t get hurt.",
+     "text": "Similarly, the Boston Gazette reported that the tea was destroyed “without the least damage done to the ships or any other property.”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And what do they show us together?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "It’s in my plan. And I want to say what each one is good for.",
+     "text": " Together, these sources show that the men wanted a protest, not a robbery. The novel lets readers hold the broom, and the newspaper shows that the ships were really left unharmed."
+    }
+   ],
+   "end": "Now it’s your turn. Before every fact, tell us where you found it.",
+   "ask": {
+    "who": "writer",
+    "q": "Do your two pieces of evidence agree?",
+    "opts": [
+     {
+      "t": "Yes, they show the same thing",
+      "reply": "Good. Use similarly or in the same way."
+     },
+     {
+      "t": "No, they’re different",
+      "reply": "Good. Use in contrast. Then tell us why that matters."
+     },
+     {
+      "t": "One tells more than the other",
+      "reply": "Good. What does it tell you that the other one leaves out?"
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Read one, and then read the other. Do you feel the same after both?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence is ready for your paragraph?",
+    "opts": [
+     {
+      "t": "I think the storm was super long.",
+      "ok": false,
+      "why": "Who told you that? How long is super long?"
+     },
+     {
+      "t": "The storm didn’t quit for like three days.",
+      "ok": false,
+      "why": "That’s how you’d tell a friend. Where did you find it, and how would you say it to the principal?"
+     },
+     {
+      "t": "According to her logbook, the storm lasted for three days.",
+      "ok": true,
+      "why": "It’s formal, and we know exactly where you found it."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My comparison: first draft",
+   "items": [
+    "I told where each piece of evidence came from.",
+    "I wrote in formal style, with no contractions.",
+    "I told what both of them show together."
+   ],
+   "next": "Next time, you’ll check it.",
+   "min": 70
+  },
+  "carry": [
+   {
+    "lid": "24.1",
+    "title": "My source plan"
+   }
+  ]
  }
 }

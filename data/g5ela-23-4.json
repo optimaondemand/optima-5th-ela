@@ -45,7 +45,7 @@
    "match": "Vocabulary",
    "do": [
     "Read each word and its meaning.",
-    "Write one sentence for each word.",
+    "In your reading journal, write one sentence for each word.",
     "Make each sentence show the meaning."
    ],
    "why": "Using a word in your own sentence is the best proof you know it."
@@ -90,11 +90,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Write the final version in the box.",
-    "Check every pronoun and comma.",
-    "Add one sentence: what does this piece show about you as a writer?"
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Add a title, finish your piece in the box, and write one sentence about yourself as a writer.",
+    "Tap the three check lines."
    ],
-   "why": "Today you finish your piece and turn it in."
+   "why": "Today, you finish your best piece and turn it in."
   },
   {
    "match": "Virtue Watch",
@@ -221,5 +223,131 @@
   ],
   "line": "Finish the sentence: This shows justice the most because…",
   "placeholder": "This shows justice the most because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex finds a title",
+   "doc": "How Biscuit Came Home in a Truck\n\nThe gate squeaked every time the wind pushed it.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I took out my stars, and I fixed two commas. And I’ve got a title!"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s a good title. What do I know before I’ve read one word?",
+     "find": "How Biscuit Came Home in a Truck"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "That he comes home. Oh no. And the truck!"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You kept that secret for four weeks. Don’t give it away on the top line."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "What if it’s just The Gate?",
+     "find": "How Biscuit Came Home in a Truck",
+     "text": "The Gate"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It makes me wonder a little. Is there something smaller? Something that only your story has?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "One Paw Print.",
+     "find": "The Gate",
+     "text": "One Paw Print"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "One. That makes me nervous already. And now I want to read it.",
+     "find": "One Paw Print"
+    }
+   ],
+   "end": "Now it’s your turn. Give it a title, and get it ready for a reader.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your title do?",
+    "opts": [
+     {
+      "t": "Make people wonder",
+      "reply": "Good. Say it out loud, and stop. Do you want to know more?"
+     },
+     {
+      "t": "Name something small from the piece",
+      "reply": "Good. Pick the thing that you’d keep in your pocket."
+     },
+     {
+      "t": "Tell what it’s about",
+      "reply": "That’s a good one for a paragraph about a book. Put your big idea in it."
+     },
+     {
+      "t": "I don’t have one",
+      "reply": "Look at your three best sentences. There’s probably a title in one of them."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one makes you want to read it?",
+    "opts": [
+     {
+      "t": "Eleven Months Late",
+      "ok": true,
+      "why": "I want to know what’s late, and I’m a little worried about you."
+     },
+     {
+      "t": "My Story",
+      "ok": false,
+      "why": "It could go on anybody’s story. What’s in yours that isn’t in anyone else’s?"
+     },
+     {
+      "t": "My Library Book Was Under the Couch",
+      "ok": false,
+      "why": "Now I know how it ends! What could you save for later?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My published piece",
+   "items": [
+    "My piece has a title, and my stars are gone.",
+    "I read it all out loud and fixed what I heard.",
+    "I wrote one sentence about myself as a writer."
+   ],
+   "next": "You published it! Next week, you’ll put this book beside a real letter and a real treaty.",
+   "min": 100
+  },
+  "carry": [
+   {
+    "lid": "23.3",
+    "title": "My best piece: second draft"
+   }
+  ],
+  "fill": true
  }
 }

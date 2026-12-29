@@ -12,6 +12,12 @@ def one(root, w, d, X, path, sub, go):
     k = s.index('id="writers-workshop"'); a = s.rindex(START, 0, k); b = balanced(s, a + 2)
     assert s[a:b].count('<textarea') == 1 and 'id="journal-writing"' in s[a:b]
     n = WW('Writer’s Workshop', sub, path, d, X).rstrip('\n')
+    if X.get('src'):   # week 24: the box with the two real sources stays, right before the student writes
+        i = s.index('<div class="key-concept"', a); box = s[i:balanced(s, i)]; assert 'Your two real sources' in box and i < b
+        box = re.sub(r'<div class="key-concept-label".*?</div><p>.*?</p>', '', box, count=1, flags=re.S); assert 'Source A' in box and 'Source B' in box
+        box = box.replace('<p>', '<p style="color:#0E1C42;font-size:17px;line-height:1.6;">')
+        h = '      <h3 class="chapter-section-title g5w-h">' + X['turnH']; assert n.count(h) == 1
+        n = n.replace(h, '      <h3 class="chapter-section-title g5w-h">Your two real sources</h3>\n      <p class="g5w-ww-say">%s</p>\n      %s\n' % (X['src'], box) + h)
     n = n.replace('<div class="activity bl-sage"', '<div class="activity bl-sage" id="writers-workshop"', 1).replace('>C</div>', '>✍️</div>', 1)
     n = n.replace('<div class="textbox-prompt">', '<div class="textbox-prompt" style="color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">', 1)   # directions are never green, and never small
     assert 'id="writers-workshop"' in n and '✍️</div>' in n

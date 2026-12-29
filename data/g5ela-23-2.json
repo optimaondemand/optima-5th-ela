@@ -112,12 +112,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Use your plan from Day 1.",
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
     "Write the whole piece in the box.",
-    "Use strong verbs, clear pronouns and one combined sentence."
+    "Tap the three check lines."
    ],
-   "why": "A first draft gets every idea down. You will polish it tomorrow.",
-   "use": "Next lesson you will revise it."
+   "why": "A first draft gets every idea down. You can make it better next time."
   },
   {
    "match": "Virtue Watch",
@@ -244,5 +245,149 @@
   ],
   "line": "Finish the sentence: This shows the most justice because…",
   "placeholder": "This shows the most justice because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex opens the truck door",
+   "doc": "Then I saw a paw print in the mud, and it was filling up with rain. It pointed at the road, and I heard a truck.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is where I stopped before. Now I get to tell the rest!"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I’ve waited four weeks for this. Go ahead."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "So the truck stopped. And I was happy because it was him.",
+     "text": " The truck stopped and it was Biscuit and I was so happy."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Wait! You ran right past it. I want to see his face. What did you see first?",
+     "find": "it was Biscuit and I was so happy"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The window came down. And he was just sitting there, like a person.",
+     "find": " The truck stopped and it was Biscuit and I was so happy.",
+     "text": " The truck stopped right beside me. The window came down. Biscuit was in the front seat with a towel on his head."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "A towel! I’m so glad you slowed down. Did the driver say anything?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She did. He ate her lunch.",
+     "text": "\n“I think he’s yours,” the driver said. “He ate my sandwich.”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s your closing. You don’t have to tell me that you were happy."
+    }
+   ],
+   "end": "Now it’s your turn. Get all the way to the end today.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will you slow down?",
+    "opts": [
+     {
+      "t": "At the beginning",
+      "reply": "Good. Give us one thing to look at before anything happens."
+     },
+     {
+      "t": "At the biggest moment",
+      "reply": "Good. Tell us what you saw first, and second, and third."
+     },
+     {
+      "t": "When I explain my proof",
+      "reply": "Good. That’s the part that nobody else could write."
+     },
+     {
+      "t": "I’ll just keep going",
+      "reply": "That’s fine for today. Put a star where you hurried, and you can come back to it."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one lets you be there?",
+    "opts": [
+     {
+      "t": "We won and it was great and everybody was happy.",
+      "ok": false,
+      "why": "I believe you, but I missed it. What did the ball do?"
+     },
+     {
+      "t": "The ball hit the rim, and it rolled around once. Nobody breathed. It dropped in.",
+      "ok": true,
+      "why": "It only took two seconds, and you gave me every one of them."
+     },
+     {
+      "t": "Basketball was invented in 1891.",
+      "ok": false,
+      "why": "It was! But the ball’s still in the air. What happens?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My best piece: first draft",
+   "items": [
+    "My piece has an opening and a closing.",
+    "I followed my plan, or I changed it for a good reason.",
+    "I slowed down at the most important part."
+   ],
+   "next": "Next time, you’ll check it one thing at a time.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "23.1",
+    "title": "My publishing plan"
+   },
+   {
+    "lid": "18.4",
+    "title": "My finished moment"
+   },
+   {
+    "lid": "19.4",
+    "title": "My finished scene"
+   },
+   {
+    "lid": "20.4",
+    "title": "My finished theme paragraph"
+   },
+   {
+    "lid": "21.4",
+    "title": "My story, with stronger pictures"
+   },
+   {
+    "lid": "22.4",
+    "title": "My finished analysis"
+   }
+  ]
  }
 }
