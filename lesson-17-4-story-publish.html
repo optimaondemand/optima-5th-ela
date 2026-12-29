@@ -3,19 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Optima Academy Online — Lesson 17.4: The Writer's Bridge (Edit &amp; Publish)</title>
+<title>Optima Academy Online — Lesson 17.4: The Writer's Bridge (Edit &amp; Publish) (Sparkle)</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:'Georgia',serif;background:#F5EFE3;color:#2C2416;line-height:1.6;-webkit-font-smoothing:antialiased;}
-.page-wrap{max-width:860px;margin:0 auto;padding:20px 16px 60px;}
-
-/* Header */
-.header{background:linear-gradient(135deg,#2C2416 0%,#4A3B24 60%,#6B5636 100%);border-bottom:6px solid #B8863B;padding:20px 26px;border-radius:14px 14px 0 0;display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
-.header-logo img{width:52px;height:52px;border-radius:50%;background:#fff;}
-.header-org{font-size:13px;color:rgba(255,255,255,.72);font-weight:600;letter-spacing:.5px;}
-.header-title{font-family:'Georgia',serif;font-size:20px;color:#fff;font-weight:700;margin-top:2px;}
-.header-title em{color:#F0C989;font-style:italic;}
-.header-badge{margin-left:auto;background:rgba(184,134,59,.22);border:2px solid #B8863B;border-radius:20px;padding:7px 16px;color:#F0C989;font-size:13px;font-weight:700;white-space:nowrap;display:flex;align-items:center;gap:8px;}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E1C42;line-height:1.6;-webkit-font-smoothing:antialiased;}
+.page-wrap{max-width:920px;margin:0 auto;background:#fff;box-shadow:0 0 40px rgba(14,28,66,.08);  padding: 0 18px;
+}
+.progress-wrap{position:sticky;top:0;z-index:200;background:#0E1C42;padding:8px 20px 10px;display:flex;align-items:center;gap:14px;}
+.progress-label{font-size:12px;color:#F9A825;font-weight:800;text-transform:uppercase;letter-spacing:.8px;white-space:nowrap;}
+.progress-track{flex:1;height:10px;background:rgba(255,255,255,.1);border-radius:10px;overflow:hidden;}
+.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,#F9A825,#00897B);border-radius:10px;transition:width .4s ease;}
+.progress-pct{font-size:13px;color:#F9A825;font-weight:800;min-width:36px;text-align:right;}
+.header{background:linear-gradient(135deg,#0E1C42 0%,#1A2D5A 60%,#243868 100%);border-bottom:6px solid #00695C;padding:20px 28px 18px;position:relative;overflow:hidden;}
+.header::after{content:'';position:absolute;bottom:6px;left:0;right:0;height:3px;background:linear-gradient(90deg,#00695C,#F9A825,#00695C);}
+.header-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
+.header-logo{width:52px;height:52px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,.15);}
+.header-logo img{width:48px;height:38px;}
+.header-org{font-size:22px;color:#fff;font-weight:800;line-height:1.15;}
+.header-sub{font-size:11px;color:#00897B;letter-spacing:.5px;}
+.header-title{font-family:Georgia,serif;font-size:28px;color:#fff;font-weight:700;line-height:1.2;margin-bottom:10px;}
+.header-title em{color:#F9A825;font-style:italic;}
+.header-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,105,92,.2);border:1.5px solid rgba(0,137,123,.4);border-radius:28px;padding:6px 16px;}
+.header-badge-icon{font-size:22px;}
+.header-badge-text{font-size:18px;color:#fff;font-weight:800;}
 
 /* ======= STANDARDS TOGGLE BAR ======= */
 .standards-toggle-bar{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#1a2a3a,#1e3448);padding:10px 28px;cursor:pointer;user-select:none;border-bottom:1px solid rgba(85,200,232,.12);}
@@ -32,103 +42,249 @@ body{font-family:'Georgia',serif;background:#F5EFE3;color:#2C2416;line-height:1.
 .standards-codes .fl-code{color:#80CBC4;}
 .standards-codes .tx-code{color:#FFD54F;}
 .footer-standards{font-size:10px;color:rgba(255,255,255,.3);margin-top:6px;letter-spacing:.3px;}
+.hero-visual{background:linear-gradient(180deg,#070a12 0%,#0e1829 60%,#1a2540 100%);padding:0;position:relative;overflow:hidden;border-bottom:3px solid #00695C;}
+.hero-visual svg{display:block;width:100%;height:auto;}
+.info-strip{display:flex;flex-wrap:wrap;background:#fff;border-bottom:2px solid #E2E8F4;}
+.info-cell{flex:1;min-width:150px;padding:12px 16px;border-right:1px solid #E2E8F4;display:flex;align-items:center;gap:10px;}
+.info-cell:last-child{border-right:none;}
+.info-icon{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+.info-label{font-size:10px;color:#7A88A8;text-transform:uppercase;letter-spacing:.5px;font-weight:700;}
+.info-value{font-size:16px;color:#0E1C42;font-weight:800;line-height:1.2;}
+.info-detail{font-size:11px;color:#3A4A6B;line-height:1.3;}
+.quote-strip{background:linear-gradient(135deg,#FFF8F0 0%,#FFF3DC 100%);border-bottom:2px solid #F5E6C8;padding:14px 28px;text-align:center;}
+.quote-strip-text{font-family:Georgia,serif;font-size:16px;font-style:italic;color:#5A4A3A;line-height:1.6;}
+.quote-strip-attr{font-size:11px;color:#7A88A8;font-weight:700;margin-top:4px;text-transform:uppercase;letter-spacing:.5px;}
+.intro-section{transition:max-height .35s ease,padding .35s ease,opacity .25s ease;overflow:hidden;}
+.intro-section.collapsed .intro-content{display:none;}
+.intro-collapsed-bar{display:none;align-items:center;gap:12px;padding:10px 28px;background:#FFF8F0;border-bottom:2px solid #F5E6C8;cursor:pointer;transition:background .15s;}
+.intro-collapsed-bar:hover{background:#FFF3DC;}
+.intro-section.collapsed .intro-collapsed-bar{display:flex;}
+.intro-collapsed-icon{font-size:18px;}
+.intro-collapsed-text{font-size:14px;color:#5A4A3A;font-weight:700;flex:1;}
+.intro-collapsed-toggle{font-size:12px;color:#00695C;font-weight:800;text-transform:uppercase;letter-spacing:.5px;}
+.intro-2col{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:20px 28px 4px;}
+.intro-card{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04);}
+.intro-card-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:2px solid;}
+.intro-card-head-icon{width:40px;height:40px;border-radius:50%;color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.intro-card-head-label{font-size:10px;color:#7A88A8;text-transform:uppercase;letter-spacing:.8px;font-weight:700;}
+.intro-card-head-title{font-size:18px;color:#0E1C42;font-weight:800;line-height:1.2;}
+.intro-card-body{padding:14px 18px;}
+.intro-card-body p{font-size:15px;color:#3A4A6B;line-height:1.65;margin-bottom:8px;}
+.intro-card-body p:last-child{margin-bottom:0;}
+.obj-line{display:flex;align-items:flex-start;gap:8px;font-size:15px;color:#0E1C42;line-height:1.55;margin-bottom:8px;}
+.obj-line:last-child{margin-bottom:0;}
+.obj-icon{flex-shrink:0;font-size:17px;}
+.theme-question .intro-card-head{background:#FFF3DC;border-color:#F5E6C8;}
+.theme-question .intro-card-head-icon{background:#F9A825;}
+.theme-objectives .intro-card-head{background:#E0F2F1;border-color:#B2DFDB;}
+.theme-objectives .intro-card-head-icon{background:#00695C;}
+.todays-path{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px 28px;flex-wrap:wrap;}
+.path-pill{display:inline-flex;align-items:center;gap:5px;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:700;color:#fff;white-space:nowrap;}
+.path-pill.p-warmup{background:#52B788;}
+.path-pill.p-words{background:#F9A825;color:#0E1C42;}
+.path-pill.p-reading{background:#00796B;}
+.path-pill.p-assign{background:#7B5EA7;}
+.path-arrow{font-size:16px;color:#B0B8CC;}
+.need-strip{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 28px 18px;}
+.need-strip-label{font-size:13px;color:#3A4A6B;font-weight:700;white-space:nowrap;}
+.need-chip{display:inline-flex;align-items:center;gap:5px;background:#E0F2F1;border:1.5px solid #B2DFDB;border-radius:20px;padding:5px 12px;font-size:13px;color:#0E1C42;font-weight:700;}
+.tab-bar{position:sticky;top:38px;z-index:100;background:#fff;border-bottom:3px solid #E2E8F4;display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;box-shadow:0 -4px 0 0 #0E1C42;}
+.tab-bar::-webkit-scrollbar{display:none;}
+.tab-btn{flex:1;min-width:130px;padding:12px 8px 11px;background:transparent;border:none;border-bottom:4px solid transparent;font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:#7A88A8;cursor:pointer;transition:all .2s;white-space:nowrap;line-height:1.3;text-align:center;}
+.tab-btn:hover{color:#0E1C42;background:#E0F2F1;}
+.tab-btn.active{color:#0E1C42;border-bottom-color:#00695C;background:#fff;}
+.tab-btn .tab-check{display:none;font-size:12px;color:#34B76F;margin-left:4px;font-weight:800;}
+.tab-btn.visited .tab-check{display:inline;}
+.tab-panel{display:none;padding:24px 28px 36px;}
+.tab-panel.active{display:block;}
 
-/* Intro strip */
-.intro-strip{background:#FFFDF8;border-radius:0 0 14px 14px;border:1px solid #DCC9A3;border-top:none;padding:20px 26px 18px;margin-bottom:24px;}
-.intro-strip h2{font-size:17px;color:#4A3B24;margin-bottom:8px;}
-.intro-strip p{font-size:14px;color:#5A4A3A;line-height:1.65;}
-.prompt-box{background:#FBF3E1;border-left:4px solid #B8863B;border-radius:0 8px 8px 0;padding:14px 18px;margin-top:14px;font-size:15px;color:#4A3B24;font-style:italic;font-weight:600;}
 
-/* CUPS card */
-.cups-card{background:#FFFDF8;border-radius:14px;border:1px solid #DCC9A3;border-left:6px solid #8B3A2E;padding:20px 24px;margin-bottom:24px;}
-.cups-card h3{font-size:17px;color:#4A3B24;margin-bottom:12px;}
-.cups-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px;}
-.cups-item{background:#FBF3E1;border:1px solid #E5D3AC;border-radius:10px;padding:12px 14px;}
-.cups-item h4{font-size:14px;color:#8B3A2E;margin-bottom:4px;display:flex;align-items:center;gap:6px;}
-.cups-item p{font-size:13px;color:#5A4A3A;line-height:1.5;}
-.cups-example{background:#F0E8D8;border-radius:8px;padding:10px 14px;font-size:13px;color:#4A3B24;line-height:1.6;}
-.cups-example .wrong{color:#8B3A2E;text-decoration:line-through;}
-.cups-example .right{color:#3A6B4A;font-weight:700;}
-@media(max-width:600px){.cups-grid{grid-template-columns:1fr;}}
 
-/* Progress bar */
-.progress-strip{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap;}
-.prog-step{flex:1;min-width:90px;background:#FFFDF8;border:2px solid #DCC9A3;border-radius:8px;padding:8px 10px;text-align:center;cursor:pointer;transition:all .2s;}
-.prog-step.active{border-color:#B8863B;background:#FBF3E1;}
-.prog-step.done{border-color:#3A6B4A;background:#EFF6F0;}
-.prog-step .ps-icon{font-size:18px;display:block;margin-bottom:2px;}
-.prog-step .ps-label{font-size:11px;color:#7A6A50;font-weight:600;}
-.prog-step.active .ps-label{color:#8B3A2E;}
-.prog-step.done .ps-label{color:#2D6A45;}
 
-/* Section cards */
-.section-card{background:#FFFDF8;border-radius:14px;border:1px solid #DCC9A3;margin-bottom:20px;overflow:hidden;}
-.section-head{padding:16px 20px;display:flex;align-items:center;gap:14px;cursor:pointer;user-select:none;}
-.section-head-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
-.section-head-text{flex:1;}
-.section-head-label{font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#8A7A5F;margin-bottom:2px;}
-.section-head-title{font-size:16px;font-weight:700;color:#4A3B24;}
-.section-head-week{font-size:12px;color:#8A7A5F;margin-top:1px;}
-.section-toggle{font-size:18px;color:#B8863B;transition:transform .2s;}
-.section-body{padding:0 20px 20px;display:none;}
-.section-body.open{display:block;}
 
-.scaffold-box{background:#FBF3E1;border:1px solid #E5D3AC;border-radius:8px;padding:14px 16px;margin-bottom:14px;}
-.scaffold-box h4{font-size:13px;font-weight:700;color:#4A3B24;margin-bottom:8px;}
-.scaffold-box p{font-size:13px;color:#5A4A3A;margin-bottom:6px;line-height:1.55;}
-.scaffold-box ul{font-size:13px;color:#5A4A3A;padding-left:18px;}
-.scaffold-box ul li{margin-bottom:4px;}
-.scaffold-example{background:#F0E8D8;border-radius:6px;padding:10px 14px;font-size:13px;color:#4A3B24;font-style:italic;margin-top:8px;line-height:1.55;}
 
-.word-count-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;}
-.word-count-label{font-size:12px;color:#8A7A5F;}
-.word-count-num{font-size:13px;color:#B8863B;font-weight:700;}
-.section-textarea{width:100%;min-height:150px;border:2px solid #DCC9A3;border-radius:8px;padding:14px;font-family:'Georgia',serif;font-size:15px;line-height:1.7;resize:vertical;transition:border-color .2s;background:#FFFDF8;color:#2C2416;}
-.section-textarea:focus{outline:none;border-color:#B8863B;}
-.section-textarea.has-content{border-color:#3A6B4A;}
-.char-hint{font-size:12px;color:#9C8B6E;margin-top:4px;}
 
-/* Reflection card */
-.reflect-card .section-head{background:#F3E5DE;}
-.reflect-card .section-head-icon{background:#E3C4B4;color:#8B3A2E;}
 
-/* Compile section */
-.compile-card{background:linear-gradient(135deg,#2C2416,#4A3B24);border-radius:14px;padding:24px;color:#fff;margin-bottom:24px;}
-.compile-card h3{font-size:18px;margin-bottom:8px;color:#F0C989;}
-.compile-card p{font-size:14px;color:rgba(255,255,255,.75);margin-bottom:16px;}
-.compile-actions{display:flex;gap:10px;flex-wrap:wrap;}
-.btn{padding:12px 20px;border-radius:8px;border:none;cursor:pointer;font-size:14px;font-weight:700;transition:opacity .2s;}
-.btn:hover{opacity:.88;}
-.btn-compile{background:#B8863B;color:#fff;}
-.btn-copy{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.3);}
-.btn-pdf{background:#8B3A2E;color:#fff;}
-.compiled-output{width:100%;min-height:220px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:14px;color:rgba(255,255,255,.92);font-family:'Georgia',serif;font-size:13px;line-height:1.7;resize:vertical;margin-top:14px;}
-.copy-msg{display:none;color:#F0C989;font-size:13px;margin-top:8px;font-weight:600;}
-.copy-msg.show{display:block;}
 
-/* Checklist */
-.checklist-card{background:#FFFDF8;border-radius:14px;border:1px solid #DCC9A3;padding:20px;margin-bottom:20px;}
-.checklist-card h3{font-size:16px;color:#4A3B24;margin-bottom:14px;}
-.check-item{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid #F0E8D8;cursor:pointer;}
-.check-item:last-child{border-bottom:none;}
-.check-box{width:22px;height:22px;border-radius:6px;border:2px solid #DCC9A3;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;transition:all .2s;margin-top:1px;}
-.check-item.done .check-box{background:#3A6B4A;border-color:#3A6B4A;color:#fff;}
-.check-text{font-size:14px;color:#4A3B24;line-height:1.5;}
 
-/* Footer */
-.footer{text-align:center;padding:20px;color:#8A7A5F;font-size:12px;}
-
+.activity{background:#fff;border:2px solid #E2E8F4;border-radius:18px;margin-bottom:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04);}
+.activity.bl-sage{border-left:6px solid #52B788;}
+.activity.bl-gold{border-left:6px solid #F9A825;}
+.activity.bl-teal{border-left:6px solid #00796B;}
+.activity.bl-plum{border-left:6px solid #7B5EA7;}
+.activity.bl-navy{border-left:6px solid #0E1C42;}
+.activity-head{display:flex;align-items:center;gap:12px;padding:14px 20px 14px 18px;border-bottom:1.5px solid #E2E8F4;}
+.activity-num{width:38px;height:38px;border-radius:14px;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.activity-title{font-size:19px;color:#0E1C42;font-weight:800;line-height:1.2;}
+.activity-sub{font-size:12px;color:#7A88A8;}
+.activity-body{padding:18px 22px;}
+.activity-body p{font-size:17px;color:#3A4A6B;line-height:1.75;margin-bottom:12px;}
+.activity-body p:last-child{margin-bottom:0;}
+.callout{border-radius:14px;padding:16px 18px;display:flex;align-items:flex-start;gap:12px;margin-bottom:14px;}
+.callout:last-child{margin-bottom:0;}
+.callout-icon{font-size:28px;flex-shrink:0;margin-top:2px;}
+.callout p{font-size:16px;color:#0E1C42;line-height:1.65;margin:0;}
+.callout-info{background:#E0F2F1;border:2px solid #B2DFDB;}
+.callout-think{background:#FFF3DC;border:2px solid #F5E6C8;}
+.callout-tip{background:#E8F5E9;border:2px solid #C8E6C9;}
+.callout-vocab{background:#F3E5F5;border:2px solid #E1BEE7;}
+.callout-submit{background:#FCE4EC;border:2px solid #F8BBD0;}
+.socratic-box{background:linear-gradient(135deg,#F3E5F5 0%,#EDE7F6 100%);border:2px solid #D1C4E9;border-radius:14px;padding:16px 18px;margin-bottom:14px;}
+.socratic-box:last-child{margin-bottom:0;}
+.socratic-label{font-size:12px;color:#7B5EA7;text-transform:uppercase;letter-spacing:.5px;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:6px;}
+.socratic-q{font-size:16px;color:#0E1C42;line-height:1.7;font-style:italic;margin-bottom:8px;}
+.socratic-q:last-child{margin-bottom:0;}
+.socratic-q strong{font-style:normal;color:#0E1C42;}
+.dol-model-sentence{background:#fff;border:1.5px solid #E2E8F4;border-left:4px solid #00695C;border-radius:10px;padding:14px 18px;font-family:Georgia,serif;font-size:17px;color:#0E1C42;line-height:1.7;margin-bottom:8px;cursor:default;}
+.dol-highlight-word{padding:2px 4px;border-radius:4px;cursor:pointer;transition:background .2s,color .2s;}
+.dol-highlight-word:hover{background:#E0F2F1;}
+.dol-highlight-word.tapped{background:#C8E6C9;color:#1B5E20;}
+.dol-explanation{font-size:14px;color:#00695C;font-style:italic;padding:6px 12px;min-height:28px;margin-bottom:10px;}
+.dol-fix-sentence{background:#FFF8E1;border:1.5px solid #FFE082;border-left:4px solid #F9A825;border-radius:10px;padding:14px 18px;font-family:Georgia,serif;font-size:17px;color:#0E1C42;line-height:1.7;margin-bottom:10px;}
+.dol-check-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 18px;background:linear-gradient(135deg,#7B5EA7,#9575CD);color:#fff;border:none;border-radius:20px;font-family:system-ui,sans-serif;font-size:14px;font-weight:700;cursor:pointer;margin-top:10px;transition:transform .15s;}
+.dol-check-btn:hover{transform:translateY(-2px);}
+.dol-answer{display:none;margin-top:10px;padding:12px 16px;background:#E8F5E9;border:2px solid #C8E6C9;border-left:4px solid #4CAF50;border-radius:10px;font-size:15px;color:#0E1C42;line-height:1.65;}
+.dol-answer.show{display:block;}
+.key-concept{background:#FFF3DC;border:2px solid #F5E6C8;border-radius:14px;padding:16px 18px;margin-bottom:14px;}
+.key-concept:last-child{margin-bottom:0;}
+.key-concept-label{font-size:12px;color:#A0650A;text-transform:uppercase;letter-spacing:.5px;font-weight:800;margin-bottom:8px;}
+.key-concept p{font-size:15px;color:#0E1C42;line-height:1.7;margin-bottom:6px;}
+.vocab-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0;}
+.rwm-box{background:#fff;border:2px solid #E2E8F4;border-radius:14px;overflow:hidden;margin-bottom:14px;}
+.rwm-header{background:linear-gradient(135deg,#0E1C42,#1A2D5A);color:#fff;padding:12px 18px;font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:.8px;}
+.rwm-sentence{background:linear-gradient(135deg,#FFF8F0 0%,#FFF3DC 100%);border-bottom:2px solid #F5E6C8;padding:16px 20px;font-family:Georgia,serif;font-size:17px;color:#0E1C42;line-height:1.7;font-style:italic;}
+.rwm-step{padding:14px 20px;border-bottom:1.5px solid #E2E8F4;}
+.rwm-step:last-child{border-bottom:none;}
+.rwm-step-label{display:flex;align-items:center;gap:8px;font-size:14px;color:#00695C;font-weight:800;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;}
+.rwm-step-text{font-size:15px;color:#3A4A6B;line-height:1.6;}
+.rwm-frame{background:#FAFBFF;border:1.5px dashed #F9A825;border-radius:8px;padding:10px 14px;margin-top:8px;font-family:Georgia,serif;font-size:15px;color:#A0650A;font-style:italic;}
+.tracker-card{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04);margin-bottom:22px;}
+.tracker-header{display:flex;align-items:center;gap:10px;padding:12px 20px;background:linear-gradient(135deg,#2C2416 0%,#4A3B24 100%);border-bottom:2px solid #6B5636;}
+.tracker-header-icon{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.2);color:#fff;font-size:18px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.tracker-header-label{font-size:10px;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.8px;font-weight:700;}
+.tracker-header-title{font-size:17px;color:#fff;font-weight:800;line-height:1.2;}
+.scene-wrap{width:100%;position:relative;height:210px;overflow:hidden;border-bottom:3px solid #6B5636;background:linear-gradient(180deg,#2C2416 0%,#3a3050 55%,#1a2540 100%);user-select:none;}
+.cloud{position:absolute;background:rgba(255,255,255,.12);border-radius:50%;filter:blur(2px);}
+.path-svg{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;}
+.tree,.house,.flower,.landmark{position:absolute;pointer-events:none;z-index:1;filter:drop-shadow(0 2px 2px rgba(0,0,0,.15));}
+.flower{filter:none;font-size:12px;z-index:2;}
+.node{position:absolute;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;z-index:5;border:3px solid #f5f0e6;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.18),inset 0 -2px 0 rgba(0,0,0,.05);}
+.node.done{background:#8B3A2E;border-color:#B8863B;box-shadow:0 0 0 2px #8B3A2E,0 2px 8px rgba(139,58,46,.45);color:#fff;}
+.node.active{background:#B8863B;border-color:#FFF3DC;box-shadow:0 0 0 3px #B8863B,0 0 14px rgba(184,134,59,.5);transform:scale(1.15);color:#2C2416;}
+.node.upcoming{opacity:.55;}
+.char-token{position:absolute;font-size:26px;z-index:20;pointer-events:none;filter:drop-shadow(0 3px 5px rgba(0,0,0,.3));animation:hop 2s ease-in-out infinite;}
+@keyframes hop{0%,100%{transform:translateY(0) rotate(-3deg);}50%{transform:translateY(-5px) rotate(3deg);}}
+.title-plaque{position:absolute;top:8px;left:50%;transform:translateX(-50%);background:rgba(253,248,240,.92);border:2px solid #B8863B;border-radius:8px;padding:3px 18px 4px;z-index:15;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.1);white-space:nowrap;}
+.title-plaque h1{font-family:Georgia,serif;font-size:14px;font-weight:700;color:#4A3B24;line-height:1.2;}
+.title-plaque h1 em{color:#8B3A2E;font-style:italic;}
+.tracker-chapter-label{text-align:center;padding:10px 16px;font-size:13px;color:#7A88A8;font-weight:600;background:#FAFBFF;border-top:1px solid #E2E8F4;}
+.tracker-chapter-label strong{color:#8B3A2E;}
+.open-book-wrap{position:relative;margin-bottom:22px;padding:10px 6px 6px;}
+.open-book-cover{position:absolute;top:0;left:2px;right:2px;bottom:0;background:linear-gradient(145deg,#2C2416,#4A3B24,#6B5636);border-radius:6px 20px 20px 6px;box-shadow:0 4px 20px rgba(74,59,36,.25);}
+.open-book-spine{position:absolute;top:0;left:50%;transform:translateX(-50%);width:22px;height:100%;background:linear-gradient(90deg,#1C1710,#2C2416,#1C1710);border-radius:4px;z-index:1;box-shadow:inset 0 0 6px rgba(0,0,0,.2);}
+.open-book-pages-3{position:absolute;top:3px;left:14px;right:14px;bottom:3px;background:#E8E0D4;border-radius:3px 12px 12px 3px;z-index:2;}
+.open-book-pages-2{position:absolute;top:5px;left:16px;right:16px;bottom:4px;background:#F0E8DC;border-radius:3px 10px 10px 3px;z-index:3;}
+.open-book-pages-1{position:absolute;top:7px;left:18px;right:18px;bottom:5px;background:#F5EEE4;border-radius:3px 8px 8px 3px;z-index:4;}
+.open-book{position:relative;background:linear-gradient(170deg,#FFFDF8 0%,#FFF8F0 40%,#FFFDF8 100%);border:none;border-radius:3px 6px 6px 3px;padding:0;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;min-height:160px;z-index:5;box-shadow:0 1px 4px rgba(0,0,0,.06);}
+.open-book::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:24px;height:100%;background:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.04) 20%,rgba(0,0,0,.07) 40%,rgba(90,70,50,.10) 50%,rgba(0,0,0,.07) 60%,rgba(0,0,0,.04) 80%,transparent 100%);z-index:6;pointer-events:none;}
+.open-book::after{content:'';position:absolute;top:8px;bottom:8px;right:0;width:4px;background:repeating-linear-gradient(180deg,transparent 0px,transparent 3px,rgba(200,185,165,.3) 3px,rgba(200,185,165,.3) 4px);border-radius:0 4px 4px 0;z-index:6;pointer-events:none;}
+.open-book-left{display:flex;align-items:center;justify-content:center;padding:24px;opacity:.3;position:relative;}
+.open-book-left::before{content:'';position:absolute;top:8px;bottom:8px;left:0;width:4px;background:repeating-linear-gradient(180deg,transparent 0px,transparent 3px,rgba(200,185,165,.3) 3px,rgba(200,185,165,.3) 4px);border-radius:4px 0 0 4px;}
+.open-book-left-deco{font-size:48px;filter:grayscale(30%);}
+.open-book-right{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:24px 28px 24px 20px;}
+.open-book-title{font-family:Georgia,serif;font-size:22px;font-weight:700;color:#0E1C42;margin-bottom:4px;}
+.open-book-title em{color:#00695C;}
+.open-book-chapter{font-family:Georgia,serif;font-size:16px;color:#5A4A3A;font-style:italic;margin-bottom:14px;}
+.open-book-prompt{font-size:14px;color:#7A88A8;font-weight:600;}
+.pause-columns{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0;}
+.pause-col{display:flex;flex-direction:column;gap:10px;}
+@media(max-width:620px){.pause-columns{grid-template-columns:1fr;}}
+.storymap-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0;}
+.storymap-card{background:#fff;border:2px solid #E2E8F4;border-radius:14px;padding:14px 16px;}
+.storymap-card-label{font-size:12px;color:#8B3A2E;text-transform:uppercase;letter-spacing:.5px;font-weight:800;margin-bottom:6px;display:flex;align-items:center;gap:6px;}
+.storymap-card p{font-size:14px;color:#3A4A6B;line-height:1.55;}
+@media(max-width:620px){.storymap-grid{grid-template-columns:1fr;}}
+.q-block{background:#FAFBFF;border:2px solid #E2E8F4;border-radius:14px;padding:14px 18px;margin-bottom:12px;}
+.q-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#00695C;color:#fff;font-weight:800;font-size:14px;margin-right:8px;vertical-align:middle;}
+.q-text{font-size:16px;color:#0E1C42;line-height:1.65;margin-bottom:4px;}
+.textbox-prompt{background:linear-gradient(135deg,#00695C,#00796B);color:#fff;font-size:14px;font-weight:700;padding:10px 16px;border-radius:10px 10px 0 0;margin-top:10px;line-height:1.5;}
+.journal-box{width:100%;min-height:70px;padding:12px 14px;border:2px solid #E2E8F4;border-radius:0 0 12px 12px;font-family:system-ui,sans-serif;font-size:15px;color:#0E1C42;line-height:1.6;resize:vertical;background:#FAFBFF;transition:border-color .2s,box-shadow .2s;}
+.journal-box:focus{outline:none;border-color:#00695C;box-shadow:0 0 0 3px rgba(0,105,92,.15);background:#fff;}
+.journal-box::placeholder{color:#B0B8CC;font-style:italic;}
+.journal-label{font-size:12px;color:#7A88A8;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-top:12px;display:flex;align-items:center;gap:6px;}
+.journal-label .saved-dot{width:8px;height:8px;border-radius:50%;background:#B0B8CC;transition:background .3s;}
+.journal-label .saved-dot.saved{background:#34B76F;}
+.swyk{background:linear-gradient(135deg,#FFF8F0 0%,#FFF3DC 100%);border:2px solid #F5E6C8;border-left:6px solid #F9A825;border-radius:14px;padding:16px 18px;margin-top:16px;}
+.swyk-label{font-size:12px;color:#F9A825;text-transform:uppercase;letter-spacing:.8px;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:6px;}
+.swyk-prompt{font-size:15px;color:#0E1C42;line-height:1.6;margin-bottom:8px;}
+.fillin-game{margin:14px 0;}
+.fillin-item{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#fff;border:2px solid #E2E8F4;border-radius:12px;margin-bottom:10px;font-size:16px;color:#0E1C42;flex-wrap:wrap;}
+.fillin-input{display:inline-block;width:120px;padding:4px 10px;border:2px dashed #7B5EA7;border-radius:8px;font-family:Georgia,serif;font-size:15px;font-weight:700;color:#7B5EA7;text-align:center;background:#FAFBFF;outline:none;transition:border-color .2s,background .2s;}
+.fillin-input:focus{border-color:#00695C;background:#fff;}
+.fillin-input.correct{border-color:#4CAF50;background:#E8F5E9;color:#1B5E20;border-style:solid;}
+.fillin-input.wrong{border-color:#E57373;background:#FFEBEE;animation:shake .4s ease;}
+.fillin-check-btn{display:block;margin:14px auto 0;padding:10px 24px;background:linear-gradient(135deg,#7B5EA7,#9575CD);color:#fff;border:none;border-radius:24px;font-family:system-ui,sans-serif;font-size:15px;font-weight:800;cursor:pointer;transition:transform .2s;}
+.fillin-check-btn:hover{transform:translateY(-2px);}
+.fillin-feedback{text-align:center;padding:10px;font-size:15px;font-weight:700;color:#4CAF50;display:none;}
+.fillin-feedback.show{display:block;}
+.sort-chip{display:inline-flex;align-items:center;padding:8px 16px;background:#fff;border:2px solid #E2E8F4;border-radius:24px;font-size:15px;font-weight:700;color:#0E1C42;cursor:pointer;user-select:none;transition:transform .15s,box-shadow .15s,background .2s,border-color .2s;}
+.sort-chip:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(14,28,66,.12);}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.gathered-card{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04);margin-top:22px;}
+.gathered-header{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,#0E1C42,#1A2D5A);padding:16px 22px;border-bottom:2px solid rgba(0,137,123,.25);}
+.gathered-header-icon{font-size:28px;line-height:1;}
+.gathered-header-label{font-size:11px;color:#00897B;font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:2px;}
+.gathered-header-title{font-family:Georgia,serif;font-size:20px;color:#fff;font-weight:700;}
+.gathered-body{padding:18px 22px 20px;}
+.gathered-intro{font-size:15px;color:#3A4A6B;margin-bottom:14px;line-height:1.55;}
+.gathered-output{width:100%;min-height:300px;padding:16px 18px;border:2px solid #E2E8F4;border-radius:12px;font-family:system-ui,sans-serif;font-size:14px;color:#0E1C42;line-height:1.65;background:#FAFBFF;resize:vertical;white-space:pre-wrap;}
+.gathered-actions{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap;}
+.gathered-btn{flex:1;min-width:200px;display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border:none;border-radius:14px;font-family:system-ui,sans-serif;font-size:15px;font-weight:800;cursor:pointer;transition:transform .2s,box-shadow .2s;}
+.gathered-btn:hover{transform:translateY(-2px);}
+.gathered-btn-copy{background:linear-gradient(135deg,#00695C,#00897B);color:#fff;box-shadow:0 4px 14px rgba(0,105,92,.25);}
+.gathered-btn-pdf{background:linear-gradient(135deg,#0E1C42,#1A2D5A);color:#fff;border:2px solid #00695C;box-shadow:0 4px 14px rgba(14,28,66,.25);}
+.gathered-copied{text-align:center;font-size:14px;font-weight:700;color:#4CAF50;margin-top:8px;display:none;}
+.gathered-copied.show{display:block;}
+.turn-in-card{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04);margin-top:18px;}
+.turn-in-header{display:flex;align-items:center;gap:14px;background:#E0F2F1;padding:18px 22px;border-bottom:2px solid #B2DFDB;}
+.turn-in-header-icon{font-size:36px;line-height:1;flex-shrink:0;}
+.turn-in-header-label{font-size:11px;color:#00695C;font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:3px;}
+.turn-in-header-title{font-family:Georgia,serif;font-size:22px;color:#0E1C42;font-weight:700;line-height:1.15;}
+.turn-in-body{padding:18px 22px 20px;}
+.turn-in-intro{font-size:15px;color:#3A4A6B;margin-bottom:16px;line-height:1.55;}
+.turn-in-checklist{display:flex;flex-direction:column;gap:10px;}
+.turn-in-item{display:flex;align-items:center;gap:14px;padding:12px 16px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:12px;cursor:pointer;transition:background .2s,border-color .2s;}
+.turn-in-item:hover{background:#E0F2F1;border-color:#B2DFDB;}
+.turn-in-item.checked{background:#E8F5E9;border-color:#C8E6C9;}
+.turn-in-item .turn-in-check{width:26px;height:26px;border-radius:8px;border:2px solid #B2DFDB;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px;line-height:1;transition:background .2s,border-color .2s;}
+.turn-in-item.checked .turn-in-check{background:#4CAF50;border-color:#4CAF50;color:#fff;}
+.turn-in-item-text{font-size:15px;color:#0E1C42;font-weight:600;line-height:1.55;flex:1;}
+.turn-in-item.checked .turn-in-item-text{color:#3A4A6B;}
+.tab-next-wrap{text-align:center;padding:24px 0 8px;}
+.tab-transition-voice{font-family:Georgia,serif;font-size:15px;font-style:italic;color:#5A4A3A;margin-bottom:12px;line-height:1.6;}
+.tab-next-btn{display:inline-flex;align-items:center;gap:8px;padding:13px 30px;background:linear-gradient(135deg,#00695C,#00897B);color:#fff;border:none;border-radius:28px;font-family:system-ui,sans-serif;font-size:16px;font-weight:800;cursor:pointer;box-shadow:0 4px 16px rgba(0,105,92,.3);transition:transform .2s,box-shadow .2s;}
+.tab-next-btn:hover{transform:translateY(-2px);box-shadow:0 6px 22px rgba(0,105,92,.4);}
+.back-to-top{position:fixed;bottom:28px;right:28px;height:44px;padding:0 18px 0 14px;border-radius:22px;background:linear-gradient(135deg,#00695C,#00897B);color:#fff;border:2px solid #F9A825;font-size:14px;font-weight:800;font-family:system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 18px rgba(0,105,92,.35);display:flex;align-items:center;gap:6px;opacity:0;visibility:hidden;transform:translateY(20px);transition:opacity .3s,visibility .3s,transform .3s,box-shadow .2s;z-index:500;letter-spacing:.3px;}
+.back-to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.back-to-top:hover{box-shadow:0 6px 24px rgba(0,105,92,.5);transform:translateY(-3px);}
+.download-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 24px;background:linear-gradient(135deg,#0E1C42,#1A2D5A);color:#fff;border:2px solid #00695C;border-radius:16px;font-family:system-ui,sans-serif;font-size:17px;font-weight:800;cursor:pointer;margin-top:18px;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 16px rgba(14,28,66,.25);}
+.download-btn:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(14,28,66,.35);}
+.download-btn-sub{font-size:13px;color:#5A6478;font-weight:600;text-align:center;margin-top:6px;}
 #confettiCanvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:10000;}
-
-/* Colors per section */
-.s-opening .section-head{background:#FBF3E1;}.s-opening .section-head-icon{background:#E5D3AC;color:#4A3B24;}
-.s-conflict .section-head{background:#F3E5DE;}.s-conflict .section-head-icon{background:#E3C4B4;color:#8B3A2E;}
-.s-revised .section-head{background:#EFF6F0;}.s-revised .section-head-icon{background:#C6E0CB;color:#2D6A45;}
-.s-final .section-head{background:#FBF3E1;}.s-final .section-head-icon{background:#B8863B;color:#fff;}
-.s-reflect .section-head{background:#F3E5DE;}.s-reflect .section-head-icon{background:#E3C4B4;color:#8B3A2E;}
-
-@media(max-width:600px){
-  .header-badge{margin-left:0;}
+.footer{background:#0E1C42;border-top:4px solid #00695C;padding:18px 28px;text-align:center;}
+.footer-main{font-size:14px;color:#fff;margin-bottom:4px;}
+.footer-main span{color:#00897B;font-weight:700;}
+.footer-sub{font-size:12px;color:rgba(255,255,255,.5);margin-bottom:2px;}
+.footer-copy{font-size:11px;color:rgba(255,255,255,.3);}
+@media(max-width:620px){
+  .intro-2col{grid-template-columns:1fr;}
+  .vocab-grid{grid-template-columns:1fr;}
+  .header-title{font-size:22px;}
+  .tab-btn{min-width:100px;font-size:11px;padding:10px 6px 9px;}
+  .todays-path{gap:4px;}
+  .path-pill{font-size:11px;padding:5px 10px;}
+  .pause-columns{grid-template-columns:1fr;}
+  .storymap-grid{grid-template-columns:1fr;}
 }
 /* ═══ VIDEO PLACEHOLDER ═══ */
 .video-placeholder-wrap {
@@ -159,9 +315,410 @@ body{font-family:'Georgia',serif;background:#F5EFE3;color:#2C2416;line-height:1.
   background: rgba(0,0,0,0.25); border-radius: 6px; border-left: 3px solid #00897B;
 }
 </style>
+<script type="application/json" id="oao-lesson">{"grade": 5, "subject": "ela", "book": "bridge", "week": 17, "day": 4, "bookTitle": "The Writer’s Bridge", "chapters": "Ms. Birchum’s Story"}</script>
+<script type="application/json" id="oao-data">{
+ "readnow": {
+  "text": "Read Ms. Birchum’s whole story. It’s on this page.",
+  "step": "Read the whole story"
+ },
+ "listen": {
+  "warmup": {
+   "text": "Today, you finish. I get a funny feeling when I finish a story. I’m happy, and I miss everybody in it. You’ll read Ms. Birchum’s all the way through, and then it’s your turn. Fix one sentence, and pick your last lens."
+  },
+  "words": {
+   "text": "I sent my friend a note. After we eat my dog will do a trick. He wrote back, you’re going to eat your dog? No! I forgot one comma. After we eat, comma, my dog will do a trick. Please check your commas. My dog would really appreciate it."
+  },
+  "reading": {
+   "text": "Read the whole story in one go. Find the exact word where you could breathe again. Then think about this week. You kept going, even when you didn’t know what came next. That’s perseverance. Pick the moment that shows it best."
+  },
+  "assignment": {
+   "text": "You just need an ending and a name. Get them through the trouble, and then stop. No soup! Read it out loud from the top, and fix what trips you. Then give it to someone you love. You’re a writer. I knew it back in week one."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A good ending makes the whole story feel finished."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Somebody’s out of breath, and so are the commas."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the word parts.",
+    "Read the clue.",
+    "Tap the word.",
+    "Finish the sentence out loud."
+   ],
+   "why": "You can say what you wrote with just the right words."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all four words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These are the words for the very last steps."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the sentence.",
+    "Find the mistake.",
+    "Tap how you’d fix it."
+   ],
+   "why": "You’ll do this to your own story in a few minutes."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the four checks.",
+    "Tap the right spelling.",
+    "Check the words in your own story."
+   ],
+   "why": "Your reader should think about the story and not the spelling."
+  },
+  {
+   "match": "Today’s Passage",
+   "do": [
+    "Read the introduction.",
+    "Read the whole story two times.",
+    "Answer the Pause & Think questions out loud.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Story Thinking",
+   "do": [
+    "Read the whole story first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, think about all three weeks."
+   ],
+   "why": "You’re thinking about what stories are for."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your ending, fix your story and add a title.",
+    "Tap the three check lines."
+   ],
+   "why": "This is the one that counts."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "resolution",
+   "meaning": "the part of a story where the trouble gets worked out"
+  },
+  {
+   "word": "publish",
+   "meaning": "to share your writing with other people"
+  }
+ ],
+ "virtue": {
+  "name": "perseverance",
+  "kind": "best",
+  "title": "Perseverance this week",
+  "intro": "You’ve watched for perseverance all week. Here are three moments. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Nathaniel keeps his promise, all the way from the cold wall to the warm print shop."
+   },
+   {
+    "t": "Ms. Birchum takes apart a sentence that was fine, and she makes it better."
+   },
+   {
+    "t": "You wrote a whole story in four lessons, and you didn’t stop."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "shelf",
+  "icon": "📚",
+  "unit": [
+   "book",
+   "books"
+  ],
+  "allDone": "That’s all of today’s books.",
+  "aria": "Two empty shelves in an old library, with a candle. Each right answer puts one book back. When all 24 are in place, the candle is lit.",
+  "title": "Fill the Shelf",
+  "sub": "This week’s word game · the last 6 books",
+  "after": "Spelling",
+  "total": 24,
+  "look": "There’s only a little room left on the bottom shelf. Somebody’s going to light that candle.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next book."
+   ],
+   "why": "You’ll need words like these to tell your story."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "If you’ve done all four days, the shelves are full, and the candle’s lit. Pull up a chair!",
+  "items": [
+   {
+    "show": "She _ her hands on her apron.",
+    "full": "wiped",
+    "opts": [
+     "wipped",
+     "wiped"
+    ],
+    "a": 1,
+    "yes": "Wipe ends in a silent e. Drop it, and add -ed.",
+    "no": {
+     "0": "Wipe has a silent e. Do you double, or do you drop?"
+    }
+   },
+   {
+    "show": "He was _ to hold on.",
+    "full": "struggling",
+    "opts": [
+     "struggling",
+     "struggleing"
+    ],
+    "a": 0,
+    "yes": "Struggle ends in a silent e, so the e drops.",
+    "no": {
+     "1": "Struggle ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "The crowd _ when the ship came in.",
+    "full": "cheered",
+    "opts": [
+     "cheerred",
+     "cheered"
+    ],
+    "a": 1,
+    "yes": "Cheer has two vowels together, so you just add -ed.",
+    "no": {
+     "0": "Cheer has two e’s in the middle. Do you double after two vowels?"
+    }
+   },
+   {
+    "show": "The rain _ just in time.",
+    "full": "stopped",
+    "opts": [
+     "stopped",
+     "stoped"
+    ],
+    "a": 0,
+    "yes": "Stop is short, so the p doubles.",
+    "no": {
+     "1": "Stop has one vowel and one consonant at the end. What’s the rule?"
+    }
+   },
+   {
+    "show": "I _ for an hour.",
+    "full": "studied",
+    "opts": [
+     "studyed",
+     "studied"
+    ],
+    "a": 1,
+    "yes": "Study ends in a consonant and y, so the y changes to i.",
+    "no": {
+     "0": "What does the y turn into?"
+    }
+   },
+   {
+    "show": "We’re _ our stories today!",
+    "full": "publishing",
+    "opts": [
+     "publishing",
+     "publisshing"
+    ],
+    "a": 0,
+    "yes": "Just add -ing. And yes, you are!",
+    "no": {
+     "1": "Publish already ends in two consonants. Do you need another s?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/spitzweg-bookworm.jpg",
+  "title": "The Bookworm",
+  "alt": "A funny painting of an old man at the top of a tall library ladder. He’s got an open book in each hand, another one under his arm, and another one between his knees.",
+  "look": "Carl Spitzweg painted this in Germany around 1850. This man has forgotten where he is. He’s got a book in each hand, one under his arm and one between his knees, and he’s still reading. Somebody had to write every one of those. Which shelf would you put yours on?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Carl Spitzweg",
+  "date": "about 1850",
+  "license": "Public domain (Museum Georg Schäfer, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_%22The_Bookworm%22.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex finds the ending",
+   "doc": "Old Bess let out a long, warm breath, right in his face.\n\nThen the cannon went off and they went to Buffalo and Ned ate supper and went to bed. The end.",
+   "moves": [
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Is this the ending, or is it the soup?",
+     "find": "Ned ate supper and went to bed. The end."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "It’s the soup. I’ll take it out.",
+     "find": " and they went to Buffalo and Ned ate supper and went to bed. The end."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What did you want to find out the whole time?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "If the captain’s going to be mad. And if Ned loses his job."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then let us see that. What does the captain do?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He looks at the stone. And he doesn’t say sorry, because he wouldn’t.",
+     "find": "Then the cannon went off",
+     "text": ". Nobody on the boat looked up. Captain Pratt picked the stone out of the mud and turned it over in his fingers.\n“Walk her slow,” he said"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He’d never say sorry, but he just did. What about Ned?",
+     "find": "“Walk her slow,” he said"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He was scared to talk at the beginning. Now he isn’t.",
+     "find": "“Walk her slow,” he said",
+     "text": ".\n“Yes, sir,” said Ned. “I was going to.”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "He’s different! I can hear it. Now it needs a name."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "What about The Stone?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s small, and it’s the whole story. I love it. Put it at the top."
+    }
+   ],
+   "end": "Now it’s your turn. Get them through it, and then stop.",
+   "ask": {
+    "who": "writer",
+    "q": "How is your character different at the end?",
+    "opts": [
+     {
+      "t": "Braver",
+      "reply": "Good. Have them do one small thing that they couldn’t do at the beginning."
+     },
+     {
+      "t": "Sadder, but wiser",
+      "reply": "Good. Let them look at something from the first page in a new way."
+     },
+     {
+      "t": "They’re home",
+      "reply": "Good. What do they notice now that they never noticed before?"
+     },
+     {
+      "t": "I don’t think they changed",
+      "reply": "Then maybe someone else did. Who sees them in a new way?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is the ending?",
+    "opts": [
+     {
+      "t": "Then she took off her boots and had some soup.",
+      "ok": false,
+      "why": "It’s the soup! What did we really want to know?"
+     },
+     {
+      "t": "Grandmother’s eyes opened. “You’re all wet,” she said.",
+      "ok": true,
+      "why": "We know that she’s going to be all right, and we know that she loves her. Stop there."
+     },
+     {
+      "t": "The snow was twelve inches deep.",
+      "ok": false,
+      "why": "That’s good for the middle. How do we know if Grandmother’s okay?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished story",
+   "items": [
+    "My story has an ending, and it has a title.",
+    "My character, or someone near them, has changed.",
+    "I read the whole thing out loud and fixed what I heard."
+   ],
+   "next": "You wrote a story! Next week, you’ll start a new book, and it has a very unusual narrator.",
+   "min": 160
+  },
+  "carry": [
+   {
+    "lid": "17.3",
+    "title": "My story so far"
+   }
+  ],
+  "fill": true
+ }
+}</script>
 </head>
 <body>
+
 <canvas id="confettiCanvas"></canvas>
+<button class="back-to-top" id="backToTop" type="button">&#9650; Back to Top</button>
+<span id="pageTop" aria-hidden="true" style="position:absolute;top:0;left:0;width:1px;height:1px;"></span>
+
 <div class="page-wrap">
 
 <!-- ═══════════════════════════════════════════════════════════════════════
@@ -367,14 +924,78 @@ body{font-family:'Georgia',serif;background:#F5EFE3;color:#2C2416;line-height:1.
 <!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
 
 
-<div class="header">
-  <div class="header-logo"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy"></div>
-  <div>
-    <div class="header-org">Optima Academy Online &mdash; 5th Grade ELA</div>
-    <div class="header-title">Historical Fiction Story: <em>Final Edit &amp; Publish</em></div>
-  </div>
-  <div class="header-badge"><span>&#x1FAB6;</span><span>Week 17 &middot; Final Story</span></div>
+<div class="progress-wrap">
+  <span class="progress-label">Lesson Progress</span>
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+  <span class="progress-pct" id="progressPct">0%</span>
 </div>
+
+<div class="header">
+  <div class="header-brand">
+    <div class="header-logo">
+      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" />
+    </div>
+    <div>
+      <div class="header-org">Optima Academy Online</div>
+      <div class="header-sub">An Education Experience Company</div>
+    </div>
+  </div>
+  <div class="header-title"><em>The Writer's Bridge</em> &mdash; Edit &amp; Publish</div>
+  <div class="header-badge">
+    <span class="header-badge-icon">&#x1FAB6;</span>
+    <span class="header-badge-text">Lesson 17.4</span>
+  </div>
+</div>
+
+<div class="hero-visual">
+<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dawnSky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1420"/>
+      <stop offset="45%" stop-color="#3a3050"/>
+      <stop offset="100%" stop-color="#6B5636"/>
+    </linearGradient>
+    <radialGradient id="dawnGlow3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F9A825" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F9A825" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="920" height="260" fill="url(#dawnSky3)"/>
+  <circle cx="150" cy="34" r="1.5" fill="#fff" opacity="0.5"><animate attributeName="opacity" values="0.5;0.1;0.5" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="330" cy="26" r="1" fill="#fff" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="5s" repeatCount="indefinite"/></circle>
+  <ellipse cx="820" cy="70" rx="46" ry="46" fill="url(#dawnGlow3)"><animate attributeName="rx" values="46;58;46" dur="6s" repeatCount="indefinite"/></ellipse>
+  <circle cx="820" cy="70" r="20" fill="#F9A825" opacity="0.8"/>
+  <rect x="0" y="190" width="920" height="70" fill="#2C2416"/>
+  <rect x="0" y="185" width="920" height="8" fill="#4A3B24"/>
+  <g transform="translate(300,130)">
+    <rect x="-56" y="20" width="112" height="66" rx="4" fill="#4A3B24"/>
+    <rect x="-48" y="12" width="96" height="14" rx="3" fill="#6B5636"/>
+    <rect x="-40" y="34" width="80" height="4" fill="#2C2416" opacity="0.6"/>
+    <rect x="-40" y="44" width="80" height="4" fill="#2C2416" opacity="0.6"/>
+    <rect x="-40" y="54" width="55" height="4" fill="#8B3A2E" opacity="0.7">
+      <animate attributeName="width" values="55;70;55" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(30,4)">
+      <path d="M0,10 C4,-2 14,-8 22,-14 C14,-6 8,2 4,16 Z" fill="#F5EEE4" stroke="#B8863B" stroke-width="1.2"/>
+    </g>
+  </g>
+  <g transform="translate(560,150)" opacity="0.9">
+    <ellipse cx="0" cy="34" rx="16" ry="7" fill="#1C1710"/>
+    <rect x="-5" y="4" width="10" height="32" fill="#3a2f22"/>
+    <circle cx="0" cy="-14" r="42" fill="url(#dawnGlow3)"/>
+    <ellipse cx="0" cy="-2" rx="3" ry="7" fill="#F9A825"><animate attributeName="ry" values="7;3;7" dur="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0.3;0.9" dur="2.5s" repeatCount="indefinite"/></ellipse>
+  </g>
+  <g transform="translate(700,60)" opacity="0.7">
+    <path d="M0,0 Q30,-10 60,4" stroke="#B8863B" stroke-width="2" fill="none">
+      <animateTransform attributeName="transform" type="translate" values="0,0;16,-6;0,0" dur="7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <rect x="760" y="205" width="70" height="14" fill="#8B3A2E"/>
+  <rect x="766" y="191" width="58" height="14" fill="#4A3B24"/>
+  <rect x="772" y="177" width="46" height="14" fill="#B8863B"/>
+</svg>
+</div>
+
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
   <span class="standards-toggle-label">Standards Alignment</span>
@@ -393,243 +1014,544 @@ body{font-family:'Georgia',serif;background:#F5EFE3;color:#2C2416;line-height:1.
   </div>
 </div>
 
-
-<div class="intro-strip">
-  <h2>Time to Publish Your Story</h2>
-  <p>You&rsquo;ve been building this historical fiction story all week &mdash; opening, conflict, dialogue, and a revision pass. This page is where you edit for conventions (Capitalization, Usage, Punctuation, Spelling) and publish your complete story.</p>
-  <div class="prompt-box">&#x1FAB6; Read every sentence aloud one more time. Fix what you hear, then compile your finished story below.</div>
-</div>
-
-<!-- CUPS MINI-LESSON -->
-<div class="cups-card">
-  <h3>&#x1F50D; Editing Checklist: CUPS</h3>
-  <div class="cups-grid">
-    <div class="cups-item">
-      <h4>&#x1F520; Capitalization</h4>
-      <p>Every sentence starts with a capital letter. Proper nouns (character names, place names) are capitalized too.</p>
-    </div>
-    <div class="cups-item">
-      <h4>&#x270D;&#xFE0F; Usage</h4>
-      <p>Subjects and verbs agree. Verb tense stays consistent (don&rsquo;t slip between past and present).</p>
-    </div>
-    <div class="cups-item">
-      <h4>&#x2753; Punctuation</h4>
-      <p>Sentences end with the right punctuation. Dialogue has quotation marks and correct end punctuation inside them.</p>
-    </div>
-    <div class="cups-item">
-      <h4>&#x1F4D6; Spelling</h4>
-      <p>Watch suffix spelling changes on narrative verbs: drop-e (hope &rarr; hoping), double-consonant (run &rarr; running), y-to-i (carry &rarr; carried).</p>
-    </div>
+<div class="info-strip">
+  <div class="info-cell">
+    <div class="info-icon" style="background:#EEF4FF;">📅</div>
+    <div><div class="info-label">Week</div><div class="info-value">Week 17</div><div class="info-detail">Lesson 17.4 of 4</div></div>
   </div>
-  <div class="cups-example">
-    <span class="wrong">the soldier stoped and lisened.</span> &rarr; <span class="right">The soldier stopped and listened.</span> (capitalization + double-consonant spelling)<br><br>
-    <span class="wrong">She said "wait for me</span> &rarr; <span class="right">She said, &ldquo;Wait for me!&rdquo;</span> (comma before quote, capital inside quote, closing punctuation and quotation mark)
+  <div class="info-cell">
+    <div class="info-icon" style="background:#FFF8E1;">📖</div>
+    <div><div class="info-label">Reading</div><div class="info-value">Ms. Birchum’s Story</div><div class="info-detail">All of it, on this page</div></div>
+  </div>
+  <div class="info-cell">
+    <div class="info-icon" style="background:#F3E5F5;">✏️</div>
+    <div><div class="info-label">Grammar</div><div class="info-value">Complex Sentences</div><div class="info-detail">Two parts and a joining word</div></div>
+  </div>
+  <div class="info-cell">
+    <div class="info-icon" style="background:#E0F2F1;">🔠</div>
+    <div><div class="info-label">Spelling</div><div class="info-value">-ed and -ing</div><div class="info-detail">What changes and what doesn’t</div></div>
   </div>
 </div>
 
-<div class="progress-strip" id="progressStrip">
-  <div class="prog-step" id="ps-opening" onclick="scrollToCard('opening')"><span class="ps-icon">&#x1FAB6;</span><span class="ps-label">Opening</span></div>
-  <div class="prog-step" id="ps-conflict" onclick="scrollToCard('conflict')"><span class="ps-icon">&#x2694;&#xFE0F;</span><span class="ps-label">Conflict &amp; Dialogue</span></div>
-  <div class="prog-step" id="ps-revised" onclick="scrollToCard('revised')"><span class="ps-icon">&#x270F;&#xFE0F;</span><span class="ps-label">Revised Section</span></div>
-  <div class="prog-step" id="ps-final" onclick="scrollToCard('final')"><span class="ps-icon">&#x1F4D6;</span><span class="ps-label">Edited Final Story</span></div>
-  <div class="prog-step" id="ps-reflect" onclick="scrollToCard('reflect')"><span class="ps-icon">&#x1F4AD;</span><span class="ps-label">Reflection</span></div>
+<div class="quote-strip">
+  <div class="quote-strip-text">“...and Nathaniel forced himself to walk, not run, until he had turned the corner.”</div>
+  <div class="quote-strip-attr">— from Ms. Birchum’s story</div>
 </div>
 
-<!-- OPENING -->
-<div class="section-card s-opening" id="card-opening" data-std="ELA.5.C.1.2 ELA.5.C.1.5" data-std-id="17.4-01">
-  <div class="section-head" onclick="toggleSection('opening')">
-    <div class="section-head-icon">&#x1FAB6;</div>
-    <div class="section-head-text">
-      <div class="section-head-label">Day 1</div>
-      <div class="section-head-title">My Opening</div>
-      <div class="section-head-week">Setting, character, and a sensory detail</div>
-    </div>
-    <div class="section-toggle" id="tog-opening">&#x25BE;</div>
+<div class="intro-section" id="introSection">
+  <div class="intro-collapsed-bar" onclick="expandIntro()">
+    <span class="intro-collapsed-icon">&#x1F3AF;</span>
+    <span class="intro-collapsed-text">Today's Wonder &amp; Objectives</span>
+    <span class="intro-collapsed-toggle">&#9660; Expand</span>
   </div>
-  <div class="section-body open" id="body-opening">
-    <div class="scaffold-box">
-      <p>Paste (or rewrite, if you&rsquo;re improving it) the opening paragraph you drafted on Day 1 &mdash; your historical setting, your main character, and a sensory detail that pulls the reader in.</p>
+  <div class="intro-content">
+    <div class="intro-2col">
+      <div class="intro-card theme-question" data-std="ELA.5.C.1.2" data-std-id="17.4-01">
+        <div class="intro-card-head"><div class="intro-card-head-icon">❓</div><div><div class="intro-card-head-label">Big Question</div><div class="intro-card-head-title">How do you know when a story is over?</div></div></div>
+        <div class="intro-card-body"><p>You’ll read Ms. Birchum’s whole story, and then you’ll finish yours.</p></div>
+      </div>
+      <div class="intro-card theme-objectives">
+        <div class="intro-card-head"><div class="intro-card-head-icon">&#x1F3AF;</div><div><div class="intro-card-head-label">Today’s Objectives</div><div class="intro-card-head-title">By the end of this lesson</div></div></div>
+        <div class="intro-card-body">
+          <div class="obj-line"><span class="obj-icon">📖</span><span><strong>Reading:</strong> I will explain what makes an ending work.</span></div>
+          <div class="obj-line"><span class="obj-icon">✏️</span><span><strong>Grammar:</strong> I will edit for commas and for the marks around talking.</span></div>
+          <div class="obj-line"><span class="obj-icon">🔠</span><span><strong>Spelling:</strong> I will find and fix mistakes in -ed and -ing words.</span></div>
+          <div class="obj-line"><span class="obj-icon">🌱</span><span><strong>Word parts:</strong> I will build words with narr and fic.</span></div>
+        </div>
+      </div>
     </div>
-    <div class="word-count-bar"><span class="word-count-label">Opening Paragraph</span><span class="word-count-num" id="wc-opening">0 words</span></div>
-    <textarea class="section-textarea" id="ta-opening" placeholder="Paste your Day 1 opening paragraph here..." oninput="updateWC('opening');updateProgress();" rows="7"></textarea>
-    <div class="char-hint">Your setting, your character, and one sensory detail should all be here.</div>
-  </div>
-</div>
-
-<!-- CONFLICT & DIALOGUE -->
-<div class="section-card s-conflict" id="card-conflict" data-std="ELA.5.C.1.2 ELA.5.C.1.5" data-std-id="17.4-02">
-  <div class="section-head" onclick="toggleSection('conflict')">
-    <div class="section-head-icon">&#x2694;&#xFE0F;</div>
-    <div class="section-head-text">
-      <div class="section-head-label">Day 2</div>
-      <div class="section-head-title">My Conflict &amp; Dialogue</div>
-      <div class="section-head-week">Internal + external conflict, at least one line of dialogue</div>
+    <div class="todays-path">
+      <span class="path-pill p-warmup">&#x1F305; Warm up with Daily Oral Language</span>
+      <span class="path-arrow">&rarr;</span>
+      <span class="path-pill p-words">&#x1F524; Practice word study</span>
+      <span class="path-arrow">&rarr;</span>
+      <span class="path-pill p-reading">&#x1F5FA;&#xFE0F; Revise your draft</span>
+      <span class="path-arrow">&rarr;</span>
+      <span class="path-pill p-assign">&#x1F4EC; Reflect &amp; submit</span>
     </div>
-    <div class="section-toggle" id="tog-conflict">&#x25BE;</div>
-  </div>
-  <div class="section-body open" id="body-conflict">
-    <div class="scaffold-box">
-      <p>Paste (or rewrite) the section you drafted on Day 2, where you built the conflict and added dialogue.</p>
+    <div class="need-strip">
+      <span class="need-strip-label">You'll need:</span>
+      <span class="need-chip">&#x1F4D3; Reading Journal</span>
+      <span class="need-chip">&#x270F;&#xFE0F; Pencil</span>
+      <span class="need-chip">&#x1F4D5; Your Draft So Far</span>
     </div>
-    <div class="word-count-bar"><span class="word-count-label">Conflict &amp; Dialogue Section</span><span class="word-count-num" id="wc-conflict">0 words</span></div>
-    <textarea class="section-textarea" id="ta-conflict" placeholder="Paste your Day 2 conflict and dialogue section here..." oninput="updateWC('conflict');updateProgress();" rows="9"></textarea>
-    <div class="char-hint">Check that your dialogue has quotation marks and correct end punctuation.</div>
   </div>
 </div>
 
-<!-- REVISED SECTION -->
-<div class="section-card s-revised" id="card-revised" data-std="ELA.5.C.1.2 ELA.5.C.1.5" data-std-id="17.4-03">
-  <div class="section-head" onclick="toggleSection('revised')">
-    <div class="section-head-icon">&#x270F;&#xFE0F;</div>
-    <div class="section-head-text">
-      <div class="section-head-label">Day 3</div>
-      <div class="section-head-title">My Revised Section</div>
-      <div class="section-head-week">Stronger sensory detail, dialogue, or voice</div>
-    </div>
-    <div class="section-toggle" id="tog-revised">&#x25BE;</div>
-  </div>
-  <div class="section-body open" id="body-revised">
-    <div class="scaffold-box">
-      <p>Paste the paragraph you revised on Day 3 &mdash; the one where you strengthened sensory detail, dialogue, or voice.</p>
-    </div>
-    <div class="word-count-bar"><span class="word-count-label">Revised Paragraph</span><span class="word-count-num" id="wc-revised">0 words</span></div>
-    <textarea class="section-textarea" id="ta-revised" placeholder="Paste your Day 3 revised paragraph here..." oninput="updateWC('revised');updateProgress();" rows="8"></textarea>
-    <div class="char-hint">This should be the improved version &mdash; not the original.</div>
-  </div>
+<div class="tab-bar" id="tabBar">
+  <button class="tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">&#x1F305; Warm-Up<span class="tab-check">&#10003;</span></button>
+  <button class="tab-btn" data-tab="words" onclick="switchTab('words')">&#x1F524; Word Study<span class="tab-check">&#10003;</span></button>
+  <button class="tab-btn" data-tab="reading" onclick="switchTab('reading')">&#x1F5FA;&#xFE0F; Workshop<span class="tab-check">&#10003;</span></button>
+  <button class="tab-btn" data-tab="assignment" onclick="switchTab('assignment')">&#x1F4EC; Assignment<span class="tab-check">&#10003;</span></button>
 </div>
 
-<!-- FINAL EDITED STORY -->
-<div class="section-card s-final" id="card-final" data-std="ELA.5.C.1.2 ELA.5.C.1.5" data-std-id="17.4-04">
-  <div class="section-head" onclick="toggleSection('final')">
-    <div class="section-head-icon">&#x1F4D6;</div>
-    <div class="section-head-text">
-      <div class="section-head-label">Day 4 &mdash; Final</div>
-      <div class="section-head-title">My Final Edited Story</div>
-      <div class="section-head-week">Compile all three sections into one polished story</div>
+
+<!-- TAB 1: WARM-UP -->
+<div class="tab-panel active" id="tab-warmup">
+
+<div class="video-placeholder-wrap">
+<!-- slot: g5ela-17-4 -->
+<div class="video-placeholder-inner">
+  <span class="vp-icon">&#x1F3AC;</span>
+  <div class="vp-label">Introduction Video</div>
+  <div class="vp-title">Lesson 17.4: The Writer&#x27;s Bridge (Edit &amp; Publish)</div>
+  <div class="vp-slot">g5ela-17-4</div>
+  <div class="vp-notes">
+    <strong>Teacher recording notes:</strong> Welcome to today&#x27;s lesson: Lesson 17.4: The Writer&#x27;s Bridge (Edit &amp; Publish). In your warm-up, you&#x27;ll focus on Daily Oral Language — Study the model, then fix the sentence. Keep the novel and the reading journal close by.
+  </div>
+</div>
+</div>
+
+  <div class="activity bl-plum" data-std="ELA.5.C.1.2" data-std-id="17.4-02">
+    <div class="activity-head"><div class="activity-num">📚</div><div style="flex:1;"><div class="activity-title">What Good Readers Do</div><div class="activity-sub">Read a whole story</div></div></div>
+    <div class="activity-body">
+      <p>An ending doesn’t have to be happy. It has to feel finished. Today, you’ll read Ms. Birchum’s story from the first word to the last. Notice when you finally relax. That’s the spot where the trouble is over. Then look at Nathaniel. Is he the same boy who was standing against that wall?</p>
+      <div class="key-concept">
+        <div class="key-concept-label">🔍 How to Do It</div>
+        <ol style="margin:6px 0 6px 20px;"><li><strong>Does it feel real?:</strong> Look for something that you can see, hear, smell or touch.</li><li><strong>What does this person want?:</strong> Every story starts with somebody who wants something.</li><li><strong>What’s in the way?:</strong> Look for trouble on the outside, and for trouble on the inside.</li></ol>
+      </div>
     </div>
-    <div class="section-toggle" id="tog-final">&#x25BE;</div>
   </div>
-  <div class="section-body open" id="body-final">
-    <div class="scaffold-box">
-      <h4>Bring it all together</h4>
-      <ul>
-        <li>Combine your opening, conflict/dialogue section, and revised section into one complete story.</li>
-        <li>Read it aloud one more time and fix any capitalization, usage, punctuation, or spelling errors.</li>
-        <li>Make sure your story includes: a historically accurate setting, an original character, a real historical event, internal conflict, external conflict, dialogue, sensory description, historically appropriate vocabulary, and at least one researched detail.</li>
-      </ul>
+
+  <div class="activity bl-teal" data-std="ELA.5.C.3.1" data-std-id="17.4-03">
+    <div class="activity-head"><div class="activity-num">✏️</div><div style="flex:1;"><div class="activity-title">Daily Oral Language</div><div class="activity-sub">Study the model, then fix the sentence</div></div></div>
+    <div class="activity-body">
+      <p style="font-size:16px;color:#5B6785;font-weight:800;margin:0 0 6px;">Sentence 1: the correct model</p>
+      <p>Tap each gold word to see why it’s right.</p>
+      <div class="dol-gold"><div class="dol-model-sentence" id="dolModel">“<span class="dol-highlight-word" onclick="dolWordClick(this,'It’s short for you are. The apostrophe stands for the missing a.')">You’re</span> <span class="dol-highlight-word" onclick="dolWordClick(this,'There’s a comma between the talking and the tag, and it’s inside.')">late,</span>” said the <span class="dol-highlight-word" onclick="dolWordClick(this,'There’s a complete thought on each side of but, so there’s a comma before it.')">printer,</span> but he was smiling.</div><div class="dol-explanation" id="dolExplanation"></div></div>
+      <p style="font-size:16px;color:#5B6785;font-weight:800;margin:16px 0 6px;">Sentence 2: fix it</p>
+      <div class="task-box" style="background:none;border:0;padding:0;margin:0;">
+        <p>Find the mistakes. Type the sentence the right way.</p>
+        <div class="dol-fix-sentence">i ran all the way gasped nathaniel hoping hed beleive it</div>
+        <button class="dol-check-btn" onclick="document.getElementById('dolAns').classList.toggle('show')">🔍 Check My Work</button>
+        <div class="dol-answer" id="dolAns"><p><strong>Corrected:</strong> “I ran all the way,” gasped Nathaniel, hoping he’d believe it.</p><p>Quotation marks go around his words. There’s a comma inside them, and another one after his name. I and Nathaniel have capital letters. He’d has an apostrophe. In believe, the i comes before the e. There’s a period at the end.</p></div>
+      </div>
     </div>
-    <div class="word-count-bar"><span class="word-count-label">Complete Edited Story</span><span class="word-count-num" id="wc-final">0 words</span></div>
-    <textarea class="section-textarea" id="ta-final" placeholder="Paste and polish your complete, edited historical fiction story here..." oninput="updateWC('final');updateProgress();" rows="18"></textarea>
-    <div class="char-hint">This is your finished, edited story &mdash; the one you will publish and turn in.</div>
   </div>
-</div>
 
-<!-- REFLECTION -->
-<div class="section-card s-reflect reflect-card" id="card-reflect" data-std="ELA.5.C.1.5" data-std-id="17.4-05">
-  <div class="section-head" onclick="toggleSection('reflect')">
-    <div class="section-head-icon">&#x1F4AD;</div>
-    <div class="section-head-text">
-      <div class="section-head-label">Required &mdash; Unit Reflection</div>
-      <div class="section-head-title">Looking Back</div>
-      <div class="section-head-week">Across the whole 3-week unit</div>
+  <div class="tab-next-wrap">
+    <p class="tab-transition-voice">Next, get your editor’s eyes ready.</p>
+    <button class="tab-next-btn" onclick="switchTab('words')">Continue to 🔤 Word Study →</button>
+  </div>
+</div><!-- /tab-warmup -->
+
+
+<!-- TAB 2: WORD STUDY -->
+<div class="tab-panel" id="tab-words">
+
+  <div class="activity bl-plum" data-std="ELA.5.V.1.2 ELA.5.F.1.3" data-std-id="17.4-04">
+    <div class="activity-head"><div class="activity-num">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: narr and fic</div><div class="activity-sub">Build a word</div></div></div>
+    <div class="activity-body">
+      <div class="key-concept">
+        <div class="key-concept-label">📌 Your word parts</div>
+        <p><strong>narr</strong> (tell) · <strong>fic</strong> (make)</p><p>+ <strong>ator</strong> (a person who) · <strong>ation</strong> (the act of) · <strong>tion</strong> · <strong>tional</strong> (describes something)</p>
+      </div>
+      <h3 class="chapter-section-title">What’s the word?</h3>
+      <p>Read the clue. Then tap the word.</p>
+      <div class="spotter-game">
+        <div class="gx-pick" id="gx-p34">
+          <p class="gx-q">Johnny Tremain never lived. What kind of character is he?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="He doesn’t tell the story. Which root means make?">narrator</button><button type="button" class="gx-opt" data-ok="0" data-why="Non- means not. Was he made up?">nonfiction</button><button type="button" class="gx-opt" data-ok="1" data-why="fic + tional. Esther Forbes made him up.">fictional</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p35">
+          <p class="gx-q">It’s the voice that you hear in a nature film.</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="Those lions are real. Which root means tell?">fiction</button><button type="button" class="gx-opt" data-ok="1" data-why="narr + ation. It’s the act of telling.">narration</button><button type="button" class="gx-opt" data-ok="0" data-why="The lions are real! Which root means tell?">fictional</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="callout callout-info"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Finish this sentence: This week, I wrote a piece of ___, and my narrator was ___.</p></div>
     </div>
-    <div class="section-toggle" id="tog-reflect">&#x25BE;</div>
   </div>
-  <div class="section-body open" id="body-reflect">
-    <div class="scaffold-box">
-      <p>Think back across Weeks 15, 16, and 17 &mdash; craft, research, and now your own story.</p>
+
+  <div class="activity bl-teal" data-std="ELA.5.V.1.2" data-std-id="17.4-05">
+    <div class="activity-head"><div class="activity-num">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary</div><div class="activity-sub">Words for finishing</div></div></div>
+    <div class="activity-body">
+      <h3 class="chapter-section-title">Words for finishing</h3>
+      <p>Read each sentence. Use the other words as clues.</p>
+      <div class="spotter-game">
+        <div class="gx-pick" id="gx-p36">
+          <p class="gx-q">In the last <strong>scene</strong>, the sisters meet at the train station.<br>What is a scene?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="1" data-why="It’s like one piece of a movie. Your story may have only two or three.">one part of a story, in one time and place</button><button type="button" class="gx-opt" data-ok="0" data-why="That’s seen. It sounds the same! What’s in this story?">something that you’ve looked at</button><button type="button" class="gx-opt" data-ok="0" data-why="Something happens in it. How big a piece is it?">the title</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p37">
+          <p class="gx-q">The <strong>resolution</strong> of the story comes when they finally find the well.<br>What is a resolution?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="They finally found it. Is that the beginning?">the first sentence</button><button type="button" class="gx-opt" data-ok="1" data-why="You can feel yourself relax.">the part where the trouble gets worked out</button><button type="button" class="gx-opt" data-ok="0" data-why="It can mean that, too! But what happens to the trouble here?">a promise in January</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+      </div>
+      <h3 class="chapter-section-title">Try the next ones</h3>
+      <div class="spotter-game">
+        <div class="gx-pick" id="gx-p38">
+          <p class="gx-q">She <strong>polished</strong> her essay until every sentence shone.<br>What does polished mean here?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="You’d do that to a shoe. How would you do it to an essay?">rubbed with a cloth</button><button type="button" class="gx-opt" data-ok="1" data-why="It’s already good. You’re making it shine.">fixed the last little things</button><button type="button" class="gx-opt" data-ok="0" data-why="It’s nearly done. What’s left to do?">wrote for the first time</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p39">
+          <p class="gx-q">The magazine <strong>published</strong> his poem, and thousands of people read it.<br>What does published mean?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="Then how did thousands of people read it?">lost</button><button type="button" class="gx-opt" data-ok="1" data-why="Publish and public come from the same place. When you share your story, you’ve published it.">shared with the public</button><button type="button" class="gx-opt" data-ok="0" data-why="They read it. How did it get to them?">sang</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+      </div>
+      <h3 class="chapter-section-title">Match them up</h3>
+      <p>Tap a word. Then tap its meaning.</p>
+      <div class="match-game gx-match" id="gx-m40" data-end="All four are matched.">
+        <div class="match-grid">
+          <div class="match-item is-word" data-match="A" data-why="When the time or place changes, you start a new one.">scene</div>
+          <div class="match-item" data-match="C">made it shine</div>
+          <div class="match-item is-word" data-match="B" data-why="It comes after the scariest part.">resolution</div>
+          <div class="match-item" data-match="A">a single piece of the action</div>
+          <div class="match-item is-word" data-match="C" data-why="You did this right before you turned it in.">polished</div>
+          <div class="match-item" data-match="D">put out for people to read</div>
+          <div class="match-item is-word" data-match="D" data-why="This happens to a newspaper every day.">published</div>
+          <div class="match-item" data-match="B">how the problem ends</div>
+        </div>
+        <p class="gx-fb" aria-live="polite"></p>
+      </div>
+      <div class="swyk">
+        <div class="swyk-label">🪶 Show What You Know · Vocabulary</div>
+        <div class="swyk-prompt">Choose two of these words: <strong>setting</strong>, <strong>conflict</strong>, <strong>narrator</strong>, <strong>errand</strong>, <strong>relief</strong>, <strong>trembling</strong> or <strong>resolution</strong>. Use both of them to tell a friend about your story. Try to make your friend want to read it.</div>
+        <div class="textbox-prompt">Write 2 to 4 sentences. Don’t give away the ending!</div>
+        <textarea class="journal-box" id="journal-vocab" data-label="Vocabulary: tell about my story" rows="4" placeholder="My story takes place..." oninput="autoSave(this,'dot-journal-vocab');gatherAnswers();"></textarea>
+        <div class="journal-label">📓 <span class="saved-dot" id="dot-journal-vocab"></span></div>
+      </div>
     </div>
-    <div class="word-count-bar"><span class="word-count-label">Reflection</span><span class="word-count-num" id="wc-reflect">0 words</span></div>
-    <textarea class="section-textarea" id="ta-reflect" placeholder="Looking back across this whole 3-week unit, how has your understanding of &quot;whose story gets told&quot; changed?" oninput="updateWC('reflect');updateProgress();" rows="6"></textarea>
-    <div class="char-hint">Looking back across this whole 3-week unit, how has your understanding of &ldquo;whose story gets told&rdquo; changed?</div>
   </div>
-</div>
 
-<!-- COMPILE & PUBLISH -->
-<div class="compile-card">
-  <h3>&#x1F4E4; Compile &amp; Publish Your Story</h3>
-  <p>When all sections are complete, click &ldquo;Compile My Story&rdquo; to assemble them into one formatted document. Then copy it to your Canvas submission or download it as a PDF.</p>
-  <div class="compile-actions">
-    <button class="btn btn-compile" onclick="compileStory()">&#x1FAB6; Compile My Story</button>
-    <button class="btn btn-copy" onclick="copyStory()">&#x1F4CB; Copy to Clipboard</button>
-    <button class="btn btn-pdf" onclick="downloadPDF()">&#x1F4C4; Download as PDF</button>
+  <div class="activity bl-gold" data-std="ELA.5.C.3.1" data-std-id="17.4-06">
+    <div class="activity-head"><div class="activity-num">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Be the Editor</div><div class="activity-sub">Check the marks</div></div></div>
+    <div class="activity-body">
+      <div class="key-concept">
+        <div class="key-concept-label">📖 A sentence with two parts</div>
+        <p><strong>1.</strong> One part can stand alone: <em>Nora ran home.</em></p><p><strong>2.</strong> The other part starts with a joining word, and it can’t stand alone: <em>because it was getting dark</em></p><p><strong>Joining words:</strong> because · when · until · although · since · if · after · before</p><p><strong>3.</strong> If the joining word comes first, put a comma where the two parts meet: Because it was getting dark<strong>,</strong> Nora ran home.</p>
+      </div>
+      <h3 class="chapter-section-title">Fix it</h3>
+      <p>Find the one thing that’s wrong. Then tap how you’d fix it.</p>
+      <div class="spotter-game">
+        <div class="gx-pick" id="gx-p41">
+          <p class="gx-q">After the storm passed we opened the shutters.</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="We opened the shutters goes together. Where does the first part end?">Put a comma after opened.</button><button type="button" class="gx-opt" data-ok="1" data-why="After comes first, so there’s a comma where the two parts meet.">Put a comma after passed.</button><button type="button" class="gx-opt" data-ok="0" data-why="Is anyone asking? Look at the first word.">Put a question mark at the end.</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p42">
+          <p class="gx-q">“Did you hear that” whispered Jo.</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="Jo is asking. What mark does a question need?">Put a comma after that.</button><button type="button" class="gx-opt" data-ok="1" data-why="It goes inside the quotation marks.">Put a question mark after that.</button><button type="button" class="gx-opt" data-ok="0" data-why="The tag is part of the same sentence. Look at the end of what Jo says.">Put a capital letter on whispered.</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="callout callout-info"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Which one do you forget the most: capital letters, commas, or the marks around talking? Look for that one first.</p></div>
+    </div>
   </div>
-  <textarea class="compiled-output" id="compiledStory" readonly placeholder="Your compiled story will appear here after you click &ldquo;Compile My Story&rdquo; above."></textarea>
-  <div class="copy-msg" id="copyMsg">&#x2705; Copied to clipboard!</div>
+
+  <div class="activity bl-navy" data-std="ELA.5.C.3.1 ELA.5.F.1.3" data-std-id="17.4-07">
+    <div class="activity-head"><div class="activity-num">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: -ed and -ing</div><div class="activity-sub">Find the mistake</div></div></div>
+    <div class="activity-body">
+      <div class="key-concept">
+        <div class="key-concept-label">📖 Before you add -ed or -ing</div>
+        <p><strong>1.</strong> Does it end in a silent e? Drop it: hope → hop<strong>ing</strong></p><p><strong>2.</strong> Is it a short word that ends in one vowel and one consonant? Double the last letter: grip → gri<strong>pp</strong>ed</p><p><strong>3.</strong> Does it end in a consonant and y? Change the y to i for -ed: carry → carr<strong>i</strong>ed. Keep it for -ing: carr<strong>y</strong>ing</p><p><strong>4.</strong> If none of those is true, just add it: walk → walked</p>
+      </div>
+      <h3 class="chapter-section-title">Which spelling is right?</h3>
+      <p>Think of the word before the ending was added.</p>
+      <div class="spotter-game">
+        <div class="gx-pick" id="gx-p43">
+          <p class="gx-q">The candle ___ in the wind.</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="Flicker has two beats, and the first one is louder. Do you double the r?">flickerred</button><button type="button" class="gx-opt" data-ok="1" data-why="Just add -ed.">flickered</button><button type="button" class="gx-opt" data-ok="0" data-why="Say it slowly. Which ending are you adding?">flickard</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p44">
+          <p class="gx-q">He ___ and picked up the coin.</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="Stop is short, with one vowel and one consonant at the end. What’s the rule?">stoped</button><button type="button" class="gx-opt" data-ok="0" data-why="You doubled the p! What’s missing from the ending?">stoppd</button><button type="button" class="gx-opt" data-ok="1" data-why="Stop is short, so the p doubles.">stopped</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="callout callout-info"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Look at your story. Point to every word that ends in -ed. Does each one follow a rule?</p></div>
+    </div>
+  </div>
+
+  <div class="tab-next-wrap">
+    <p class="tab-transition-voice">Read it from the top. Then notice when you breathe.</p>
+    <button class="tab-next-btn" onclick="switchTab('reading')">Continue to 📖 Reading →</button>
+  </div>
+</div><!-- /tab-words -->
+
+
+<!-- TAB 3: WORKSHOP -->
+<div class="tab-panel" id="tab-reading">
+
+  <div class="tracker-card">
+    <div class="tracker-header"><div class="tracker-header-icon">&#x1F5FA;&#xFE0F;</div><div><div class="tracker-header-label">Your Writer's Journey</div><div class="tracker-header-title">Your Path Through <em>The Writer's Bridge</em></div></div></div>
+    <div class="scene-wrap" id="scene">
+      <div class="title-plaque"><h1><em>The Writer's Bridge</em></h1></div>
+      <div class="cloud" style="width:80px;height:24px;top:14px;left:8%"></div>
+      <div class="cloud" style="width:50px;height:16px;top:24px;left:22%"></div>
+      <div class="cloud" style="width:90px;height:26px;top:10px;left:60%"></div>
+      <div class="cloud" style="width:55px;height:18px;top:28px;left:82%"></div>
+      <svg class="path-svg" viewBox="0 0 1400 210" preserveAspectRatio="none">
+        <path d="M -20,165 C 60,160 80,130 150,125 C 220,120 240,155 320,148 C 400,140 420,105 510,108 C 600,112 620,150 710,142 C 800,134 830,100 920,105 C 1010,110 1030,148 1110,140 C 1190,132 1220,110 1300,115 C 1340,117 1400,130 1430,135" fill="none" stroke="#B8863B" stroke-width="14" stroke-linecap="round" opacity="0.45"/>
+        <path d="M -20,165 C 60,160 80,130 150,125 C 220,120 240,155 320,148 C 400,140 420,105 510,108 C 600,112 620,150 710,142 C 800,134 830,100 920,105 C 1010,110 1030,148 1110,140 C 1190,132 1220,110 1300,115 C 1340,117 1400,130 1430,135" fill="none" stroke="#E8DCC8" stroke-width="7" stroke-linecap="round" stroke-dasharray="4 8" opacity="0.55"/>
+      </svg>
+      <div class="char-token" id="charToken">&#x1FAB6;</div>
+    </div>
+    <div class="tracker-chapter-label">&#x1F4CD; You are here: <strong>Lesson 17.4 &mdash; Edit &amp; Publish</strong></div>
+  </div>
+
+  <div class="activity bl-navy" data-std="ELA.5.C.1.2" data-std-id="17.4-08">
+    <div class="activity-head"><div class="activity-num">📖</div><div style="flex:1;"><div class="activity-title">📖 Reading · Today’s Passage</div><div class="activity-sub">The whole story</div></div></div>
+    <div class="activity-body">
+      <p>Here’s Ms. Birchum’s story in one piece. It has an opening, some trouble and an ending. It’s short, and nothing’s missing. Read it out loud if you can. Then look at your own story, and see which of those three you still need.</p>
+      <div class="poem-block spk-wg-whole" style="background:#FFFBF2;border-left:5px solid #C7922C;border-radius:10px;padding:18px 22px;margin:12px 0;">
+        <p style="font:700 21px 'Libre Baskerville',Georgia,serif;margin:0 0 10px;">Nathaniel and the Letter</p>
+        <p style="font-size:19px;line-height:1.75;margin:0 0 14px;">The wind off the harbor carried the sharp smell of salt and gunpowder smoke that still lingered three days after the battle. Nathaniel pressed his back against the cold brick wall, listening for footsteps, and gripped the folded letter inside his coat until his knuckles ached. He had promised to deliver it before sunrise, no matter what waited in the dark streets between him and the print shop.</p>
+        <p style="font-size:19px;line-height:1.75;margin:0 0 14px;">A lantern swung around the corner before Nathaniel could move.</p>
+        <p style="font-size:19px;line-height:1.75;margin:0 0 14px;">“Where are you bound, boy, at this hour?” the soldier demanded, stepping close enough that Nathaniel could smell the wool of his uniform.</p>
+        <p style="font-size:19px;line-height:1.75;margin:0 0 14px;">Nathaniel’s stomach dropped, because if the soldier searched his coat, the letter — and everyone whose name was written inside it — would be in danger.</p>
+        <p style="font-size:19px;line-height:1.75;margin:0 0 14px;">“Only running an errand for my master, sir,” Nathaniel said, keeping his voice steady even though his knees had gone weak.</p>
+        <p style="font-size:19px;line-height:1.75;margin:0 0 14px;">The soldier studied him a moment, then waved him on, and Nathaniel forced himself to walk, not run, until he had turned the corner.</p>
+        <p style="font-size:19px;line-height:1.75;margin:0 0 14px;">Because his hands were still trembling from the cold and the fright of the night, Nathaniel pushed open the print shop’s heavy door, and the warm, ink-scented air wrapped around him like relief.</p>
+        <p style="margin:0;font-size:16px;color:#5B6785;">Ms. Birchum’s own story. She wrote it for you, and it isn’t from a book.</p>
+      </div>
+      <div class="callout callout-info"><span class="callout-icon">⏸️</span><p><strong>Pause &amp; Think:</strong> Where did you finally relax? Put your finger on the word.</p></div>
+      <div class="callout callout-info"><span class="callout-icon">⏸️</span><p><strong>Pause &amp; Think:</strong> It starts with cold air and gunpowder. It ends with warm air and ink. Why do you think she did that?</p></div>
+    </div>
+  </div>
+
+  <div class="tab-next-wrap">
+    <p class="tab-transition-voice">It’s time to finish what you started.</p>
+    <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to 📬 Assignment →</button>
+  </div>
+</div><!-- /tab-reading -->
+
+
+<!-- TAB 4: ASSIGNMENT -->
+<div class="tab-panel" id="tab-assignment">
+
+  <div class="activity bl-teal" data-std="ELA.5.C.1.2" data-std-id="17.4-09">
+    <div class="activity-head"><div class="activity-num">A</div><div style="flex:1;"><div class="activity-title">Part A: Story Thinking</div><div class="activity-sub">Answer in complete sentences. Use evidence from the text.</div></div></div>
+    <div class="activity-body">
+      <div class="q-block"><div class="q-text"><span class="q-num">1</span>Ms. Birchum’s story never says that Nathaniel is safe. How do you know that he is? Which words tell you?</div></div>
+      <div class="textbox-prompt">Copy a few words, and put them in quotation marks.</div>
+      <textarea class="journal-box" id="journal-q1" data-label="Q1: How it ends" rows="5" placeholder="I know that he’s safe because..." oninput="autoSave(this,'dot-q1');gatherAnswers();"></textarea>
+      <div class="q-block" style="margin-top:16px;"><div class="q-text"><span class="q-num">2</span>Which part of your story is real history, and which part did you make up? How did the real part help you?</div></div>
+      <div class="textbox-prompt">Name at least one fact that you used.</div>
+      <textarea class="journal-box" id="journal-q2" data-label="Q2: Real and made up" rows="5" placeholder="The real part is..." oninput="autoSave(this,'dot-q2');gatherAnswers();"></textarea>
+      <div class="q-block" style="margin-top:16px;"><div class="q-text"><span class="q-num">3</span>For three weeks, you’ve read about people whose stories don’t always get told: an apprentice, a girl with a diary, the Choctaw Nation. Why does it matter whose story gets told? Whose story did you tell?</div></div>
+      <div class="textbox-prompt">Use one example from Week 15 or Week 16.</div>
+      <textarea class="journal-box" id="journal-q3" data-label="Q3: Whose story gets told?" rows="5" placeholder="It matters because..." oninput="autoSave(this,'dot-q3');gatherAnswers();"></textarea>
+    </div>
+  </div>
+
+  <div class="activity bl-sage" data-std="ELA.5.C.1.2 ELA.5.C.1.5" data-std-id="17.4-10">
+    <div class="activity-head"><div class="activity-num">C</div><div style="flex:1;"><div class="activity-title">Part C: Writer’s Workshop</div><div class="activity-sub">Your story: the ending</div></div></div>
+    <div class="activity-body">
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>write your ending, give your story a title, and share it</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">My uncle tells great stories, but he never knows how to stop. He says, And then we went home, and then we had soup. You don’t need the soup. Stop when the trouble’s over, and show me how that person is different now. In Ms. Birchum’s story, he walks into a warm room. That’s it. I can breathe.</p></div>
+        <p class="g5w-arc-k">Your historical fiction story</p><ol class="g5w-arc"><li class="done">The opening</li><li class="done">The trouble</li><li class="done">Make it better</li><li class="now">The ending</li></ol>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Alex finds the ending</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: where should it stop?</h3>
+      <p class="g5w-ww-say">A girl has finally brought the medicine to her grandmother through the snow.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: finish your story</h3>
+      <p class="g5w-ww-say">Your story so far is in the box. Your ending goes at the bottom.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Write an ending of 4 to 6 sentences. Then read the whole story out loud, and fix anything that trips you up. Put a title at the very top. This is the story that your teacher will grade.</p>
+        <div class="textbox-prompt">Before you turn it in, check four things: <strong>capital letters</strong> · <strong>the marks around the talking</strong> · <strong>end marks</strong> · <strong>words that end in -ed and -ing</strong>.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My finished story" rows="8" placeholder="If your story didn’t show up, paste it here. Then add your ending at the bottom and a title at the top." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
+    </div>
+  </div>
+
+  <div class="gathered-card">
+    <div class="gathered-header">
+      <div class="gathered-header-icon">📋</div>
+      <div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Copy Your Work</div></div>
+    </div>
+    <div class="gathered-body">
+      <p class="gathered-intro">Everything you typed is gathered here.</p>
+      <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
+      <div class="gathered-actions">
+        <button class="gathered-btn gathered-btn-copy" onclick="copyToClipboard()">📋 Copy to Clipboard</button>
+        <button class="gathered-btn gathered-btn-pdf" onclick="downloadPDF()">📄 Download as PDF</button>
+      </div>
+      <div class="gathered-copied" id="gatheredCopied">Copied to clipboard!</div>
+    </div>
+  </div>
+
+  <div class="turn-in-card">
+    <div class="turn-in-header"><div class="turn-in-header-icon">📬</div><div><div class="turn-in-header-label">Ready to Submit?</div><div class="turn-in-header-title">Before You Turn In</div></div></div>
+    <div class="turn-in-body">
+      <p class="turn-in-intro">Check off each item as you finish.</p>
+      <div class="turn-in-checklist" id="checklist">
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 questions.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I finished the Vocabulary Show What You Know.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">My finished story is in Writer’s Workshop, with a title and an ending.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work and pasted it in Canvas.</div></div>
+      </div>
+    </div>
+  </div>
+</div><!-- /tab-assignment -->
+
+
+<div class="footer">
+  <div class="footer-main"><span>Optima Academy Online</span> &middot; 5th Grade ELA &middot; Week 17 &middot; Lesson 17.4</div>
+  <div class="footer-sub"><em>The Writer's Bridge</em> &mdash; Edit &amp; Publish</div>
+  <div class="footer-standards">FL: ELA.5.R.1.4, ELA.5.C.1.2, ELA.5.C.1.5, ELA.5.C.3.1, ELA.5.F.1.3, ELA.5.F.1.4, ELA.5.V.1.2 &middot; TX: 5.9.E, 5.12.C, 5.1.C, 5.3.C, 5.11.D</div>
+  <div class="footer-copy">&copy; Optima Academy Online &middot; An Education Experience Company</div>
 </div>
 
-<!-- SUBMISSION CHECKLIST -->
-<div class="checklist-card">
-  <h3>&#x2705; Before You Submit</h3>
-  <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text">I edited my story for capitalization &mdash; sentence beginnings and proper nouns.</div></div>
-  <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text">I edited my story for punctuation &mdash; end marks and dialogue punctuation.</div></div>
-  <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text">I edited my story for spelling, especially suffix changes on narrative verbs.</div></div>
-  <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text">I compiled my final story using the button above.</div></div>
-  <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text">I submitted my finished story to Canvas.</div></div>
-</div>
+</div><!-- /page-wrap -->
 
-<div class="footer">Optima Academy Online &middot; 5th Grade ELA &middot; <em>The Writer's Bridge</em> &bull; Lesson 17.4 &mdash; Edit &amp; Publish</div>
-
-</div>
 <script>
-// ── toggle sections ──
-function toggleSection(id) {
-  var body = document.getElementById('body-' + id);
-  var tog = document.getElementById('tog-' + id);
-  var open = body.classList.contains('open');
-  body.classList.toggle('open');
-  tog.style.transform = open ? '' : 'rotate(180deg)';
+function switchTab(tabId){
+  document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.remove('active');});
+  document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');});
+  document.getElementById('tab-'+tabId).classList.add('active');
+  var btn=document.querySelector('.tab-btn[data-tab="'+tabId+'"]');
+  btn.classList.add('active');
+  btn.classList.add('visited');
+  updateProgress();
+  var intro=document.getElementById('introSection');
+  if(tabId==='warmup'){intro.classList.remove('collapsed');}
+  else{intro.classList.add('collapsed');}
+  if(tabId==='assignment'){gatherAnswers();}
+  try{document.getElementById('pageTop').scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}
+  try{window.scrollTo({top:0,behavior:'smooth'});}catch(e){}
+  document.documentElement.scrollTop=0;
+  document.body.scrollTop=0;
+}
+function expandIntro(){
+  document.getElementById('introSection').classList.remove('collapsed');
+}
+function updateProgress(){
+  var total=document.querySelectorAll('.tab-btn').length;
+  var visited=document.querySelectorAll('.tab-btn.visited').length;
+  var pct=Math.round((visited/total)*100);
+  document.getElementById('progressFill').style.width=pct+'%';
+  document.getElementById('progressPct').textContent=pct+'%';
+}
+document.querySelector('.tab-btn.active').classList.add('visited');
+updateProgress();
+(function(){
+  var pw=document.querySelector('.progress-wrap');
+  var tb=document.querySelector('.tab-bar');
+  if(pw&&tb){tb.style.top=pw.offsetHeight+'px';}
+})();
+/* ───── AUTO-SAVE ───── */
+/* Unique key derived from the page title so each lesson's data stays separate */
+var _lessonKey = (document.title || 'ela-lesson').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
+
+function autoSave(el,dotId){
+  var dot=document.getElementById(dotId);
+  if(dot&&el.value.trim().length>0){dot.classList.add('saved');}
+  else if(dot){dot.classList.remove('saved');}
+  /* Actually persist to localStorage */
+  try{ localStorage.setItem(_lessonKey+'-'+el.id, el.value); }catch(e){}
 }
 
-// ── scroll to card ──
-function scrollToCard(id) {
-  var el = document.getElementById('card-' + id);
-  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-}
-
-// ── word count ──
-function wordCount(text) {
-  return text.trim() === '' ? 0 : text.trim().split(/\s+/).length;
-}
-function updateWC(id) {
-  var ta = document.getElementById('ta-' + id);
-  var wc = document.getElementById('wc-' + id);
-  if (!ta || !wc) return;
-  var n = wordCount(ta.value);
-  wc.textContent = n + ' word' + (n === 1 ? '' : 's');
-  ta.classList.toggle('has-content', ta.value.trim().length > 0);
-}
-
-// ── progress ──
-var SECTIONS = ['opening','conflict','revised','final','reflect'];
-function updateProgress() {
-  SECTIONS.forEach(function(id) {
-    var ta = document.getElementById('ta-' + id);
-    var ps = document.getElementById('ps-' + id);
-    if (!ta || !ps) return;
-    var has = ta.value.trim().length > 20;
-    ps.classList.toggle('done', has);
+/* Restore every saved textarea on page load */
+function restoreJournals(){
+  document.querySelectorAll('textarea.journal-box').forEach(function(t){
+    if(!t.id) return;
+    try{
+      var v = localStorage.getItem(_lessonKey+'-'+t.id);
+      if(v){ t.value = v; }
+    }catch(e){}
+    /* Re-trigger the saved dot if there's content */
+    var dotId = t.getAttribute('oninput');
+    if(dotId){
+      var m = dotId.match(/'(dot-[^']+)'/);
+      if(m){
+        var dot = document.getElementById(m[1]);
+        if(dot && t.value.trim().length>0){ dot.classList.add('saved'); }
+      }
+    }
   });
 }
+restoreJournals();
 
-// ── checklist + confetti ──
-function toggleCheck(item) {
-  item.classList.toggle('done');
-  item.querySelector('.check-box').textContent = item.classList.contains('done') ? '✓' : '';
-  var container = item.closest('.checklist-card');
-  if (!container) return;
-  var all = container.querySelectorAll('.check-item');
-  var checked = container.querySelectorAll('.check-item.done');
-  if (all.length === checked.length && all.length > 0) { fireConfetti(); }
+/* Warn before leaving if student has typed anything */
+window.addEventListener('beforeunload', function(e){
+  var hasWork = false;
+  document.querySelectorAll('textarea.journal-box').forEach(function(t){
+    if(t.value && t.value.trim().length > 0){ hasWork = true; }
+  });
+  if(hasWork){
+    e.preventDefault();
+    e.returnValue = '';
+  }
+});
+/* ───── GATHER ALL ANSWERS ───── */
+function gatherAnswers(){
+  var lines=[],g=document.getElementById('gatheredOutput');
+  lines.push("LESSON 17.4: THE WRITER’S BRIDGE, Edit and Publish",'════════════════════════════════════════','');
+  lines.push("SHOW WHAT YOU KNOW: VOCABULARY",'────────────────────────────────');
+  ["journal-vocab"].forEach(function(id){var el=document.getElementById(id);if(!el)return;lines.push(el.getAttribute('data-label'),el.value.trim()||'(no answer)','');});
+  lines.push("STORY THINKING",'────────────────────────────────');
+  ["journal-q1", "journal-q2", "journal-q3"].forEach(function(id){var el=document.getElementById(id);if(!el)return;lines.push(el.getAttribute('data-label'),el.value.trim()||'(no answer)','');});
+  lines.push("WRITER’S WORKSHOP",'────────────────────────────────');
+  ["journal-writing"].forEach(function(id){var el=document.getElementById(id);if(!el)return;lines.push(el.getAttribute('data-label'),el.value.trim()||'(no answer)','');});
+  if(g)g.value=lines.join('\n');
 }
 
-/* ───── CONFETTI ───── */
+
+function copyToClipboard(){
+  gatherAnswers();
+  var gathered=document.getElementById('gatheredOutput');
+  if(!gathered)return;
+  gathered.select();
+  gathered.setSelectionRange(0,99999);
+  try{
+    navigator.clipboard.writeText(gathered.value).then(function(){showCopied();}).catch(function(){document.execCommand('copy');showCopied();});
+  }catch(e){document.execCommand('copy');showCopied();}
+}
+function showCopied(){
+  var msg=document.getElementById('gatheredCopied');
+  msg.classList.add('show');
+  setTimeout(function(){msg.classList.remove('show');},2500);
+}
+function downloadPDF(){
+  gatherAnswers();
+  var text=document.getElementById('gatheredOutput').value;
+  var html='<!DOCTYPE html><html><head><meta charset="UTF-8">';
+  html+='<title>Lesson 17.4 — My Work</title>';
+  html+='<style>';
+  html+='body{font-family:Georgia,serif;max-width:700px;margin:40px auto;padding:0 20px;color:#1a1a2e;line-height:1.7;}';
+  html+='h1{font-size:22px;border-bottom:3px solid #00695C;padding-bottom:8px;margin-bottom:6px;}';
+  html+='h2{font-size:14px;color:#7A88A8;margin-bottom:24px;}';
+  html+='pre{white-space:pre-wrap;font-family:Georgia,serif;font-size:14px;line-height:1.7;}';
+  html+='@media print{body{margin:20px;}}';
+  html+='</style></head><body>';
+  html+='<h1>📓 My Work — Lesson 17.4</h1>';
+  html+='<h2>The Writer\'s Bridge — Edit &amp; Publish</h2>';
+  html+='<pre>'+text.replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</pre>';
+  html+='</body></html>';
+  var win=window.open('','_blank');
+  if(win){win.document.write(html);win.document.close();setTimeout(function(){win.print();},400);}
+}
+function toggleCheck(item){
+  item.classList.toggle('checked');
+  var check=item.querySelector('.turn-in-check');
+  check.textContent=item.classList.contains('checked')?'✓':'';
+  var container=item.closest('.turn-in-checklist');
+  if(!container)return;
+  var all=container.querySelectorAll('.turn-in-item');
+  var checked=container.querySelectorAll('.turn-in-item.checked');
+  if(all.length===checked.length&&all.length>0){fireConfetti();}
+}
 function fireConfetti(){
   var canvas=document.getElementById('confettiCanvas');
   var ctx=canvas.getContext('2d');
   canvas.width=window.innerWidth;
   canvas.height=window.innerHeight;
-  var colors=['#B8863B','#8B3A2E','#4A3B24','#F0C989','#3A6B4A','#F5EFE3'];
+  var colors=['#8B3A2E','#B8863B','#52B788','#7B5EA7','#00897B','#FFF3DC'];
   var particles=[];
   for(var i=0;i<120;i++){
     particles.push({x:Math.random()*canvas.width,y:-20-Math.random()*100,vx:(Math.random()-0.5)*6,vy:Math.random()*4+3,size:Math.random()*8+4,color:colors[Math.floor(Math.random()*colors.length)],rot:Math.random()*Math.PI*2,vrot:(Math.random()-0.5)*0.2});
@@ -644,66 +1566,420 @@ function fireConfetti(){
   }
   animate();
 }
-
-// ── compile ──
-function compileStory() {
-  var sections = [
-    { id: 'opening', label: 'Opening' },
-    { id: 'conflict', label: 'Conflict &amp; Dialogue'.replace('&amp;','&') },
-    { id: 'revised', label: 'Revised Section' },
-    { id: 'final', label: 'Final Edited Story' },
-    { id: 'reflect', label: 'Reflection: Whose Story Gets Told' },
-  ];
-  var parts = [];
-  parts.push('My Historical Fiction Story');
-  parts.push('5th Grade — The Writer\'s Bridge — Week 17');
-  parts.push('─'.repeat(50));
-  parts.push('');
-  sections.forEach(function(s) {
-    var ta = document.getElementById('ta-' + s.id);
-    if (!ta) return;
-    var text = ta.value.trim();
-    if (!text) return;
-    if (s.label) parts.push(s.label + '\n' + '─'.repeat(s.label.length));
-    parts.push(text);
-    parts.push('');
+(function(){
+  var btn=document.getElementById('backToTop');
+  if(!btn)return;
+  var inIframe=(function(){try{return window.self!==window.top;}catch(e){return true;}})();
+  btn.addEventListener('click',function(){
+    try{window.scrollTo({top:0,behavior:'smooth'});}catch(e){}
+    document.documentElement.scrollTop=0;
+    document.body.scrollTop=0;
+    var top=document.getElementById('pageTop');
+    if(top&&top.scrollIntoView){try{top.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}}
+    try{if(window.frameElement&&window.frameElement.scrollIntoView){window.frameElement.scrollIntoView({behavior:'smooth',block:'start'});}}catch(e){}
+    if(inIframe){try{window.parent.postMessage({type:'optima-lesson:scroll-to-top'},'*');}catch(e){}}
   });
-  var out = document.getElementById('compiledStory');
-  out.value = parts.join('\n');
+  if(inIframe){setTimeout(function(){btn.classList.add('show');},1500);}
+  else{window.addEventListener('scroll',function(){btn.classList.toggle('show',window.pageYOffset>400);});}
+})();
+function dolWordClick(el,explanation){
+  el.classList.toggle('tapped');
+  var explBox=document.getElementById('dolExplanation');
+  if(el.classList.contains('tapped')){explBox.textContent=explanation;}
+  else{explBox.textContent='';}
 }
-
-function copyStory() {
-  compileStory();
-  var text = document.getElementById('compiledStory').value;
-  if (!text.trim()) { alert('Click "Compile My Story" first.'); return; }
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(text).then(showCopy).catch(function() { fbCopy(text); });
-  } else { fbCopy(text); }
+function checkFillIn(gameId,feedbackId,flagName){
+  var inputs=document.querySelectorAll('#'+gameId+' .fillin-input');
+  var allCorrect=true;
+  inputs.forEach(function(inp){
+    var answer=(inp.getAttribute('data-answer')||'').toLowerCase();
+    var val=inp.value.trim().toLowerCase();
+    if(val===answer){inp.classList.remove('wrong');inp.classList.add('correct');inp.disabled=true;}
+    else{inp.classList.remove('correct');inp.classList.add('wrong');allCorrect=false;setTimeout(function(){inp.classList.remove('wrong');},600);}
+  });
+  if(allCorrect){document.getElementById(feedbackId).classList.add('show');window[flagName]=true;}
 }
-function fbCopy(t) {
-  var ta = document.createElement('textarea');
-  ta.value = t; ta.style.cssText = 'position:fixed;opacity:0;';
-  document.body.appendChild(ta); ta.select();
-  document.execCommand('copy'); document.body.removeChild(ta);
-  showCopy();
+window._morphDone=false;
+window._vocabDone=false;
+window._grammarBuildDone=false;
+var chosenConj=null;
+function pickConj(chip){
+  document.querySelectorAll('#conjChipRow .sort-chip').forEach(function(c){c.style.outline='';c.style.outlineOffset='';});
+  chip.style.outline='3px solid #00695C';
+  chip.style.outlineOffset='2px';
+  chosenConj=chip.getAttribute('data-conj');
 }
-function showCopy() {
-  var m = document.getElementById('copyMsg');
-  m.classList.add('show');
-  setTimeout(function() { m.classList.remove('show'); }, 2500);
-}
-function downloadPDF() {
-  compileStory();
-  var text = document.getElementById('compiledStory').value;
-  if (!text.trim()) { alert('Click "Compile My Story" first.'); return; }
-  var win = window.open('', '_blank');
-  if (win) {
-    win.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>My Historical Fiction Story — The Writer\'s Bridge</title><style>body{font-family:Georgia,serif;max-width:680px;margin:48px auto;padding:0 24px;line-height:1.8;font-size:15px;}pre{white-space:pre-wrap;font-size:14px;line-height:1.8;}@media print{body{margin:20px;}}</style></head><body><pre>' + text.replace(/</g,'&lt;').replace(/>/g,'&gt;') + '</pre></body></html>');
-    win.document.close();
-    setTimeout(function() { win.print(); }, 400);
+function buildSentence(){
+  var cause=document.getElementById('causeInput').value.trim();
+  var effect=document.getElementById('effectInput').value.trim();
+  var box=document.getElementById('builtSentenceBox');
+  box.classList.add('show');
+  if(!chosenConj||!cause||!effect){
+    box.innerHTML='Pick a conjunction, then fill in both blanks first!';
+    return;
   }
+  var conjCap=chosenConj.charAt(0).toUpperCase()+chosenConj.slice(1);
+  var sentence=conjCap+' '+cause+', '+effect+'.';
+  box.innerHTML='<strong>Your complex sentence:</strong><br>'+sentence;
+  window._grammarBuildDone=true;
+  gatherAnswers();
 }
+var TRACKER_TOTAL=6;
+var TRACKER_PROGRESS=3;
+var trackerIcons=["\u{1F58B}️","\u{1F4DA}","\u{1F5FA}️","\u{1F309}","\u{1F6E4}️","\u{1F58B}️"];
+var trackerPos=[
+  {x:6,y:140},{x:24,y:118},{x:44,y:132},
+  {x:64,y:112},{x:82,y:130},{x:96,y:118}
+];
+(function renderTracker(){
+  var scene=document.getElementById('scene');
+  if(!scene)return;
+  for(var i=0;i<TRACKER_TOTAL;i++){
+    var n=document.createElement('div');
+    var done=i<TRACKER_PROGRESS;
+    var active=i===TRACKER_PROGRESS-1;
+    n.className='node'+(done&&!active?' done':'')+(active?' active':'')+(!done&&!active?' upcoming':'');
+    n.style.left='calc('+trackerPos[i].x+'% - 15px)';
+    n.style.top=trackerPos[i].y+'px';
+    n.innerHTML=done?(active?trackerIcons[i]:'✦'):trackerIcons[i];
+    scene.appendChild(n);
+  }
+  var token=document.getElementById('charToken');
+  var idx=Math.max(0,TRACKER_PROGRESS-1);
+  if(token){
+    token.style.left='calc('+trackerPos[idx].x+'% - 14px)';
+    token.style.top=(trackerPos[idx].y-36)+'px';
+  }
+})();
+
+/* ───── INTERACTIVE SAVE/RESTORE ───── */
+(function(){
+  var k = typeof _lessonKey !== 'undefined' ? _lessonKey : (document.title||'lesson').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
+
+  /* — Fill-in inputs — */
+  document.querySelectorAll('.fillin-input').forEach(function(inp){
+    if(!inp.id) return;
+    try{
+      var v = localStorage.getItem(k+'-'+inp.id);
+      if(v){
+        inp.value = v;
+        var a = (inp.getAttribute('data-answer')||'').toLowerCase();
+        if(v.trim().toLowerCase() === a){
+          inp.classList.add('correct'); inp.disabled = true;
+        }
+      }
+    }catch(e){}
+    inp.addEventListener('input', function(){
+      try{ localStorage.setItem(k+'-'+this.id, this.value); }catch(e){}
+    });
+  });
+  /* restore fillin feedback if all correct */
+  var allFillins = document.querySelectorAll('.fillin-input');
+  if(allFillins.length > 0){
+    var allDone = true;
+    allFillins.forEach(function(inp){ if(!inp.disabled) allDone = false; });
+    if(allDone){
+      var fb = document.getElementById('fillinFeedback');
+      if(fb) fb.classList.add('show');
+      if(typeof window._fillinDone !== 'undefined') window._fillinDone = true;
+    }
+  }
+
+  /* — Sort game — */
+  var sortBank = document.getElementById('sortBank');
+  if(sortBank){
+    try{
+      var saved = JSON.parse(localStorage.getItem(k+'-sortState') || 'null');
+      if(saved && saved.length > 0){
+        saved.forEach(function(s){
+          var col = document.querySelector('.sort-col-drop[data-col="'+s.col+'"]');
+          if(!col) return;
+          var chips = sortBank.querySelectorAll('.sort-chip');
+          chips.forEach(function(chip){
+            if(chip.classList.contains('placed')) return;
+            if(chip.textContent.trim() === s.text && chip.getAttribute('data-group') === s.col){
+              var cl = chip.cloneNode(true);
+              cl.classList.add('correct');
+              cl.style.outline = ''; cl.onclick = null; cl.style.cursor = 'default';
+              col.appendChild(cl);
+              chip.classList.add('placed');
+              if(typeof sortPlaced !== 'undefined') sortPlaced++;
+            }
+          });
+        });
+        if(typeof sortPlaced !== 'undefined' && typeof sortTotal !== 'undefined' && sortPlaced >= sortTotal){
+          var sc = document.getElementById('sortScore');
+          if(sc){ sc.textContent = '\u{1F389} All sorted correctly!'; sc.classList.add('show'); }
+        }
+      }
+    }catch(e){}
+    /* hook into dropSortChip to save state */
+    var origDrop = window.dropSortChip;
+    if(origDrop){
+      window.dropSortChip = function(col, colName){
+        origDrop(col, colName);
+        try{
+          var placed = [];
+          document.querySelectorAll('.sort-col-drop .sort-chip.correct').forEach(function(c){
+            placed.push({text: c.textContent.trim(), col: c.closest('.sort-col-drop').getAttribute('data-col')});
+          });
+          localStorage.setItem(k+'-sortState', JSON.stringify(placed));
+        }catch(e){}
+      };
+    }
+  }
+
+  /* — Match game — */
+  var matchGrid = document.getElementById('matchGrid');
+  if(matchGrid){
+    try{
+      var saved = JSON.parse(localStorage.getItem(k+'-matchState') || 'null');
+      if(saved && saved.length > 0){
+        var items = matchGrid.querySelectorAll('.match-item');
+        saved.forEach(function(mkey){
+          items.forEach(function(it){
+            if(it.getAttribute('data-match') === mkey){
+              it.classList.add('matched');
+            }
+          });
+        });
+        if(typeof matchCount !== 'undefined'){
+          matchCount = saved.length;
+          var total = typeof matchTotal !== 'undefined' ? matchTotal : 4;
+          if(matchCount >= total){
+            var fb = document.getElementById('matchFeedback');
+            if(fb) fb.classList.add('show');
+            if(typeof window._vocabMatchDone !== 'undefined') window._vocabMatchDone = true;
+          }
+        }
+      }
+    }catch(e){}
+    /* hook into matchClick to save state */
+    var origMatch = window.matchClick;
+    if(origMatch){
+      window.matchClick = function(item){
+        origMatch(item);
+        try{
+          var matched = [];
+          var seen = {};
+          matchGrid.querySelectorAll('.match-item.matched').forEach(function(it){
+            var mk = it.getAttribute('data-match');
+            if(!seen[mk]){ matched.push(mk); seen[mk] = true; }
+          });
+          localStorage.setItem(k+'-matchState', JSON.stringify(matched));
+        }catch(e){}
+      };
+    }
+  }
+})();
+
+
+/* ───── UNIVERSAL MATCH-GAME SAVE/RESTORE ───── */
+(function(){
+  var k = typeof _lessonKey !== 'undefined' ? _lessonKey : (document.title||'lesson').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
+
+  /* Find ALL match-game containers (any element with class match-game or root-match-game etc) */
+  var games = document.querySelectorAll('[class*="match-game"], [class*="choice-game"]');
+  games.forEach(function(game){
+    var gid = game.id || game.className.replace(/\s+/g,'-');
+    var storeKey = k + '-mg-' + gid;
+    var grid = game.querySelector('[class*="grid"]') || game;
+
+    /* Restore */
+    try{
+      var saved = JSON.parse(localStorage.getItem(storeKey) || 'null');
+      if(saved && saved.matches && saved.matches.length > 0){
+        var items = grid.querySelectorAll('[data-match]');
+        saved.matches.forEach(function(mkey){
+          items.forEach(function(it){
+            if(it.getAttribute('data-match') === mkey) it.classList.add('matched');
+          });
+        });
+        /* try to restore counters and feedback */
+        var fb = game.querySelector('[class*="feedback"], [class*="Feedback"]');
+        if(fb && saved.done) fb.classList.add('show');
+      }
+    }catch(e){}
+
+    /* Save on any matched class change via MutationObserver */
+    var obs = new MutationObserver(function(){
+      try{
+        var matched = [], seen = {};
+        grid.querySelectorAll('[data-match].matched').forEach(function(it){
+          var mk = it.getAttribute('data-match');
+          if(!seen[mk]){ matched.push(mk); seen[mk] = true; }
+        });
+        var fb = game.querySelector('[class*="feedback"], [class*="Feedback"]');
+        var done = fb ? fb.classList.contains('show') : false;
+        localStorage.setItem(storeKey, JSON.stringify({matches: matched, done: done}));
+      }catch(e){}
+    });
+    grid.querySelectorAll('[data-match]').forEach(function(it){
+      obs.observe(it, {attributes: true, attributeFilter: ['class']});
+    });
+    /* also observe feedback element */
+    var fb = game.querySelector('[class*="feedback"], [class*="Feedback"]');
+    if(fb) obs.observe(fb, {attributes: true, attributeFilter: ['class']});
+  });
+
+  /* — Universal spotter save (any spotter-game, not just grammarGame) — */
+  document.querySelectorAll('.spotter-game, [class*="spotter-game"]').forEach(function(sg){
+    var sgid = sg.id || 'spotter';
+    var sgKey = k + '-sp-' + sgid;
+    try{
+      var saved = JSON.parse(localStorage.getItem(sgKey) || 'null');
+      if(saved){
+        sg.querySelectorAll('.spotter-sentence, [class*="spotter-sentence"]').forEach(function(s){
+          var sid = s.id;
+          if(saved[sid]){
+            var res = s.querySelector('[class*="spotter-result"]');
+            if(res){ res.textContent = saved[sid]; res.classList.add('show','win'); }
+          }
+        });
+      }
+    }catch(e){}
+    sg.addEventListener('click', function(){
+      setTimeout(function(){
+        try{
+          var state = {};
+          sg.querySelectorAll('.spotter-sentence, [class*="spotter-sentence"]').forEach(function(s){
+            var res = s.querySelector('[class*="spotter-result"]');
+            if(res && res.classList.contains('show')) state[s.id] = res.textContent;
+          });
+          localStorage.setItem(sgKey, JSON.stringify(state));
+        }catch(e){}
+      }, 100);
+    });
+  });
+})();
+
+
+/* ── Append ungraded practice to gathered output ── */
+;(function(){
+  if(typeof gatherAnswers !== 'function') return;
+  var _origGather = gatherAnswers;
+  gatherAnswers = function(){
+    _origGather.apply(this, arguments);
+    var g = document.getElementById('gatheredOutput') || document.getElementById('gathered-output');
+    if(!g) return;
+    var lines = [];
+
+    /* Sort games */
+    var cols = document.querySelectorAll('.sort-col-drop');
+    if(cols.length){
+      var any = false;
+      cols.forEach(function(col){
+        var chips = col.querySelectorAll('.sort-chip.correct, .sort-chip.placed');
+        if(chips.length){
+          if(!any){ lines.push('SPELLING / WORD SORT'); any = true; }
+          var t = col.querySelector('.sort-col-title');
+          var cn = t ? t.textContent.trim() : (col.getAttribute('data-col') || 'Column');
+          var w = []; chips.forEach(function(c){ w.push(c.textContent.trim()); });
+          lines.push(cn + ': ' + w.join(', '));
+        }
+      });
+      if(any) lines.push('');
+    }
+
+    /* Fill-in games */
+    var fins = document.querySelectorAll('.fillin-input');
+    if(fins.length){
+      var any2 = false;
+      fins.forEach(function(inp){
+        var v = inp.value.trim();
+        if(v){
+          if(!any2){ lines.push('FILL-IN ANSWERS'); any2 = true; }
+          var label = inp.getAttribute('data-label') || inp.getAttribute('placeholder') || inp.id || 'blank';
+          lines.push(label + ': ' + v + (inp.classList.contains('correct') ? ' (correct)' : ''));
+        }
+      });
+      if(any2) lines.push('');
+    }
+
+    /* Match games (all variants) */
+    var mgrids = document.querySelectorAll('[class*="match-game"], #matchGrid, #vocabGrid, [id*="atchGrid"]');
+    if(mgrids.length){
+      var any3 = false;
+      mgrids.forEach(function(grid){
+        var pairs = {};
+        grid.querySelectorAll('[data-match].matched').forEach(function(it){
+          var mk = it.getAttribute('data-match');
+          if(!pairs[mk]) pairs[mk] = [];
+          pairs[mk][it.classList.contains('is-word') ? 'unshift' : 'push'](it.textContent.replace('🔊', '').trim());
+        });
+        var keys = Object.keys(pairs);
+        if(keys.length){
+          if(!any3){ lines.push('MATCHING'); any3 = true; }
+          keys.forEach(function(mk){ lines.push(pairs[mk].join(' = ')); });
+        }
+      });
+      if(any3) lines.push('');
+    }
+
+    /* Root-match games */
+    var rg = document.querySelector('.root-match-game, #rootMatchGrid');
+    if(rg){
+      var rpairs = {};
+      rg.querySelectorAll('[data-match].matched').forEach(function(it){
+        var mk = it.getAttribute('data-match');
+        if(!rpairs[mk]) rpairs[mk] = [];
+        rpairs[mk].push(it.textContent.trim());
+      });
+      var rk = Object.keys(rpairs);
+      if(rk.length){
+        lines.push('ROOT MATCHING');
+        rk.forEach(function(mk){ lines.push(rpairs[mk].join(' = ')); });
+        lines.push('');
+      }
+    }
+
+    /* Spotter games */
+    var sents = document.querySelectorAll('.spotter-sentence');
+    if(sents.length){
+      var any4 = false;
+      sents.forEach(function(s){
+        var res = s.querySelector('.spotter-result');
+        if(res && res.classList.contains('show')){
+          if(!any4){ lines.push('WORD SPOTTER'); any4 = true; }
+          lines.push(res.textContent.trim());
+        }
+      });
+      if(any4) lines.push('');
+    }
+
+    /* Comma games */
+    var cg = document.querySelector('.comma-game');
+    if(cg){
+      var cslots = cg.querySelectorAll('.comma-slot.inserted');
+      if(cslots.length){
+        lines.push('COMMA PRACTICE');
+        lines.push(cg.textContent.trim().substring(0, 200));
+        lines.push('');
+      }
+    }
+
+    /* Choice games */
+    var citems = document.querySelectorAll('.choice-item[data-done="true"]');
+    if(citems.length){
+      lines.push('CHOICE ANSWERS');
+      citems.forEach(function(ci){
+        var q = ci.querySelector('.choice-q');
+        var sel = ci.querySelector('.choice-option.selected, .choice-option.correct');
+        if(q && sel) lines.push(q.textContent.trim() + ' -> ' + sel.textContent.trim());
+      });
+      lines.push('');
+    }
+
+    if(lines.length > 0){
+      g.value += '\n\nUNGRADED PRACTICE (for review only)\n';
+      g.value += '========================================\n\n';
+      g.value += lines.join('\n') + '\n';
+    }
+  };
+})();
+
 </script>
+
 <!-- Video Manifest Loader -->
 <script>
 document.addEventListener('DOMContentLoaded', function() {
@@ -731,6 +2007,159 @@ document.addEventListener('DOMContentLoaded', function() {
     .catch(function(err) { console.warn('Video manifest load failed:', err); });
 });
 </script>
-<script type="application/json" id="oao-standards">{"page": "lesson-17-4-story-publish.html", "lesson": "17.4", "week": 17, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.V.1.2"], "lesson_tags": {"FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "17.4-01", "title": "My Opening", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}, {"id": "17.4-02", "title": "My Conflict & Dialogue", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}, {"id": "17.4-03", "title": "My Revised Section", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}, {"id": "17.4-04", "title": "My Final Edited Story", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}, {"id": "17.4-05", "title": "Looking Back", "FL": ["ELA.5.C.1.5"], "TX": ["110.7(b)(11)(C)"], "AR": ["5.W.7.P"], "MO": ["5.W.1.C"], "AL": ["R4"], "TN": ["5.W.PDW.5"], "PR": "pending"}]}</script>
+<!-- OAO-GATHERED-FIX v1 -->
+<script>
+(function(){
+  if (window.__oaoGatheredFix) return; window.__oaoGatheredFix = true;
+
+  /* ---------- storage that actually works in the Canvas iframe ---------- */
+  function probe(s){ try{ s.setItem('__oao_t','1'); s.removeItem('__oao_t'); return true; }catch(e){ return false; } }
+  function safe(fn){ try{ return fn(); }catch(e){ return null; } }
+  var ls = safe(function(){ return window.localStorage; });
+  var ss = safe(function(){ return window.sessionStorage; });
+  var mem = {}, backend, store;
+  if (ls && probe(ls)) { store = ls; backend = 'local'; }
+  else if (ss && probe(ss)) { store = ss; backend = 'session'; }
+  else {
+    backend = 'memory';
+    store = { getItem:function(k){ return (k in mem) ? mem[k] : null; },
+              setItem:function(k,v){ mem[k] = String(v); },
+              removeItem:function(k){ delete mem[k]; } };
+  }
+  var keyBase = (typeof _lessonKey !== 'undefined' && _lessonKey)
+    ? _lessonKey
+    : (document.title || 'ss-lesson').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
+  function K(id){ return keyBase + '-' + id; }
+
+  function boxes(){
+    var out = [];
+    var all = document.querySelectorAll('textarea[id]');
+    for (var i = 0; i < all.length; i++){
+      var el = all[i];
+      if (el.id === 'gatheredOutput' || el.disabled) continue;
+      out.push(el);
+    }
+    return out;
+  }
+
+  function refreshGatheredSafe(){
+    try {
+      if (typeof window.gatherAnswers === 'function') window.gatherAnswers();
+      else if (typeof window.refreshGathered === 'function') window.refreshGathered();
+    } catch(e){}
+  }
+
+  /* ---------- save on every keystroke, to whichever store works ---------- */
+  var saveTimer = null;
+  document.addEventListener('input', function(e){
+    var el = e.target;
+    if (!el || el.tagName !== 'TEXTAREA' || !el.id || el.id === 'gatheredOutput') return;
+    try { store.setItem(K(el.id), el.value); } catch(err){}
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(refreshGatheredSafe, 200);
+  }, true);
+
+  setInterval(function(){
+    boxes().forEach(function(el){ try { store.setItem(K(el.id), el.value); } catch(e){} });
+  }, 5000);
+
+  /* ---------- restore anything the page's own restore missed ---------- */
+  function restore(){
+    boxes().forEach(function(el){
+      if (el.value && el.value.trim()) return;
+      var v = null;
+      try { v = store.getItem(K(el.id)); } catch(e){}
+      if (!v) return;
+      el.value = v;
+      var oi = el.getAttribute('oninput') || '';
+      var m = oi.match(/['"](dot-[^'"]+)['"]/);
+      if (m){ var d = document.getElementById(m[1]); if (d) d.classList.add('saved'); }
+    });
+    refreshGatheredSafe();
+  }
+
+  /* ---------- tell students when their browser is not saving ---------- */
+  function banner(){
+    if (backend === 'local') return;
+    if (document.getElementById('oaoStorageWarn')) return;
+    var host = document.querySelector('.gathered-card') || document.getElementById('gatheredOutput');
+    if (!host || !host.parentNode) return;
+    var d = document.createElement('div');
+    d.id = 'oaoStorageWarn';
+    d.style.cssText = 'margin:14px 0;padding:12px 16px;border-radius:10px;background:#FFF4D6;'
+      + 'border:1px solid #E8C97A;color:#6B4E00;font-family:system-ui,-apple-system,Segoe UI,sans-serif;'
+      + 'font-size:14px;font-weight:600;line-height:1.5;';
+    d.textContent = (backend === 'session')
+      ? '⚠️ Your browser will not let this page save your work between visits. Your answers stay while this tab is open, but they will be gone once you close it. Copy or download your answers before you leave.'
+      : '⚠️ Your browser is blocking saving on this page. Your answers are only kept while you stay here. Copy or download your answers before you leave.';
+    host.parentNode.insertBefore(d, host);
+  }
+
+  /* ---------- copy that reports failure instead of silently doing nothing ---------- */
+  function note(){ return document.getElementById('gatheredCopied') || document.getElementById('copiedMsg'); }
+  function flash(msg, ok){
+    var n = note();
+    if (!n){ if (!ok && msg) alert(msg); return; }
+    if (n.getAttribute('data-oao-orig') === null) n.setAttribute('data-oao-orig', n.textContent);
+    n.textContent = msg || n.getAttribute('data-oao-orig');
+    n.style.color = ok ? '' : '#A3312B';
+    n.classList.add('show');
+    n.style.display = 'block';
+    clearTimeout(n.__oaoT);
+    n.__oaoT = setTimeout(function(){
+      n.classList.remove('show');
+      n.style.display = '';
+      n.textContent = n.getAttribute('data-oao-orig');
+      n.style.color = '';
+    }, ok ? 2500 : 8000);
+  }
+  var MANUAL = 'Your browser blocked the copy. Click inside the box above, press Ctrl+A (⌘A on Mac), then Ctrl+C (⌘C).';
+
+  window.copyGathered = function(){
+    refreshGatheredSafe();
+    var out = document.getElementById('gatheredOutput');
+    if (!out) return;
+    var text = out.value || '';
+    if (!text.trim()){ flash('Nothing to copy yet — answer a question first.', false); return; }
+    var ok = false;
+    try {
+      var ro = out.readOnly;
+      out.readOnly = false;
+      out.focus();
+      out.select();
+      if (out.setSelectionRange) out.setSelectionRange(0, text.length);
+      ok = document.execCommand('copy');
+      out.readOnly = ro;
+    } catch(e){ ok = false; }
+    if (ok){ flash(null, true); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(
+        function(){ flash(null, true); },
+        function(){ flash(MANUAL, false); }
+      );
+    } else {
+      flash(MANUAL, false);
+    }
+  };
+
+  function init(){ restore(); banner(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+  window.addEventListener('load', function(){ setTimeout(init, 300); });
+})();
+</script>
+<!-- OAO-GATHERED-FIX v1 ELA aliases -->
+<script>
+(function(){ if (typeof window.copyGathered !== "function") return;
+  window.copyToClipboard = function(){ return window.copyGathered(); };
+})();
+</script>
+
+<script type="application/json" id="oao-standards">{"page": "lesson-17-3-story-revise.html", "lesson": "17.3", "week": 17, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.V.1.2"], "lesson_tags": {"FL": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.W.7.P"], "MO": ["5.W.2.C", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.W.1.C"], "AL": ["34", "39", "40", "12e", "1", "R4"], "TN": ["5.W.TTP.3", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "17.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}, {"id": "17.3-02", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "17.3-03", "title": "🌱 Morphology: narr / fic", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "17.3-04", "title": "🔤 Vocabulary", "FL": ["ELA.5.V.1.2"], "TX": ["110.7(b)(3)(C)"], "AR": ["5.V.7"], "MO": ["5.R.1.B.a"], "AL": ["12e"], "TN": ["5.FL.VA.7a.ii"], "PR": "pending"}, {"id": "17.3-05", "title": "✏️ Grammar: Complex Sentences", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "17.3-06", "title": "🔠 Spelling: Suffix Changes in Narrative Verbs", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "17.3-07", "title": "Read Like a Writer — Read like a Reader, Read like a Writer, Mimic", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "17.3-08", "title": "What Good Writers Do", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}, {"id": "17.3-09", "title": "See a Revision in Action", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}, {"id": "17.3-10", "title": "Part A: Self-Assess Your Draft", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}, {"id": "17.3-11", "title": "Part B: Word Study Connection", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "17.3-12", "title": "Part C: Revise Your Paragraph", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}]}</script>
+<!-- ═════════ OAO G5 SPARKLE LAYER (additive) ═════════ -->
+<link rel="stylesheet" href="g5-sparkle.css">
+<script src="g5-sparkle.js" defer></script>
+<!-- ═════════ END OAO G5 SPARKLE ═════════ -->
+<script type="application/json" id="oao-standards">{"page": "lesson-17-4-story-publish.html", "lesson": "17.4", "week": 17, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.V.1.2"], "lesson_tags": {"FL": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.W.7.P"], "MO": ["5.W.2.C", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.W.1.C"], "AL": ["34", "39", "40", "12e", "1", "R4"], "TN": ["5.W.TTP.3", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "17.4-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}, {"id": "17.4-02", "title": "What Good Readers Do", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}, {"id": "17.4-03", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "17.4-04", "title": "🌱 Morphology: narr and fic", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "17.4-05", "title": "🔤 Vocabulary", "FL": ["ELA.5.V.1.2"], "TX": ["110.7(b)(3)(C)"], "AR": ["5.V.7"], "MO": ["5.R.1.B.a"], "AL": ["12e"], "TN": ["5.FL.VA.7a.ii"], "PR": "pending"}, {"id": "17.4-06", "title": "✏️ Grammar: Be the Editor", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "17.4-07", "title": "🔠 Spelling: -ed and -ing", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "17.4-08", "title": "📖 Reading · Today’s Passage", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}, {"id": "17.4-09", "title": "Part A: Story Thinking", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}, {"id": "17.4-10", "title": "Part C: Writer’s Workshop", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}]}</script>
 </body>
 </html>

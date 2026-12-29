@@ -2387,7 +2387,7 @@
      Matched on the activity title; the emoji in front of the title goes (the icon replaces it).
      A missing file leaves the original circle exactly as it was. */
   var ICONS = [[/Good Readers/i, 'lens'], [/Daily Oral/i, 'dol'], [/Morpholog/i, 'morphology'], [/Vocabular/i, 'vocabulary'],
-    [/Chapter Thinking/i, 'chapter'], [/Chapter Introduction|^\W*Reading/i, 'reading'], [/Poetry|By Heart/i, 'poetry'],
+    [/(Chapter|Craft|Research|Story) Thinking/i, 'chapter'], [/Chapter Introduction|^\W*Reading/i, 'reading'], [/Poetry|By Heart/i, 'poetry'],
     [/Spelling/i, 'spelling'], [/Virtue/i, 'virtue'], [/Writer|Writing Connection/i, 'writing'], [/Grammar/i, 'grammar']];
   function buildIcons() {
     document.querySelectorAll('.activity > .activity-head').forEach(function (hd) {
@@ -2456,7 +2456,7 @@
     function placeMarks() {
       /* one bookmark only, at the top of the Chapter Introduction box (Bethany, Nov 12 2026) */
       marks.forEach(function (m) { m.remove(); }); marks = [];
-      var ci = activityByTitle('Chapter Introduction'); if (!ci) return;
+      var ci = activityByTitle('Chapter Introduction') || activityByTitle('Today’s Passage'); if (!ci) return;   // weeks 16 and 17 print the passage on the page
       var body = ci.querySelector(':scope > .activity-body') || ci;
       var m = h('div', { 'class': 'g5-lens-mark' });
       var first = body.querySelector(':scope > .os-todo') || body.querySelector(':scope > .g5-do');
@@ -2464,7 +2464,7 @@
       marks.push(m);
     }
     /* one line at the end of Chapter Thinking */
-    var ct = activityByTitle('Chapter Thinking'), use = null, ta = null;
+    var ct = activityByTitle('Chapter Thinking') || activityByTitle('Craft Thinking') || activityByTitle('Research Thinking') || activityByTitle('Story Thinking'), use = null, ta = null;
     if (ct) {
       var body = ct.querySelector(':scope > .activity-body') || ct;
       use = h('div', { 'class': 'g5-lens-use' });
@@ -2495,7 +2495,7 @@
       });
       if (use) {
         use.querySelector('.g5-lens-use-q').innerHTML = L2
-          ? 'Your lens was <b>' + esc(L2.name) + '</b>. In 1 or 2 sentences, tell what it helped you notice in today’s chapters.'
+          ? 'Your lens was <b>' + esc(L2.name) + '</b>. In 1 or 2 sentences, tell what it helped you notice ' + (D.readnow ? 'today.' : 'in today’s chapters.')
           : 'First pick a reading lens in What Good Readers Do. Then tell what it helped you notice.';
       }
       if (typeof window.gatherAnswers === 'function') try { window.gatherAnswers(); } catch (e) {}
@@ -2623,7 +2623,7 @@
         if (el.classList.contains('activity')) {
           t = (el.querySelector('.activity-title') || el).textContent;
           host = el.querySelector('.activity-title');
-          if (/Chapter Introduction/i.test(t)) label = D.readnow && D.readnow.step ? esc(D.readnow.step) : '<b>Read ' + esc(L.chapters) + '</b> in your book';
+          if (/Chapter Introduction|Today’s Passage/i.test(t)) label = D.readnow && D.readnow.step ? esc(D.readnow.step) : '<b>Read ' + esc(L.chapters) + '</b> in your book';
           else if (/Virtue/i.test(t)) label = 'Learn the virtue: <b>' + esc(t.replace(/^\W*Virtue Watch:?\s*/i, '').trim().toLowerCase()) + '</b> (before you read)';
           else label = esc(t.replace(/^[^A-Za-z]+/, '').trim());
         } else if (el.classList.contains('g5-virtue')) {
@@ -2730,7 +2730,7 @@
       if (mine.score) take.hidden = false;
     }
     /* after the Quick check if there is one, else after the reading activity */
-    var checks = rp.querySelectorAll(':scope > .g5-check'), at = checks.length ? checks[checks.length - 1] : activityByTitle('Chapter Introduction', rp);
+    var checks = rp.querySelectorAll(':scope > .g5-check'), at = checks.length ? checks[checks.length - 1] : activityByTitle('Chapter Introduction', rp) || activityByTitle('Today’s Passage', rp);
     if (at) afterNode(at, card); else { var nx = rp.querySelector(':scope > .tab-next-wrap'); rp.insertBefore(card, nx); }
 
     var orig = window.gatherAnswers;
@@ -3428,6 +3428,43 @@
 
   /* Pictures for the week-long word game. Each takes the share done (0-1) and the count done (0-24). Week 1 is the river (in buildHaul). */
   var HAUL_SCENES = {
+    press: function (p, n) {   // week 15, Writer's Bridge: 24 pieces of type spell NEWS FROM BOSTON HARBOR 1773
+      var o = '<svg viewBox="0 0 900 320" aria-hidden="true"><rect width="900" height="320" fill="#4B3626"/><path d="M0,60 H900 M0,132 H900 M0,204 H900 M0,276 H900" stroke="#3E2C1E" stroke-width="3"/><rect x="118" y="14" width="664" height="292" rx="8" fill="#2E2A28"/><rect x="134" y="30" width="632" height="260" fill="#6C6660"/><g fill="#8D867E"><circle cx="126" cy="22" r="5"/><circle cx="774" cy="22" r="5"/><circle cx="126" cy="298" r="5"/><circle cx="774" cy="298" r="5"/></g>';
+      var rows = [['NEWS', 'FROM'], ['BOSTON'], ['HARBOR'], ['1773']], i = 0, y = 40;
+      rows.forEach(function (r) {
+        var len = r.join('').length + (r.length - 1) * .6, x = 450 - len * 30 + 2;
+        r.forEach(function (w, wi) { if (wi) x += 36; w.split('').forEach(function (c) {
+          var on = i < n; i++;
+          o += '<rect x="' + x + '" y="' + y + '" width="54" height="54" rx="4" fill="' + (on ? '#E9E1CF' : '#5A544E') + '" stroke="' + (on ? '#8A7446' : '#7C756C') + '" stroke-width="2"' + (on ? '' : ' stroke-dasharray="5 4"') + '/>';
+          if (on) o += '<text x="' + (x + 27) + '" y="' + (y + 42) + '" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-weight="700" fill="#1D1A17">' + c + '</text>';
+          x += 60; }); });
+        y += 62; });
+      o += '<g transform="translate(58,232)"><circle r="40" fill="#1D1A17"/><path d="M-9,-36 q9,-20 18,0" fill="none" stroke="#8D867E" stroke-width="5"/><ellipse rx="28" ry="24" fill="#2F2B45"/></g><g transform="translate(842,226)"><rect x="-10" y="-70" width="20" height="54" rx="8" fill="#8A5A34"/><circle r="32" fill="#C9A36A"/><circle cy="4" r="27" fill="#1D1A17"/></g>';
+      return o + '</svg>'; },
+    bridge: function (p, n) {   // week 16, Writer's Bridge: 24 planks across a creek
+      var o = '<svg viewBox="0 0 900 320" aria-hidden="true"><rect width="900" height="320" fill="#D8E8EC"/><circle cx="700" cy="58" r="30" fill="#F7DD93"/><path d="M0,132 q110,-54 230,-14 t240,-10 t230,6 t200,-12 V230 H0z" fill="#A9C3A0"/><path d="M0,160 q150,-30 300,-6 t320,-4 t280,0 V240 H0z" fill="#86A97C"/><rect y="236" width="900" height="84" fill="#5E93A8"/><path d="M150,262 q60,8 120,0 t120,0 t120,0 t120,0 M210,292 q60,8 120,0 t120,0 t120,0 t120,0" stroke="#9CC4D1" stroke-width="4" fill="none"/>';
+      o += '<path d="M0,196 H112 q26,40 20,124 H0z M900,196 H788 q-26,40 -20,124 H900z" fill="#7A6A3E"/><path d="M0,196 H112 v14 H0z M900,196 H788 v14 H900z" fill="#6E8F4C"/>';
+      [[40, 0], [846, 1]].forEach(function (t) { o += '<g transform="translate(' + t[0] + ',196)"><rect x="-6" y="-58" width="12" height="60" fill="#6B4A2C"/><circle cy="-78" r="34" fill="#4F7B4A"/><circle cx="-20" cy="-58" r="22" fill="#5C8A55"/><circle cx="22" cy="-60" r="22" fill="#5C8A55"/></g>'; });
+      var Y = function (x) { return 200 + 26 * Math.sin((x - 108) / 684 * Math.PI); };
+      var rope = function (dy) { var d = ''; for (var x = 100; x <= 800; x += 20) d += (d ? ' L' : 'M') + x + ',' + (Y(Math.max(108, Math.min(792, x))) + dy); return d; };
+      o += '<path d="M100,140 V214 M800,140 V214" stroke="#5A3E26" stroke-width="13" stroke-linecap="round"/>';
+      for (var i = 0; i < 24; i++) { var x = 108 + i * 28.5; if (i < n) o += '<rect x="' + x + '" y="' + (Y(x + 14) - 7) + '" width="26" height="15" rx="2" fill="' + (i % 2 ? '#B98A54' : '#A97A46') + '" stroke="#6B4A2C" stroke-width="1.5"/>'; }
+      o += '<path d="' + rope(0) + '" fill="none" stroke="#7A5A36" stroke-width="3" opacity="' + (n ? .5 : 1) + '"/><path d="' + rope(-56) + '" fill="none" stroke="#7A5A36" stroke-width="5"/>';
+      for (var k = 1; k < 12; k++) { var kx = 108 + k * 57; o += '<path d="M' + kx + ',' + (Y(kx) - 56) + ' V' + Y(kx) + '" stroke="#7A5A36" stroke-width="2.5"/>'; }
+      if (n >= 24) o += '<g fill="#fff" stroke="#8A7446" stroke-width="1.5">' + [[300, 60], [360, 40], [430, 66]].map(function (b) { return '<path d="M' + b[0] + ',' + b[1] + ' q14,-16 24,0 q12,-16 24,0 q-12,-6 -24,6 q-12,-12 -24,-6z"/>'; }).join('') + '</g>';
+      return o + '</svg>'; },
+    shelf: function (p, n) {   // week 17, Writer's Bridge: 24 books go back on two shelves
+      var o = '<svg viewBox="0 0 900 320" aria-hidden="true"><rect width="900" height="320" fill="#3D2B1D"/><rect x="24" y="14" width="852" height="292" fill="#24180F"/><rect x="24" y="146" width="852" height="16" fill="#7A5330"/><rect x="24" y="290" width="852" height="16" fill="#7A5330"/><rect x="24" y="14" width="852" height="12" fill="#7A5330"/><path d="M24,14 V306 M876,14 V306" stroke="#7A5330" stroke-width="14"/>';
+      var C = ['#8C2F2B', '#1F4E5F', '#C7922C', '#3F6B45', '#5B3A6B', '#A65A2E', '#21406B', '#7C6A3A'], H = [104, 96, 110, 90, 102, 112, 94, 106], W = [50, 44, 56, 42, 52, 46, 54, 48];
+      for (var i = 0; i < 24; i++) {
+        var row = i < 12 ? 0 : 1, c = i % 12, b = (i * 3 + row) % 8, x = 44 + c * 58, base = row ? 290 : 146, h = H[b], w = W[b];
+        if (i < n) o += '<g><rect x="' + x + '" y="' + (base - h) + '" width="' + w + '" height="' + h + '" rx="3" fill="' + C[(i * 5 + row * 3) % 8] + '"/><path d="M' + x + ',' + (base - h + 16) + ' h' + w + ' M' + x + ',' + (base - h + 22) + ' h' + w + ' M' + x + ',' + (base - 16) + ' h' + w + '" stroke="#F2D899" stroke-width="2.5"/><rect x="' + (x + w / 2 - 9) + '" y="' + (base - h + 34) + '" width="18" height="24" rx="2" fill="#F2D899" opacity=".85"/></g>';
+        else o += '<rect x="' + x + '" y="' + (base - 92) + '" width="44" height="92" rx="3" fill="none" stroke="#5A422C" stroke-width="2" stroke-dasharray="6 5"/>';
+      }
+      o += '<g transform="translate(806,146)"><path d="M-26,0 h52 l-6,-12 h-40z" fill="#C7922C"/><rect x="-11" y="-62" width="22" height="50" fill="#F4EBD2"/><path d="M0,-90 q13,16 0,28 q-13,-12 0,-28z" fill="' + (n >= 24 ? '#FFD45E' : '#8A7A5C') + '"/></g>';
+      if (n >= 24) o += '<circle cx="806" cy="72" r="66" fill="#FFE08A" opacity=".18"/>';
+      o += '<g transform="translate(806,290)"><path d="M-24,0 q-4,-40 24,-40 q28,0 24,40z" fill="#2B2F45"/><path d="M4,-38 q8,-52 44,-70 q-8,44 -36,72" fill="#F4F0E4" stroke="#8A7446" stroke-width="2"/></g>';
+      return o + '</svg>'; },
     chart: function (p, n) {   // week 12, Chapters 14-16: 24 marks take the Astrea from Salem to Manila
       var P = [[94, 29], [163, 32], [231, 39], [298, 41], [270, 62], [249, 100], [236, 143], [249, 187], [257, 230], [291, 273], [351, 305], [420, 312], [480, 316], [540, 301], [600, 280], [660, 258], [711, 237], [754, 215], [791, 202], [804, 187], [810, 161], [827, 143], [844, 133], [855, 127]], L = [['Salem', 42 - 8, 28 - 14, 'middle'], ['Lisbon', P[3][0] + 14, P[3][1] - 10, 'start'], ['Cape of Good Hope', P[11][0], P[11][1] + 28, 'middle'], ['Manila', 892, P[23][1] - 34, 'end']];
       var o = '<svg viewBox="0 -26 900 392" aria-hidden="true"><rect y="-26" width="900" height="392" fill="#F3E6C8"/><path d="M0,82 H900 M0,179 H900 M0,264 H900 M171,-26 V366 M343,-26 V366 M514,-26 V366 M686,-26 V366" stroke="#D9C79C" stroke-width="2"/><path d="M270,126 L274,79 L317,54 L386,47 L480,68 L527,136 L561,136 L514,197 L514,233 L493,265 L463,298 L420,301 L394,244 L381,179 L364,161 L309,161z M304,47 L304,25 L339,22 L326,7 L364,-11 L514,-11 L514,32 L463,47 L429,43 L403,36 L364,25 L339,47z M493,68 L497,47 L506,-11 L917,-11 L917,29 L866,43 L861,72 L814,108 L806,136 L784,143 L784,172 L763,143 L737,100 L686,126 L673,151 L651,108 L591,90 L557,75 L587,108 L536,133 L493,79z M-17,-11 L94,-11 L69,18 L43,27 L21,43 L-17,68z M-17,151 L86,143 L129,179 L193,204 L171,258 L107,305 L64,344 L-17,344z M750,161 L789,187 L793,197 L776,190z M797,204 L831,204 L831,210 L797,208z M810,176 L844,158 L849,176 L836,194 L814,190z M857,115 L866,115 L870,129 L860,129z M531,265 L557,233 L549,269z M831,258 L917,222 L917,301 L836,301z" fill="#CDB98A" stroke="#8A7446" stroke-width="2" stroke-linejoin="round"/>';

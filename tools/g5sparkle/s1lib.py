@@ -54,6 +54,7 @@ def SWYK(strand, prompt, tip, bid, label, ph): return ('      <div class="swyk">
     '        <textarea class="journal-box" id="%s" data-label="%s" rows="4" placeholder="%s" oninput="autoSave(this,\'dot-%s\');gatherAnswers();"></textarea>\n        <div class="journal-label">📓 <span class="saved-dot" id="dot-%s"></span></div>\n      </div>\n') % (strand, prompt, tip, bid, att(label), att(ph), bid, bid)
 def Q(n, q, tip, label, ph): return ('      <div class="q-block"%s><div class="q-text"><span class="q-num">%d</span>%s</div></div>\n      <div class="textbox-prompt">%s</div>\n'
     '      <textarea class="journal-box" id="journal-q%d" data-label="%s" rows="5" placeholder="%s" oninput="autoSave(this,\'dot-q%d\');gatherAnswers();"></textarea>\n') % (' style="margin-top:16px;"' if n > 1 else '', n, q, tip, n, att(label), att(ph), n)
+def PASSAGE(title, paras, cite): return ('      <div class="poem-block spk-wg-whole" style="background:#FFFBF2;border-left:5px solid #C7922C;border-radius:10px;padding:18px 22px;margin:12px 0;">\n        <p style="font:700 21px \'Libre Baskerville\',Georgia,serif;margin:0 0 10px;">%s</p>\n%s        <p style="margin:0;font-size:16px;color:#5B6785;">%s</p>\n      </div>\n') % (title, ''.join('        <p style="font-size:19px;line-height:1.75;margin:0 0 14px;">%s</p>\n' % t for t in paras), cite)   # weeks 15-17: a passage that is printed on the page. The class spk-wg-whole tells onestep.js to keep the reading box in one step, like a chapter
 def JOURNAL(t): return CALL('<strong>Reading journal:</strong> ' + t, '📓')
 def ALOUD(t): return CALL('<strong>Say it out loud:</strong> ' + t, '🗣️')
 
@@ -170,6 +171,9 @@ def panel_span(s, tab):
 def build(src, dst, L):
     """L: panels {tab: html}, quote (text, who), gather (head, groups), subs [(old, new)], boxes [ids]"""
     raw = open(src, encoding='utf8', newline='').read(); crlf = '\r\n' in raw; s = raw.replace('\r\n', '\n')
+    s = re.sub(r' data-std(?:-id)?="[^"]*"', '', s)   # week 17 was already tagged; std_tag.py puts the tags back at the end
+    i, j = panel_span(s, 'warmup'); k = s.index('<div class="tab-panel" id="tab-words"')
+    if j > k: s = s[:k] + '</div>\n\n' + s[k:j - 6] + s[j:]   # week 16 Day 2: the Warm-Up tab was never closed, so it held the other three tabs
     i, j = panel_span(s, 'reading'); t = s[i:j]; k = t.index('<div class="tracker-card">'); tracker = t[k:balanced(t, k)]
     for tab in ('assignment', 'reading', 'words', 'warmup'):
         i, j = panel_span(s, tab)
@@ -177,7 +181,7 @@ def build(src, dst, L):
         v = s[i:j].find('<div class="video-placeholder-wrap">')
         if v >= 0: body = s[i:j][v:balanced(s[i:j], v)] + '\n\n' + body   # the teacher's video slot stays where it was
         body = re.sub(r'(\n      </div>\n)(      <div class="spotter-game">)', lambda m: m.group(1) + SEC('Try the next ones') + m.group(2), body)  # one short step at a time
-        if tab == 'reading': body = '  ' + tracker + '\n\n' + body
+        if tab == 'reading': body = '  ' + tracker + '\n\n' + body + (L.get('keep') and s[s.index(L['keep'][0]):s.index(L['keep'][1], s.index(L['keep'][0])) + len(L['keep'][1])] + '\n\n' or '')   # keep: a block of the old tab that stays as it was (17.1's 3D room)
         s = s[:i] + '<div class="tab-panel%s" id="tab-%s">\n\n%s</div>' % (' active' if tab == 'warmup' else '', tab, body) + s[j:]
     if L.get('objs') and isinstance(L['objs'][0], tuple):   # (icon, label, text): the whole list is rewritten (weeks 9 on: the old pages had 3 to 5 lines, and one was never closed)
         o = list(re.finditer(r'<div class="obj-line"><span class="obj-icon">.*?</span>\s*<span>.*?</span>(?:\s*</div>)?', s, re.S)); a, b = o[0].start(), o[-1].end()
@@ -233,6 +237,7 @@ def HOW(m, do, why=None):
     if why: d['why'] = why
     return d
 def HREAD(ch): return HOW('Chapter Introduction', ['Read the chapter introduction below.', 'Open your book and read %s.' % ch, 'Then do the Virtue Watch at the end of this tab.'])
+def HPASS(what='the passage'): return HOW('Today’s Passage', ['Read the introduction.', 'Read %s two times.' % what, 'Answer the Pause & Think questions out loud.', 'Then do the Virtue Watch at the end of this tab.'])
 def HDOL(why): return HOW('Daily Oral Language', ['Tap each gold word.', 'Type the second sentence with every mistake fixed.', 'Tap Check My Work.'], why)
 def HPOEM(why): return HOW('Poetry Corner', ['Read the poem two times.', 'Think about the question.', 'Say your answer out loud.'], why)
 SWN = {'journal-morph': 'MORPHOLOGY', 'journal-grammar': 'GRAMMAR', 'journal-spelling': 'SPELLING', 'journal-vocab': 'VOCABULARY'}
@@ -241,9 +246,9 @@ def run(week, PG, D, PATH, SRC, OUT):
     for d in sorted(PG):
         p, X = PG[d], PG[d]['ww']; title = p.get('wwtitle', 'Part C: Writer’s Workshop')
         panels = dict(warmup=p['warmup'], words=p['words'], reading=p['reading'],
-            assignment=ACT('bl-teal', 'A', 'Part A: Chapter Thinking', 'Answer in complete sentences. Use evidence from the text.', p['qs']) + WW(title, p['wwsub'], PATH, d, X) + FINISH(p['checks']))
-        build(os.path.join(SRC, p['file']), os.path.join(OUT, p['file']), dict(panels=panels, quote=p['quote'], objs=p.get('objs'), wonder=p.get('wonder'), cells=p.get('cells'), boxes=[p['swyk'], 'journal-q1', 'journal-q2', 'journal-q3', 'journal-writing'],
-            gather=('LESSON %d.%d: %s, %s' % (week, d, BOOK['caps'], p['chapters']), [('SHOW WHAT YOU KNOW: ' + SWN[p['swyk']], [p['swyk']]), ('CHAPTER THINKING', ['journal-q1', 'journal-q2', 'journal-q3']), (title.split(': ', 1)[1].upper(), ['journal-writing'])]), subs=p.get('subs', [])))
+            assignment=ACT('bl-teal', 'A', 'Part A: ' + p.get('parta', 'Chapter Thinking'), 'Answer in complete sentences. Use evidence from the text.', p['qs']) + WW(title, p['wwsub'], PATH, d, X) + FINISH(p['checks']))
+        build(os.path.join(SRC, p.get('frame', p['file'])), os.path.join(OUT, p['file']), dict(panels=panels, quote=p['quote'], objs=p.get('objs'), wonder=p.get('wonder'), cells=p.get('cells'), keep=p.get('keep'), boxes=[p['swyk'], 'journal-q1', 'journal-q2', 'journal-q3', 'journal-writing'],
+            gather=('LESSON %d.%d: %s, %s' % (week, d, BOOK['caps'], p['chapters']), [('SHOW WHAT YOU KNOW: ' + SWN[p['swyk']], [p['swyk']]), (p.get('parta', 'Chapter Thinking').upper(), ['journal-q1', 'journal-q2', 'journal-q3']), (title.split(': ', 1)[1].upper(), ['journal-writing'])]), subs=p.get('subs', [])))
         D[d]['ww'] = ww_data(X)
         for k in D[d]['how']:   # every "what to do" line must find its activity on the page
             assert k['match'] in re.sub('<[^>]+>', '', ''.join(panels.values())), (d, k['match'])

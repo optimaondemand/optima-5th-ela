@@ -34,12 +34,12 @@ def from5(kind, week, s, chapters):   # week 5's page as the frame, with this pa
     own = [re.search(r'<div class="standards-codes"><span class="%s-code">.*?</div>' % k, s, re.S).group(0) for k in ('fl', 'tx')]
     s, crlf = load('lesson-5-%s.html' % kind)
     for k, o in zip(('fl', 'tx'), own): s, n = re.subn(r'<div class="standards-codes"><span class="%s-code">.*?</div>' % k, lambda m: o, s, count=1, flags=re.S); assert n == 1
-    for x, y in (('Week 5', 'Week %d' % week), ('Lesson 5', 'Lesson %d' % week), ('The Witch of Blackbird Pond', BK['title']), ('Elizabeth George Speare', BK['by']), ('Chapters 18–21', chapters.replace('Ch.', 'Chapters')), ('Ch. 18–21', chapters), ('🕊️', '⛵' if BK['key'] == 'bowditch' else '⚒️')): s = s.replace(x, y)
+    for x, y in (('Week 5', 'Week %d' % week), ('Lesson 5', 'Lesson %d' % week), ('The Witch of Blackbird Pond', BK['title']), ('Elizabeth George Speare', BK['by']), ('Chapters 18–21', chapters.replace('Ch.', 'Chapters')), ('Ch. 18–21', chapters), ('🕊️', {'bowditch': '⛵', 'bridge': '🪶'}.get(BK['key'], '⚒️'))): s = s.replace(x, y)
     return s, crlf
 
-def fluency(week, intro, chapter, where, start, stop, words, steps, checks):
+def fluency(week, intro, chapter, where, start, stop, words, steps, checks, printed=None):   # printed: (title, paragraphs, credit) when the passage is our own and goes on the page (week 16)
     f = 'lesson-%d-fluency.html' % week; s, crlf = load(f)
-    if week in (7, 8) or 9 <= week <= 14: s, crlf = from5('fluency', week, s, chapter)
+    if week in (7, 8) or 9 <= week <= 17: s, crlf = from5('fluency', week, s, chapter)
     s = header(s)
     a = s.index('  <!-- Intro -->'); b = s.index('<!-- ═══════════ FOOTER', a)
     st = ''.join('    <div class="step">\n      <div class="step-num">%d</div>\n      <div class="step-content">\n        <div class="step-label">%s</div>\n        <div class="step-detail">%s</div>\n      </div>\n    </div>\n' % (i + 1, t, d) for i, (t, d) in enumerate(steps + [('Record it and turn it in', 'Record yourself one time all the way through. Then upload your recording to this assignment in Canvas.')]))
@@ -78,6 +78,9 @@ def fluency(week, intro, chapter, where, start, stop, words, steps, checks):
 </div>
 
 ''' % (intro, chapter, where, start, stop, BK['by'], BK['title'], chapter, words, st, ck) + s[b:]
+    if printed:
+        a = s.index('    <div class="fluency-passage-label"'); b = s.index('  </div>\n\n  <!-- Words to say first -->', a)
+        s = s[:a] + '    <div class="fluency-passage-label" style="padding-top:12px;">%s</div>\n    <div class="fluency-passage-text" style="font-style:normal;">\n%s    </div>\n    <div class="fluency-passage-source">%s</div>\n' % (printed[0], ''.join('      <p style="margin:0 0 12px;">%s</p>\n' % t for t in printed[1]), printed[2]) + s[b:]
     if s.count('<div') == s.count('</div>') + 1:
         i = s.rindex('</body>'); s = s[:i].rstrip('\n') + '\n\n</div>\n</body>' + s[i + 7:]   # the old page never closed .page-wrap
     clean(f, s, crlf); json.dump({}, open(os.path.join(OUT, 'data', 'g5ela-%d-fluency.json' % week), 'w'))
@@ -106,7 +109,7 @@ def checkin(week, chapters, desc, passage, qs, heads, old_chapters):
     wr('assessments/g5-ela-wk%02d-checkin-key.html' % week, '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>G5 Week %d Check-In Key</title>' % week + '<style>body{font:16px/1.5 system-ui,sans-serif;max-width:820px;margin:0 auto;padding:16px;background:#F0F2F8;color:#24324F}h1{font-size:22px;color:#0E1C42}.q,.psg{background:#fff;border:1px solid #D9E0F0;border-radius:10px;padding:12px 16px;margin:12px 0}.q.new{border-left:5px solid #2B5BA8}.psg{background:#FFF8E6}.h{font-weight:700;color:#0E1C42}.n{display:inline-block;background:#0E1C42;color:#fff;border-radius:50%;width:26px;height:26px;text-align:center;line-height:26px;margin-right:6px}.ok{color:#24502A;font-weight:700}.m{font-size:14px;color:#55617E;margin-top:6px}</style></head><body><h1>' + e(Q['title']) + '</h1><p>' + e(desc) + '</p><p><b>' + chapters + ' · 13 questions · 14 points.</b> Blue edge = changed or fixed from the old Check-In.</p>' + rows + '</body></html>')
 
     f = 'lesson-%d-%s.html' % (week, CK(week)); s, crlf = load(f)
-    if 6 <= week <= 14: s, crlf = from5('checkin', week, s, chapters); old_chapters = chapters   # these three pages each had a different build, and week 6 had no place to copy answers
+    if 6 <= week <= 17: s, crlf = from5('checkin', week, s, chapters); old_chapters = chapters   # these three pages each had a different build, and week 6 had no place to copy answers
     s = header(s)
     CLS = {'Grammar': ('grammar', '📝'), 'Morphology & Vocabulary': ('morph', '🔬'), 'Spelling': ('spelling', '🔤'), 'Reading': ('reading', '📖'), 'Writing': ('writing', '✍️')}
     out, ids, mcs, sec = [], [], [], None
@@ -186,13 +189,14 @@ ask = lambda q, l: '      <li><span class="q">%s</span><span class="listen">List
 
 FOOT = 'Optima Academy Online · 5th Grade ELA · %s<br>Questions? Reach out to your student’s teacher anytime.'
 def guide(week, title, chapters, cover, alt, story, headsup, skill, idea, quote, qcite, days, flu, chk, words, parts, game, virtue, wtitle, wdays, wtext, asks, tries, nxt):
-    W = (HOW if flu else re.sub(r'      <li><span>🎙️</span>.*?</li>\n', '', HOW)) + card('🧭', 'This Week at a Glance', '    <p>%s</p>\n    <div class="box b-rose" style="margin-bottom:12px;"><div class="box-label">💛 A heads-up for families</div>%s</div>\n    <div class="glance">\n' % (story, headsup) + box('sky', 'Reading skill', skill) + box('green', 'Big idea', idea) + '    </div>\n    <p class="quote">“%s”<small>%s</small></p>' % (quote, qcite))
-    W += card('📅', 'Day by Day', '    <table class="days">\n      <thead><tr><th>Lesson</th><th>Reading</th><th>Big question</th></tr></thead>\n      <tbody>\n' + ''.join(row('%d.%d' % (week, i + 1), 'Day %d' % (i + 1), c, t, ([('poem', 'Poetry Corner')] if i in ((1,) if week == 14 else (1, 3)) else []) + [('museum', a)], b) for i, (c, t, a, b) in enumerate(days))
+    how = HOW.replace('three about the chapter', 'three about the reading').replace('Keep the book nearby, because the passage is in the book.', 'The page tells where to find the passage.') if BK['key'] == 'bridge' else HOW
+    W = (how if flu else re.sub(r'      <li><span>🎙️</span>.*?</li>\n', '', how)) + card('🧭', 'This Week at a Glance', '    <p>%s</p>\n    <div class="box b-rose" style="margin-bottom:12px;"><div class="box-label">💛 A heads-up for families</div>%s</div>\n    <div class="glance">\n' % (story, headsup) + box('sky', 'Reading skill', skill) + box('green', 'Big idea', idea) + '    </div>\n    <p class="quote">“%s”<small>%s</small></p>' % (quote, qcite))
+    W += card('📅', 'Day by Day', '    <table class="days">\n      <thead><tr><th>Lesson</th><th>Reading</th><th>Big question</th></tr></thead>\n      <tbody>\n' + ''.join(row('%d.%d' % (week, i + 1), 'Day %d' % (i + 1), c, t, ([('poem', 'Poetry Corner')] if i in ((1,) if week in (14, 17) else (1, 3)) else []) + [('museum', a)], b) for i, (c, t, a, b) in enumerate(days))
         + ('        <tr class="extra-row"><td class="day-n">🎙️<span>Fluency</span></td><td colspan="2">%s Then your student <strong>records it and turns it in in Canvas.</strong></td></tr>\n' % flu if flu else '') + '        <tr class="extra-row"><td class="day-n">📋<span>Check-In</span></td><td colspan="2">13 questions for 14 points: %s</td></tr>\n      </tbody>\n    </table>' % chk)
     W += card('🔤', 'Words to Know', '    <div class="words">\n' + ''.join('      <div class="word"><b>%s</b><span>%s</span></div>\n' % w for w in words) + '    </div>\n    <div class="skills">\n' + ''.join(box(c, l, '%s<span class="eg">%s</span>' % (t, x)) for c, (l, t, x) in zip(('sky', 'gold', 'green'), parts)) + '    </div>', 'Use them at home!')
     W += card('✨', 'On the Page This Week', '    <div class="extras">\n' + box('plum', *game) + box('gold', '🏮 Virtue Watch: ' + virtue[0], virtue[1]) + box('sky', '🎧 Mason', 'Mason is the guide. He has something short to say on each tab, and “Read the words instead” shows his words.') + '    </div>')
     W += card('✍️', 'Your Student’s Writing: ' + wtitle, '    <div class="essay">%s</div>\n    <p>%s</p>\n    <p>Writing from an earlier lesson only shows up on the same computer and browser. If it’s missing, your student can open it in Canvas.</p>' % (''.join('<span class="now">Day %d · %s</span>' % (i + 1, t) for i, t in enumerate(wdays)), wtext), 'Writer’s Workshop')
     W += card('💬', 'Ask at Home', '    <ol class="ask">\n' + ''.join(ask(*a) for a in asks) + '    </ol>', 'Better than “How was school?”')
     W += '  <div class="two">\n' + card('📬', 'What Gets Turned In', '      <ul class="check">\n' + li(*(['<strong>Each lesson:</strong> five typed answers, copied and pasted into Canvas'] + (['<strong>Fluency:</strong> one recording'] if flu else []) + ['<strong>Check-In:</strong> at the end of the week'])) + '      </ul>') + card('🏡', 'Try at Home', '      <ul class="check">\n' + li(*tries) + '      </ul>', '5 minutes') + '  </div>\n\n' + card('🔭', 'Coming Up in Week %d' % (week + 1), '    <p>%s</p>' % nxt, '', ' next')
-    wr('parent-guide-week-%02d.html' % week, page('Week %d Parent Guide' % week, 'Week %d: %s' % (week, title), '<em>%s</em> by %s, ' % (BK['title'], BK['by']) + chapters, ['4 lessons'] + (['1 fluency recording'] if flu else ['No fluency this week']) + [chapters.replace('Chapters', 'Ch.'), 'Check-In at week’s end'], cover, alt, W, '<a href="parent-guide-%s-unit.html" style="color:#1F6FA8;font-weight:700;">See the whole %s unit →</a><br><br>' % (BK['key'], BK['title'].replace('The ', '', 1)) + FOOT % ('Week %d Family Guide' % week)))
+    wr('parent-guide-week-%02d.html' % week, page('Week %d Parent Guide' % week, 'Week %d: %s' % (week, title), ('<em>%s</em>, ' % BK['title'] if BK['key'] == 'bridge' else '<em>%s</em> by %s, ' % (BK['title'], BK['by'])) + chapters, ['4 lessons'] + (['1 fluency recording'] if flu else ['No fluency this week']) + ([] if BK['key'] == 'bridge' else [chapters.replace('Chapters', 'Ch.')]) + ['Check-In at week’s end'], cover, alt, W, ('' if BK['key'] == 'bridge' else '<a href="parent-guide-%s-unit.html" style="color:#1F6FA8;font-weight:700;">See the whole %s unit →</a><br><br>' % (BK['key'], BK['title'].replace('The ', '', 1))) + FOOT % ('Week %d Family Guide' % week)))
     print('week %d extras ok' % week)

@@ -1,0 +1,398 @@
+{
+ "readnow": {
+  "text": "Read Part 2 of Ms. Birchum’s story. It’s on this page.",
+  "step": "Read Part 2"
+ },
+ "listen": {
+  "warmup": {
+   "text": "I’m sorry, but we have to be a little mean today. Your character needs trouble! I don’t like it, either. But if everything goes right, nobody turns the page. Read Ms. Birchum’s poem about courage first. Then pick your lens."
+  },
+  "words": {
+   "text": "When the oven beeps, the cookies are done. Did you hear me wait after beeps? That’s the comma. Turn it around. The cookies are done when the oven beeps. No waiting, no comma. If the joining word goes first, you wait. Now I want a cookie."
+  },
+  "reading": {
+   "text": "Somebody’s got a lantern, and Nathaniel’s got a secret. Read it the first time just to find out what happens. Perseverance isn’t always big and loud. Sometimes it’s making your feet walk when they want to run. Look for that part."
+  },
+  "assignment": {
+   "text": "Question two is about your own story, and it’s going to help you. Then write the trouble. Alex tries to be nice, and the whole story’s over in one line. Let it get hard. Let them talk. And please don’t fix it yet. I want to worry until next time."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Trouble is what makes us care about a person."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Somebody’s talking, and he says sir."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "It might help you write about somebody brave."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the sentence.",
+    "Tap what the word means.",
+    "Type narr or fic in each blank.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll see these roots any time that people talk about stories."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the story.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Some of these words have more than one meaning."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read how the two parts work.",
+    "Tap if it needs a comma.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You can use both of your sentences in your story."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the four checks.",
+    "Type the whole word.",
+    "Tap Check My Work."
+   ],
+   "why": "Check each verb before you add the ending."
+  },
+  {
+   "match": "Today’s Passage",
+   "do": [
+    "Read the introduction.",
+    "Read Part 2 two times.",
+    "Answer the Pause & Think questions out loud.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Story Thinking",
+   "do": [
+    "Read Part 2 first.",
+    "Answer each question in 2 or more sentences.",
+    "Questions 2 and 3 are about your own story, too."
+   ],
+   "why": "When you know what the trouble is, you can write it."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write the next part of your story in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "This is the part that keeps people reading."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "conflict",
+   "meaning": "the problem that someone has to face"
+  },
+  {
+   "word": "complex sentence",
+   "meaning": "a sentence with two parts and a joining word, such as because or when"
+  }
+ ],
+ "virtue": {
+  "name": "perseverance",
+  "kind": "log",
+  "title": "The moment when it was hardest",
+  "intro": "Think back over Part 2. When was it hardest for Nathaniel to keep going? Tap it. Then tell why.",
+  "options": [
+   {
+    "t": "The lantern comes around the corner, and there’s no time to hide."
+   },
+   {
+    "t": "He has to answer the soldier in a steady voice while his knees are weak."
+   },
+   {
+    "t": "He’s allowed to go, and he has to make himself walk slowly to the corner."
+   }
+  ],
+  "line": "Why was it so hard? Finish the sentence.",
+  "placeholder": "It was hard because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "shelf",
+  "icon": "📚",
+  "unit": [
+   "book",
+   "books"
+  ],
+  "allDone": "That’s all of today’s books.",
+  "aria": "Two empty shelves in an old library, with a candle. Each right answer puts one book back. When all 24 are in place, the candle is lit.",
+  "title": "Fill the Shelf",
+  "sub": "This week’s word game · 6 more books",
+  "after": "Spelling",
+  "total": 24,
+  "look": "It’s looking better in here already. Six more books, please!",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next book."
+   ],
+   "why": "You’ll need words like these to tell your story."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and fill some more.",
+  "items": [
+   {
+    "show": "He _ the box up the stairs.",
+    "full": "carried",
+    "opts": [
+     "carryed",
+     "carried"
+    ],
+    "a": 1,
+    "yes": "Carry ends in a consonant and y, so the y changes to i.",
+    "no": {
+     "0": "Carry ends in y after a consonant. What does the y turn into?"
+    }
+   },
+   {
+    "show": "She’s _ her little brother.",
+    "full": "carrying",
+    "opts": [
+     "carrying",
+     "carriing"
+    ],
+    "a": 0,
+    "yes": "Keep the y before -ing. Two i’s would look very strange.",
+    "no": {
+     "1": "What happens to the y when the ending starts with an i?"
+    }
+   },
+   {
+    "show": "I _ as hard as I could.",
+    "full": "tried",
+    "opts": [
+     "tryed",
+     "tried"
+    ],
+    "a": 1,
+    "yes": "Try ends in a consonant and y, so the y changes to i.",
+    "no": {
+     "0": "Try ends in y after a consonant. What does it turn into?"
+    }
+   },
+   {
+    "show": "The wind kept _ the gate.",
+    "full": "banging",
+    "opts": [
+     "banging",
+     "bangging"
+    ],
+    "a": 0,
+    "yes": "Bang ends in two consonants, so you just add -ing.",
+    "no": {
+     "1": "Bang already ends in two consonants. Do you need another one?"
+    }
+   },
+   {
+    "show": "We _ to stay one more day.",
+    "full": "decided",
+    "opts": [
+     "decided",
+     "decideed"
+    ],
+    "a": 0,
+    "yes": "Decide ends in a silent e. Drop it, and then add -ed.",
+    "no": {
+     "1": "How many e’s do you need between the d’s?"
+    }
+   },
+   {
+    "show": "The boat was _ in circles.",
+    "full": "spinning",
+    "opts": [
+     "spining",
+     "spinning"
+    ],
+    "a": 1,
+    "yes": "Spin is short, so the n doubles.",
+    "no": {
+     "0": "Spin has one vowel and one consonant at the end. What’s the rule?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/schendel-candlelight.jpg",
+  "title": "Market by Candlelight",
+  "alt": "A painting of a street market at night. A young woman with a basket of oranges stands in the light of one candle. Behind her, other people are only dark shapes.",
+  "look": "Petrus van Schendel painted this in 1865. He loved to paint faces that were lit by one small flame. Look at how fast the light turns into darkness. In today’s story, one lantern changes everything. Cover the candle with your hand. How does the picture feel now? Who could be back there in the shadows?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Petrus van Schendel",
+  "date": "1865",
+  "license": "Public domain (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Petrus_van_Schendel_Market_by_candlelight.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes it worse",
+   "doc": "“Please, sir, can Old Bess rest?” said Ned.\n“Sure,” said Captain Pratt. So she did, and she got better.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I didn’t want Old Bess to get hurt. So I fixed it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s very kind. And now my story’s over.",
+     "find": "“Sure,” said Captain Pratt. So she did, and she got better."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. He says no.",
+     "find": "“Sure,” said Captain Pratt. So she did, and she got better.",
+     "text": "“She’ll rest in Buffalo,” said Captain Pratt. “Get her up.”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. That’s the outside trouble. What’s going on inside Ned?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "He wants to say no. But if he does, he could lose his job."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Don’t tell me that he’s scared. What does his body do?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "His mouth would get dry. Mine does.",
+     "text": " Ned’s mouth went dry. Although he had never once talked back to the captain, he didn’t let go of her hoof."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Look at that. You started with although. Two parts, and a comma.",
+     "find": "Although he had never once talked back to the captain,"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "What if he says just one word?",
+     "text": "\n“No,” he said."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Oh, that’s brave! Stop right there. Don’t tell me what happens yet."
+    }
+   ],
+   "end": "Now it’s your turn. Make it harder for them.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s your character’s inside trouble?",
+    "opts": [
+     {
+      "t": "They’re scared",
+      "reply": "Good. Where do they feel it? In their stomach? In their knees?"
+     },
+     {
+      "t": "They have a secret",
+      "reply": "Good. Who’s about to find out?"
+     },
+     {
+      "t": "They feel guilty",
+      "reply": "Good. What did they do? Let us see them try to hide it."
+     },
+     {
+      "t": "They can’t decide",
+      "reply": "Good. Give them two choices, and make both of them hard."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one lets you feel it?",
+    "opts": [
+     {
+      "t": "He was very, very scared.",
+      "ok": false,
+      "why": "That tells me. What does he do that would show me?"
+     },
+     {
+      "t": "The cellar had twelve stairs.",
+      "ok": false,
+      "why": "Good detail. But what’s going on with the boy?"
+     },
+     {
+      "t": "He put one foot on the stairs, and then he went back and tied his shoe again.",
+      "ok": true,
+      "why": "He’s stalling! Nobody says that he’s scared, and you know it."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My story: the trouble",
+   "items": [
+    "Something is in my character’s way.",
+    "I showed how they feel inside.",
+    "Two people talk, and I started a new line for each one."
+   ],
+   "next": "Next time, you’ll see both parts together, and you’ll make one of them even better.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "17.1",
+    "title": "My story: the opening"
+   }
+  ]
+ }
+}

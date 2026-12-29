@@ -1,0 +1,390 @@
+{
+ "readnow": {
+  "text": "Read one sentence from Ms. Birchum’s story, before and after. It’s on this page.",
+  "step": "Read before and after"
+ },
+ "listen": {
+  "warmup": {
+   "text": "My first try is always bad. Always! I used to hide it. Then I found out that everybody’s is. The good part comes when you look again. Today, Ms. Birchum shows you her first try, and I think that’s pretty brave. Pick your lens."
+  },
+  "words": {
+   "text": "The baby slept. The dog howled. Are those two things friends, or enemies? You have to tell me. The baby slept although the dog howled. Wow, what a baby! The baby slept until the dog howled. Oh no. One little word, and it’s a whole different night."
+  },
+  "reading": {
+   "text": "Read the first one, and then the second one. Go back and forth like you’re watching tennis. What did she put in? What did she leave out? She could have stopped at the first try. Perseverance is what got her to the second one."
+  },
+  "assignment": {
+   "text": "Both parts of your story should be in the box. Read it out loud before you touch anything. Then pick one paragraph. Only one! Alex picks the part about the hoof. You don’t need new things to happen. You need us to be there when they do."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "If you can see what a writer changed, you can do it, too."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "One word is missing a letter that you can’t hear."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the sentence.",
+    "Tap your answer.",
+    "Answer the question out loud."
+   ],
+   "why": "A small part of a word can tell you a lot."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Three of these words are in the new sentence."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both short sentences.",
+    "Tap the best way to join them.",
+    "Try it with two of your own."
+   ],
+   "why": "The joining word tells the reader how to feel about it."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the four checks.",
+    "Look at the example.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "It’s your own story, so make sure that your words are right."
+  },
+  {
+   "match": "Today’s Passage",
+   "do": [
+    "Read the introduction.",
+    "Read both sentences two times.",
+    "Answer the Pause & Think questions out loud.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Story Thinking",
+   "do": [
+    "Read both versions first.",
+    "Read your own story out loud.",
+    "Answer each question in 2 or more sentences."
+   ],
+   "why": "It’s easier to fix something when you know what you want."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Change one paragraph right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "This is what real writers spend most of their time on."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "revise",
+   "meaning": "to look at your writing again and make it better"
+  },
+  {
+   "word": "precise",
+   "meaning": "exact"
+  }
+ ],
+ "virtue": {
+  "name": "perseverance",
+  "kind": "meter",
+  "title": "How hard is it to look again?",
+  "moment": "Ms. Birchum wrote a sentence. It was finished, and it made sense. Nobody would have complained. She read it again, and she knew that it could be better. So she took it apart and started over.",
+  "ask": "How much perseverance does that take? Slide the marker.",
+  "line": "Tell why you put it there.",
+  "placeholder": "I put it there because...",
+  "take": "I’d put it higher than you might think. It’s easy to fix something that’s broken. It’s a lot harder to fix something that’s fine. You have to care about it. You’re about to do the same thing, so I’m rooting for you."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "shelf",
+  "icon": "📚",
+  "unit": [
+   "book",
+   "books"
+  ],
+  "allDone": "That’s all of today’s books.",
+  "aria": "Two empty shelves in an old library, with a candle. Each right answer puts one book back. When all 24 are in place, the candle is lit.",
+  "title": "Fill the Shelf",
+  "sub": "This week’s word game · 6 more books",
+  "after": "Spelling",
+  "total": 24,
+  "look": "The top shelf is full! Now let’s start on the bottom one.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next book."
+   ],
+   "why": "You’ll need words like these to tell your story."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and fill some more.",
+  "items": [
+   {
+    "show": "Leaves were _ in the wind.",
+    "full": "trembling",
+    "opts": [
+     "trembling",
+     "trembleing"
+    ],
+    "a": 0,
+    "yes": "Tremble ends in a silent e, so the e drops.",
+    "no": {
+     "1": "Tremble ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "He _ at the sound.",
+    "full": "jumped",
+    "opts": [
+     "jummped",
+     "jumped"
+    ],
+    "a": 1,
+    "yes": "Jump ends in two consonants, so you just add -ed.",
+    "no": {
+     "0": "Jump already ends in two consonants. Do you need to double anything?"
+    }
+   },
+   {
+    "show": "She was _ at the clouds.",
+    "full": "staring",
+    "opts": [
+     "starring",
+     "staring"
+    ],
+    "a": 1,
+    "yes": "Stare drops its e. Starring is what an actor does in a movie!",
+    "no": {
+     "0": "One of these is what a movie star does."
+    }
+   },
+   {
+    "show": "They _ all the way home.",
+    "full": "hurried",
+    "opts": [
+     "hurried",
+     "hurryed"
+    ],
+    "a": 0,
+    "yes": "Hurry ends in a consonant and y, so the y changes to i.",
+    "no": {
+     "1": "What does the y turn into?"
+    }
+   },
+   {
+    "show": "I _ to bring a coat.",
+    "full": "planned",
+    "opts": [
+     "planned",
+     "planed"
+    ],
+    "a": 0,
+    "yes": "Plan is short, so the n doubles. Planed is what you do to wood!",
+    "no": {
+     "1": "Plan has one vowel and one consonant at the end. What’s the rule?"
+    }
+   },
+   {
+    "show": "The thief was _ along the wall.",
+    "full": "creeping",
+    "opts": [
+     "creepping",
+     "creeping"
+    ],
+    "a": 1,
+    "yes": "Creep has two vowels together, so you just add -ing.",
+    "no": {
+     "0": "Creep has two e’s in the middle. Do you double after two vowels?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/rembrandt-titus.jpg",
+  "title": "Titus at His Desk",
+  "alt": "A dark painting of a boy with curly hair and a red cap. He leans on a tall wooden desk with some papers. He holds a pen in one hand, presses his thumb to his chin, and stares into space.",
+  "look": "Rembrandt painted this in the Netherlands in 1655. The boy is his son, Titus, and he was about 13. He has a pen in his hand, and he isn’t writing. He’s thinking. That’s part of writing, too. Have you ever looked like this? What do you think he’s trying to fix?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Rembrandt van Rijn",
+  "date": "1655",
+  "license": "Public domain (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Titus_at_his_Desk_-_Google_Art_Project.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex wakes up a paragraph",
+   "doc": "Captain Pratt was mad. He came over to Ned. Ned was still holding the hoof. He saw a stone in it. He took it out. Old Bess felt better.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the best part of my story, and it sounds like a list."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Then it’s the right one to fix. How mad is he? Show me.",
+     "find": "Captain Pratt was mad."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "His face would be red. And his boots would be loud.",
+     "find": "Captain Pratt was mad. He came over to Ned.",
+     "text": "Captain Pratt’s boots hit the boards so hard that the whole boat shook."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I heard that! Now, these two are short. What do they have to do with each other?",
+     "find": "Ned was still holding the hoof. He saw a stone in it."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He saw it when he looked down. So I can use when.",
+     "find": "Ned was still holding the hoof. He saw a stone in it.",
+     "text": "When Ned looked down, he saw it. A sharp gray stone was stuck deep in the hoof."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "This is the big moment. Do you want to rush it?",
+     "find": "He took it out."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No! It should take a while.",
+     "find": "He took it out.",
+     "text": "He worked it loose with his thumb. It took three tries, and his hand was bleeding by the end."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What does a mule do when she feels better?",
+     "find": "Old Bess felt better."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She’d breathe out. A big, warm breath.",
+     "find": "Old Bess felt better.",
+     "text": "Old Bess let out a long, warm breath, right in his face."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You kept every single thing that happened. Now I was there."
+    }
+   ],
+   "end": "Now it’s your turn. Choose the paragraph that matters most.",
+   "ask": {
+    "who": "writer",
+    "q": "Which paragraph needs you the most?",
+    "opts": [
+     {
+      "t": "The first one",
+      "reply": "Good. Read only the first sentence. Would a stranger keep going?"
+     },
+     {
+      "t": "The part where they talk",
+      "reply": "Good. Read it out loud with two voices. Do they sound like the same person?"
+     },
+     {
+      "t": "The scariest part",
+      "reply": "Good. Slow it down. Give us two more small things to notice."
+     },
+     {
+      "t": "They all look fine",
+      "reply": "Then look for the word was. Every time you find one, try a verb that does something."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which change helps the most?",
+    "opts": [
+     {
+      "t": "The girl slid down the hill with her skirt full of apples.",
+      "ok": true,
+      "why": "Slid shows you how she moved, and now you’re wondering about the apples."
+     },
+     {
+      "t": "The girl went very quickly down the big hill.",
+      "ok": false,
+      "why": "It’s longer. Can you see it any better?"
+     },
+     {
+      "t": "The nice girl went down the hill.",
+      "ok": false,
+      "why": "Nice doesn’t show me anything. What’s she doing?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My story so far",
+   "items": [
+    "I read the whole thing out loud.",
+    "I made at least two changes to one paragraph.",
+    "My whole story so far is in the box."
+   ],
+   "next": "Next time, you’ll write the ending, and you’ll publish it.",
+   "min": 110
+  },
+  "carry": [
+   {
+    "lid": "17.1",
+    "title": "My story: the opening"
+   },
+   {
+    "lid": "17.2",
+    "title": "My story: the trouble"
+   }
+  ],
+  "fill": true
+ }
+}

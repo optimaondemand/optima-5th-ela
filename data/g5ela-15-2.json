@@ -1,0 +1,400 @@
+{
+ "readnow": {
+  "text": "Read in Johnny Tremain, Chapter I. Start where Mrs. Lapham calls, “Boys?” Stop after Dusty watches the older boys quarrel.",
+  "step": "Read about the boys in the attic"
+ },
+ "listen": {
+  "warmup": {
+   "text": "I ride the bus, and I’ll tell you a secret. I listen. I don’t mean to! But in two stops, I know who’s in love and who forgot the milk. Writers are good at that. Fix a sentence, read a poem about a very bossy wind, and pick your lens."
+  },
+  "words": {
+   "text": "Put your hand up like a stop sign. That’s a tag in the middle of a sentence. I think, says Leo, and up goes the hand, that we’re lost. He stopped for a second, and then he kept going. It’s all one sentence, so it needs a comma on both sides of the stop sign."
+  },
+  "reading": {
+   "text": "Go back up to that attic. Read all the talking out loud, and do the voices. Nobody’s watching. Well, maybe the dog. Curiosity helps here, too. When someone says something odd, don’t just keep going. Wonder why they said it."
+  },
+  "assignment": {
+   "text": "Look at the boys’ own words when you answer. Then write a conversation. Two people, and one small problem. Try not to tell me that anyone’s angry. I’ll hear it. When you’re done, read it out loud and see if you can tell who’s who."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You already do this with real people."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Someone is talking, but you can’t tell where they start or stop."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "This poem is full of quotation marks."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the sentence.",
+    "Tap what the word means.",
+    "Type scrib or script in each blank.",
+    "Tap Check My Work."
+   ],
+   "why": "The root is the same, and only the spelling changes."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Each of these words tells you how a person sounds."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the examples.",
+    "Tap what’s missing.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You’ll use all of this in Writer’s Workshop."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Say the word slowly.",
+    "Type the missing beat.",
+    "Tap Check My Work."
+   ],
+   "why": "A long word is only a few short ones in a row."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the introduction below.",
+    "Open your book to Chapter I.",
+    "Read the part with the boys out loud.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Craft Thinking",
+   "do": [
+    "Read the pages first.",
+    "Answer each question in 2 or more sentences.",
+    "Use the characters’ own words."
+   ],
+   "why": "You’re learning how a writer shows a person without explaining them."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your conversation in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "When people talk, a story comes alive."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "tag",
+   "meaning": "the words that tell who’s talking, such as said Mia"
+  },
+  {
+   "word": "dialogue",
+   "meaning": "the words that people say to each other in a story"
+  }
+ ],
+ "virtue": {
+  "name": "curiosity",
+  "kind": "log",
+  "title": "The most curious moment",
+  "intro": "Think back over these pages, and over your own reading, too. Which one shows the most curiosity? Tap it. Then tell why.",
+  "options": [
+   {
+    "t": "Johnny looks out at the wharf, the ships and the islands every single morning."
+   },
+   {
+    "t": "Esther Forbes wondered how a tired eleven-year-old would feel while two bigger boys were fighting."
+   },
+   {
+    "t": "You heard Dove say that he was sorry, and you looked closer to see if he meant it."
+   }
+  ],
+  "line": "Why is it curious? Finish the sentence.",
+  "placeholder": "It’s curious because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "press",
+  "icon": "📰",
+  "unit": [
+   "letter",
+   "letters"
+  ],
+  "allDone": "That’s all of today’s letters.",
+  "aria": "An old printing press tray. Each right answer sets one metal letter in place. When all 24 are set, they spell a headline.",
+  "title": "Set the Type",
+  "sub": "This week’s word game · 6 more letters",
+  "after": "Spelling",
+  "total": 24,
+  "look": "The printer has started on the headline. Keep going! You’ve got six more letters to set.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next letter."
+   ],
+   "why": "You’ll use words like these in your own history writing."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and set some more.",
+  "items": [
+   {
+    "show": "The _ kept his money in a chest.",
+    "full": "merchant",
+    "opts": [
+     "merchent",
+     "merchant"
+    ],
+    "a": 1,
+    "yes": "mer • chant.",
+    "no": {
+     "0": "The second beat looks like a song that a crowd sings."
+    }
+   },
+   {
+    "show": "Light the lamp before the _ goes out.",
+    "full": "candle",
+    "opts": [
+     "candel",
+     "candle"
+    ],
+    "a": 1,
+    "yes": "can • dle. It ends like handle.",
+    "no": {
+     "0": "Think of handle. How does it end?"
+    }
+   },
+   {
+    "show": "They fought for their _.",
+    "full": "liberty",
+    "opts": [
+     "liberty",
+     "libberty"
+    ],
+    "a": 0,
+    "yes": "lib • er • ty, with one b.",
+    "no": {
+     "1": "Clap it: lib, er, ty. How many b’s do you need?"
+    }
+   },
+   {
+    "show": "Her uncle was a _ who made horseshoes.",
+    "full": "blacksmith",
+    "opts": [
+     "blacksmith",
+     "blaksmith"
+    ],
+    "a": 0,
+    "yes": "black + smith. Keep every letter.",
+    "no": {
+     "1": "It’s two words. Did you keep all of the color?"
+    }
+   },
+   {
+    "show": "The town _ met every month.",
+    "full": "government",
+    "opts": [
+     "goverment",
+     "government"
+    ],
+    "a": 1,
+    "yes": "govern + ment. Don’t skip the n.",
+    "no": {
+     "0": "Start with the word govern. What letter does it end with?"
+    }
+   },
+   {
+    "show": "A _ changes who’s in charge.",
+    "full": "revolution",
+    "opts": [
+     "revolution",
+     "revalution"
+    ],
+    "a": 0,
+    "yes": "rev • o • lu • tion.",
+    "no": {
+     "1": "Clap it: rev, o, lu, tion. What’s the second beat?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/wright-blacksmith.jpg",
+  "title": "A Blacksmith’s Shop",
+  "alt": "A painting of a dark workshop at night. A bar of white-hot metal glows on the anvil and lights up three men who are working on it. Children stand close by, and an old man leans on a stick in the shadows.",
+  "look": "Joseph Wright of Derby painted this in England in 1771. That’s two years before Johnny’s story begins. These men work with iron, and Johnny works with silver, but both shops were hot and loud. Find the child in red, who’s turned away from the light. If one of these people said something right now, what would it be?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Joseph Wright of Derby",
+  "date": "1771",
+  "license": "Public domain (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:A_Blacksmith%27s_Shop_1771_Joseph_Wright_of_Derby_-_54977535752.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex lets them talk",
+   "doc": "“Hello,” said Ned.\n“Hello,” said Captain Pratt. “The boat is late.”\n“Yes,” said Ned.\nThe captain was mean, and Ned was scared.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Ned works on a canal boat, and this is his captain."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "This line tells me about them. Could they show me?",
+     "find": "The captain was mean, and Ned was scared."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "I’ll take it out. But then how will you know?",
+     "find": "\nThe captain was mean, and Ned was scared."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "From what they say. What does a mean captain say when the boat’s late?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He wouldn’t say hello. He’d just start yelling.",
+     "find": "“Hello,” said Captain Pratt. “The boat is late.”",
+     "text": "“Do you know what time it is, boy?” said Captain Pratt."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Uh-oh. I don’t like him already. How does Ned answer?",
+     "find": "“Yes,” said Ned."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Really quietly. And he’d blame the mule.",
+     "find": "“Yes,” said Ned.",
+     "text": "“Yes, sir,” Ned mumbled. “It was the mule, sir.”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I never saw their faces, and I know both of them. Do you still need hello?"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "No. It’s better if the captain goes first.",
+     "find": "“Hello,” said Ned.\n"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now it starts with trouble. That’s a good place to start."
+    }
+   ],
+   "end": "Now it’s your turn. Give them something to disagree about.",
+   "ask": {
+    "who": "writer",
+    "q": "What do your two people disagree about?",
+    "opts": [
+     {
+      "t": "Whose job it is",
+      "reply": "Good. Have one of them be very, very polite about it."
+     },
+     {
+      "t": "Whether to do something risky",
+      "reply": "Good. One wants to go, and one wants to stay. Who talks more?"
+     },
+     {
+      "t": "Who broke it",
+      "reply": "Good. Don’t let either one tell the truth right away."
+     },
+     {
+      "t": "They don’t disagree",
+      "reply": "Then let one of them want something that the other one won’t give. It can be as small as an apple."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "What do you learn about him?",
+    "opts": [
+     {
+      "t": "He’s the best climber in town.",
+      "ok": false,
+      "why": "Then why isn’t he climbing? Listen to the second half."
+     },
+     {
+      "t": "He’s hungry.",
+      "ok": false,
+      "why": "He just ate! What’s he really saying?"
+     },
+     {
+      "t": "He’s scared, and he doesn’t want to say so.",
+      "ok": true,
+      "why": "He never says the word scared. He gives an excuse, and you can hear it."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Two voices",
+   "items": [
+    "I started a new line for each speaker.",
+    "Every speaker’s words have quotation marks.",
+    "You can tell who they are by how they talk."
+   ],
+   "next": "Next time, you’ll pick how to tell your story: news, notes or a letter.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "15.1",
+    "title": "My journal entry"
+   }
+  ]
+ }
+}

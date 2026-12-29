@@ -1,0 +1,175 @@
+{
+ "id": "g5-ela-wk16-checkin",
+ "title": "Week 16 Check-In · The Writer’s Bridge",
+ "chapters": "Week 16 · Facts and Points of View",
+ "description": "This week you read about the Choctaw Nation. You worked on central ideas, points of view, claims, sources, sentence variety, the roots migr, mov and mot, and the prefix re-. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: A Gift Across the Ocean",
+  "text": "In 1847, people in Ireland were starving. A disease had killed the potatoes, and potatoes were what most poor families ate.\nThe news traveled all the way to the Choctaw Nation, in what is now Oklahoma. It had been only 14 years since the last big groups of Choctaw people were forced to leave Mississippi. Many of them had lost family on the way. They didn’t have much. But they knew what it was like to be hungry and far from help, so they collected money and sent it to people that they’d never met.\nNobody is sure of the exact amount. Many people say that it was $170, which was a lot of money then.\nIreland hasn’t forgotten. In 2017, a huge sculpture of steel feathers was opened in a park in the town of Midleton. It’s called Kindred Spirits. Today, Choctaw students can win a scholarship to go to college in Ireland.",
+  "cite": "Written for this Check-In. The facts come from the Smithsonian and the Choctaw Nation of Oklahoma."
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which one begins with when?",
+   "options": [
+    "The farmer fixed the gate.",
+    "After supper, the farmer fixed the gate.",
+    "The farmer fixed the gate and the door.",
+    "The gate was fixed by the farmer."
+   ],
+   "answer": 1,
+   "from": "16.2 Grammar",
+   "status": "changed (one clear skill)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "This is boring! Rewrite it. Begin in at least one new way, and mix long sentences with short ones.",
+   "excerpt": "Maya got up. Maya packed a lunch. Maya climbed the hill. Maya did not look back.",
+   "key": "A rewrite that joins some of the sentences, begins at least one with when, where or why, and keeps at least one short sentence. Ex.: When the sun came up, Maya packed a lunch and climbed the hill. She didn’t look back.",
+   "from": "16.1–16.4 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Join Them",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Join these two sentences with because or when. Then tell why you chose that word.",
+   "excerpt": "The bridge was out. We took the long way.",
+   "key": "Ex.: Because the bridge was out, we took the long way. (Because shows why.)",
+   "from": "16.3 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What do migrate, remove and motion have in common? Name what the roots mean. Then tell how one of the words fits.",
+   "key": "The roots migr, mov and mot all mean move. Ex.: When birds migrate, they move to a new home.",
+   "from": "16.1–16.4 Morphology",
+   "status": "changed (one clear task)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does voluntary mean?",
+   "excerpt": "The extra homework was voluntary, so only three people did it.",
+   "options": [
+    "very hard",
+    "done because you choose to",
+    "due on Friday",
+    "done in a group"
+   ],
+   "answer": 1,
+   "from": "16.3 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word evidence in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses evidence to mean something that helps to prove an idea, with a clue. Ex.: The crumbs on his shirt were evidence that he’d eaten the last cookie.",
+   "from": "16.3 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Add the Prefix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Put the parts together. Write the whole word.",
+   "key": "reelect, rewrite, rearrange",
+   "from": "16.2–16.3 Spelling and word game",
+   "status": "changed",
+   "excerpt": "re + elect     re + write     re + arrange"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Rebuild begins with the prefix re-. Reason doesn’t. How can you tell?",
+   "key": "If you cover the re in rebuild, build is left, and rebuild means build again. If you cover the re in reason, no word is left that makes sense.",
+   "from": "16.1 Spelling",
+   "status": "changed"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "really",
+   "from": "16.1–16.4 Spelling",
+   "status": "changed",
+   "excerpt": "replace     realy     reunion"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Why did the Choctaw people want to help? Use one detail from the passage.",
+   "key": "They knew what it was like to be hungry and far from help, because they’d been forced to leave their own home not long before.",
+   "from": "16.1 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "The Central Idea",
+   "type": "essay_question",
+   "points": 2,
+   "text": "What’s the central idea of this passage? Tell it in your own words. Then give two details that hold it up.",
+   "key": "2 pts: a central idea about people who’d suffered helping others (or a kindness being remembered), with two details that fit. 1 pt: a central idea with one detail, or two details with no central idea.",
+   "from": "16.1 Reading; What Good Readers Do",
+   "status": "changed (matches this week’s reading skill)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Two Sides",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model tells about one thing from two points of view. Write two sentences of your own that work the same way.",
+   "key": "Two sentences built alike that show one event from two points of view.",
+   "from": "16.2 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "For the driver, it was a wrong turn. For the lost dog, it was a ride home."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Primary or Secondary?",
+   "type": "essay_question",
+   "points": 1,
+   "text": "You’re writing about the gift to Ireland. Name one primary source that would help you and one secondary source. Tell what each one could teach you.",
+   "key": "A primary source from 1847 (a letter, a newspaper, a list of who gave) and a secondary source (this passage, a history book, a website), with what each could teach.",
+   "from": "16.4 Writer’s Workshop",
+   "status": "changed (a new topic, so students can’t reuse their work)"
+  }
+ ]
+}

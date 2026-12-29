@@ -1,0 +1,175 @@
+{
+ "id": "g5-ela-wk17-checkin",
+ "title": "Week 17 Check-In · The Writer’s Bridge",
+ "chapters": "Week 17 · Write a Story",
+ "description": "This week you wrote a story. You worked on openings, trouble, revising, complex sentences, the roots narr and fic, and words that end in -ed and -ing. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: The Lamp",
+  "text": "The storm hit just before dark. Clara counted the seconds between the flashes. Father had rowed to town at noon, and he hadn’t come back.\nThe lamp at the top of the lighthouse was out.\nShe’d never lit it alone. “You’re not to touch it,” Father always said, “not until you’re twelve.” Clara would be twelve in nine days.\nShe climbed. There were ninety-one steps, and the wind shook every one of them. Her hands smelled of oil, and they wouldn’t hold still. Although the first match went out, and the second one, too, she struck a third.\nThe light jumped up and swept across the water. Far below, a small boat turned toward it.\nClara sat down on the top step. “Nine days,” she said to nobody. Then she laughed.",
+  "cite": "Written for this Check-In. It takes place on the coast of Maine in 1885."
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence has no mistakes?",
+   "options": [
+    "When the snow melted the river rose.",
+    "When the snow melted, the river rose.",
+    "The river rose, when the snow melted.",
+    "When, the snow melted the river rose."
+   ],
+   "answer": 1,
+   "from": "17.2–17.4 Grammar",
+   "status": "changed (one clear skill)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Join Them",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Join these two sentences with although, because, when or until. Then tell what your word shows.",
+   "excerpt": "The soup was cold. He ate every drop.",
+   "key": "Ex.: Although the soup was cold, he ate every drop. (Although shows a surprise.) If the joining word comes first, there’s a comma between the parts.",
+   "from": "17.3 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write two complex sentences about a kid who’s lost in a big store. Begin one of them with the joining word.",
+   "key": "Two complex sentences. The one that begins with the joining word has a comma where the two parts meet.",
+   "from": "17.2 Grammar",
+   "status": "changed (a new topic)"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What do the roots narr and fic mean? Use them to explain the words narrator and fiction.",
+   "key": "Narr means tell, so a narrator tells the story. Fic means make, so fiction is a story that somebody made up.",
+   "from": "17.1–17.4 Morphology",
+   "status": "changed"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does lingered mean?",
+   "excerpt": "The guests had gone home, but the smell of pie lingered in the kitchen.",
+   "options": [
+    "stayed",
+    "burned",
+    "disappeared",
+    "spilled"
+   ],
+   "answer": 0,
+   "from": "17.1 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word relief in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses relief to mean the good feeling when something bad is over, with a clue. Ex.: It was a relief to find my backpack right where I’d left it.",
+   "from": "17.3 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Add the Ending",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Put the parts together. Write the whole word.",
+   "key": "gripped, hiding, carried",
+   "from": "17.1–17.4 Spelling",
+   "status": "changed",
+   "excerpt": "grip + ed     hide + ing     carry + ed"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Someone wrote stoped. How would you explain the right spelling to them?",
+   "key": "It’s stopped. Stop is a short word that ends in one vowel and one consonant, so you double the p before -ed.",
+   "from": "17.4 Spelling",
+   "status": "changed"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "hurried",
+   "from": "17.2–17.3 Spelling and word game",
+   "status": "changed",
+   "excerpt": "whispered     hurryed     deciding"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does Clara want? What detail tells you that she’s scared?",
+   "key": "She wants to light the lamp so that her father can find his way home. Her hands won’t hold still (or she’s counting the seconds, or she needs three matches).",
+   "from": "17.1–17.2 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "Two Kinds of Trouble",
+   "type": "essay_question",
+   "points": 2,
+   "text": "What’s Clara’s trouble on the outside? What’s her trouble on the inside? How does the ending show that she’s changed?",
+   "key": "2 pts: outside (the storm, the dark lamp, her father in the boat); inside (she’s afraid, and she isn’t allowed to touch it); and how the ending shows a change (she did it alone, she laughs, she’s proud). 1 pt: two of the three.",
+   "from": "17.2 and 17.4 Reading",
+   "status": "changed (matches this week’s reading skill)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model shows what someone does, and what they want to do. Write a sentence of your own that works the same way.",
+   "key": "One sentence that shows an action and the opposite thing that the person wants to do.",
+   "from": "17.2 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "He made himself wave, not cry, until the bus was gone."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Make It Stronger",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Make this sentence stronger. Use a precise verb and at least one of the five senses.",
+   "excerpt": "The boy went into the barn.",
+   "key": "A rewrite with a more precise verb and a sensory detail that keeps the same event. Ex.: The boy crept into the barn, and the smell of wet hay filled his nose.",
+   "from": "17.3 Writer’s Workshop",
+   "status": "changed (a new sentence)"
+  }
+ ]
+}

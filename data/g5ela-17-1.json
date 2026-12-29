@@ -1,0 +1,424 @@
+{
+ "readnow": {
+  "text": "Read the opening of Ms. Birchum’s story. It’s on this page.",
+  "step": "Read the opening"
+ },
+ "listen": {
+  "warmup": {
+   "text": "This is it! All those little pieces you wrote were practice for this. By the end of the week, you’ll have a whole story with your name on it. We’ll do one part a day. That’s all. Fix a sentence, and then pick your writer’s lens."
+  },
+  "words": {
+   "text": "Leo can’t come out. That’s one thought. Leo can’t come out until he finds his other shoe. Now there are two, and until is the glue. Change the glue, and the story changes. Leo can’t come out because he lost his shoe. Poor Leo. Same shoe."
+  },
+  "reading": {
+   "text": "Ms. Birchum’s story is only three sentences so far. Read it out loud. Your hands might get cold. This week’s virtue is perseverance, and it means that you keep going when it’s hard. You’ll see it in Nathaniel, and you’ll need some, too."
+  },
+  "assignment": {
+   "text": "Part A is your plan, so don’t rush it. If you know what your person wants, the rest gets easier. Then write your opening. It doesn’t have to be perfect. Alex starts with, this story is about Ned. By the end, there’s a mule in trouble."
+  }
+ },
+ "hook": {
+  "q": "You can put a kid your age into any day in history. Where do you send them?",
+  "options": [
+   {
+    "t": "Somewhere dangerous",
+    "reply": "Good! Now give them a reason that they can’t leave."
+   },
+   {
+    "t": "Somewhere fun",
+    "reply": "Good! Now something has to go wrong."
+   },
+   {
+    "t": "Somewhere quiet",
+    "reply": "Quiet’s great. You can hear footsteps."
+   }
+  ],
+  "reveal": {
+   "line": "...gripped the folded letter inside his coat until his knuckles ached.",
+   "cite": "Ms. Birchum’s story, Part 1",
+   "then": "One boy, one letter, one dark street. That’s all it takes to start."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You’re reading to find out how it’s done."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "A short word needs one more letter."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the two groups.",
+    "Tap See if you found it.",
+    "Tap your answers.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These two roots are about what you’re doing this week."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each sentence.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You’ll use these words to talk about your story."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both sentences.",
+    "Tap Now check your thinking.",
+    "Tap your answers."
+   ],
+   "why": "A joining word shows how two things go together."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the three groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "Stories are full of words that end in -ed and -ing."
+  },
+  {
+   "match": "Today’s Passage",
+   "do": [
+    "Read the introduction.",
+    "Read the opening two times.",
+    "Answer the Pause & Think questions out loud.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Story Thinking",
+   "do": [
+    "Read the opening first.",
+    "Decide on your time, your place and your person.",
+    "Answer each question in 2 or more sentences."
+   ],
+   "why": "A good plan makes the writing easier."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your opening in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "The first paragraph makes a reader want the second one."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "historical fiction",
+   "meaning": "a made-up story that takes place in a real time and place"
+  },
+  {
+   "word": "conflict",
+   "meaning": "the problem that someone has to face"
+  }
+ ],
+ "virtue": {
+  "name": "perseverance",
+  "kind": "sort",
+  "title": "Perseverance or not?",
+  "intro": "Perseverance means that you keep going when something is hard. Read each one. Then tap your answer.",
+  "items": [
+   {
+    "t": "Nathaniel’s hands are freezing, and he’s scared. He holds on to the letter and waits for his chance.",
+    "ok": true,
+    "why": "He could go home. He made a promise, so he stays."
+   },
+   {
+    "t": "A writer doesn’t like her first sentence, so she throws out the whole story.",
+    "ok": false,
+    "why": "First sentences are hard for everybody. She could have changed just that one."
+   },
+   {
+    "t": "A writer doesn’t like his first sentence. He skips it, writes the second one, and comes back later.",
+    "ok": true,
+    "why": "He found a way to keep going. That’s a good trick, and you can use it today."
+   },
+   {
+    "t": "A boy is lost in the woods. He runs in a new direction every minute.",
+    "ok": false,
+    "why": "He’s working hard. But he isn’t sticking with anything long enough for it to help."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "shelf",
+  "icon": "📚",
+  "unit": [
+   "book",
+   "books"
+  ],
+  "allDone": "That’s all of today’s books.",
+  "aria": "Two empty shelves in an old library, with a candle. Each right answer puts one book back. When all 24 are in place, the candle is lit.",
+  "title": "Fill the Shelf",
+  "sub": "This week’s word game · 6 books today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "These shelves are empty, and it looks a little sad in here. Every word that you spell right puts one book back. There’s room for 24. Who knows? One of them might be yours.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next book."
+   ],
+   "why": "You’ll need words like these to tell your story."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and fill some more.",
+  "items": [
+   {
+    "show": "She _ on the ice.",
+    "full": "slipped",
+    "opts": [
+     "sliped",
+     "slipped"
+    ],
+    "a": 1,
+    "yes": "Slip is a short word with one vowel and one consonant at the end, so the p doubles.",
+    "no": {
+     "0": "Slip has one vowel and one consonant at the end. What do you do with the last letter?"
+    }
+   },
+   {
+    "show": "He was _ for good news.",
+    "full": "hoping",
+    "opts": [
+     "hoping",
+     "hopping"
+    ],
+    "a": 0,
+    "yes": "Hope drops its e. Hopping is what a rabbit does!",
+    "no": {
+     "1": "One of these is what a rabbit does."
+    }
+   },
+   {
+    "show": "They _ in the dark.",
+    "full": "whispered",
+    "opts": [
+     "whisperred",
+     "whispered"
+    ],
+    "a": 1,
+    "yes": "Just add -ed.",
+    "no": {
+     "0": "Whisper has two beats, and the first one is louder. Do you need to double anything?"
+    }
+   },
+   {
+    "show": "The horse came _ down the hill.",
+    "full": "racing",
+    "opts": [
+     "racing",
+     "raceing"
+    ],
+    "a": 0,
+    "yes": "Race ends in a silent e, so the e drops.",
+    "no": {
+     "1": "Race ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "I _ my toe on the step.",
+    "full": "stubbed",
+    "opts": [
+     "stubed",
+     "stubbed"
+    ],
+    "a": 1,
+    "yes": "Stub is short, so the b doubles.",
+    "no": {
+     "0": "How many b’s do you need after a short vowel?"
+    }
+   },
+   {
+    "show": "We _ until noon.",
+    "full": "waited",
+    "opts": [
+     "waited",
+     "waitted"
+    ],
+    "a": 0,
+    "yes": "Wait has two vowels together, so you just add -ed.",
+    "no": {
+     "1": "Wait has two vowels before the t. Do you double after two vowels?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/vanderneer-moonlight.jpg",
+  "title": "A Harbor by Moonlight",
+  "alt": "A dark painting of a harbor at night. The moon shines through the clouds and makes a bright path on the water. There are tall ships and a windmill far away, and a small boat close by.",
+  "look": "Aert van der Neer painted this in the Netherlands in the 1600s. He was famous for painting the night. A story could start anywhere in this picture: on a ship, by the windmill, or in the dark part at the bottom, where people are working. Pick one spot. Who’s there, and why are they still awake?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Aert van der Neer",
+  "date": "1600s",
+  "license": "Public domain (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex starts in the middle",
+   "doc": "This story is about Ned. He is twelve. He lives in New York in 1825. He has a mule. It is morning.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I already know Ned from his journal. So this is going to be easy!"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s all true. But is anything happening?",
+     "find": "It is morning."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Not yet. I was going to get to it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What if you start when you get to it? What’s Ned doing?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He’s checking Old Bess’s foot. She’s limping.",
+     "find": "This story is about Ned. He is twelve. He lives in New York in 1825. He has a mule. It is morning.",
+     "text": "Old Bess wouldn’t put her foot down. Ned knelt in the cold mud and lifted her hoof into his lap."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I’m worried about a mule. How do I find out that it’s 1825?",
+     "find": "Ned knelt in the cold mud"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I could put in the cannons again. And the canal.",
+     "text": " Up ahead, men were rolling a cannon to the edge of the new canal. In one hour, the whole state of New York would hear it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You didn’t give me a date. You gave me something that I can look up. What does Ned want?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He wants to let her rest. But the boat has to go.",
+     "text": " All he wanted was for somebody to say, “Let her rest.” Nobody was going to say it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "There’s the trouble already. I have to know what happens to that mule."
+    }
+   ],
+   "end": "Now it’s your turn. Start when something’s happening.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s your person doing in the first sentence?",
+    "opts": [
+     {
+      "t": "Hiding",
+      "reply": "Good. What can they hear from in there?"
+     },
+     {
+      "t": "Working",
+      "reply": "Good. What do their hands feel like? What are they supposed to have done by now?"
+     },
+     {
+      "t": "Waiting",
+      "reply": "Good. For whom? How long has it been?"
+     },
+     {
+      "t": "I don’t know",
+      "reply": "Pick something that you can do with your hands: carry, fold, dig, tie. Now give them a reason to hurry."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you keep reading?",
+    "opts": [
+     {
+      "t": "This is a story about a girl named Rosa, who was on a ship.",
+      "ok": false,
+      "why": "It tells us about the story. When does it start?"
+     },
+     {
+      "t": "Rosa had counted the stairs twice, and one of them was missing.",
+      "ok": true,
+      "why": "Something’s wrong, and we’re right there with her."
+     },
+     {
+      "t": "In 1890, many people came to America by ship.",
+      "ok": false,
+      "why": "It’s a good fact for an essay. Where’s Rosa?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My story: the opening",
+   "items": [
+    "Something is already happening in my first sentence.",
+    "You can tell where and when it is.",
+    "You know what my person wants."
+   ],
+   "next": "Next time, you’ll get your person into trouble.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "15.1",
+    "title": "My journal entry"
+   },
+   {
+    "lid": "15.4",
+    "title": "My letter"
+   }
+  ]
+ }
+}
