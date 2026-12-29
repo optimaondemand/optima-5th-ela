@@ -9,7 +9,7 @@ from s1lib import WW, ww_data, balanced
 START = '  <div class="activity '
 def one(root, w, d, X, path, sub, go):
     f, = glob.glob(os.path.join(root, 'lesson-%d-%d-*.html' % (w, d))); raw = open(f, encoding='utf8', newline='').read(); crlf = '\r\n' in raw; s = raw.replace('\r\n', '\n')
-    k = s.index('id="writers-workshop"'); a = s.rindex(START, 0, k); b = balanced(s, a + 2)
+    k = s.index('id="journal-writing"'); a = s.rindex('<div class="activity ', 0, k); i = s.rindex('\n', 0, a) + 1; a = a if s[i:a].strip() else i; b = balanced(s, s.index('<div', a))   # weeks 25 on have no id on the block, and no indent
     assert s[a:b].count('<textarea') == 1 and 'id="journal-writing"' in s[a:b]
     n = WW('Writer’s Workshop', sub, path, d, X).rstrip('\n')
     if X.get('src'):   # week 24: the box with the two real sources stays, right before the student writes
@@ -19,11 +19,13 @@ def one(root, w, d, X, path, sub, go):
         h = '      <h3 class="chapter-section-title g5w-h">' + X['turnH']; assert n.count(h) == 1
         n = n.replace(h, '      <h3 class="chapter-section-title g5w-h">Your two real sources</h3>\n      <p class="g5w-ww-say">%s</p>\n      %s\n' % (X['src'], box) + h)
     n = n.replace('<div class="activity bl-sage"', '<div class="activity bl-sage" id="writers-workshop"', 1).replace('>C</div>', '>✍️</div>', 1)
-    n = n.replace('<div class="textbox-prompt">', '<div class="textbox-prompt" style="color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">', 1)   # directions are never green, and never small
+    n = n.replace('<div class="textbox-prompt">', '<div class="textbox-prompt" style="' + ('background:#FFF8E8;' if w >= 25 else '') + 'color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">', 1)   # directions are never green, and never small
+    n = n.replace('gatherAnswers();"></textarea>', "gatherAnswers();updateProgress();\"></textarea>", 1) if "querySelectorAll('textarea[data-label]')" in s else n   # weeks 25 on: the progress bar counts the boxes
+    assert s[a:b].count('activity-title') == 1 and 'Workshop' in s[a:b]
     assert 'id="writers-workshop"' in n and '✍️</div>' in n
     s = s[:a] + '  ' + n.lstrip() + s[b:]
     df = os.path.join(root, 'data', 'g5ela-%d-%d.json' % (w, d)); dr = open(df, encoding='utf8', newline='').read(); D = json.loads(dr)
-    D['ww'] = ww_data(X); h, = [i for i, x in enumerate(D['how']) if x['match'] == 'Workshop']
+    D['ww'] = ww_data(X); h, = [i for i, x in enumerate(D['how']) if x['match'] in ('Workshop', 'Writer')]
     D['how'][h] = dict(match='Workshop', do=['Listen to today’s goal.', 'Play Alex’s demo and answer the question.', 'Try the practice question.', X['do'], 'Tap the three check lines.'], why=X['why'])
     js = json.dumps(D, ensure_ascii=False, indent=1)
     m = re.search(r'(<script type="application/json" id="oao-data">)(.*?)(</script>)', s, re.S)

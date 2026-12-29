@@ -109,13 +109,15 @@
    "why": "Answering the other side makes your own claim stronger."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read your response once more.",
-    "Put the whole response in the box.",
-    "Copy your work and paste it into Canvas."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Read your response one more time, and finish it in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A literary response proves a theme with what characters choose to do."
+   "why": "Today, you finish your response and turn it in."
   }
  ],
  "glossary": [
@@ -351,5 +353,140 @@
   "date": "1868",
   "license": "Public domain (Smithsonian American Art Museum, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Among_the_Sierra_Nevada,_California_-_Google_Art_Project.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex takes out a sweater",
+   "doc": "In “Beauty and the Beast,” love means caring about what someone needs more than what you want. When Beauty chooses to go to the castle in her father’s place, she thinks that the Beast will kill her. The castle has a big garden with roses. She could stay home, and nobody would blame her. Going shows that her father’s life matters more to her than her own.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read it two times. I only want to change one or two things."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. Is there a sweater in there?"
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "Maybe this one. I put it in because I like the roses.",
+     "find": "The castle has a big garden with roses."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I like them, too. What are they proving?"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Nothing. They can stay home.",
+     "find": " The castle has a big garden with roses."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now her two sentences are right next to each other, and they’re stronger. Who wrote this story?",
+     "find": "In “Beauty and the Beast,”"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "A lady named Madame de Beaumont. I forgot to say.",
+     "find": "In “Beauty and the Beast,” love means",
+     "text": "In “Beauty and the Beast,” Madame de Beaumont shows that love means"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "There. You gave her the credit. It’s ready."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "And next week, I get to go back to Maya! They’re still in that boat."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I haven’t slept since."
+    }
+   ],
+   "end": "Now it’s your turn. Keep what proves it, and leave the sweaters home.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you look at first?",
+    "opts": [
+     {
+      "t": "My first sentence",
+      "reply": "Good. The title, the author and your claim should all be there."
+     },
+     {
+      "t": "My two choices",
+      "reply": "Good. Read what comes right after each one. Did you tell what it shows?"
+     },
+     {
+      "t": "Sentences that I don’t need",
+      "reply": "Good. Cover one up. If nobody would miss it, take it out."
+     },
+     {
+      "t": "Spelling and marks",
+      "reply": "Good. Check the names: Praiseworthy, Arabella, Fleischman."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence could stay home?",
+    "opts": [
+     {
+      "t": "The third pig worked until dark.",
+      "ok": false,
+      "why": "We need that one, because it shows how hard he worked. Which one doesn’t prove anything?"
+     },
+     {
+      "t": "The first pig had a very curly tail.",
+      "ok": true,
+      "why": "I’m sure it was a lovely tail. It isn’t proving anything."
+     },
+     {
+      "t": "Because of his work, all three pigs were safe.",
+      "ok": false,
+      "why": "That’s what you’re trying to prove! Which one could you take out?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished response",
+   "items": [
+    "Every sentence helps to prove my claim.",
+    "I have a closing that tells why it matters.",
+    "I read it out loud and fixed what I heard."
+   ],
+   "next": "Next week, you’ll go back to your adventure story and make it stronger.",
+   "min": 100
+  },
+  "carry": [
+   {
+    "lid": "28.3",
+    "title": "My response: second draft"
+   }
+  ],
+  "fill": true
  }
 }

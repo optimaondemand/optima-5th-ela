@@ -594,13 +594,15 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step.",
-    "Turn your plan into sentences.",
-    "Use the frames if you get stuck."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Turn your plan into 6 to 8 sentences in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A literary response proves a theme with what characters choose to do."
+   "why": "A choice only proves your claim when you explain what it shows."
   }
  ],
  "glossary": [
@@ -920,6 +922,133 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   "date": "about 1871",
   "license": "Public domain (Library of Congress, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Gold_mining_in_California_-_Currier_%26_Ives_c.1871.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex opens the gate",
+   "doc": "In “Beauty and the Beast,” love means caring about what someone needs more than what you want. Beauty goes to the castle. This shows love.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I started with my claim, and then I told my first choice."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your first sentence is strong. Why is this a hard choice?",
+     "find": "Beauty goes to the castle."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Because she thinks that the Beast is going to eat her!",
+     "find": "Beauty goes to the castle.",
+     "text": "When Beauty chooses to go to the castle in her father’s place, she thinks that the Beast will kill her."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now that’s a choice. And this is a little short. What does it show?",
+     "find": "This shows love."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She’d rather be in danger than let it happen to him.",
+     "find": "This shows love.",
+     "text": "She could stay home, and nobody would blame her. Going shows that her father’s life matters more to her than her own."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You told me what else she could have done. Now add the Beast."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I need a transition. Furthermore!",
+     "text": " Furthermore, the Beast makes a choice like hers. He lets her go home, although he knows that he’ll be lonely. This shows that he wants her to be happy, even if he isn’t."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Furthermore tells me that you’re not done proving it. I’m starting to believe you.",
+     "find": "Furthermore,"
+    }
+   ],
+   "end": "Now it’s your turn. Tell us what they chose, and what they could have done.",
+   "ask": {
+    "who": "writer",
+    "q": "What else could your character have done?",
+    "opts": [
+     {
+      "t": "Walked away",
+      "reply": "Good. Say so. What would they have saved?"
+     },
+     {
+      "t": "Told a lie, or kept quiet",
+      "reply": "Good. Who would have known?"
+     },
+     {
+      "t": "Kept something for themselves",
+      "reply": "Good. What was it worth to them?"
+     },
+     {
+      "t": "Nothing else",
+      "reply": "Then it may not be a choice. Look for a moment when they had to decide."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells what it shows?",
+    "opts": [
+     {
+      "t": "He uses a lot of bricks.",
+      "ok": false,
+      "why": "He does. What does it tell us about him?"
+     },
+     {
+      "t": "Then the wolf comes.",
+      "ok": false,
+      "why": "That’s what happens next. What did the choice show?"
+     },
+     {
+      "t": "He could play, too, but he’d rather be tired today than sorry tomorrow.",
+      "ok": true,
+      "why": "You told me what else he could do, and why he didn’t."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My response: first draft",
+   "items": [
+    "My first sentence has the title, the author and my claim.",
+    "I explained what each choice shows.",
+    "A transition connects my two choices."
+   ],
+   "next": "Next time, you’ll check it, and you’ll write a closing.",
+   "min": 70
+  },
+  "carry": [
+   {
+    "lid": "28.1",
+    "title": "My response plan"
+   }
+  ]
  }
 }</script>
 </head>
@@ -1453,11 +1582,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       <div class="reading-guide"><div class="reading-guide-label">📌 Reading Focus</div><p>Chapter 11 is the arrival chapter — 15,000 miles and they finally stand in the diggings. Fleischman deliberately makes this a scene of muddy, icy, hard work rather than instant triumph. Watch how he makes a very small find feel like a victory, and watch what Praiseworthy has to give up along the way.</p></div>
       <div class="pause-columns">
         <div><div class="socratic-box"><div class="socratic-label">⏸️ Pause &amp; Think 1</div><p class="socratic-q">Jack finally reaches the diggings. But instead of instant riches, he gets icy feet, bad coffee, and a lesson in how to pan. How does Fleischman use this moment to develop Jack&rsquo;s character?</p></div>
-        <textarea class="journal-box standalone" id="pt1" placeholder="..." oninput="autoSave(this,'dot-pt1');" style="min-height:60px;margin-top:8px;"></textarea>
-        <div class="journal-label">📓 <span class="saved-dot" id="dot-pt1"></span></div></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p></div>
         <div><div class="socratic-box"><div class="socratic-label">⏸️ Pause &amp; Think 2</div><p class="socratic-q">Pitch-pine Billy uses Praiseworthy&rsquo;s umbrella as a gold pan. Praiseworthy watches &ldquo;with a kind of quiet horror.&rdquo; What does this comic moment reveal about what Praiseworthy has had to let go of during this journey?</p></div>
-        <textarea class="journal-box standalone" id="pt2" placeholder="..." oninput="autoSave(this,'dot-pt2');" style="min-height:60px;margin-top:8px;"></textarea>
-        <div class="journal-label">📓 <span class="saved-dot" id="dot-pt2"></span></div></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p></div>
       </div>
       <div class="swyk" style="margin-top:18px;margin-bottom:12px;">
         <div class="swyk-label">📖 Reading Question 1</div><div class="swyk-prompt">Hangtown is described with vivid specific detail — the dogs, the store shacks on wood pilings, the men who come-and-go. How does Fleischman&rsquo;s Hangtown compare to what Jack imagined? What is the gap between the dream and the reality?</div>
@@ -1482,53 +1609,48 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="rwm-sentence">He forced down another mouthful. He was afraid the miner would take back the name if he didn&rsquo;t drain the can. <span style="font-size:13px;color:#5A6B8C;">(Chapter 11)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
       <div class="rwm-step-text">What does the character choose to do here? What does that choice show he cares about?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" data-label="Read Like a Writer: As a Reader" placeholder="He chooses to... It shows he cares about..." oninput="autoSave(this,'dot-journal-rwm-reader');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-reader"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
       <div class="rwm-step-text">Jack <strong>chooses</strong> to keep drinking coffee he can hardly swallow. Fleischman tells us why in the second sentence: Jack wants to keep the name <em>Jamoka Jack</em>. The choice shows what Jack wants most in the diggings: to belong, and to be taken for a real miner.</div>
-      <textarea class="journal-box" id="journal-rwm-writer" data-label="Read Like a Writer: As a Writer" placeholder="I notice..." oninput="autoSave(this,'dot-journal-rwm-writer');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-writer"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Use the frame to write about one choice from Chapter 10 or 11.</div>
       <div class="rwm-frame">When ___ chose to ___, it showed that ___. Fleischman seems to be saying ___.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" data-label="Read Like a Writer: Try It" placeholder="My sentences..." oninput="autoSave(this,'dot-journal-rwm-mimic');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-mimic"></span></div>
+<div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div>
     </div>
   </div>
 
 <div class="tab-next-wrap"><p class="tab-transition-voice">Add more evidence to your literary response draft.</p>
   <button class="tab-next-btn" onclick="markDone('reading');switchTab('assignment')">Continue to 📬 Assignment →</button></div>
-</div><div class="tab-panel" id="tab-assignment"><div class="activity bl-gold" data-std="ELA.5.C.1.3" data-std-id="28.2-11" style="margin-bottom:20px;">
-  <div class="activity-head" style="background:#FFF8E8;border-bottom:1.5px solid #E2E8F4;">
-    <div class="activity-num" style="background:#F9A825;color:#0E1C42;">✍️</div>
-    <div style="flex:1;"><div class="activity-title">Writer&rsquo;s Workshop &middot; Week 28 &middot; LITERARY RESPONSE &middot; Draft with support</div>
-    <div class="activity-sub">Add a second piece of evidence to your literary response</div></div>
-  </div>
-  <div class="activity-body">
-    <div class="workshop-progress">
-  <span class="wp-step done">✓ Plan</span>
-  <span class="wp-step done">✓ Draft</span>
-  <span class="wp-step done">✓ Build Middle</span>
-  <span class="wp-step active">⭐ Literary Response</span>
-  <span class="wp-step">Revise &amp; Publish</span>
-</div>
-<div class="callout callout-info" style="margin-top:10px;"><span class="callout-icon">&#128204;</span><p><strong>Today&rsquo;s step: Draft with support.</strong> Turn your plan into sentences. If you get stuck, use these frames: <em>In By the Great Horn Spoon!, Sid Fleischman shows that ___.</em> &middot; <em>When ___ chose to ___, it showed ___.</em> &middot; <em>Furthermore, ___.</em></p></div>
-<div class="callout callout-think"><span class="callout-icon">💡</span>
-  <p><strong>Your literary response</strong> makes a <strong>claim about theme</strong> and proves it with <strong>specific evidence</strong> from the text. The strongest evidence is a <strong>character&rsquo;s choice</strong>: what someone decides to do, and what that shows he values.</p>
-</div>
-<div class="key-concept"><details><summary>📋 Literary Response Structure (from Day 1)</summary>
-  <p><strong>Opening:</strong> Name the book, author, and your theme claim.<br>
-  <em>"In By the Great Horn Spoon!, Sid Fleischman suggests that true courage is not the absence of fear — it is acting well in spite of it."</em></p>
-  <p style="margin-top:8px;"><strong>Body:</strong> Two or three pieces of evidence from the text, each explained. Use transitions: <em>However, Furthermore, As a result, In contrast.</em></p>
-  <p style="margin-top:8px;"><strong>Closing:</strong> Restate what Fleischman is teaching — and why it matters.</p>
-</details></div>
-    <div class="textbox-prompt">Draft your literary response. Make a clear theme claim and support it with evidence.</div>
-    <textarea class="journal-box" id="journal-writing" data-label="Writer&#x27;s Workshop: Week 28 LITERARY RESPONSE — theme claim + text evidence" placeholder="[Name the book, author, and your theme claim. Then support it with evidence from Chs. 1–12.]" oninput="autoSave(this,&#x27;dot-writing&#x27;);"></textarea>
-    <div class="journal-label">📓 <span class="saved-dot" id="dot-writing"></span></div>
-  </div>
-</div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered the Read Like a Writer box on the Reading tab.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three reading questions about Chapter 11.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Spelling Show What You Know: five sentences with –ity/–ment/–ness abstract nouns.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I added a second piece of evidence to my literary response draft.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Daily Oral Language fix in my reading journal.</div></div></div></div></div><div class="gathered-card">
+</div><div class="tab-panel" id="tab-assignment">  <div class="activity bl-sage" data-std="ELA.5.C.1.3" data-std-id="28.2-11" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">What this book is teaching, and how you know</div></div></div>
+    <div class="activity-body">
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>write about your two choices, and tell what they show</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">I told my friend, My dog waited by the door all day. She said, So? I forgot the important part. The back gate was open. He could have gone anywhere! Now she knows what kind of dog he is. When you write about a choice, tell us the other thing that they could have done.</p></div>
+        <p class="g5w-arc-k">A literary response</p><ol class="g5w-arc"><li class="done">Claim and choices</li><li class="now">Write it</li><li>Check and close</li><li>Finish it</li></ol>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Alex opens the gate</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which one explains the choice?</h3>
+      <p class="g5w-ww-say">The third pig keeps building while his brothers play.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: write your draft</h3>
+      <p class="g5w-ww-say">Your plan is right here.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Write <strong>6 to 8 sentences</strong>. Start with the title, the author and your claim. Tell about your <strong>first choice</strong>, and explain what it shows. Then use a transition, and do the same for your <strong>second choice</strong>.</p>
+        <div class="textbox-prompt" style="background:#FFF8E8;color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">In By the Great Horn Spoon!, Sid Fleischman shows that ___. · When ___ chose to ___, it showed ___. · Furthermore, ___.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My response: first draft" rows="8" placeholder="In By the Great Horn Spoon!, Sid Fleischman shows that ___." oninput="autoSave(this,'dot-writing');gatherAnswers();updateProgress();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
+    </div>
+  </div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three reading questions about Chapter 11.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Spelling Show What You Know: five sentences with –ity/–ment/–ness abstract nouns.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I added a second piece of evidence to my literary response draft.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Daily Oral Language fix in my reading journal.</div></div></div></div></div><div class="gathered-card">
   <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
   <div class="gathered-body">
     <p class="gathered-intro">Everything you typed is collected here. Copy to paste into Canvas or download as PDF.</p>
@@ -2314,6 +2436,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-28-2-btghs-ch11.html", "lesson": "28.2", "week": 28, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.2", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1", "ELA.K12.EE.3.1"], "lesson_tags": {"FL": ["ELA.5.R.1.2", "ELA.5.C.3.1", "ELA.K12.EE.1.1", "ELA.K12.EE.3.1", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.3"], "TX": ["110.7(b)(8)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(C)", "110.7(b)(6)(F)", "110.7(b)(9)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(C)"], "AR": ["5.RC.9.RL", "5.W.8.P", "5.RC.2.RF", "5.RC.5.RF", "5.RC.13.RL", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.1.S"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.R.2.B.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.A"], "AL": ["23", "39", "40", "23b", "30", "R5", "12e", "1", "R2", "36"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.1", "5.RI.KID.1", "5.RL.CS.5", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.1"], "PR": "pending"}, "blocks": [{"id": "28.2-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "28.2-02", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "28.2-03", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "28.2-04", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.2", "ELA.K12.EE.1.1", "ELA.K12.EE.3.1"], "TX": ["110.7(b)(8)(A)", "110.7(b)(7)(C)", "110.7(b)(6)(F)"], "AR": ["5.RC.9.RL", "5.RC.2.RF", "5.RC.5.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["23", "23b", "30"], "TN": ["5.RL.KID.2", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "28.2-05", "title": "Poetry Corner", "FL": ["ELA.5.R.1.4"], "TX": ["110.7(b)(9)(B)", "110.7(b)(10)(D)"], "AR": ["5.RC.13.RL"], "MO": ["5.R.2.B.a"], "AL": ["R5"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "28.2-06", "title": "✏️ Grammar: Transitions — Identify", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "28.2-07", "title": "🔬 Morphology: fort + val/valid — Identify", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "28.2-08", "title": "📚 Vocabulary: Flip Cards", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "28.2-09", "title": "🔠 Spelling: Abstract Noun Endings — Identify & Show What You Know", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "28.2-10", "title": "Read: Chapter 11 — “Jamoka Jack”", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "28.2-11", "title": "Writer’s Workshop · Week 28 · LITERARY RESPONSE · Draft with support", "FL": ["ELA.5.C.1.3"], "TX": ["110.7(b)(12)(C)"], "AR": ["5.W.1.S"], "MO": ["5.W.2.A"], "AL": ["36"], "TN": ["5.W.TTP.1"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-28-2-btghs-ch11.html", "lesson": "28.2", "week": 28, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.2", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1", "ELA.K12.EE.3.1"], "lesson_tags": {"FL": ["ELA.5.R.1.2", "ELA.5.C.3.1", "ELA.K12.EE.1.1", "ELA.K12.EE.3.1", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.3"], "TX": ["110.7(b)(8)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(C)", "110.7(b)(6)(F)", "110.7(b)(9)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(C)"], "AR": ["5.RC.9.RL", "5.W.8.P", "5.RC.2.RF", "5.RC.5.RF", "5.RC.13.RL", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.1.S"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.R.2.B.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.A"], "AL": ["23", "39", "40", "23b", "30", "R5", "12e", "1", "R2", "36"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.1", "5.RI.KID.1", "5.RL.CS.5", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.1"], "PR": "pending"}, "blocks": [{"id": "28.2-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "28.2-02", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "28.2-03", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "28.2-04", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.2", "ELA.K12.EE.1.1", "ELA.K12.EE.3.1"], "TX": ["110.7(b)(8)(A)", "110.7(b)(7)(C)", "110.7(b)(6)(F)"], "AR": ["5.RC.9.RL", "5.RC.2.RF", "5.RC.5.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["23", "23b", "30"], "TN": ["5.RL.KID.2", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "28.2-05", "title": "Poetry Corner", "FL": ["ELA.5.R.1.4"], "TX": ["110.7(b)(9)(B)", "110.7(b)(10)(D)"], "AR": ["5.RC.13.RL"], "MO": ["5.R.2.B.a"], "AL": ["R5"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "28.2-06", "title": "✏️ Grammar: Transitions — Identify", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "28.2-07", "title": "🔬 Morphology: fort + val/valid — Identify", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "28.2-08", "title": "📚 Vocabulary: Flip Cards", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "28.2-09", "title": "🔠 Spelling: Abstract Noun Endings — Identify & Show What You Know", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "28.2-10", "title": "Read: Chapter 11 — “Jamoka Jack”", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "28.2-11", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.3"], "TX": ["110.7(b)(12)(C)"], "AR": ["5.W.1.S"], "MO": ["5.W.2.A"], "AL": ["36"], "TN": ["5.W.TTP.1"], "PR": "pending"}]}</script>
 </body>
 </html>

@@ -88,13 +88,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step.",
-    "Answer the three questions in a few words each. That is your plan.",
-    "Start writing the middle of your adventure."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Answer three questions, and write the first 4 or 5 sentences in the box.",
+    "Tap the three check lines."
    ],
-   "why": "The middle is where the stakes rise. Each fix should lead to a new problem."
+   "why": "The middle is where the stakes go up. Each fix should lead to a new problem."
   }
  ],
  "glossary": [
@@ -273,5 +275,147 @@
   "date": "1849",
   "license": "Public domain (Library of Congress, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Royal_mail_steam_ship,_Europe_LCCN2001704214.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes it worse",
+   "doc": "What goes wrong: a storm\nWhat they try:\nThe most pressure:\n\nThen there was a storm.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "They fixed the leak. So now I need a new problem. I picked a storm."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Storms are good. But why does this one happen now?",
+     "find": "a storm"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I don’t know. It’s just weather."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What if the trouble came from what Maya did? She told them about the leak. What would a captain do next?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "He’d go home and get it fixed. Oh no! She’d never see the arch."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "She did the right thing, and it ruined her plan. That’s a middle!"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "So that’s what goes wrong.",
+     "find": "What goes wrong: a storm",
+     "text": "What goes wrong: The captain turns the ship around because of the leak."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And she tries to get Dr. Fenn to help.",
+     "find": "What they try:",
+     "text": " Maya asks Dr. Fenn to take her in the small boat."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And the worst part is that the fog comes.",
+     "find": "The most pressure:",
+     "text": " They’re far from the ship, and fog rolls in."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Now I can start.",
+     "find": "Then there was a storm.",
+     "text": "The floor tilted, and every cracker box slid to the left. Maya grabbed the wall. “Why are we turning?” she asked."
+    }
+   ],
+   "end": "Now it’s your turn. What did your hero fix, and what came loose?",
+   "ask": {
+    "who": "writer",
+    "q": "Where does the new trouble come from?",
+    "opts": [
+     {
+      "t": "From something my hero did",
+      "reply": "Good. Was it a mistake, or was it the right thing to do?"
+     },
+     {
+      "t": "From another person",
+      "reply": "Good. What do they want? Do they know that they’re in the way?"
+     },
+     {
+      "t": "From the place",
+      "reply": "Good. It gets darker, or colder, or higher. Which one is worse for your hero?"
+     },
+     {
+      "t": "I don’t have one yet",
+      "reply": "Look at the end of your last scene. Who’s going to be upset about it?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "What goes wrong next?",
+    "opts": [
+     {
+      "t": "He’s safe, and he has no way to get home.",
+      "ok": true,
+      "why": "It comes right out of what just happened."
+     },
+     {
+      "t": "A dragon lands on his head.",
+      "ok": false,
+      "why": "Hello, dragon! Where did it come from? What did the bridge change?"
+     },
+     {
+      "t": "He has a snack and takes a rest.",
+      "ok": false,
+      "why": "He’s earned it. But what’s worse for him now?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My middle: the start",
+   "items": [
+    "I answered all three questions.",
+    "The new problem grows out of what happened before.",
+    "I started writing the middle."
+   ],
+   "next": "Next time, your hero will meet someone, or find something.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "25.4",
+    "title": "My finished adventure plan"
+   },
+   {
+    "lid": "26.4",
+    "title": "My finished scene"
+   }
+  ]
  }
 }

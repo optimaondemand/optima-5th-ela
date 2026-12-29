@@ -5,12 +5,27 @@ Read Like a Writer, the Day 4 "use the word" sentences and a second Show What Yo
 import sys, os, re, glob, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from s1lib import balanced
-KEEP = ['journal-grammar', 'journal-q1', 'journal-q2', 'journal-q3', 'journal-writing']
+KEEP = ['journal-q1', 'journal-q2', 'journal-q3', 'journal-writing']   # plus the first Show What You Know box of the day
+SWYK = ('journal-grammar', 'journal-morph', 'journal-spelling', 'journal-vocab')
 NOTE = '<div class="%s" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div>'
 def boxes(s): return [x for x in re.findall(r'<textarea[^>]*\bid="([^"]+)"', re.sub(r'<script.*?</script>', '', s, flags=re.S)) if x != 'gatheredOutput']
 def rm(s, pat, n=None, flags=re.S):
     s, c = re.subn(pat, '', s, flags=flags); assert n is None or c in (n if isinstance(n, tuple) else (n,)), (pat, c); return s
+LAB = r'(?:\s*<div class="journal-label">(?:(?!</div>).)*</div>)?'
+def page2(s):   # weeks 25-32: pause boxes, no list of ids in gatherAnswers (it reads every box with a label)
+    B = boxes(s); sw = [b for b in B if b in SWYK][0]; keep = [sw] + KEEP
+    if 'journal-q4' in B:   # 28.4: the extra question keeps its words and its frame, all in one step
+        s, c = re.subn(r'</p>\s*<div class="textbox-prompt">((?:(?!</div>).)*)</div>\s*<textarea[^>]*id="journal-q4"[^>]*></textarea>', r'<br><br>\1<br><br>📓 <strong>Write it in your reading journal.</strong></p>', s, flags=re.S); assert c == 1; B.remove('journal-q4')
+    for b in [b for b in B if b not in keep]:
+        new = '' if b in ('journal-rwm-reader', 'journal-rwm-writer') else NOTE % ('rwm-step-text' if b == 'journal-rwm-mimic' else 'socratic-q')
+        if b.startswith('pt'): new = '<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p>'
+        s, c = re.subn(r'[ \t]*<textarea[^>]*id="%s"[^>]*></textarea>%s' % (re.escape(b), LAB), lambda m: new, s, flags=re.S); assert c == 1, (b, c)
+    s = re.sub(r'[ \t]*<div class="turn-in-item"[^>]*><div class="turn-in-check"></div><div[^>]*>I answered the Read Like a Writer box (?:(?!</div>).)*</div></div>\n?', '', s, flags=re.S)
+    s = s.replace('I argued the other side and answered it with evidence.', 'I argued the other side in my reading journal.')
+    b = boxes(s); assert sorted(b) == sorted(keep), b; body = re.sub(r'<script.*?</script>', '', s, flags=re.S); assert body.count('<div') == body.count('</div>') and 'I answered the Read Like a Writer' not in body
+    return s
 def page(s):
+    if "querySelectorAll('textarea[data-label]')" in s: return page2(s)
     B = boxes(s)
     if 'journal-rwm-reader' in B:
         s, c = re.subn(r'\n[ \t]*<textarea[^>]*id="journal-rwm-(?:reader|writer)"[^>]*></textarea>', '', s); assert c == 2, c
@@ -24,13 +39,13 @@ def page(s):
         while s[e:].lstrip().startswith('<div class="vocab-use-item"'): e = balanced(s, s.index('<div class="vocab-use-item"', e))
         assert s[k:e].count('vocab-use-item') == len(v)   # one step on the page: the direction and all the words together
         s = s[:k] + '<div class="vocab-use-all">\n      <p style="font-size:18px;margin:0 0 14px;">📓 <strong>In your reading journal,</strong> write one sentence for each word.</p>\n      ' + s[k:e].replace('font-size:13px;font-weight:400;color:#7A88A8;', 'font-size:17px;font-weight:400;color:#0E1C42;') + '\n      </div>' + s[e:]
-    for x in [b for b in B if b.startswith('journal-') and b not in KEEP and not b.startswith(('journal-rwm', 'journal-vocab-'))]:
+    for x in [b for b in B if b.startswith('journal-') and b not in KEEP and b != 'journal-grammar' and not b.startswith(('journal-rwm', 'journal-vocab-'))]:
         k = s.index('id="%s"' % x); a = s.rindex('<div class="swyk"', 0, k); e = s.index('</textarea>', k) + 11; t = s[a:e]
         t = re.sub(r'(<div class="swyk-label">).*?(</div>)', r'\1📓 Reading Journal\2', t, count=1, flags=re.S)
         t = re.sub(r'<div class="journal-label">.*?</div>\s*<textarea.*?</textarea>', NOTE % 'swyk-prompt', t, count=1, flags=re.S); assert '<textarea' not in t
         s = s[:a] + t + s[e:]
     s = re.sub(r'[ \t]*<div class="turn-in-item"[^>]*><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my (?:three )?Read Like a Writer (?:(?!</div>).)*</div></div>\n', '', s, flags=re.S)
-    assert boxes(s) == KEEP, boxes(s); body = re.sub(r'<script.*?</script>', '', s, flags=re.S); assert body.count('<div') == body.count('</div>') and 'Read Like a Writer answers' not in body and 'Read Like a Writer responses' not in body
+    assert boxes(s) == ['journal-grammar'] + KEEP, boxes(s); body = re.sub(r'<script.*?</script>', '', s, flags=re.S); assert body.count('<div') == body.count('</div>') and 'Read Like a Writer answers' not in body and 'Read Like a Writer responses' not in body
     assert 'journal-rwm' not in s and 'journal-vocab-' not in s; return s
 def how(D):
     for h in D['how']:

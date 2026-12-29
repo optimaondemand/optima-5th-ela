@@ -88,13 +88,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read the checklist.",
-    "Check your middle one item at a time.",
-    "Fix anything that is missing."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check your middle, and write a cliffhanger in the box.",
+    "Tap the three check lines."
    ],
-   "why": "The middle is where the stakes rise. Each fix should lead to a new problem."
+   "why": "Pacing is how fast a story moves. Slow down for the part that matters most."
   }
  ],
  "glossary": [
@@ -277,5 +279,140 @@
   "date": "1849 to 1850",
   "license": "Public domain (Library of Congress, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Sacramento_City_from_the_foot_of_J_Street_(LOC_pga.04015,_cropped).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex stops the motor",
+   "doc": "They took the small boat. It got foggy and they couldn’t see the ship and the radio broke and something hit the boat and it was a whale but it was friendly.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is the most exciting part. It’s all in there."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It is, and it went by so fast! Which part is the scariest?",
+     "find": "something hit the boat"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "That part. Before you know what it is."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then don’t tell me what it is. And take your time getting there. What goes first?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "First, the fog. You can’t see the ship anymore.",
+     "find": "It got foggy and they couldn’t see the ship and the radio broke and something hit the boat and it was a whale but it was friendly.",
+     "text": "First, the ship turned gray. Then it was gone."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. Now what do they hear?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The radio. And then nothing.",
+     "text": " The radio crackled twice and stopped. Dr. Fenn turned off the motor so they could listen."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s so quiet. Now give me one short sentence, and stop."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Something bumped the bottom of the boat.",
+     "text": "\nSomething bumped the boat from below."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What was it? No, don’t tell me! That’s how I know it works."
+    }
+   ],
+   "end": "Now it’s your turn. Go slowly, and then stop.",
+   "ask": {
+    "who": "writer",
+    "q": "What question will we be asking at the end?",
+    "opts": [
+     {
+      "t": "What was that?",
+      "reply": "Good. Only let us hear it or feel it. Don’t let us see it."
+     },
+     {
+      "t": "Will they make it?",
+      "reply": "Good. Stop when your hero has let go, and hasn’t landed."
+     },
+     {
+      "t": "Whose side are they on?",
+      "reply": "Good. Chapter 9 ends with Cut-Eye Higgins sitting across from Jack. Who’s sitting across from your hero?"
+     },
+     {
+      "t": "I already answered it",
+      "reply": "Cover up your last sentence. Do we still want to know? Then take it out."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which last line would you use?",
+    "opts": [
+     {
+      "t": "The candle went out, but it was fine, because he had another one.",
+      "ok": false,
+      "why": "I’m glad he was ready. Now what will I worry about?"
+     },
+     {
+      "t": "Then he was home.",
+      "ok": false,
+      "why": "You skipped the good part! What happened in the dark?"
+     },
+     {
+      "t": "The candle went out. Somebody behind him struck a match.",
+      "ok": true,
+      "why": "Who is it? How long have they been there? I need the next page!"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My middle, with a cliffhanger",
+   "items": [
+    "The steps are in a clear order.",
+    "I slowed down, and I ended with a short sentence.",
+    "It stops on a question, not an answer."
+   ],
+   "next": "Next time, you’ll read the whole middle and turn it in.",
+   "min": 110
+  },
+  "carry": [
+   {
+    "lid": "27.2",
+    "title": "My middle, with a lucky meeting"
+   }
+  ],
+  "fill": true
  }
 }

@@ -97,13 +97,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step.",
-    "Turn your plan into sentences.",
-    "Use the frames if you get stuck."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Turn your plan into 6 to 8 sentences in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A literary response proves a theme with what characters choose to do."
+   "why": "A choice only proves your claim when you explain what it shows."
   }
  ],
  "glossary": [
@@ -423,5 +425,132 @@
   "date": "about 1871",
   "license": "Public domain (Library of Congress, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Gold_mining_in_California_-_Currier_%26_Ives_c.1871.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex opens the gate",
+   "doc": "In “Beauty and the Beast,” love means caring about what someone needs more than what you want. Beauty goes to the castle. This shows love.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I started with my claim, and then I told my first choice."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your first sentence is strong. Why is this a hard choice?",
+     "find": "Beauty goes to the castle."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Because she thinks that the Beast is going to eat her!",
+     "find": "Beauty goes to the castle.",
+     "text": "When Beauty chooses to go to the castle in her father’s place, she thinks that the Beast will kill her."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now that’s a choice. And this is a little short. What does it show?",
+     "find": "This shows love."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She’d rather be in danger than let it happen to him.",
+     "find": "This shows love.",
+     "text": "She could stay home, and nobody would blame her. Going shows that her father’s life matters more to her than her own."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You told me what else she could have done. Now add the Beast."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I need a transition. Furthermore!",
+     "text": " Furthermore, the Beast makes a choice like hers. He lets her go home, although he knows that he’ll be lonely. This shows that he wants her to be happy, even if he isn’t."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Furthermore tells me that you’re not done proving it. I’m starting to believe you.",
+     "find": "Furthermore,"
+    }
+   ],
+   "end": "Now it’s your turn. Tell us what they chose, and what they could have done.",
+   "ask": {
+    "who": "writer",
+    "q": "What else could your character have done?",
+    "opts": [
+     {
+      "t": "Walked away",
+      "reply": "Good. Say so. What would they have saved?"
+     },
+     {
+      "t": "Told a lie, or kept quiet",
+      "reply": "Good. Who would have known?"
+     },
+     {
+      "t": "Kept something for themselves",
+      "reply": "Good. What was it worth to them?"
+     },
+     {
+      "t": "Nothing else",
+      "reply": "Then it may not be a choice. Look for a moment when they had to decide."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells what it shows?",
+    "opts": [
+     {
+      "t": "He uses a lot of bricks.",
+      "ok": false,
+      "why": "He does. What does it tell us about him?"
+     },
+     {
+      "t": "Then the wolf comes.",
+      "ok": false,
+      "why": "That’s what happens next. What did the choice show?"
+     },
+     {
+      "t": "He could play, too, but he’d rather be tired today than sorry tomorrow.",
+      "ok": true,
+      "why": "You told me what else he could do, and why he didn’t."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My response: first draft",
+   "items": [
+    "My first sentence has the title, the author and my claim.",
+    "I explained what each choice shows.",
+    "A transition connects my two choices."
+   ],
+   "next": "Next time, you’ll check it, and you’ll write a closing.",
+   "min": 70
+  },
+  "carry": [
+   {
+    "lid": "28.1",
+    "title": "My response plan"
+   }
+  ]
  }
 }

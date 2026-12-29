@@ -110,13 +110,15 @@
    "use": "You will use it in reading question 2."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step and jot your four planning notes.",
-    "Read Alex's draft and what makes it work.",
-    "Start your scene in the middle of the action."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write four notes and the first 4 or 5 sentences in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Voice, dialogue and reaction make a reader feel they are inside the scene."
+   "why": "When a story starts in the middle of the action, readers want to catch up."
   }
  ],
  "glossary": [
@@ -268,5 +270,136 @@
   "date": "1837",
   "license": "Public domain (via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Jules_Marie_Vincent_de_Sinety_-_Ba%C3%ADa_do_Rio_de_Janeiro.JPG"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex starts with the water",
+   "doc": "Who: Maya and Dr. Fenn\nWhere: the storage room\nWhat goes wrong: a leak\nMy hero says: “There’s water down here!”\n\nMaya had been on the ship for two days. It was a big ship. She was hungry.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I made my four notes first. Then I started my scene."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good notes. When does this scene start to get exciting?",
+     "find": "Maya had been on the ship for two days. It was a big ship."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "When she sees the water."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So what if that’s the first thing that we see?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She wouldn’t see it. It’s dark. She’d feel it!",
+     "find": "Maya had been on the ship for two days. It was a big ship. She was hungry.",
+     "text": "Something cold ran into Maya’s shoe."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I just pulled my feet up. What does she do?",
+     "find": "Something cold ran into Maya’s shoe."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She reaches down, and it’s up to her ankle.",
+     "find": "Something cold ran into Maya’s shoe.",
+     "text": " She reached down in the dark. The water was already over her ankle."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "She’s been there for two days, and you never had to say it. We’ll find that out. Now let her talk."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She yells. She forgets that she’s hiding.",
+     "text": "\n“There’s water down here!” she yelled."
+    }
+   ],
+   "end": "Now it’s your turn. Make your four notes, and then jump in.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s happening in your first sentence?",
+    "opts": [
+     {
+      "t": "Something breaks, falls or leaks",
+      "reply": "Good. What does your hero hear or feel first?"
+     },
+     {
+      "t": "Somebody’s running or hiding",
+      "reply": "Good. From whom? How close are they?"
+     },
+     {
+      "t": "Somebody says something",
+      "reply": "Good. Pick a line that makes us ask, Why would you say that?"
+     },
+     {
+      "t": "My hero is waking up",
+      "reply": "What wakes your hero up? Start there."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which first sentence would you keep?",
+    "opts": [
+     {
+      "t": "Leo got up early and had some toast.",
+      "ok": false,
+      "why": "Toast is nice. When does he get to the bridge?"
+     },
+     {
+      "t": "This is a story about a bridge.",
+      "ok": false,
+      "why": "Don’t tell me about it. Where are his feet?"
+     },
+     {
+      "t": "The third board snapped under Leo’s boot.",
+      "ok": true,
+      "why": "We’re on the bridge, and it’s already going wrong."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My scene: the start",
+   "items": [
+    "I wrote my four notes.",
+    "Something is already happening in my first sentence.",
+    "My hero says something."
+   ],
+   "next": "Next time, somebody will answer your hero.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "25.4",
+    "title": "My finished adventure plan"
+   }
+  ]
  }
 }

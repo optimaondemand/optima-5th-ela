@@ -88,13 +88,15 @@
    "use": "You will use it in reading question 1."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read the checklist.",
-    "Check your scene one item at a time.",
-    "Fix anything that is missing."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check your scene and add one detail in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Voice, dialogue and reaction make a reader feel they are inside the scene."
+   "why": "Revising means making your draft stronger. You don’t have to start over."
   }
  ],
  "glossary": [
@@ -216,5 +218,129 @@
   "date": "1884",
   "license": "Public domain (via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Ivan_Konstantinovich_Aivazovsky,_Calm_early_evening_sea.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex counts the plans",
+   "doc": "A flashlight hit her in the eyes. “You’re not crew,” said Dr. Fenn.\nMaya was really nervous. She didn’t know what to do.\n“No, sir,” said Maya. Her teeth were knocking together. “But that’s still water.”",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I went down the checklist. I’ve got the action, and the talking, and the new paragraphs."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You do. Does Maya sound like Maya?"
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "Not here. This could be anybody.",
+     "find": "Maya was really nervous. She didn’t know what to do."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "She’s been hiding for two days. What’s she been doing that whole time?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Making plans! What she’ll say if she gets caught. She’s made a lot of them."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "How many? Give me the number."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Seventeen.",
+     "find": "Maya was really nervous. She didn’t know what to do.",
+     "text": "Maya had made seventeen plans for getting caught. She couldn’t remember one of them."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Seventeen! I know that she’s nervous, and I know that she’s funny, and I know that she’s Maya.",
+     "find": "seventeen plans"
+    }
+   ],
+   "end": "Now it’s your turn. Find the place where your hero could be anybody.",
+   "ask": {
+    "who": "writer",
+    "q": "What does your hero do when things go wrong?",
+    "opts": [
+     {
+      "t": "Talks too much",
+      "reply": "Good. Let your hero say one thing too many."
+     },
+     {
+      "t": "Gets very quiet",
+      "reply": "Good. What does your hero look at instead?"
+     },
+     {
+      "t": "Makes a joke",
+      "reply": "Good. Does anyone laugh?"
+     },
+     {
+      "t": "I don’t know",
+      "reply": "What do you do? You can give it to your hero."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you add?",
+    "opts": [
+     {
+      "t": "Leo was very scared.",
+      "ok": false,
+      "why": "So was everybody else on that bridge. What does Leo do?"
+     },
+     {
+      "t": "Leo hummed the song his grandmother sang when she was lost.",
+      "ok": true,
+      "why": "Nobody else would do that. Now I know him a little."
+     },
+     {
+      "t": "Leo’s heart beat fast.",
+      "ok": false,
+      "why": "That happens to all of us. What’s one thing that only happens to him?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My scene: second draft",
+   "items": [
+    "I checked all five things.",
+    "I added a detail that belongs only to my hero.",
+    "My whole scene is in the box."
+   ],
+   "next": "Next time, you’ll make somebody smile.",
+   "min": 90
+  },
+  "carry": [
+   {
+    "lid": "26.2",
+    "title": "My scene, with people talking"
+   }
+  ],
+  "fill": true
  }
 }

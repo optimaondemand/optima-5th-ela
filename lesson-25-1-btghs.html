@@ -600,13 +600,15 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
    "use": "You will use it in reading question 3."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read Alex's plan.",
-    "Answer the four questions in the box: hero, problem, setting, stakes.",
-    "Bullet points are fine."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your hero, problem, setting and stakes in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Every adventure starts with someone who wants something and a world that makes it hard."
+   "why": "Every adventure starts with someone who wants something, and a world that makes it hard to get."
   }
  ],
  "glossary": [
@@ -731,6 +733,135 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
     "why": "Loyalty shows most when things go badly."
    }
   ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex starts a new story",
+   "doc": "Hero: a girl\nProblem/Goal: she goes on a ship\nSetting: the ocean\nStakes:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Jack hides on a ship. My hero is going to hide on a ship, too, but it’s today, and it’s going to Antarctica."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like it already! Who is she? Tell me one thing that gets her into trouble.",
+     "find": "a girl"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Maya. She’s twelve. She does things first and thinks about them later.",
+     "find": "a girl",
+     "text": "Maya, 12. She acts first and thinks later."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That will get her into trouble. Why is she on this ship?",
+     "find": "she goes on a ship"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Her mom’s a scientist. She said there’s a blue ice arch down there, and nobody believes her.",
+     "find": "she goes on a ship",
+     "text": "She has to prove that her mother was right about a blue ice arch. Nobody believes it’s real."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know what she wants. What makes this place hard?",
+     "find": "the ocean"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s freezing. And the crew doesn’t know that she’s on board.",
+     "find": "the ocean",
+     "text": "A research ship near Antarctica. It’s freezing, and the crew doesn’t know she’s there."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And what does she lose if she fails?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "They’ll close her mom’s station.",
+     "find": "Stakes:",
+     "text": " Her mother’s research station will close for good."
+    }
+   ],
+   "end": "Now it’s your turn. Give your hero something to want, and make it hard to get.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will your adventure happen?",
+    "opts": [
+     {
+      "t": "In a real place",
+      "reply": "Good. What’s the hardest thing about being there? Is it hot, crowded, high up?"
+     },
+     {
+      "t": "In a place I made up",
+      "reply": "Good. What’s one thing there that could never happen here?"
+     },
+     {
+      "t": "A long time ago",
+      "reply": "Good. What would your hero not have? There’s no phone, for one thing."
+     },
+     {
+      "t": "I don’t know yet",
+      "reply": "Start with the hero. What does your hero want the most? Where would it be hard to get?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which hero is ready for an adventure?",
+    "opts": [
+     {
+      "t": "Leo is brave, and he likes mountains.",
+      "ok": false,
+      "why": "I like Leo. What does he need, and what’s stopping him?"
+     },
+     {
+      "t": "Leo has to get the medicine over the mountain, and the bridge is gone.",
+      "ok": true,
+      "why": "He wants something, and there’s a big hole in his plan."
+     },
+     {
+      "t": "Leo walks over the mountain on a nice day.",
+      "ok": false,
+      "why": "It’s a nice walk! What could go wrong?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My adventure plan: first notes",
+   "items": [
+    "My hero wants one clear thing.",
+    "Something is in the way.",
+    "My hero has something to lose."
+   ],
+   "next": "Next time, you’ll give your hero a hard choice.",
+   "min": 25
+  }
  }
 }</script>
 </head>
@@ -1660,18 +1791,15 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="rwm-sentence">&ldquo;Gold had been discovered in California some twelve months before and now, in a rush, the Gold Rush was on.&rdquo; <span style="font-size:13px;color:#5A6B8C;">(Chapter 1)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
       <div class="rwm-step-text">What does this sentence make you see or feel?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" data-label="Read Like a Writer: As a Reader" placeholder="This sentence makes me..." oninput="autoSave(this,'dot-journal-rwm-reader');gatherAnswers();"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-reader"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
       <div class="rwm-step-text">Here is how an adventure starts. In one sentence Fleischman gives the <strong>setting</strong> (California, a year after gold was found) and the <strong>pull</strong> that starts everyone moving (the rush for gold). What word in the sentence shows that people are hurrying?</div>
-      <textarea class="journal-box" id="journal-rwm-writer" data-label="Read Like a Writer: As a Writer" placeholder="I notice..." oninput="autoSave(this,'dot-journal-rwm-writer');gatherAnswers();"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-writer"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Write one sentence for your own adventure that gives the setting and the thing that pulls your hero into action.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" data-label="Read Like a Writer: Try It" placeholder="My sentence..." oninput="autoSave(this,'dot-journal-rwm-mimic');gatherAnswers();"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-mimic"></span></div>
+<div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div>
     </div>
   </div>
 
@@ -1685,81 +1813,40 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <div class="tab-panel" id="tab-assignment">
 
   <!-- WRITER'S WORKSHOP -->
-  <div class="activity bl-gold" data-std="ELA.5.C.1.2" data-std-id="25.1-10" id="writers-workshop" style="margin-bottom:20px;">
-    <div class="activity-head" style="background:#FFF8E8;border-bottom:1.5px solid #E2E8F4;">
-      <div class="activity-num" style="background:#C8862A;border-radius:10px;font-size:16px;">✍️</div>
-      <div style="flex:1;">
-        <div class="activity-title">Writer&rsquo;s Workshop &middot; Week 25 &middot; PLAN</div>
-        <div class="activity-sub">Your adventure story begins here</div>
-      </div>
-    </div>
+  <div class="activity bl-sage" data-std="ELA.5.C.1.2" data-std-id="25.1-10" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">Plan an adventure story of your own</div></div></div>
     <div class="activity-body">
-      <div class="workshop-progress">
-        <span class="wp-step active">⭐ Plan</span>
-        <span class="wp-step">Draft</span>
-        <span class="wp-step">Add Craft</span>
-        <span class="wp-step">Revise &amp; Edit</span>
-        <span class="wp-step">Publish</span>
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>choose a hero, a problem, a place, and something to lose</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">My nephew is hiding behind the couch. That’s not a story yet. He wants the last cupcake. All right, now I’m watching. But the dog is lying in front of the kitchen door, and if he wakes up, everybody will. Now it’s an adventure. Somebody wants something, and it won’t be easy.</p></div>
+        <p class="g5w-arc-k">Your adventure story: the plan</p><ol class="g5w-arc"><li class="now">Hero and problem</li><li>A hard choice</li><li>A surprise</li><li>The whole plan</li></ol>
       </div>
-
-      <div class="callout callout-info"><span class="callout-icon">🎯</span>
-        <p><strong>This week&rsquo;s writing:</strong> Over the next six weeks, you will write your own adventure story &mdash; inspired by Jack and Praiseworthy, but completely your own. Today you <strong>plan the foundation</strong>: your hero, your problem, and your setting. Great adventures don&rsquo;t begin with a plot &mdash; they begin with a character who wants something desperately and a world that makes it hard to get.</p>
+      <h3 class="chapter-section-title g5w-h">Alex starts a new story</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: who has a real problem?</h3>
+      <p class="g5w-ww-say">A good problem has something to want and something in the way.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: write your first notes</h3>
+      <p class="g5w-ww-say">Notes are fine. You don’t need whole sentences today.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Plan an adventure story of your own. Write down your <strong>hero</strong>, your hero’s <strong>problem or goal</strong>, the <strong>setting</strong>, and the <strong>stakes</strong>.</p>
+        <div class="textbox-prompt" style="background:#FFF8E8;color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">The stakes are what your hero will lose if it all goes wrong. This story will last for six weeks, so choose somebody you like.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My adventure plan: first notes" rows="8" placeholder="Hero:
+Problem/Goal:
+Setting:
+Stakes:" oninput="autoSave(this,'dot-writing');gatherAnswers();updateProgress();"></textarea>
       </div>
-
-      <div class="key-concept">
-        <details><summary class="key-concept-label" style="color:#8B5E0A;cursor:pointer;">👀 Watch How &mdash; Meet Alex, our example writer (tap to open)</summary>
-        <p style="font-size:14px;margin-bottom:10px;">Alex wants to write an adventure story about a girl who stows away on a research vessel heading to Antarctica. Here&rsquo;s Alex&rsquo;s plan:</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-          <div style="background:#fff;border:1px solid #E0D0B8;border-radius:8px;padding:10px;">
-            <div style="font-size:11px;color:#9A8060;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Hero</div>
-            <div style="font-size:13px;font-style:italic;">Maya, 12. She has spent her whole life reading her scientist mother&rsquo;s journals. She is brilliant and reckless and terrified of failure.</div>
-          </div>
-          <div style="background:#fff;border:1px solid #E0D0B8;border-radius:8px;padding:10px;">
-            <div style="font-size:11px;color:#9A8060;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Problem / Goal</div>
-            <div style="font-size:13px;font-style:italic;">Maya&rsquo;s mother&rsquo;s research station is in danger of losing funding. The only way to save it is to find proof of the ice formation her mother always claimed existed.</div>
-          </div>
-          <div style="background:#fff;border:1px solid #E0D0B8;border-radius:8px;padding:10px;">
-            <div style="font-size:11px;color:#9A8060;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Setting</div>
-            <div style="font-size:13px;font-style:italic;">A research ship crossing the Southern Ocean toward Antarctica. Cold, remote, dangerous. The crew doesn&rsquo;t know she&rsquo;s on board.</div>
-          </div>
-          <div style="background:#fff;border:1px solid #E0D0B8;border-radius:8px;padding:10px;">
-            <div style="font-size:11px;color:#9A8060;font-weight:700;text-transform:uppercase;margin-bottom:4px;">What&rsquo;s at stake</div>
-            <div style="font-size:13px;font-style:italic;">If she fails, the station closes. If she&rsquo;s discovered, she&rsquo;s sent home. Both feel like losing everything.</div>
-          </div>
-        </div>
-        <p style="font-size:13px;color:#3A4A6B;margin-top:10px;"><strong>Notice:</strong> Alex doesn&rsquo;t have a plot yet &mdash; just the pieces that will make a plot possible. The setting creates pressure. The hero has a specific goal. The stakes are clear. Now Alex can start drafting.</p>
-      </details></div>
-
-      <div class="key-concept" style="background:#EEF4FF;border-color:#C8DCF0;border-left-color:#1A3A5C;">
-        <div class="key-concept-label" style="color:#1A3A5C;">📋 Your Plan: Four Questions</div>
-        <p style="font-size:14px;margin-bottom:8px;">Answer all four in the box below. Bullet points are fine &mdash; no full sentences needed yet.</p>
-        <div style="background:#fff;border:1px solid #C8DCF0;border-radius:8px;padding:12px;font-size:13px;color:#0E1C42;">
-          <p style="margin-bottom:6px;"><strong>Hero:</strong> Who is your main character? Age, personality, one defining trait.</p>
-          <p style="margin-bottom:6px;"><strong>Problem / Goal:</strong> What does your hero desperately want or need? What is making it hard?</p>
-          <p style="margin-bottom:6px;"><strong>Setting:</strong> Where and when does this adventure take place? What makes it feel alive?</p>
-          <p><strong>Stakes:</strong> What happens if your hero fails? Make us care.</p>
-        </div>
-      </div>
-
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D0C0E8;border-left-color:#6B3D9A;">
-        <div class="key-concept-label" style="color:#6B3D9A;">🪶 Sentence Frames You Can Borrow</div>
-        <ul style="margin:0 0 0 18px;font-size:14px;">
-          <li style="margin-bottom:4px;">&ldquo;My hero is ___, who is ___ years old and has one problem: ___.&rdquo;</li>
-          <li style="margin-bottom:4px;">&ldquo;The setting is ___ &mdash; a place where ___ can happen at any moment.&rdquo;</li>
-          <li style="margin-bottom:4px;">&ldquo;If my hero fails, ___ &mdash; and that matters because ___.&rdquo;</li>
-        </ul>
-      </div>
-
-      <div class="textbox-prompt">Fill in your plan: Hero, Problem/Goal, Setting, and Stakes. Bullet points are fine.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writer's Workshop: Week 25 PLAN &mdash; Hero, Problem, Setting, Stakes" placeholder="Hero: &#10;Problem/Goal: &#10;Setting: &#10;Stakes: " oninput="autoSave(this,'dot-writing');gatherAnswers();updateProgress();"></textarea>
-      <div class="journal-label">📓 Your plan <span class="saved-dot" id="dot-writing"></span></div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
   </div>
 
   <!-- TURN-IN CHECKLIST -->
   <div class="turn-in-card">
     <div class="turn-in-title">✅ Before You Finish</div>
-    <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div>I answered the Read Like a Writer box on the Reading tab.</div></div>
     <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div>I answered all three reading questions in the Reading tab.</div></div>
     <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div>I completed my Morphology Show What You Know (what <em>audible</em>, <em>audience</em>, and <em>audition</em> have in common).</div></div>
     <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div>I wrote my adventure story plan: Hero, Problem/Goal, Setting, and Stakes.</div></div>
@@ -2689,6 +2776,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-25-1-btghs.html", "lesson": "25.1", "week": 25, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.1", "ELA.5.R.1.4", "ELA.5.V.1.1", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.1.1", "ELA.5.C.3.1", "ELA.K12.EE.1.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.2"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(C)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)"], "AR": ["5.RC.8.RL", "5.W.8.P", "5.RC.2.RF", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.C"], "AL": ["19", "39", "40", "23b", "12e", "1", "R2", "34"], "TN": ["5.RL.CS.5", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.1", "5.RI.KID.1", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3"], "PR": "pending"}, "blocks": [{"id": "25.1-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.1-02", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "25.1-03", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.1", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(7)(C)"], "AR": ["5.RC.8.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.5", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "25.1-04", "title": "🔬 Morphology: Roots aud + oral/or", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "25.1-05", "title": "📚 Vocabulary: Decode & Discover", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "25.1-06", "title": "✏️ Grammar: Prepositional Phrases for Setting", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "25.1-07", "title": "🔠 Spelling: Big Geography Words", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "25.1-08", "title": "Read: The California Gold Rush", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.1-09", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.1-10", "title": "Writer’s Workshop · Week 25 · PLAN", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-25-1-btghs.html", "lesson": "25.1", "week": 25, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.1", "ELA.5.R.1.4", "ELA.5.V.1.1", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.1.1", "ELA.5.C.3.1", "ELA.K12.EE.1.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.2"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(C)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)"], "AR": ["5.RC.8.RL", "5.W.8.P", "5.RC.2.RF", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.C"], "AL": ["19", "39", "40", "23b", "12e", "1", "R2", "34"], "TN": ["5.RL.CS.5", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.1", "5.RI.KID.1", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3"], "PR": "pending"}, "blocks": [{"id": "25.1-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.1-02", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "25.1-03", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.1", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(7)(C)"], "AR": ["5.RC.8.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.5", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "25.1-04", "title": "🔬 Morphology: Roots aud + oral/or", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "25.1-05", "title": "📚 Vocabulary: Decode & Discover", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "25.1-06", "title": "✏️ Grammar: Prepositional Phrases for Setting", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "25.1-07", "title": "🔠 Spelling: Big Geography Words", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "25.1-08", "title": "Read: The California Gold Rush", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.1-09", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.1-10", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}]}</script>
 </body>
 </html>

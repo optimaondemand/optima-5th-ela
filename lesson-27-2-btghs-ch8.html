@@ -616,13 +616,15 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step.",
-    "Keep writing your middle.",
-    "Use the frames if you get stuck."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Add a meeting or a discovery in the box.",
+    "Tap the three check lines."
    ],
-   "why": "The middle is where the stakes rise. Each fix should lead to a new problem."
+   "why": "A chance meeting feels real when your hero did something to get there."
   }
  ],
  "glossary": [
@@ -823,6 +825,135 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   "date": "1891 (showing July 1849)",
   "license": "Public domain (Oakland Museum of California, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:San_Francisco_in_July_1849_Painting_by_George_Henry_Burgess.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex sends Maya to the kitchen",
+   "doc": "“Why are we turning?” she asked.\nThen she found a map that showed where the arch was.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "She needs to know where the arch is, so she finds a map."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That was easy! Why did she find it?",
+     "find": "Then she found a map"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Because I needed her to."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I do that, too. What if she had to do something first? Whom does she owe?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "The cook! She ate all those crackers. He got blamed for it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So what should she do?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She goes and says that she’s sorry. And she washes the pots.",
+     "find": "Then she found a map that showed where the arch was.",
+     "text": "First, she went to the kitchen to say she was sorry about the crackers. The cook handed her a pot to scrub. Then he handed her nineteen more."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And there’s a picture on the wall, right over the sink.",
+     "text": " While she scrubbed, she looked up. Over the sink was a photo of a blue ice arch.\n“That?” said the cook. “That’s nine miles from here.”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "She only saw it because she was sorry. That isn’t luck. That’s a story!"
+    }
+   ],
+   "end": "Now it’s your turn. Let your hero do something, and let it lead somewhere.",
+   "ask": {
+    "who": "writer",
+    "q": "Whom or what will your hero find?",
+    "opts": [
+     {
+      "t": "A stranger who can help",
+      "reply": "Good. What does the stranger need first?"
+     },
+     {
+      "t": "Somebody from earlier",
+      "reply": "Good. What does your hero owe them?"
+     },
+     {
+      "t": "A thing",
+      "reply": "Good. Why was your hero in that spot? Give us a reason."
+     },
+     {
+      "t": "I’m stuck",
+      "reply": "In Chapter 8, a haircut turns into gold dust. What small, silly job could your hero do for somebody?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one works best?",
+    "opts": [
+     {
+      "t": "Leo finds a tunnel right away.",
+      "ok": false,
+      "why": "That’s very lucky! What did he do to find it?"
+     },
+     {
+      "t": "Leo shares his bread with a girl, and she knows about a tunnel.",
+      "ok": true,
+      "why": "He was kind, and it led somewhere. I believe it."
+     },
+     {
+      "t": "Leo looks around, and there’s a helicopter.",
+      "ok": false,
+      "why": "I wish I had one. Who left it there?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My middle, with a lucky meeting",
+   "items": [
+    "My hero meets someone or finds something.",
+    "There’s a reason that my hero was there.",
+    "It changes what happens next."
+   ],
+   "next": "Next time, you’ll stop at the worst possible moment.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "27.1",
+    "title": "My middle: the start"
+   }
+  ],
+  "fill": true
  }
 }</script>
 </head>
@@ -1352,11 +1483,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       <div class="reading-guide"><div class="reading-guide-label">📌 Reading Focus</div><p>Chapter 8 lands Jack and Praiseworthy in San Francisco and immediately puts them in a financial crisis. Fleischman packs this chapter with vivid Gold Rush detail: tattooed islanders, Chinese laundries sending shirts to China, water at a dollar a bucket. Watch how <strong>Praiseworthy never panics</strong>, and watch for how a chance encounter — and a very hairy miner — becomes the solution.</p></div>
       <div class="pause-columns">
         <div><div class="socratic-box"><div class="socratic-label">⏸️ Pause &amp; Think 1</div><p class="socratic-q">Fleischman packs Chapter 8 with Gold Rush details about San Francisco. Which two details felt most surprising or vivid to you? Why?</p></div>
-        <textarea class="journal-box standalone" id="pt1" placeholder="..." oninput="autoSave(this,'dot-pt1');" style="min-height:60px;margin-top:8px;"></textarea>
-        <div class="journal-label">📓 <span class="saved-dot" id="dot-pt1"></span></div></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p></div>
         <div><div class="socratic-box"><div class="socratic-label">⏸️ Pause &amp; Think 2</div><p class="socratic-q">Quartz Jackson wants the hair cuttings saved. Everyone assumes he is odd. What is the actual reason — and how does this connect to how gold is found?</p></div>
-        <textarea class="journal-box standalone" id="pt2" placeholder="..." oninput="autoSave(this,'dot-pt2');" style="min-height:60px;margin-top:8px;"></textarea>
-        <div class="journal-label">📓 <span class="saved-dot" id="dot-pt2"></span></div></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p></div>
       </div>
       <div class="swyk" style="margin-top:18px;margin-bottom:12px;">
         <div class="swyk-label">📖 Reading Question 1</div><div class="swyk-prompt">Fleischman gives us a vivid picture of San Francisco in 1849. Name two specific prices or costs mentioned in Chapter 8 and explain what they tell us about what life was like for newcomers.</div>
@@ -1381,52 +1510,48 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="rwm-sentence">The water turned brown from the dirt and mud that had gathered in Quartz Jackson&rsquo;s whiskers and hair. Finally he poured off everything &mdash; everything but a thin residue at the bottom of the pan. Jack&rsquo;s eyes opened like blossoms. Gold dust! <span style="font-size:13px;color:#5A6B8C;">(Chapter 8)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
       <div class="rwm-step-text">What happens first, next and last? Does it feel fast or slow to read?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" data-label="Read Like a Writer: As a Reader" placeholder="First... then... It feels..." oninput="autoSave(this,'dot-journal-rwm-reader');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-reader"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
       <div class="rwm-step-text">The order word <em>Finally</em> keeps the steps of panning in <strong>sequence</strong>. Then the pace changes: two long sentences of slow work, a short one, and then just two words. The short ending lands like a surprise. Where does the pace change?</div>
-      <textarea class="journal-box" id="journal-rwm-writer" data-label="Read Like a Writer: As a Writer" placeholder="I notice..." oninput="autoSave(this,'dot-journal-rwm-writer');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-writer"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Use the frame to write a short sequence for your own middle that ends with a surprise.</div>
       <div class="rwm-frame">First, ___. Then ___. Finally, ___. (one very short sentence: the surprise)</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" data-label="Read Like a Writer: Try It" placeholder="My sentences..." oninput="autoSave(this,'dot-journal-rwm-mimic');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-mimic"></span></div>
+<div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div>
     </div>
   </div>
 
 <div class="tab-next-wrap"><p class="tab-transition-voice">Reading done. Final stop: build your adventure&rsquo;s middle.</p>
   <button class="tab-next-btn" onclick="markDone('reading');switchTab('assignment')">Continue to 📬 Assignment →</button></div>
-</div><div class="tab-panel" id="tab-assignment"><div class="activity bl-gold" data-std="ELA.5.C.1.2" data-std-id="27.2-11" style="margin-bottom:20px;">
-  <div class="activity-head" style="background:#FFF8E8;border-bottom:1.5px solid #E2E8F4;">
-    <div class="activity-num" style="background:#F9A825;color:#0E1C42;">✍️</div>
-    <div style="flex:1;"><div class="activity-title">Writer&#x2019;s Workshop &middot; Week 27 &middot; BUILD THE MIDDLE &middot; Draft with support</div>
-    <div class="activity-sub">Add a chance encounter that changes everything — as Fleischman does in Ch. 8</div></div>
-  </div>
-  <div class="activity-body">
-    <div class="workshop-progress">
-      <span class="wp-step done">✓ Plan</span>
-      <span class="wp-step done">✓ Draft</span>
-      <span class="wp-step active">⭐ Build the Middle</span>
-      <span class="wp-step">Revise &amp; Edit</span>
-      <span class="wp-step">Publish</span>
+</div><div class="tab-panel" id="tab-assignment">  <div class="activity bl-sage" data-std="ELA.5.C.1.2" data-std-id="27.2-11" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">The middle of your adventure story</div></div></div>
+    <div class="activity-body">
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>let your hero meet someone or find something that changes things</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">I missed the bus, so I sat down next to a man with a cello. He was lost. I showed him the way, and he gave me two tickets. That’s where I met my best friend. If I’d been on time, none of it would’ve happened. Luck in a story works best when your hero earns some of it.</p></div>
+        <p class="g5w-arc-k">Your adventure story: the middle</p><ol class="g5w-arc"><li class="done">A new problem</li><li class="now">A lucky meeting</li><li>A cliffhanger</li><li>The whole middle</li></ol>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Alex sends Maya to the kitchen</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which one did Leo earn?</h3>
+      <p class="g5w-ww-say">Leo needs a new way home.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: write the meeting</h3>
+      <p class="g5w-ww-say">Your middle is already in the box.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Keep writing. Let your hero <strong>meet someone or find something</strong> that changes what happens next. Give us a reason that your hero was there.</p>
+        <div class="textbox-prompt" style="background:#FFF8E8;color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">If you get stuck: Just when ___ seemed safe, ___. · My hero tried ___, but ___. · First ___. Then ___. Finally ___.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My middle, with a lucky meeting" rows="8" placeholder="If your middle didn’t show up, paste it here. Then write the meeting." oninput="autoSave(this,'dot-writing');gatherAnswers();updateProgress();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
-    <div class="callout callout-info" style="margin-top:10px;"><span class="callout-icon">&#128204;</span><p><strong>Today&rsquo;s step: Draft with support.</strong> Keep writing your middle. If you get stuck, use these frames: <em>Just when ___ seemed safe, ___.</em> &middot; <em>My hero tried ___, but ___.</em> &middot; <em>First ___. Then ___. Finally ___.</em></p></div>
-    <div class="callout callout-think"><span class="callout-icon">💡</span>
-      <p><strong>This week: raise the stakes.</strong> You have a hero and a scene. Now make things harder. Fleischman&rsquo;s secret: every solution opens the next problem. Chapter 7 wins the race. Chapter 8 lands Jack and Praiseworthy in a city where water costs a dollar a bucket and the riverboat costs more than they have, until a favor for a shaggy miner turns into gold dust. That chain is your model.</p>
-    </div>
-    <div class="key-concept"><div class="key-concept-label">📋 Build the Middle: Three Questions</div>
-      <p><strong>1.</strong> What goes wrong for your hero that they didn&rsquo;t expect?</p>
-      <p><strong>2.</strong> What do they try — and how does that make things even harder?</p>
-      <p><strong>3.</strong> What is the moment of greatest pressure before they find a way forward?</p>
-    </div>
-    <div class="textbox-prompt">Write the middle section of your adventure. Make things worse before they get better.</div>
-    <textarea class="journal-box" id="journal-writing" data-label="Writer&#x27;s Workshop: Week 27 BUILD THE MIDDLE — stakes raised, unexpected problems" placeholder="[Pick up where your draft scene ended. Make things harder...]" oninput="autoSave(this,&#x27;dot-writing&#x27;);"></textarea>
-    <div class="journal-label">📓 <span class="saved-dot" id="dot-writing"></span></div>
-  </div>
-</div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered the Read Like a Writer box on the Reading tab.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three reading questions about Chapter 8.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Grammar Show What You Know: four labeled compound/complex sentences.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I added a chance encounter or unexpected resource to my adventure's middle.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Daily Oral Language fix in my reading journal.</div></div></div></div></div><div class="gathered-card">
+  </div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three reading questions about Chapter 8.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Grammar Show What You Know: four labeled compound/complex sentences.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I added a chance encounter or unexpected resource to my adventure's middle.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Daily Oral Language fix in my reading journal.</div></div></div></div></div><div class="gathered-card">
   <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
   <div class="gathered-body">
     <p class="gathered-intro">Everything you typed is gathered here. Copy to paste into Canvas or download as a PDF.</p>
@@ -2212,6 +2337,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-27-2-btghs-ch8.html", "lesson": "27.2", "week": 27, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.1", "ELA.5.R.1.4", "ELA.5.R.3.2", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.1.1", "ELA.5.C.3.1", "ELA.5.R.3.2", "ELA.K12.EE.1.1", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.2"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(D)", "110.7(b)(7)(C)", "110.7(b)(9)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)"], "AR": ["5.RC.8.RL", "5.W.8.P", "5.RC.3.RF", "5.RC.2.RF", "5.RC.13.RL", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.R.2.B.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.C"], "AL": ["19", "39", "40", "23b", "R5", "12e", "1", "R2", "34"], "TN": ["5.RL.CS.5", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.2", "5.RL.KID.1", "5.RI.KID.1", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3"], "PR": "pending"}, "blocks": [{"id": "27.2-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "27.2-02", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "27.2-03", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "27.2-04", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.1", "ELA.5.R.3.2", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(7)(D)", "110.7(b)(7)(C)"], "AR": ["5.RC.8.RL", "5.RC.3.RF", "5.RC.2.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.5", "5.RL.KID.2", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "27.2-05", "title": "Poetry Corner", "FL": ["ELA.5.R.1.4"], "TX": ["110.7(b)(9)(B)", "110.7(b)(10)(D)"], "AR": ["5.RC.13.RL"], "MO": ["5.R.2.B.a"], "AL": ["R5"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "27.2-06", "title": "✏️ Grammar: Compound & Complex Sentences — Identify", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "27.2-07", "title": "🔬 Morphology: Roots curr/curs + tract — Identify", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "27.2-08", "title": "📚 Vocabulary: Flip Cards", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "27.2-09", "title": "🔠 Spelling: –tion/–sion — Identify Stressed Syllables", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "27.2-10", "title": "Read: Chapter 8 — “Saved by a Whisker”", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "27.2-11", "title": "Writer’s Workshop · Week 27 · BUILD THE MIDDLE · Draft with support", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-27-2-btghs-ch8.html", "lesson": "27.2", "week": 27, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.1", "ELA.5.R.1.4", "ELA.5.R.3.2", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.1.1", "ELA.5.C.3.1", "ELA.5.R.3.2", "ELA.K12.EE.1.1", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.2"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(D)", "110.7(b)(7)(C)", "110.7(b)(9)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)"], "AR": ["5.RC.8.RL", "5.W.8.P", "5.RC.3.RF", "5.RC.2.RF", "5.RC.13.RL", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.R.2.B.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.C"], "AL": ["19", "39", "40", "23b", "R5", "12e", "1", "R2", "34"], "TN": ["5.RL.CS.5", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.2", "5.RL.KID.1", "5.RI.KID.1", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3"], "PR": "pending"}, "blocks": [{"id": "27.2-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "27.2-02", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "27.2-03", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "27.2-04", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.1", "ELA.5.R.3.2", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(7)(D)", "110.7(b)(7)(C)"], "AR": ["5.RC.8.RL", "5.RC.3.RF", "5.RC.2.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.5", "5.RL.KID.2", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "27.2-05", "title": "Poetry Corner", "FL": ["ELA.5.R.1.4"], "TX": ["110.7(b)(9)(B)", "110.7(b)(10)(D)"], "AR": ["5.RC.13.RL"], "MO": ["5.R.2.B.a"], "AL": ["R5"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "27.2-06", "title": "✏️ Grammar: Compound & Complex Sentences — Identify", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "27.2-07", "title": "🔬 Morphology: Roots curr/curs + tract — Identify", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "27.2-08", "title": "📚 Vocabulary: Flip Cards", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "27.2-09", "title": "🔠 Spelling: –tion/–sion — Identify Stressed Syllables", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "27.2-10", "title": "Read: Chapter 8 — “Saved by a Whisker”", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "27.2-11", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}]}</script>
 </body>
 </html>

@@ -97,13 +97,15 @@
    "use": "You will use it in reading question 2."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step.",
-    "Keep writing your scene.",
-    "Use the frames if you get stuck."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Add at least two lines of talking and a reaction in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Voice, dialogue and reaction make a reader feel they are inside the scene."
+   "why": "Voice, talking and reactions make a reader feel that they’re in the scene."
   }
  ],
  "glossary": [
@@ -255,5 +257,139 @@
   "date": "1890",
   "license": "Public domain (via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:FMIB_47233_HMS_Beagle_in_Straits_of_Magellan_Mt_Sarmiento_in_the_Distance.jpeg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex lets Dr. Fenn in",
+   "doc": "“There’s water down here!” she yelled.\nDr. Fenn came in and he was surprised and he asked her who she was and she told him.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "So she yells, and he comes in, and they talk."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "They do! But I can’t hear them. What are the exact words?",
+     "find": "he asked her who she was and she told him"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He’d just say, You’re not crew. He’s not very friendly.",
+     "find": "Dr. Fenn came in and he was surprised and he asked her who she was and she told him.",
+     "text": "A flashlight hit her in the eyes. “You’re not crew,” said Dr. Fenn."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I can hear him. What does Maya say back?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She says, No, sir. But that’s still water.",
+     "text": " “No, sir,” said Maya. “But that’s still water.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Ha! I like her. Now, who gets a new paragraph?",
+     "find": "“No, sir,”"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Maya does, because it’s a new person talking.",
+     "find": " “No, sir,” said Maya.",
+     "text": "\n“No, sir,” said Maya."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "How does she look when she says it? Is she as brave as she sounds?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No. She’s shaking.",
+     "find": "said Maya. “But",
+     "text": "said Maya. Her teeth were knocking together. “But"
+    }
+   ],
+   "end": "Now it’s your turn. Let somebody talk, and let us see their face.",
+   "ask": {
+    "who": "writer",
+    "q": "Who’s going to talk to your hero?",
+    "opts": [
+     {
+      "t": "Somebody who’s angry",
+      "reply": "Good. Do angry people talk a lot, or do they get very quiet? Which one is yours?"
+     },
+     {
+      "t": "Somebody who’s scared",
+      "reply": "Good. What do they do with their hands?"
+     },
+     {
+      "t": "Somebody funny",
+      "reply": "Good. The best ones don’t know they’re funny."
+     },
+     {
+      "t": "My hero’s alone",
+      "reply": "Then your hero can talk to an animal, or a radio, or a stuck door."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is written the right way?",
+    "opts": [
+     {
+      "t": "“Is it safe?” asked Leo.\n“No,” said the guard.",
+      "ok": true,
+      "why": "Each person has a new line, and the marks go around the words that they say."
+     },
+     {
+      "t": "“Is it safe?” asked Leo. “No,” said the guard.",
+      "ok": false,
+      "why": "I had to stop and think about who was talking. Where does the guard’s line go?"
+     },
+     {
+      "t": "Is it safe? asked Leo.\nNo, said the guard.",
+      "ok": false,
+      "why": "The lines are right. How will I know which words they said out loud?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My scene, with people talking",
+   "items": [
+    "Two people talk.",
+    "Each new speaker has a new paragraph.",
+    "I showed how somebody feels."
+   ],
+   "next": "Next time, you’ll make sure that your hero sounds like a real person.",
+   "min": 75
+  },
+  "carry": [
+   {
+    "lid": "26.1",
+    "title": "My scene: the start"
+   }
+  ],
+  "fill": true
  }
 }

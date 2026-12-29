@@ -110,13 +110,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read the checklist.",
-    "Check your response one item at a time.",
-    "Fix anything that is missing."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check your response, and add a closing in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A literary response proves a theme with what characters choose to do."
+   "why": "A closing tells a reader what to take with them when the book is over."
   }
  ],
  "glossary": [
@@ -344,5 +346,139 @@
   "date": "1872",
   "license": "Public domain (Crocker Art Museum, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Nahl_1872,_Sunday_Morning_in_the_Mines.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex carries it out of the book",
+   "doc": "In “Beauty and the Beast,” love means caring about what someone needs more than what you want. When Beauty chooses to go to the castle in her father’s place, she thinks that the Beast will kill her. She could stay home, and nobody would blame her. Going shows that her father’s life matters more to her than her own. Furthermore, the Beast makes a choice like hers. He lets her go home, although he knows that he’ll be lonely. This shows that he wants her to be happy, even if he isn’t. That is why it is a good story.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I checked it. I’ve got two choices, and I explained them, and there’s a transition with a comma."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You did all of that. What about this?",
+     "find": "That is why it is a good story."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I didn’t know how to end it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Pretend that somebody’s never read this story, and never will. Why should they care?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Because it’s true for people, too. My mom drove all night once to get my grandpa."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What did she want to do that night?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Sleep! She was so tired."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "There’s your closing. What did Beauty, the Beast and your mom all do?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "They gave something up, and they didn’t make a big deal about it.",
+     "find": "That is why it is a good story.",
+     "text": "As a result, the story teaches that love isn’t only a feeling. It’s what you give up when nobody makes you."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’m going to think about that one for a while.",
+     "find": "when nobody makes you"
+    }
+   ],
+   "end": "Now it’s your turn. Check your proof, and then carry it out of the book.",
+   "ask": {
+    "who": "writer",
+    "q": "Who needs to hear what this book is teaching?",
+    "opts": [
+     {
+      "t": "Somebody my age",
+      "reply": "Good. When would they need it? At school? At home?"
+     },
+     {
+      "t": "A grown-up",
+      "reply": "Good. What do grown-ups forget?"
+     },
+     {
+      "t": "Me",
+      "reply": "Good. You don’t have to say that it’s you. Say when a person might need it."
+     },
+     {
+      "t": "I don’t know",
+      "reply": "Finish this out loud: When things get hard, people should. That’s a start."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you use?",
+    "opts": [
+     {
+      "t": "The wolf always comes, so it helps to have the bricks done first.",
+      "ok": true,
+      "why": "There’s no wolf at my house, and I still know what you mean."
+     },
+     {
+      "t": "That’s what happened to the three pigs.",
+      "ok": false,
+      "why": "We know. What about the rest of us?"
+     },
+     {
+      "t": "The third pig’s house was made of brick.",
+      "ok": false,
+      "why": "That’s proof, and you’ve already used it. Why does it matter?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My response: second draft",
+   "items": [
+    "I checked all four things.",
+    "Both of my examples are choices.",
+    "My closing tells why it matters."
+   ],
+   "next": "Next time, you’ll finish it and turn it in.",
+   "min": 90
+  },
+  "carry": [
+   {
+    "lid": "28.2",
+    "title": "My response: first draft"
+   }
+  ],
+  "fill": true
  }
 }

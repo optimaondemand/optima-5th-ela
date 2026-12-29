@@ -110,13 +110,15 @@
    "use": "You will use it in reading question 3."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read Alex's plan.",
-    "Answer the four questions in the box: hero, problem, setting, stakes.",
-    "Bullet points are fine."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your hero, problem, setting and stakes in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Every adventure starts with someone who wants something and a world that makes it hard."
+   "why": "Every adventure starts with someone who wants something, and a world that makes it hard to get."
   }
  ],
  "glossary": [
@@ -241,5 +243,134 @@
     "why": "Loyalty shows most when things go badly."
    }
   ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex starts a new story",
+   "doc": "Hero: a girl\nProblem/Goal: she goes on a ship\nSetting: the ocean\nStakes:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Jack hides on a ship. My hero is going to hide on a ship, too, but it’s today, and it’s going to Antarctica."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like it already! Who is she? Tell me one thing that gets her into trouble.",
+     "find": "a girl"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Maya. She’s twelve. She does things first and thinks about them later.",
+     "find": "a girl",
+     "text": "Maya, 12. She acts first and thinks later."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That will get her into trouble. Why is she on this ship?",
+     "find": "she goes on a ship"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Her mom’s a scientist. She said there’s a blue ice arch down there, and nobody believes her.",
+     "find": "she goes on a ship",
+     "text": "She has to prove that her mother was right about a blue ice arch. Nobody believes it’s real."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know what she wants. What makes this place hard?",
+     "find": "the ocean"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s freezing. And the crew doesn’t know that she’s on board.",
+     "find": "the ocean",
+     "text": "A research ship near Antarctica. It’s freezing, and the crew doesn’t know she’s there."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And what does she lose if she fails?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "They’ll close her mom’s station.",
+     "find": "Stakes:",
+     "text": " Her mother’s research station will close for good."
+    }
+   ],
+   "end": "Now it’s your turn. Give your hero something to want, and make it hard to get.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will your adventure happen?",
+    "opts": [
+     {
+      "t": "In a real place",
+      "reply": "Good. What’s the hardest thing about being there? Is it hot, crowded, high up?"
+     },
+     {
+      "t": "In a place I made up",
+      "reply": "Good. What’s one thing there that could never happen here?"
+     },
+     {
+      "t": "A long time ago",
+      "reply": "Good. What would your hero not have? There’s no phone, for one thing."
+     },
+     {
+      "t": "I don’t know yet",
+      "reply": "Start with the hero. What does your hero want the most? Where would it be hard to get?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which hero is ready for an adventure?",
+    "opts": [
+     {
+      "t": "Leo is brave, and he likes mountains.",
+      "ok": false,
+      "why": "I like Leo. What does he need, and what’s stopping him?"
+     },
+     {
+      "t": "Leo has to get the medicine over the mountain, and the bridge is gone.",
+      "ok": true,
+      "why": "He wants something, and there’s a big hole in his plan."
+     },
+     {
+      "t": "Leo walks over the mountain on a nice day.",
+      "ok": false,
+      "why": "It’s a nice walk! What could go wrong?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My adventure plan: first notes",
+   "items": [
+    "My hero wants one clear thing.",
+    "Something is in the way.",
+    "My hero has something to lose."
+   ],
+   "next": "Next time, you’ll give your hero a hard choice.",
+   "min": 25
+  }
  }
 }

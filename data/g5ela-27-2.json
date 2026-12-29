@@ -119,13 +119,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step.",
-    "Keep writing your middle.",
-    "Use the frames if you get stuck."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Add a meeting or a discovery in the box.",
+    "Tap the three check lines."
    ],
-   "why": "The middle is where the stakes rise. Each fix should lead to a new problem."
+   "why": "A chance meeting feels real when your hero did something to get there."
   }
  ],
  "glossary": [
@@ -326,5 +328,134 @@
   "date": "1891 (showing July 1849)",
   "license": "Public domain (Oakland Museum of California, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:San_Francisco_in_July_1849_Painting_by_George_Henry_Burgess.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex sends Maya to the kitchen",
+   "doc": "“Why are we turning?” she asked.\nThen she found a map that showed where the arch was.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "She needs to know where the arch is, so she finds a map."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That was easy! Why did she find it?",
+     "find": "Then she found a map"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Because I needed her to."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I do that, too. What if she had to do something first? Whom does she owe?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "The cook! She ate all those crackers. He got blamed for it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So what should she do?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She goes and says that she’s sorry. And she washes the pots.",
+     "find": "Then she found a map that showed where the arch was.",
+     "text": "First, she went to the kitchen to say she was sorry about the crackers. The cook handed her a pot to scrub. Then he handed her nineteen more."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And there’s a picture on the wall, right over the sink.",
+     "text": " While she scrubbed, she looked up. Over the sink was a photo of a blue ice arch.\n“That?” said the cook. “That’s nine miles from here.”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "She only saw it because she was sorry. That isn’t luck. That’s a story!"
+    }
+   ],
+   "end": "Now it’s your turn. Let your hero do something, and let it lead somewhere.",
+   "ask": {
+    "who": "writer",
+    "q": "Whom or what will your hero find?",
+    "opts": [
+     {
+      "t": "A stranger who can help",
+      "reply": "Good. What does the stranger need first?"
+     },
+     {
+      "t": "Somebody from earlier",
+      "reply": "Good. What does your hero owe them?"
+     },
+     {
+      "t": "A thing",
+      "reply": "Good. Why was your hero in that spot? Give us a reason."
+     },
+     {
+      "t": "I’m stuck",
+      "reply": "In Chapter 8, a haircut turns into gold dust. What small, silly job could your hero do for somebody?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one works best?",
+    "opts": [
+     {
+      "t": "Leo finds a tunnel right away.",
+      "ok": false,
+      "why": "That’s very lucky! What did he do to find it?"
+     },
+     {
+      "t": "Leo shares his bread with a girl, and she knows about a tunnel.",
+      "ok": true,
+      "why": "He was kind, and it led somewhere. I believe it."
+     },
+     {
+      "t": "Leo looks around, and there’s a helicopter.",
+      "ok": false,
+      "why": "I wish I had one. Who left it there?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My middle, with a lucky meeting",
+   "items": [
+    "My hero meets someone or finds something.",
+    "There’s a reason that my hero was there.",
+    "It changes what happens next."
+   ],
+   "next": "Next time, you’ll stop at the worst possible moment.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "27.1",
+    "title": "My middle: the start"
+   }
+  ],
+  "fill": true
  }
 }

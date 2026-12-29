@@ -96,13 +96,15 @@
    "use": "You will use it in question 3."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read your middle once more.",
-    "Put the whole middle section in the box.",
-    "Copy your work and paste it into Canvas."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fix one place where a reader could get lost, and finish your middle in the box.",
+    "Tap the three check lines."
    ],
-   "why": "The middle is where the stakes rise. Each fix should lead to a new problem."
+   "why": "Today, you finish your middle and turn it in."
   }
  ],
  "glossary": [
@@ -273,5 +275,135 @@
   "date": "1851 to 1852",
   "license": "Public domain (Smithsonian American Art Museum, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Smithsonian-Nahl_and_Wenderoth-Miners_in_the_Sierras-2099_(cropped).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex finds a red barn",
+   "doc": "What goes wrong: The captain turns the ship around because of the leak.\n\n“That?” said the cook. “That’s nine miles from here.”\nFirst, the ship turned gray. Then it was gone.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "I’ll take out my notes at the top.",
+     "find": "What goes wrong: The captain turns the ship around because of the leak.\n\n"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "And I read it to my sister. She said, Wait, when did they get in a boat?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I missed it, too. One second, she’s in the kitchen. Then the ship’s gone. Where’s Maya?",
+     "find": "First, the ship turned gray."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "In the little boat with Dr. Fenn. I guess I never wrote that part."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You could see it, so you thought it was there. How did she get him to go?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She takes the photo off the wall and shows it to him.",
+     "find": "“That’s nine miles from here.”",
+     "text": "\nMaya put the photo in front of Dr. Fenn. He looked at it for a long time.\n“Get your coat,” he said.\nTen minutes later, they were in the small boat."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Three little lines, and now I’m in the boat. And I noticed something about that photo.",
+     "find": "He looked at it for a long time."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "That’s my secret from week 25! Don’t tell anybody."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I won’t say a word."
+    }
+   ],
+   "end": "Now it’s your turn. Look for the thing that you can see and we can’t.",
+   "ask": {
+    "who": "writer",
+    "q": "Where could a reader get lost?",
+    "opts": [
+     {
+      "t": "Between two places",
+      "reply": "Good. One sentence can move everybody: An hour later, they were on the roof."
+     },
+     {
+      "t": "When somebody new shows up",
+      "reply": "Good. Tell us who they are, in a few words."
+     },
+     {
+      "t": "When time goes by",
+      "reply": "Good. Use a clue like that night, or by the time the sun came up."
+     },
+     {
+      "t": "Nowhere",
+      "reply": "Read it to someone, and stop when they make a face."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you put in between?",
+    "opts": [
+     {
+      "t": "By the time he saw daylight, he could smell her bread.",
+      "ok": true,
+      "why": "It moves the time and the place, and now I’m hungry."
+     },
+     {
+      "t": "The tunnel was made of stone.",
+      "ok": false,
+      "why": "We’re still in the tunnel! How does he get out?"
+     },
+     {
+      "t": "Grandmother was very old.",
+      "ok": false,
+      "why": "That’s good to know. How did Leo get to her?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished middle",
+   "items": [
+    "I helped my reader in at least one place.",
+    "My notes are gone from the top.",
+    "It still stops on a question."
+   ],
+   "next": "Next week, your hero has to wait! You’ll write about Jack and Praiseworthy.",
+   "min": 130
+  },
+  "carry": [
+   {
+    "lid": "27.3",
+    "title": "My middle, with a cliffhanger"
+   }
+  ],
+  "fill": true
  }
 }
