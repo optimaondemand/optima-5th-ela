@@ -1,0 +1,411 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "How many shoes would you take to the other side of the world? Nat took a whole chest of them, and today we find out if that was smart. I laughed out loud at one part. Fix a sentence first, and pick a lens. Don’t miss the yellow note."
+  },
+  "words": {
+   "text": "On top of the refrigerator, the cat is watching us. Wait. Before I tell you about the cat, I tell you where to look. The comma means, okay, here comes the main part. Now flip it. The cat is watching us on top of the refrigerator. No comma!"
+  },
+  "reading": {
+   "text": "Read Chapter 13. This week’s virtue is fairness. It means that you give people a real chance, and you don’t blame them for things they didn’t do. Nat loses his temper today. See if he’s fair to Captain Prince, and if the captain is fair to him."
+  },
+  "assignment": {
+   "text": "Question three is the big one for me. It’s only a number, right? Then you’ll start Body 2. The first sentence has to hold hands with Body 1. Alex starts with another reason is, and we’ve all done that. He finds something better."
+  }
+ },
+ "hook": {
+  "q": "You find a mistake in your math book. The answer in the back is wrong. What do you do?",
+  "options": [
+   {
+    "t": "Think that I must be wrong",
+    "reply": "Nat checks his own work two times first. Then he’s sure."
+   },
+   {
+    "t": "Tell someone",
+    "reply": "Nat does, too. He forgets to knock."
+   },
+   {
+    "t": "Keep it to myself",
+    "reply": "Then the next person gets tricked by it."
+   }
+  ],
+  "reveal": {
+   "line": "Find some more errors",
+   "cite": "Captain Prince, in a note to Nat, Chapter 13",
+   "then": "He says it like a dare. See what Nat does with it, in this chapter and the ones after it."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You don’t have to skip a hard word. The author usually leaves you a clue."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Look for the end of the opening phrase."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the two rows.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Three little roots, and they all mean the same thing."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words are about Nat’s busy days in port and his nights with the moon."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the three sentences.",
+    "Tap Now check your thinking.",
+    "Tap the one that’s right."
+   ],
+   "why": "You can move a phrase around. The comma tells your reader where the main part is."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the two groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "A lot of science words end this way."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 13.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 13 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re looking at what one number can do."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write two sentences in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A good bridge keeps your reader with you."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "claim",
+   "meaning": "an answer or opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "fairness",
+  "kind": "sort",
+  "title": "Fair or not?",
+  "intro": "Fairness means that you give people a real chance. You don’t cheat them, and you don’t blame them for something they didn’t do. Read each moment from Chapter 13. Then tap your answer.",
+  "items": [
+   {
+    "t": "The French buyers pay Captain Blanchard one thousand livres for each cask of wine. They know that it’s worth five thousand, and they don’t tell him.",
+    "ok": false,
+    "why": "They think it’s funny, and he did show off. But they knew something important, and they hid it."
+   },
+   {
+    "t": "After he shouts, Nat calms down. He tells himself that the mistake wasn’t Captain Prince’s fault, and he plans to apologize.",
+    "ok": true,
+    "why": "He was angry at the book. He put it on the wrong person, and he knows it."
+   },
+   {
+    "t": "Nat yells at Captain Prince because Mr. Moore didn’t check the numbers.",
+    "ok": false,
+    "why": "Captain Prince didn’t write the book. Nat figures that out later."
+   },
+   {
+    "t": "Captain Prince gets yelled at on his own ship. Then he leaves Nat a note that tells him to look for more mistakes.",
+    "ok": true,
+    "why": "He could have punished Nat. He listened to what Nat was right about instead."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "chart",
+  "icon": "🧭",
+  "unit": [
+   "mark",
+   "marks"
+  ],
+  "allDone": "That’s all of today’s marks.",
+  "aria": "An old sea chart. Each right answer adds one mark to a ship’s path from Salem, around Africa and across the Indian Ocean to Manila.",
+  "title": "Chart the Course",
+  "sub": "This week’s word game · 6 marks today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "This is a chart, a map for sailors. The Astrea is a ship you’ll meet in Chapter 14. She’s going from Salem to Manila, all the way around Africa. Every word that you spell right puts one mark on her path. It takes 24 to get there.",
+  "how": {
+   "do": [
+    "Read the first word.",
+    "Add the ending in your head.",
+    "Tap the right spelling.",
+    "Tap Next mark."
+   ],
+   "why": "Look at the end of the first word. That tells you what to do."
+  },
+  "ask": "How do you spell it with the ending?",
+  "doneLine": "Come back next lesson to sail some more.",
+  "items": [
+   {
+    "show": "hero → ?",
+    "full": "heroic",
+    "opts": [
+     "heroic",
+     "heroick"
+    ],
+    "a": 0,
+    "yes": "Hero plus ic. There’s no k at the end.",
+    "no": {
+     "1": "How do you spell the ick sound at the end of a describing word?"
+    }
+   },
+   {
+    "show": "globe → ?",
+    "full": "global",
+    "opts": [
+     "globeal",
+     "global"
+    ],
+    "a": 1,
+    "yes": "Globe ends in a silent e, so the e drops.",
+    "no": {
+     "0": "Globe ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "nation → ?",
+    "full": "national",
+    "opts": [
+     "national",
+     "nationel"
+    ],
+    "a": 0,
+    "yes": "Nation plus al. Nothing changes.",
+    "no": {
+     "1": "The ending is -al. Which vowel does it start with?"
+    }
+   },
+   {
+    "show": "athlete → ?",
+    "full": "athletic",
+    "opts": [
+     "athleteic",
+     "athletic"
+    ],
+    "a": 1,
+    "yes": "Athlete ends in a silent e, so the e drops.",
+    "no": {
+     "0": "Athlete ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "poet → ?",
+    "full": "poetic",
+    "opts": [
+     "poetic",
+     "poetick"
+    ],
+    "a": 0,
+    "yes": "Poet plus ic. There’s no k at the end.",
+    "no": {
+     "1": "How do you spell the ick sound at the end of a describing word?"
+    }
+   },
+   {
+    "show": "season → ?",
+    "full": "seasonal",
+    "opts": [
+     "seasonle",
+     "seasonal"
+    ],
+    "a": 1,
+    "yes": "Season plus al. Nothing changes.",
+    "no": {
+     "0": "The ending is -al. Which letter comes last?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/vermeer-the-astronomer.jpg",
+  "title": "The Astronomer",
+  "alt": "A dark painting of a man in a long blue-green robe. He leans over a table by a window and touches a round globe with one hand. A book is open in front of him.",
+  "look": "Johannes Vermeer painted this in the Netherlands around 1668. The man is studying a globe that shows the stars. He has a book open, and he’s checking one against the other. In this chapter, Nat does the same thing with the moon and a book of numbers. Look at his hand. What do you think he just noticed?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Johannes Vermeer",
+  "date": "about 1668",
+  "license": "Public domain (Louvre, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex builds a bridge",
+   "doc": "Another reason is that he tested things.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Body 1 was about how Franklin asked people. Body 2 is about how he tested things. Here’s my first sentence."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Another reason for what? If I only read this one, I’d be lost.",
+     "find": "Another reason is"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Oh. I have to say something about Body 1 first."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Just a little. How do the two parts fit together?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Well, first he listened. But he didn’t stop there."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "So I could say that listening was only half of it.",
+     "find": "Another reason is that he tested things.",
+     "text": "But listening was only half of it. He also tested things."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a bridge. Now, what kind of things? You had a good way to say it in your claim.",
+     "find": "tested things."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He tested what people told him.",
+     "find": "He also tested things.",
+     "text": "Franklin also tested what people told him."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. I remember Body 1, and I know what’s coming in Body 2.",
+     "find": "But listening was only half of it."
+    }
+   ],
+   "end": "Now it’s your turn. Body 1 and your plan are above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s your Body 2 going to be about?",
+    "opts": [
+     {
+      "t": "Something he did for other people",
+      "reply": "Good. Then show how it’s different from Body 1. You could start with, But he didn’t keep it to himself."
+     },
+     {
+      "t": "Something he taught himself",
+      "reply": "Good. How does that fit with your first point? Use that for the bridge."
+     },
+     {
+      "t": "A hard time he got through",
+      "reply": "Good. You could say, None of it was easy. Then tell what happened."
+     },
+     {
+      "t": "I have to check my plan",
+      "reply": "That’s what it’s for. Look at the line that says Body 2."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence connects the two parts?",
+    "opts": [
+     {
+      "t": "Another reason is that they’re sneaky.",
+      "ok": false,
+      "why": "It names Body 2. But does it say anything about Body 1?"
+     },
+     {
+      "t": "Speed isn’t enough, though. A cheetah also has to be sneaky.",
+      "ok": true,
+      "why": "It looks back at Body 1 and points to Body 2."
+     },
+     {
+      "t": "Cheetahs have spots.",
+      "ok": false,
+      "why": "That’s true. But which part of the essay does it belong to?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Opening of Body 2",
+   "items": [
+    "My first sentence connects to Body 1.",
+    "My second sentence tells a new point.",
+    "My new point fits my claim."
+   ],
+   "next": "Next time, you’ll add the proof.",
+   "min": 12
+  },
+  "carry": [
+   {
+    "lid": "10.4",
+    "title": "My whole plan"
+   },
+   {
+    "lid": "11.4",
+    "title": "Body paragraph 1"
+   }
+  ]
+ }
+}

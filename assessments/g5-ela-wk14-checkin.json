@@ -1,0 +1,175 @@
+{
+ "id": "g5-ela-wk14-checkin",
+ "title": "Week 14 Check-In · Carry On, Mr. Bowditch",
+ "chapters": "Ch. 21–24",
+ "description": "This week you finished the book. You read Chapters 21–24, and you worked on telling a whole life in your own words, editing, word families, and spelling patterns from the last six weeks. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 23",
+  "text": "On the first day of the voyage, Nat looked around his ship. Captain Bowditch commanding. He whispered the words to himself.\nHe talked to his crew in a quiet voice. They looked confused. Captains were supposed to roar. But Nat couldn’t think of anything to roar about.\nThat night, he was alone in his cabin, and it hit him. If a storm came, he’d have to decide what to do. If another ship attacked, he’d have to decide. If he lost a man, he’d have to face that man’s family on the wharf.\nHe thought about Captain Prince. On every trip, the captain’s face had turned grim on the day they sailed. When they could see home again, he’d looked ten years younger. Nat had always wondered why.\nHe didn’t wonder anymore.",
+  "cite": "Retold from Carry On, Mr. Bowditch by Jean Lee Latham, Chapter 23"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence has no mistakes?",
+   "options": [
+    "On Monday, my aunt flew to Ohio.",
+    "on Monday, my aunt flew to Ohio.",
+    "On Monday my aunt flew, to Ohio.",
+    "On monday, my aunt flew to ohio."
+   ],
+   "answer": 0,
+   "from": "14.1–14.4 Grammar",
+   "status": "changed (one clear skill)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "You’re the editor. Fix every mistake, and write the sentence the right way.",
+   "excerpt": "after lunch ben and i walked to the library",
+   "key": "After lunch, Ben and I walked to the library. (capital letters on After, Ben and I; a comma after lunch; a period)",
+   "from": "14.1–14.2 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Fix these two sentences. Then tell how you know which word to use: their or there.",
+   "excerpt": "The birds left there nest. They fly over their yesterday.",
+   "key": "The birds left their nest. They flew over there. Their shows that something belongs to someone. There is a place. (left and flew both match the past)",
+   "from": "14.3 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The words transport, portable and export are a family. What root do they share? Tell how two of their meanings go together.",
+   "key": "They share port, which means carry. Ex.: Transport means to carry across, and portable means easy to carry.",
+   "from": "14.1–14.4 Morphology",
+   "status": "changed (one clear task)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does motionless mean?",
+   "excerpt": "The lizard was so motionless that a fly landed on its nose.",
+   "options": [
+    "very hungry",
+    "bright green",
+    "not moving",
+    "hard to find"
+   ],
+   "answer": 2,
+   "from": "14.4 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word suspiciously in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses suspiciously to mean in a way that shows you don’t trust something, with a clue. Ex.: Mom looked suspiciously at the crumbs on my shirt.",
+   "from": "14.2 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Add the Ending",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Put the parts together. Write the whole word.",
+   "key": "natural, happiness, usually",
+   "from": "14.1–14.3 Spelling and word game",
+   "status": "changed",
+   "excerpt": "nature + al     happy + ness     usual + ly"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Someone wrote navigater. How would you explain the right spelling to them?",
+   "key": "It’s navigator. It comes from navigate, and words that end in -ate take -or for the person.",
+   "from": "14.1–14.3 Spelling",
+   "status": "changed"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "separate",
+   "from": "14.1–14.4 Spelling",
+   "status": "changed",
+   "excerpt": "mathematics     seperate     disappear"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Why does the crew look confused at the beginning? Use one detail from the passage.",
+   "key": "Nat talks to them quietly, and they expect a captain to roar.",
+   "from": "14.3 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "In Your Own Words",
+   "type": "essay_question",
+   "points": 2,
+   "text": "Tell what happens in this passage in your own words. Use 2 or 3 sentences. Then tell what Nat learns.",
+   "key": "2 pts: a short retelling with the main events in the student’s own words, and what Nat learns (how heavy it is to be in charge, or why Captain Prince was so grim). 1 pt: a retelling with no lesson, or sentences copied from the passage.",
+   "from": "14.1–14.4 Reading; What Good Readers Do",
+   "status": "changed (matches this week’s reading skill)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model goes back to something from long ago and understands it at last. Write a sentence of your own that works the same way.",
+   "key": "One sentence about something that the writer understands now and didn’t understand before.",
+   "from": "14.2–14.3 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "I know now why Grandpa always waved until our car was out of sight."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "End It Well",
+   "type": "essay_question",
+   "points": 1,
+   "text": "An essay about lighthouses began this way: Who would live alone on a rock in the ocean? Write 2 sentences to end that essay. Go back to the beginning.",
+   "key": "2 sentences that return to the opening question and add a thought. Ex.: So who would live alone on a rock? Someone who wanted every ship to get home.",
+   "from": "14.1 Writer’s Workshop",
+   "status": "changed (a new topic, so students can’t reuse their essay)"
+  }
+ ]
+}

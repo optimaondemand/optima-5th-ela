@@ -207,7 +207,8 @@ def build(src, dst, L):
             d += 1 if m.group(0) == '{' else -1
             if d == 0: b = a + m.end(); break
         s = s[:a] + gather_js(*L['gather']) + s[b:]
-    s = s.replace('Florida B.E.S.T.', 'CPALMS')
+    k = s.index('</head>')   # weeks 13 and 14: inject.py needs </head> on its own line (the first one only; print code has another)
+    s = s[:k].rstrip('\n') + '\n</head>\n' + s[k + 7:].lstrip('\n')
     o = 'pairs[mk].push(it.textContent.trim());'; assert o in s
     s = s.replace('          ' + o, "          pairs[mk][it.classList.contains('is-word') ? 'unshift' : 'push'](it.textContent.replace('🔊', '').trim());", 1)
     for o, n in L.get('subs', []):

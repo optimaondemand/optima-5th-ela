@@ -1,0 +1,414 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "This is our last week with Nat, and I’m not ready. I’ve known him since he was six! Today he’s sad, he’s stubborn, and he’s writing something that could change the world. We’ll start small. Fix a sentence about cookies, and pick a lens."
+  },
+  "words": {
+   "text": "My sister texted me, lets eat grandpa. I was pretty worried! She meant, Let’s eat, Grandpa! She left out a capital letter, an apostrophe, a comma and an exclamation point. That’s a lot of danger for three words. Check your messages."
+  },
+  "reading": {
+   "text": "Read Chapter 21. This week’s virtue is wisdom. It’s more than being smart. It means that you know what matters, and you use what you know to do the right thing. Nat’s always been smart. See who’s wise in this chapter. I vote for Polly."
+  },
+  "assignment": {
+   "text": "For question three, go all the way back to Chapter 1. Remember the shilling, and the moon? Then you’ll write your ending. Please don’t start with in conclusion. Alex tries it. It’s like a door that says door. Go back to your hook."
+  }
+ },
+ "hook": {
+  "q": "You work hard on something for months, and people make fun of it. What do you do?",
+  "options": [
+   {
+    "t": "Keep it a secret",
+    "reply": "Nat does that at first. It gets lonely."
+   },
+   {
+    "t": "Quit",
+    "reply": "It’s tempting. But who would it have helped?"
+   },
+   {
+    "t": "Find one person who gets it",
+    "reply": "That’s what happens in this chapter. It makes all the difference."
+   }
+  ],
+  "reveal": {
+   "line": "About time you did one.",
+   "cite": "Polly, Chapter 21",
+   "then": "Everyone else is shocked that Nat is writing a book. Watch what happens to his work after she says this."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "At the end of a life story, you can finally see the whole person."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Look for a word that sounds funny."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the two families.",
+    "Tap See if you found it.",
+    "Tap the word that belongs.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You’ve learned a lot of roots since Week 9. Now they all work together."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Nat’s book is in here, and so is how he feels."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both notes.",
+    "Tap Now check your thinking.",
+    "Tap what each sentence needs."
+   ],
+   "why": "You’re the editor of your own essay this week."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the three groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "You’ve used every one of these patterns already."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 21.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 21 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at Chapter 1."
+   ],
+   "why": "You’re looking at a whole life now."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your conclusion in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "The last thing your reader hears is what they’ll remember."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "conclusion",
+   "meaning": "the ending, where you tell what it all adds up to"
+  },
+  {
+   "word": "hook",
+   "meaning": "a first sentence that makes the reader want to keep going"
+  }
+ ],
+ "virtue": {
+  "name": "wisdom",
+  "kind": "sort",
+  "title": "Wise or not?",
+  "intro": "Wisdom means knowing what matters, and using what you know to do the right thing. Read each moment from Chapter 21. Then tap your answer.",
+  "items": [
+   {
+    "t": "Before the book is printed, Nat asks the best sea captains in Salem to read it.",
+    "ok": true,
+    "why": "He’s sure that it’s good. He wants to be checked anyway, by the people who’d know."
+   },
+   {
+    "t": "A book with a mistake in it wrecked the Betsy. Zack decides that all books are no good.",
+    "ok": false,
+    "why": "He’s angry and sad. But a better book would have saved her."
+   },
+   {
+    "t": "Nat works so long that the numbers dance in front of his eyes.",
+    "ok": false,
+    "why": "The work matters. But a tired person makes mistakes, and he knows better than anyone what a mistake can do."
+   },
+   {
+    "t": "Polly hears that the ship is lost. The first thing she asks is if the men are safe.",
+    "ok": true,
+    "why": "They’ve just lost a lot of money. She knows what matters more."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "fog",
+  "icon": "🌫️",
+  "unit": [
+   "cloud",
+   "clouds"
+  ],
+  "allDone": "That’s all of today’s clouds.",
+  "aria": "Salem Harbor at night, covered by thick white fog. Each right answer clears away one cloud. A lighthouse, a ship and a big white house are hiding behind it.",
+  "title": "Clear the Fog",
+  "sub": "This week’s word game · 6 clouds today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Salem Harbor is behind all of that fog. There’s a ship out there, trying to come home. Every word that you spell right blows one cloud away. It takes all 24 before you can see everything.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next cloud."
+   ],
+   "why": "These words come from everything you’ve learned since Week 9."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and clear some more.",
+  "items": [
+   {
+    "show": "The _ found the island in the dark.",
+    "full": "navigator",
+    "opts": [
+     "navigater",
+     "navigator"
+    ],
+    "a": 1,
+    "yes": "Navigate ends in -ate, so the person is a navigator.",
+    "no": {
+     "0": "The word before it is navigate. What ending goes with -ate?"
+    }
+   },
+   {
+    "show": "Put them in _ boxes.",
+    "full": "separate",
+    "opts": [
+     "separate",
+     "seperate"
+    ],
+    "a": 0,
+    "yes": "There’s a rat in separate. It helps you remember the a.",
+    "no": {
+     "1": "Which vowel is hiding in the middle? Here’s a clue: there’s a small animal in this word."
+    }
+   },
+   {
+    "show": "She’s the _ of a flying shoe.",
+    "full": "inventor",
+    "opts": [
+     "inventor",
+     "inventer"
+    ],
+    "a": 0,
+    "yes": "Think of invention. It has the same t, so it ends in -or.",
+    "no": {
+     "1": "Invent has a sister word, invention. What ending goes with those?"
+    }
+   },
+   {
+    "show": "Your socks are two _ colors.",
+    "full": "different",
+    "opts": [
+     "diffrent",
+     "different"
+    ],
+    "a": 1,
+    "yes": "Differ is inside it.",
+    "no": {
+     "0": "Say it slowly. What word is it made from?"
+    }
+   },
+   {
+    "show": "Mark it on the _.",
+    "full": "calendar",
+    "opts": [
+     "calendar",
+     "calender"
+    ],
+    "a": 0,
+    "yes": "It ends in -ar.",
+    "no": {
+     "1": "This one just has to be remembered. Day has an a in it, too."
+    }
+   },
+   {
+    "show": "The _ drew a map of the cave.",
+    "full": "explorer",
+    "opts": [
+     "exploror",
+     "explorer"
+    ],
+    "a": 1,
+    "yes": "Explore ends in e, so you just add r.",
+    "no": {
+     "0": "Explore already ends in e. What do you need to add?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/kersting-lamplight.jpg",
+  "title": "Man Reading by Lamplight",
+  "alt": "A painting of a small green room at night. A man with curly blond hair sits at a desk with his head in his hand. He reads by the light of one lamp. There are shelves behind him, and huge shadows on the wall.",
+  "look": "Georg Friedrich Kersting painted this in Germany in 1814. The man is up late, and he’s all alone with his work. Look at how the lamp turns the whole room green, and how big the shadows are. In this chapter, Nat sits like this night after night. What could you put on the desk to make it friendlier?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Georg Friedrich Kersting",
+  "date": "1814",
+  "license": "Public domain (Oskar Reinhart Museum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Kersting_-_Lesender_Mann_beim_Lampenlicht.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex goes back to the beginning",
+   "doc": "In conclusion, Benjamin Franklin was a great scientist because he asked people and he tested things.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I said my claim again. Is that an ending?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s true. But I heard it on the first page, and I heard it two more times. What’s new?",
+     "find": "In conclusion, Benjamin Franklin was a great scientist"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Nothing. How do I end it, then?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Go back to your hook. What was it about?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "The slow mail ships. Nobody in charge knew why they were slow."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And who did know?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The sailors! They knew the whole time. Somebody just had to ask them.",
+     "find": "In conclusion, Benjamin Franklin was a great scientist because he asked people and he tested things.",
+     "text": "The answer to the slow mail ships was there the whole time. Somebody just had to ask a sailor, and then go and check."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now that’s an ending. It took me back to the first page, and it means more now.",
+     "find": "Somebody just had to ask a sailor, and then go and check."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And we should do it, too.",
+     "text": " We can all do that. When you want to know something, find a person who knows, and then find out for yourself."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You told me why it matters today. I’m going to go ask somebody a question."
+    }
+   ],
+   "end": "Now it’s your turn. Your whole essay is above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you want your reader to think about when they’re done?",
+    "opts": [
+     {
+      "t": "What they could do, too",
+      "reply": "Good. Start a sentence with, The next time you ___."
+     },
+     {
+      "t": "How he helped people",
+      "reply": "Good. Who’s safer because of him? Is it still true today?"
+     },
+     {
+      "t": "How hard it was for him",
+      "reply": "Good. What would have happened if he’d quit?"
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Finish this out loud: If there had never been a Nathaniel Bowditch, ___."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which ending goes back to the beginning?",
+    "opts": [
+     {
+      "t": "In conclusion, that is my essay about walking.",
+      "ok": false,
+      "why": "It tells us that it’s over. What does it add?"
+     },
+     {
+      "t": "So could you walk across the country? Maybe not today. But she started with one step, and you could do that.",
+      "ok": true,
+      "why": "It answers the question, and it leaves you with something to think about."
+     },
+     {
+      "t": "She also liked to swim.",
+      "ok": false,
+      "why": "That’s a brand-new fact. Is the ending a good place for one?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My conclusion",
+   "items": [
+    "I went back to my hook.",
+    "I told why it matters.",
+    "I didn’t bring in a brand-new topic."
+   ],
+   "next": "Next time, you’ll fix it up and tell where your facts came from.",
+   "min": 35
+  },
+  "carry": [
+   {
+    "lid": "13.4",
+    "title": "My essay"
+   }
+  ]
+ }
+}

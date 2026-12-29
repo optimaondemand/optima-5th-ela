@@ -1,0 +1,377 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Somebody told me once that I’d never be any good at math. I believed it for years. So I love this chapter. Nat asks a room full of sailors one simple question, and you can feel the air change. Fix a sentence, and then let’s go hear it."
+  },
+  "words": {
+   "text": "I burned the pancakes. Because of that, the smoke alarm went off. After about ten minutes, the neighbors came over. In the end, we all went out for waffles. Did you hear those little openings? Each one hooks on to whatever came right before it."
+  },
+  "reading": {
+   "text": "Read Chapter 15. There’s a flag, and a sea that looks like it’s on fire. But keep your eye on Lem. In the middle, Nat tells Captain Prince something that isn’t true. I still can’t decide how fair that was. We’ll talk about it."
+  },
+  "assignment": {
+   "text": "For question two, pick the word you’d be proud to explain to a grown-up. Then we’re back in Body 2. Read it out loud and listen for a bump. Alex has one, and all he needs is three small words. Yours might need only one."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "One term can change what a person is able to do."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "There are two commas, and they’re there for two different reasons."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the whole sentence.",
+    "Think about what broke.",
+    "Tap the word that fits."
+   ],
+   "why": "They all mean break, but each one breaks in its own way."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These will help you see the glowing sea and hear Lem’s voice."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the first sentence.",
+    "Read the second one.",
+    "Tap the phrase that connects them."
+   ],
+   "why": "You’ll do this in your own paragraph today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the rule.",
+    "Type the new words.",
+    "Tap Check My Work.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Check the end of the word before you add anything."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 15.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 15 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re looking at what happens when someone explains things well."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Good writing doesn’t make people guess."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "navigation",
+   "meaning": "finding your way, and steering a ship where you want it to go"
+  }
+ ],
+ "virtue": {
+  "name": "fairness",
+  "kind": "meter",
+  "title": "How fair was it?",
+  "moment": "Lem takes charge of the guns when he isn’t supposed to. Captain Prince is about to be angry. Nat says, “I ordered Lem to handle the guns.” That isn’t true. But now the captain gives Lem another chance.",
+  "ask": "How fair was Nat? Slide the marker.",
+  "line": "Tell why you put it there.",
+  "placeholder": "I put it there because...",
+  "take": "I go back and forth on this one. Nat gave Lem a fair chance, and it turned out well. But he told his captain something that wasn’t true, and that isn’t fair to the captain. You can care about somebody and still wish you’d found a better way."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "chart",
+  "icon": "🧭",
+  "unit": [
+   "mark",
+   "marks"
+  ],
+  "allDone": "That’s all of today’s marks.",
+  "aria": "An old sea chart. Each right answer adds one mark to a ship’s path from Salem, around Africa and across the Indian Ocean to Manila.",
+  "title": "Chart the Course",
+  "sub": "This week’s word game · 6 more marks",
+  "after": "Spelling",
+  "total": 24,
+  "look": "The Astrea is at the bottom of Africa. Today you can take her around the Cape of Good Hope and out into the Indian Ocean.",
+  "how": {
+   "do": [
+    "Read the first word.",
+    "Add the ending in your head.",
+    "Tap the right spelling.",
+    "Tap Next mark."
+   ],
+   "why": "Look at the end of the first word. That tells you what to do."
+  },
+  "ask": "How do you spell it with the ending?",
+  "doneLine": "Come back next lesson to sail some more.",
+  "items": [
+   {
+    "show": "history → ?",
+    "full": "historic",
+    "opts": [
+     "historyic",
+     "historic"
+    ],
+    "a": 1,
+    "yes": "The y drops before -ic.",
+    "no": {
+     "0": "History ends in y. Can you keep the y and the i next to each other?"
+    }
+   },
+   {
+    "show": "scene → ?",
+    "full": "scenic",
+    "opts": [
+     "scenic",
+     "sceneic"
+    ],
+    "a": 0,
+    "yes": "Scene ends in a silent e, so the e drops.",
+    "no": {
+     "1": "Scene ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "bride → ?",
+    "full": "bridal",
+    "opts": [
+     "bridle",
+     "bridal"
+    ],
+    "a": 1,
+    "yes": "Bride plus al. A bridle is what a horse wears.",
+    "no": {
+     "0": "One of these goes on a horse. Which one is about a wedding?"
+    }
+   },
+   {
+    "show": "volcano → ?",
+    "full": "volcanic",
+    "opts": [
+     "volcanic",
+     "volcanoic"
+    ],
+    "a": 0,
+    "yes": "The o drops before -ic.",
+    "no": {
+     "1": "Say it out loud. Do you hear an o right before the ic?"
+    }
+   },
+   {
+    "show": "accident → ?",
+    "full": "accidental",
+    "opts": [
+     "accidentle",
+     "accidental"
+    ],
+    "a": 1,
+    "yes": "Accident plus al. Nothing changes.",
+    "no": {
+     "0": "The ending is -al, not -le. Which one do you see?"
+    }
+   },
+   {
+    "show": "drama → ?",
+    "full": "dramatic",
+    "opts": [
+     "dramatic",
+     "dramaic"
+    ],
+    "a": 0,
+    "yes": "A t slips in before the -ic. Say it, and you can hear it.",
+    "no": {
+     "1": "Say dramatic out loud. What sound do you hear before the ic?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/serres-east-indiaman.jpg",
+  "title": "A British East Indiaman in Two Positions",
+  "alt": "A painting of a large wooden ship with tall white sails and a red flag, on choppy green water. The same kind of ship is shown again on the left, from behind.",
+  "look": "This is an East Indiaman, a ship that carried goods for the East India Company. Someone painted it in the 1700s. The artist shows the same ship two times, once from the side and once from the back, so that you can see all of it. When the Astrea’s lookout yells “Sail ho,” this is the kind of ship that he sees. If you were on the Astrea, how close would she have to be before you could tell if she was a friend?",
+  "lookBtn": "Tap to learn about this ship",
+  "creator": "Probably Dominic Serres",
+  "date": "1700s",
+  "license": "Public domain (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Attrib._to_Dominic_Serres_-_A_British_East_Indiamen_in_Two_Positions_off_Dover.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex fixes a jump",
+   "doc": "He found out that the Gulf Stream is warmer than the water around it. A captain could find it with a thermometer. The next year, he sailed to France, and he measured it again.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I added a sentence about captains. Now it sounds bumpy, and I don’t know why."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read me these two together.",
+     "find": "A captain could find it with a thermometer."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It’s warmer. A captain could find it. Oh! The second one happens because of the first one."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So tell us that. Which words mean because of that?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "As a result?",
+     "find": "A captain could find it with a thermometer.",
+     "text": "As a result, a captain could find it with a thermometer."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That works, and you even put a comma after it. Now look at this one. Who’s he? It sounds as if you mean the captain.",
+     "find": "The next year, he sailed"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I mean Franklin! I’ll say his name.",
+     "find": "The next year, he sailed to France,",
+     "text": "The next year, Franklin sailed to France,"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Should I put as a result in front of that one, too?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Did it happen because of the thermometer?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "No. It just happened next. The next year already says that."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. If you don’t need one, don’t add one."
+    }
+   ],
+   "end": "Now it’s your turn. Body 2 is already in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find the jump in your paragraph?",
+    "opts": [
+     {
+      "t": "Read it out loud",
+      "reply": "That’s the best way. When you stumble, that’s the spot."
+     },
+     {
+      "t": "Read only two sentences at a time",
+      "reply": "Good. Ask yourself how the second one goes with the first one."
+     },
+     {
+      "t": "Ask someone to listen",
+      "reply": "Good. Watch their face. If they look lost, stop and mark it."
+     },
+     {
+      "t": "I don’t think there is one",
+      "reply": "You might be right. Look at the spot between your first proof and your second proof. It’s usually there."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which words belong in the gap?",
+    "opts": [
+     {
+      "t": "As a result",
+      "ok": true,
+      "why": "School started late because of the ice."
+     },
+     {
+      "t": "For example",
+      "ok": false,
+      "why": "Is the late start an example of ice? Or did the ice cause it?"
+     },
+     {
+      "t": "Even so",
+      "ok": false,
+      "why": "That means in spite of the ice. Would you expect school to be late?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Body 2, connected",
+   "items": [
+    "I read it out loud.",
+    "I added a connecting word or phrase that fits.",
+    "I put a comma after it if it opens the sentence."
+   ],
+   "next": "Next time, you’ll add detail to both of your body paragraphs.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "12.2",
+    "title": "Body paragraph 2"
+   }
+  ],
+  "fill": true
+ }
+}

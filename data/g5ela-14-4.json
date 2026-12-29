@@ -1,0 +1,384 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Here we are, at the last chapter. I’ve read it five times, and my hands still sweat. I know how it ends! It doesn’t help. Fix one sentence, pick your last lens for this book, and find a quiet place to read."
+  },
+  "words": {
+   "text": "No dogs please. That sign was at the park, and I felt bad for the dogs. No dogs please? That’s so sad! I bet some dogs please very well. What they needed was, No dogs, please. One comma, and the dogs get their feelings back."
+  },
+  "reading": {
+   "text": "Read Chapter 24. Go fast when the men are calling the numbers. Go slowly on the last page. Nat uses everything he’s ever learned, and he’s calm, because he trusts it. That’s wisdom to me. When you’re done, pick the best moment of the week."
+  },
+  "assignment": {
+   "text": "You did it. You read a whole life, and you wrote about it. Take your time with question three. I really want to know what you think. Then plan your talk. Alex is bringing a map. Whatever you do next, don’t get becalmed. It’s been good sailing with you."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A good ending makes the beginning mean more."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Look for a verb that sounds wrong."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the parts.",
+    "Put their meanings together.",
+    "Tap what the word means.",
+    "Answer the question out loud."
+   ],
+   "why": "You can take a word apart, and you can build one, too."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These are the words for being lost, and for being very, very still."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the note.",
+    "Tap your answer.",
+    "Answer the last question out loud."
+   ],
+   "why": "You fix your writing because you want people to trust it."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the sentence.",
+    "Use what you know.",
+    "Tap the right spelling."
+   ],
+   "why": "If you can spell these, you can spell anything."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 24.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 24 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at the whole book."
+   ],
+   "why": "You’re deciding what this book will mean to you."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Plan your talk in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "You did all this work. Somebody should hear about it."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perseverance",
+   "meaning": "keeping on when something is hard"
+  },
+  {
+   "word": "becalmed",
+   "meaning": "stuck on the ocean with no wind"
+  }
+ ],
+ "virtue": {
+  "name": "wisdom",
+  "kind": "best",
+  "title": "Wisdom this week",
+  "intro": "You’ve watched for wisdom in the last four chapters. Here are three moments. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Polly says that Nat isn’t only trying to save one ship. He’s trying to save all of them. (Chapter 21)"
+   },
+   {
+    "t": "Nat waits for weeks in the heat. He doesn’t overpay, and he doesn’t lose his temper. (Chapter 23)"
+   },
+   {
+    "t": "In the fog, Nat trusts his watch, his compass and his math, even when the men are screaming. (Chapter 24)"
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "fog",
+  "icon": "🌫️",
+  "unit": [
+   "cloud",
+   "clouds"
+  ],
+  "allDone": "That’s all of today’s clouds.",
+  "aria": "Salem Harbor at night, covered by thick white fog. Each right answer clears away one cloud. A lighthouse, a ship and a big white house are hiding behind it.",
+  "title": "Clear the Fog",
+  "sub": "This week’s word game · the last 6 clouds",
+  "after": "Spelling",
+  "total": 24,
+  "look": "There are only six clouds left between that ship and home. Polly is waiting in the big white house.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next cloud."
+   ],
+   "why": "These words come from everything you’ve learned since Week 9."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "If you’ve done all four days, the fog is gone. Welcome home, Putnam!",
+  "items": [
+   {
+    "show": "The phone _ our dinner.",
+    "full": "interrupted",
+    "opts": [
+     "interupted",
+     "interrupted"
+    ],
+    "a": 1,
+    "yes": "inter + rupt + ed. There’s an r on each side of the seam.",
+    "no": {
+     "0": "Inter ends in r, and rupt starts with r. Did you keep both of them?"
+    }
+   },
+   {
+    "show": "A simple matter of _.",
+    "full": "mathematics",
+    "opts": [
+     "mathematics",
+     "mathmatics"
+    ],
+    "a": 0,
+    "yes": "There’s an e hiding in the middle. You’ve read these words a lot.",
+    "no": {
+     "1": "Say it slowly, one beat at a time. Which vowel is hiding?"
+    }
+   },
+   {
+    "show": "I got this book at the _.",
+    "full": "library",
+    "opts": [
+     "libary",
+     "library"
+    ],
+    "a": 1,
+    "yes": "There are two r’s. The first one is easy to miss.",
+    "no": {
+     "0": "Say it slowly. Lots of people skip an r."
+    }
+   },
+   {
+    "show": "The _ stood on the deck.",
+    "full": "captain",
+    "opts": [
+     "captain",
+     "captin"
+    ],
+    "a": 0,
+    "yes": "It ends like mountain and fountain.",
+    "no": {
+     "1": "It ends the same way as mountain. How do you spell that?"
+    }
+   },
+   {
+    "show": "A train is one kind of _.",
+    "full": "transportation",
+    "opts": [
+     "transpertation",
+     "transportation"
+    ],
+    "a": 1,
+    "yes": "Port is in the middle, and it means carry.",
+    "no": {
+     "0": "Look for the root that means carry."
+    }
+   },
+   {
+    "show": "The _ is still on at Baker’s Island.",
+    "full": "lighthouse",
+    "opts": [
+     "lighthouse",
+     "lightouse"
+    ],
+    "a": 0,
+    "yes": "light + house. Keep every letter.",
+    "no": {
+     "1": "It’s two words put together. Did you keep all of both?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/lane-ship-in-fog.jpg",
+  "title": "Ship in Fog, Gloucester Harbor",
+  "alt": "A painting of a dark sailing ship sitting still on calm water. Orange and gray fog covers everything, and the sun glows through it. Two people are in a small rowboat in front.",
+  "look": "Fitz Henry Lane painted this around 1860 in Gloucester, Massachusetts. That’s only a few miles from Salem, so it’s the same coast and the same kind of fog. He was born there, and he knew it well. This fog is thin and golden. The one in this chapter is so thick that you can’t see the front of the ship. How would you feel in that little rowboat?",
+  "lookBtn": "Tap to learn about this place",
+  "creator": "Fitz Henry Lane",
+  "date": "about 1860",
+  "license": "Public domain (Princeton University Art Museum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Lane,_Fitz_Henry,_Ship_in_Fog,_Gloucester_Harbor,_ca._1860.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex plans his talk",
+   "doc": "Read my essay out loud. Show a picture of Benjamin Franklin.",
+   "moves": [
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your essay takes about four minutes to read. You have two.",
+     "find": "Read my essay out loud."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "So I have to leave stuff out?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You get to pick your favorites. What’s the one part that you’d tell a friend?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "That the answer was there the whole time, and nobody asked a sailor."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Then I’ll start with my hook, tell about Captain Folger, and end with my last line.",
+     "find": "Read my essay out loud.",
+     "text": "Start: the slow mail ships. Middle: Captain Folger and the Gulf Stream. End: ask a sailor, and then go and check."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s three parts, and they’re all strong. Now, why this picture?",
+     "find": "Show a picture of Benjamin Franklin."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "So people know what he looks like?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Most of them do. What do they need to see to understand your best part?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The map! They can see the Gulf Stream on it. It looks like a river.",
+     "find": "Show a picture of Benjamin Franklin.",
+     "text": "Show the map when I say Gulf Stream."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And you even planned when to show it. That’s what makes people say, oh!"
+    }
+   ],
+   "end": "Now it’s your turn. Your finished essay is above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What could your audience see or hear?",
+    "opts": [
+     {
+      "t": "A map",
+      "reply": "Good. Show it when you say the name of a place. Point to it."
+     },
+     {
+      "t": "A picture or an object",
+      "reply": "Good. Choose one that proves your best point."
+     },
+     {
+      "t": "A sound",
+      "reply": "Good. A ship’s bell? The wind? Play it for just a few seconds."
+     },
+     {
+      "t": "I don’t know yet",
+      "reply": "Think of the part that’s hardest to imagine. That’s the part they need to see."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "What should the speaker show?",
+    "opts": [
+     {
+      "t": "A photo of a big, pretty tree",
+      "ok": false,
+      "why": "It’s nice to look at. Does it help you understand the egg?"
+     },
+     {
+      "t": "A photo of the egg next to a penny",
+      "ok": true,
+      "why": "Now you can really see how small it is."
+     },
+     {
+      "t": "A slide with a lot of words on it",
+      "ok": false,
+      "why": "Everyone will read it, and nobody will listen. What do they need to see?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My presentation plan",
+   "items": [
+    "I picked only my best parts.",
+    "I chose something for people to see or hear.",
+    "I planned when to show it."
+   ],
+   "next": "You finished your research essay. Carry on!",
+   "min": 35
+  },
+  "carry": [
+   {
+    "lid": "14.3",
+    "title": "My final essay"
+   }
+  ]
+ }
+}

@@ -1,0 +1,413 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "I want to be honest with you before we start. The end of this chapter is very sad. The yellow note on the Reading tab tells you what’s coming. Please read it. Most of the chapter is funny and brave, though, so don’t miss that."
+  },
+  "words": {
+   "text": "My uncle is afraid of ducks. He lives next to a pond. What a pair! Although he’s afraid of ducks, my uncle lives next to a pond. That one word tells you I’m surprised, too. If I said because, you’d think that he moved there to scare himself."
+  },
+  "reading": {
+   "text": "Read the yellow note. Then read Chapter 18. There’s a lot of kindness in it, and some is hard to see. Watch Captain Prince when those little ships fall behind. Watch Charlie on the last page. He’s only a boy, and he knows just what to do."
+  },
+  "assignment": {
+   "text": "Be gentle with yourself today. If you need a break first, take one. Then look at your essay, one paragraph at a time. Each one gets one job. I found a sentence about bee stings in my honey paragraph. It was a good sentence, but it had to go."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Sometimes an author tells you more by saying less."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "The first part can’t stand alone."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "The poet makes you feel the storm by comparing it to something else."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the roots.",
+    "Look at the first part of the word.",
+    "Tap the meaning."
+   ],
+   "why": "You know one part already. The other part tells you the rest."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Two of these are about helping, and one is about needing help."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rule.",
+    "Read the whole sentence.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "The joining word tells your reader what you’re thinking."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the three prefixes.",
+    "Look at the first part of the word.",
+    "Tap what it means."
+   ],
+   "why": "You can figure out a word that you’ve never seen."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 18.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 18 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re looking at how the author tells you hard things."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "When each paragraph has one job, your reader can follow you."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perspective",
+   "meaning": "the way one person sees and feels about things"
+  }
+ ],
+ "virtue": {
+  "name": "kindness",
+  "kind": "log",
+  "title": "The kindest moment",
+  "intro": "Think back over Chapter 18. Which moment was the kindest? Tap it. Then tell why.",
+  "options": [
+   {
+    "t": "Nat sees that Charlie has been crying. He doesn’t say so. He asks for Charlie’s help with a problem."
+   },
+   {
+    "t": "Captain Prince leaves the safety of the convoy to protect three slow little ships."
+   },
+   {
+    "t": "On the worst night of Nat’s life, Charlie asks him to explain some math."
+   }
+  ],
+  "line": "Why was it kind? Finish the sentence.",
+  "placeholder": "It was kind because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ledger",
+  "icon": "🖋️",
+  "unit": [
+   "number",
+   "numbers"
+  ],
+  "allDone": "That’s all of today’s numbers.",
+  "aria": "A page from an old book of number tables. Some of the numbers are smudged and marked with a question mark. Each right answer fixes one number.",
+  "title": "Fix the Tables",
+  "sub": "This week’s word game · 6 more numbers",
+  "after": "Spelling",
+  "total": 24,
+  "look": "The numbers you fixed last time are still in black ink. Today you can fix six more. Nat says that this job could take him three years. You only need four days.",
+  "how": {
+   "do": [
+    "Read the clue.",
+    "Decide if it means across, under or between.",
+    "Tap the right prefix.",
+    "Tap Next number."
+   ],
+   "why": "You don’t have to know the word. The clue and the prefix will tell you."
+  },
+  "ask": "Which prefix goes in the gap?",
+  "doneLine": "Come back next lesson and fix some more.",
+  "items": [
+   {
+    "show": "_title: the smaller name under the big one",
+    "full": "subtitle",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 1,
+    "yes": "Sub- means under.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_late: to carry words across into another language",
+    "full": "translate",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 0,
+    "yes": "Trans- means across. An interpreter does this out loud.",
+    "no": {
+     "1": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_national: between two or more countries",
+    "full": "international",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 2,
+    "yes": "Inter- means between.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "1": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_mit: to send a message across the air",
+    "full": "transmit",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 0,
+    "yes": "Trans- means across, and mit means send.",
+    "no": {
+     "1": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_act: to talk or play, back and forth between people",
+    "full": "interact",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 2,
+    "yes": "Inter- means between.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "1": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_way: a train that runs under the street",
+    "full": "subway",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 1,
+    "yes": "Sub- means under.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/turner-fishermen-at-sea.jpg",
+  "title": "Fishermen at Sea",
+  "alt": "A very dark painting of the ocean at night. The moon breaks through black clouds and shines on green waves. A small fishing boat rides up a wave, with one tiny lantern glowing on it.",
+  "look": "J. M. W. Turner painted this in England in 1796, only two years before this chapter happens. He was about 21, close to Nat’s age. The moon looks so bright because everything around it is so dark. Find the tiny lantern on the boat. In this chapter, Nat stands at the front of the ship for a long time and looks at the moon on the water. What do you think he’d see in this picture?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "J. M. W. Turner",
+  "date": "1796",
+  "license": "Public domain (Tate, via Google Art Project and Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Fishermen_at_Sea_-_Google_Art_Project.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex finds a sock",
+   "doc": "Franklin also tested what people told him. In the spring of 1775, he put a thermometer in the ocean again and again. He also invented glasses that help you see near and far. The next year, he measured it again.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I wrote down the job of each paragraph. Introduction, tell who he is. Body 1, he listened. Body 2, he tested things."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. Now read Body 2, and stop if anything isn’t about testing."
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "Hmm. This one.",
+     "find": "He also invented glasses that help you see near and far."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s true, and it’s interesting. What’s its job?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It doesn’t have one. I just thought that it was cool."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So what are you going to do with it?"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "I’ll take it out. I can save it for something else.",
+     "find": " He also invented glasses that help you see near and far."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "How does this sound now? What’s it?",
+     "find": "he measured it again."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Oh, right. When the glasses were there, it was even worse. I mean the water.",
+     "find": "he measured it again.",
+     "text": "he measured the water again."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now everything in this paragraph is about testing. That’s one job."
+    }
+   ],
+   "end": "Now it’s your turn. Find out what job each of your paragraphs is doing.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you do if you find a sentence in the wrong place?",
+    "opts": [
+     {
+      "t": "Move it",
+      "reply": "Good, if there’s another paragraph with that job. Cut it, and paste it over there."
+     },
+     {
+      "t": "Cut it",
+      "reply": "That takes courage. Paste it in your notebook if you love it."
+     },
+     {
+      "t": "Change it so that it fits",
+      "reply": "You can do that. Add a few words that tie it to the point."
+     },
+     {
+      "t": "Ask someone first",
+      "reply": "Good. Say, What’s this paragraph about? See if they say what you meant."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence doesn’t belong?",
+    "opts": [
+     {
+      "t": "Some elephants remember a water hole that they haven’t seen in years.",
+      "ok": false,
+      "why": "That’s about remembering. What’s the paragraph’s job?"
+     },
+     {
+      "t": "One elephant knew her old friend after more than twenty years apart.",
+      "ok": false,
+      "why": "She remembered her. Doesn’t that fit?"
+     },
+     {
+      "t": "Elephants eat about 300 pounds of food a day.",
+      "ok": true,
+      "why": "It’s true, but it’s about food, not memory."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My essay, version 3",
+   "items": [
+    "I can say the job of each paragraph.",
+    "Every sentence helps its paragraph do that job.",
+    "I moved, cut or changed at least one thing."
+   ],
+   "next": "Next time, you’ll work on how your sentences sound.",
+   "min": 150
+  },
+  "carry": [
+   {
+    "lid": "13.1",
+    "title": "My essay"
+   }
+  ],
+  "fill": true,
+  "studio": {
+   "label": "Your essay",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true,
+   "compareLid": "13.1"
+  }
+ }
+}

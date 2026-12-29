@@ -32,6 +32,10 @@ WEEKS = {
   9: dict(read=F('R.2.3'),          think=F('R.2.3'),                    write=F('C.1.4', 'C.4.1')),   # weeks 9-11: Dec 29 2026
  10: dict(read=F('R.2.1'),          think=F('R.2.1'),                    write=F('C.1.4', 'C.4.1')),
  11: dict(read=F('R.2.2'),          think=F('R.2.2', 'R.1.2', 'EE.1.1'), write=F('C.1.4', 'C.4.1')),
+ 12: dict(read=F('V.1.1', 'V.1.3'), think=F('V.1.1', 'V.1.3'),         write=F('C.1.4', 'C.1.5')),   # weeks 12-14: Dec 29 2026. The reading skill is technical vocabulary; the bar's R.1.4 is for the poems
+ 13: dict(read=F('R.2.3'),          think=F('R.2.3', 'EE.3.1'),          write=F('C.1.5', 'C.5.2')),
+ 14: dict(read=F('R.3.2'),          think=F('R.3.2', 'EE.3.1'),          write=F('C.1.4', 'C.1.5', 'C.4.1', 'EE.5.1'),
+          day4=dict(write=F('C.2.1', 'C.5.1', 'EE.5.1'))),   # Day 4 is the talk
  17: dict(read=F('C.1.2'),          think=F('C.1.2'),                    write=F('C.1.2', 'C.1.5')),   # Writer's Bridge: mentor-text story week, no novel
  18: dict(read=F('R.1.3'),          think=F('R.1.3'),                    write=F('C.1.2')),
  19: dict(read=F('R.1.3'),          think=F('R.1.3', 'EE.1.1'),          write=F('C.1.2')),
@@ -49,7 +53,7 @@ WEEKS = {
  31: dict(read=F('R.3.3', 'R.2.4'), think=F('R.3.3', 'R.2.4', 'EE.1.1'), write=F('C.1.3', 'C.1.5')),
  32: dict(read=F('EE.1.1'),         think=F('EE.1.1', 'C.1.5'),          write=F('C.1.5')),   # bar has no R code; synthesis = cite evidence across texts
 }
-CHECKIN_Q = {(1, 5): F('V.1.3'), (2, 5): F('V.1.3'), (3, 5): F('V.1.3'), (4, 5): F('V.1.3'), (5, 5): F('V.1.3'), (6, 5): F('V.1.3'), (7, 5): F('V.1.3'), (8, 5): F('V.1.3'), (9, 5): F('V.1.3'), (10, 5): F('V.1.3'), (11, 5): F('V.1.3'), (19, 5): F('V.1.3'), (20, 5): F('V.1.3'), (21, 5): F('V.1.3'), (22, 5): F('V.1.3'), (23, 5): F('V.1.3'), (24, 5): F('V.1.3'), (25, 5): F('V.1.3'), (26, 5): F('V.1.3'), (27, 5): F('V.1.3'), (27, 13): F('R.1.4'), (28, 6): F('V.1.3'), (28, 13): F('R.1.4'), (29, 6): F('V.1.3'), (29, 13): F('R.1.4'), (30, 6): F('V.1.3'), (30, 13): F('R.1.4'), (31, 12): F('R.1.4'), (32, 10): F('EE.1.1'), (32, 11): F('EE.1.1'), (32, 12): F('EE.1.1'), (32, 13): F('R.1.4')}   # Q5 is a context-clue item each week
+CHECKIN_Q = {(1, 5): F('V.1.3'), (2, 5): F('V.1.3'), (3, 5): F('V.1.3'), (4, 5): F('V.1.3'), (5, 5): F('V.1.3'), (6, 5): F('V.1.3'), (7, 5): F('V.1.3'), (8, 5): F('V.1.3'), (9, 5): F('V.1.3'), (10, 5): F('V.1.3'), (11, 5): F('V.1.3'), (12, 5): F('V.1.3'), (13, 5): F('V.1.3'), (14, 5): F('V.1.2'), (19, 5): F('V.1.3'), (20, 5): F('V.1.3'), (21, 5): F('V.1.3'), (22, 5): F('V.1.3'), (23, 5): F('V.1.3'), (24, 5): F('V.1.3'), (25, 5): F('V.1.3'), (26, 5): F('V.1.3'), (27, 5): F('V.1.3'), (27, 13): F('R.1.4'), (28, 6): F('V.1.3'), (28, 13): F('R.1.4'), (29, 6): F('V.1.3'), (29, 13): F('R.1.4'), (30, 6): F('V.1.3'), (30, 13): F('R.1.4'), (31, 12): F('R.1.4'), (32, 10): F('EE.1.1'), (32, 11): F('EE.1.1'), (32, 12): F('EE.1.1'), (32, 13): F('R.1.4')}   # Q5 is a context-clue item each week
 
 def rule(t, tab, W, bar):
     t = t.lower()
@@ -106,6 +110,7 @@ STRIP = [(re.compile(r' data-std="[^"]*" data-std-id="[^"]*"'), ''),
          (re.compile(r'<script type="application/json" id="oao-standards">.*?</script>\n', re.S), '')]
 
 def tag_page(path, lid, week, W):
+    if lid.endswith('.4') and 'day4' in W: W = dict(W, **W['day4'])
     s = open(path, encoding='utf8', newline='').read()
     for rx, rep in STRIP: s = rx.sub(rep, s)
     bm = re.search(r'class="standards-codes">(.*?)</div>', s, re.S)

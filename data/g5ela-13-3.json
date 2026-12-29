@@ -1,0 +1,396 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "When somebody’s really sad, I never know what to say. I bring soup. Polly knows what to do today, and she hardly says a word. Fix a sentence, and pick a lens. Then keep an eye on her. She sees more than anybody."
+  },
+  "words": {
+   "text": "I love the beach. I hate sand. That’s a problem. I love the beach, but I hate sand. That’s compound. If I had to live there, I’d wear boots. That’s complex. If I had to live there can’t stand up by itself. And I still have sand in my shoes."
+  },
+  "reading": {
+   "text": "Read Chapter 19. The first page has a list of rocks, and you’ve heard it before. Then look for kindness in small places, like a desk and an armchair. At the end, Captain Prince does something sneaky. I laughed, and then I got worried."
+  },
+  "assignment": {
+   "text": "For question three, think like the author. She let all those people talk about Nat, and she knows which one is right. Then it’s time to listen to your own sentences. If they go boom, boom, boom, fix one paragraph. You don’t have to fix them all."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The same person can look very different to different people."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "The first part ends in a comma."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the whole sentence.",
+    "Decide if it’s about carrying or leading.",
+    "Tap the word that fits."
+   ],
+   "why": "The root narrows it down. The rest of the word finishes the job."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words go from a sad house to an empty ship."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rule.",
+    "Tap the sentence that’s built right.",
+    "Write your own in your journal."
+   ],
+   "why": "You’ll do this in your essay today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the three prefixes.",
+    "Type the whole word.",
+    "Tap Check My Work.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "The prefix changes the meaning, but it never changes the rest of the word."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 19.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 19 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 1, look back at the end of Chapter 16."
+   ],
+   "why": "You’re looking at Nat through other people’s eyes."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes in one paragraph.",
+    "Tap the three check lines."
+   ],
+   "why": "If your sentences sound different, your reader stays awake."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perspective",
+   "meaning": "the way one person sees and feels about things"
+  }
+ ],
+ "virtue": {
+  "name": "kindness",
+  "kind": "meter",
+  "title": "How kind was it?",
+  "moment": "Polly knows that Nat hates good-bys. The night before he leaves, she goes to Danvers. She leaves him a note that says she doesn’t think much of good-bys, either. Nat crumples it up. Then he smooths it out and saves it in a book.",
+  "ask": "How kind was Polly? Slide the marker.",
+  "line": "Tell why you put it there.",
+  "placeholder": "I put it there because...",
+  "take": "I’d put it pretty high. She gave him just what he said he wanted. But look at what he did with the note. I think he found out that he wanted something else. Sometimes a kind thing can still sting a little."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ledger",
+  "icon": "🖋️",
+  "unit": [
+   "number",
+   "numbers"
+  ],
+  "allDone": "That’s all of today’s numbers.",
+  "aria": "A page from an old book of number tables. Some of the numbers are smudged and marked with a question mark. Each right answer fixes one number.",
+  "title": "Fix the Tables",
+  "sub": "This week’s word game · 6 more numbers",
+  "after": "Spelling",
+  "total": 24,
+  "look": "The page is looking better. Half of the bad numbers are fixed. Keep going, and check your work the way Nat would.",
+  "how": {
+   "do": [
+    "Read the clue.",
+    "Decide if it means across, under or between.",
+    "Tap the right prefix.",
+    "Tap Next number."
+   ],
+   "why": "You don’t have to know the word. The clue and the prefix will tell you."
+  },
+  "ask": "Which prefix goes in the gap?",
+  "doneLine": "Come back next lesson and fix some more.",
+  "items": [
+   {
+    "show": "_merge: to go all the way under the water",
+    "full": "submerge",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 1,
+    "yes": "Sub- means under.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_port: to carry things across a long distance",
+    "full": "transport",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 0,
+    "yes": "Trans- means across, and port means carry.",
+    "no": {
+     "1": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_state: a big road that runs between the states",
+    "full": "interstate",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 2,
+    "yes": "Inter- means between.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "1": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_mission: a break between the parts of a show",
+    "full": "intermission",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 2,
+    "yes": "Inter- means between.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "1": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_soil: the dirt under the top layer",
+    "full": "subsoil",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 1,
+    "yes": "Sub- means under.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_atlantic: all the way across the ocean",
+    "full": "transatlantic",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 0,
+    "yes": "Trans- means across.",
+    "no": {
+     "1": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/birch-building-frigate.jpg",
+  "title": "Preparation for War to Defend Commerce",
+  "alt": "A black-and-white print of a huge wooden warship being built. Men walk up a long ramp, carry boards and cut wood. The front of the ship rises above them, held up by tall poles.",
+  "look": "William Birch made this print in 1800. It shows men in Philadelphia building a frigate for the brand-new U.S. Navy. That’s what the people of Salem are doing in this chapter, too. There are no machines. Count how many different jobs you can find. The ship in this picture was named for the city that built her.",
+  "lookBtn": "Tap to learn about this shipyard",
+  "creator": "William Russell Birch",
+  "date": "1800",
+  "license": "Public domain (National Archives, via DPLA and Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Preparation_For_War_to_Defend_Commerce_-_DPLA_-_6ff607bb9d9be0703d56743aac944f29.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex hears a drum",
+   "doc": "He put a thermometer in the ocean. He did it again and again. He wrote down every number. He found out that the Gulf Stream is warm.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I had the computer read it to me. It sounded like a drum. Boom, boom, boom."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What do you see at the front of every sentence?",
+     "find": "He"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "He, he, he, he. And they’re all the same size!"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Pick two that belong together. Which ones would you join?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He did it again and again, and he wrote down every number.",
+     "find": "He did it again and again. He wrote down every number.",
+     "text": "He did it again and again, and he wrote down every number."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s one. Now, can you start one of them a different way?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "When he looked at the numbers, he found out that the Gulf Stream is warm.",
+     "find": "He found out that the Gulf Stream is warm.",
+     "text": "When he looked at the numbers, he found out that the Gulf Stream is warm."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a complex sentence, and I like the way it leads me in. What about this one?",
+     "find": "He put a thermometer in the ocean."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I think I’ll leave it. It’s short, and it’s kind of a surprise."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I agree. A short one works well when it isn’t in a crowd."
+    }
+   ],
+   "end": "Now it’s your turn. Choose one paragraph and listen for the drum.",
+   "ask": {
+    "who": "writer",
+    "q": "Which paragraph sounds the most like a drum?",
+    "opts": [
+     {
+      "t": "My introduction",
+      "reply": "Then that’s a great place to start. It’s the first thing that anybody hears."
+     },
+     {
+      "t": "Body 1",
+      "reply": "Good. Look at the first word of every sentence. Circle the ones that match."
+     },
+     {
+      "t": "Body 2",
+      "reply": "Good. Find two short ones that belong together, and join them."
+     },
+     {
+      "t": "None of them",
+      "reply": "Tap the editing glasses and make sure. They’ll show you if three in a row start the same way."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one doesn’t sound like a drum?",
+    "opts": [
+     {
+      "t": "The bus was late. While we waited, my sister taught me a card game, and I won.",
+      "ok": true,
+      "why": "One is short, one is long, and they start in different ways."
+     },
+     {
+      "t": "The bus was late. We waited. We played cards. I won.",
+      "ok": false,
+      "why": "They’re all short. Boom, boom, boom."
+     },
+     {
+      "t": "The bus was late and we waited and we played cards and I won and it was fun.",
+      "ok": false,
+      "why": "Now it never stops! Where could you take a breath?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My essay, version 4",
+   "items": [
+    "I joined two short sentences.",
+    "I changed how one sentence starts.",
+    "I kept at least one short sentence."
+   ],
+   "next": "Next time, you’ll do a final check.",
+   "min": 150
+  },
+  "carry": [
+   {
+    "lid": "13.2",
+    "title": "My essay"
+   }
+  ],
+  "fill": true,
+  "studio": {
+   "label": "Your essay",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true,
+   "compareLid": "13.1"
+  }
+ }
+}

@@ -1,0 +1,414 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "A man with a knife walks up to Nat in the dark. I won’t tell you what he says. I didn’t see it coming, and I’ve liked him ever since. There’s a yellow note about the last page, too, so please don’t skip that. First, fix what Lupe said."
+  },
+  "words": {
+   "text": "We won the game because Sam was the goalie. Wow, go Sam. Now I’ll change one word. We won the game although Sam was the goalie. Ouch. Poor Sam! It’s the same game, and it’s the same goalie. Be careful with that little word in the middle."
+  },
+  "reading": {
+   "text": "Read Chapter 20. It starts out scary, it gets funny, and then it gets very sad, all in the last two pages. If you need to put the book down, that’s fine. Then think about the whole week. There was a lot of kindness in it. Choose the best one."
+  },
+  "assignment": {
+   "text": "Question three asks about the author. She’s like a person standing behind the camera. What does she keep pointing it at? Then check your essay, one thing at a time. Alex thinks that his is perfect. It takes him ten seconds to find out."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The author is in every scene, even when you can’t see her."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Lupe is talking. Look for the word that joins his two ideas."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "Nat reads, he talks, and now he’s going to write."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Tap a word.",
+    "Tap what it does.",
+    "Answer the question out loud."
+   ],
+   "why": "If you know the root, you can explain the word."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Two of these are for people who only pretend to be nice."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both sentences out loud.",
+    "Tap the best answer.",
+    "Listen to the word in the middle."
+   ],
+   "why": "A small word can tell your reader how you really feel."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Find the seam.",
+    "Check both sides of it.",
+    "Tap the right spelling."
+   ],
+   "why": "Most of these follow the rule. One of them doesn’t."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 20.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 20 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "You’re putting four chapters together."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check your essay three times.",
+    "Tap the three check lines."
+   ],
+   "why": "You’ll catch more mistakes if you look for one kind at a time."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "claim",
+   "meaning": "an answer or opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "kindness",
+  "kind": "best",
+  "title": "Kindness this week",
+  "intro": "You’ve watched for kindness in four chapters. Here are three moments from the week. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Charlie asks Nat for help on the night that he needs something to do. (Chapter 18)"
+   },
+   {
+    "t": "Polly gets a room ready for Nat, so that he won’t have to open the door to the old one. (Chapter 19)"
+   },
+   {
+    "t": "Lupe can only add and subtract. Nat works night after night to make tables that Lupe can use. (Chapter 20)"
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ledger",
+  "icon": "🖋️",
+  "unit": [
+   "number",
+   "numbers"
+  ],
+  "allDone": "That’s all of today’s numbers.",
+  "aria": "A page from an old book of number tables. Some of the numbers are smudged and marked with a question mark. Each right answer fixes one number.",
+  "title": "Fix the Tables",
+  "sub": "This week’s word game · the last 6 numbers",
+  "after": "Spelling",
+  "total": 24,
+  "look": "These are the last six bad numbers on the page. When they’re fixed, a sailor could trust it.",
+  "how": {
+   "do": [
+    "Read the clue.",
+    "Decide if it means across, under or between.",
+    "Tap the right prefix.",
+    "Tap Next number."
+   ],
+   "why": "You don’t have to know the word. The clue and the prefix will tell you."
+  },
+  "ask": "Which prefix goes in the gap?",
+  "doneLine": "If you’ve done all four days, the whole page is fixed. Only 7,976 mistakes to go!",
+  "items": [
+   {
+    "show": "_heading: a smaller heading under the main one",
+    "full": "subheading",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 1,
+    "yes": "Sub- means under.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_com: a speaker for talking between two rooms",
+    "full": "intercom",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 2,
+    "yes": "Inter- means between.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "1": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_continental: all the way across a continent",
+    "full": "transcontinental",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 0,
+    "yes": "Trans- means across.",
+    "no": {
+     "1": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_galactic: between the galaxies",
+    "full": "intergalactic",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 2,
+    "yes": "Inter- means between. Watch out for aliens.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "1": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_floor: the boards under the floor that you walk on",
+    "full": "subfloor",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 1,
+    "yes": "Sub- means under.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_action: a trade, when things go across from one person to another",
+    "full": "transaction",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 0,
+    "yes": "Trans- means across.",
+    "no": {
+     "1": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/homer-eight-bells.jpg",
+  "title": "Eight Bells",
+  "alt": "A painting of two sailors in long raincoats and rain hats on the deck of a ship. Both of them are holding brass tools up to their eyes. The sea is rough, and the clouds are starting to break.",
+  "look": "Winslow Homer painted this in 1886. When a ship’s bell rang eight times at noon, sailors measured how high the sun was. That’s what these two are doing. The tools are a kind of sextant, like Nat’s. Look at how carefully they’re holding them while the deck rolls. In this chapter, Nat teaches a whole crew to do this. How long do you think you’d have to practice?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Winslow Homer",
+  "date": "1886",
+  "license": "Public domain (Addison Gallery of American Art, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:WinslowHomer-Eight_Bells_1886.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex checks one thing at a time",
+   "doc": "What made him great was that he learned from people who knew more than he did, and then he tested what they said. first, Franklin was willing to learn. He asked captain Timothy Folger why the ships were so slow",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read it already. It’s perfect."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You read it for ideas. Now read it again, and only look at capital letters."
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "That’s easy. Oh, wait.",
+     "find": "first, Franklin"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "That one starts a sentence.",
+     "find": "first, Franklin",
+     "text": "First, Franklin"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "There’s one more. It’s part of a name."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Captain! It’s his title.",
+     "find": "captain Timothy Folger",
+     "text": "Captain Timothy Folger"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. Now go through it one more time, and only look at the end of each sentence."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Are you kidding? I forgot the last period!",
+     "find": "why the ships were so slow",
+     "text": "."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You wouldn’t have seen it if you were looking for everything at once. Now check the big one. Does Body 1 match your claim?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My claim says learned from people. Body 1 is about asking a captain. Yes!"
+    }
+   ],
+   "end": "Now it’s your turn. Take your time, and check one thing at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you forget to check the most?",
+    "opts": [
+     {
+      "t": "Capital letters",
+      "reply": "Me, too. Read it once, and look only at names and first words."
+     },
+     {
+      "t": "Commas",
+      "reply": "Read it out loud. If you take a breath, look for a comma there."
+     },
+     {
+      "t": "Spelling",
+      "reply": "Start at the last word and go backward. You’ll see each word all by itself."
+     },
+     {
+      "t": "If it makes sense",
+      "reply": "That’s the most important one. Read it to someone, and ask them to tell it back to you."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "On tuesday, we visited the zoo, and we saw a baby giraffe. What needs to be fixed?",
+    "opts": [
+     {
+      "t": "There should be a comma after zoo.",
+      "ok": false,
+      "why": "There’s one there already. Check the names."
+     },
+     {
+      "t": "Tuesday needs a capital letter.",
+      "ok": true,
+      "why": "It’s the name of a day."
+     },
+     {
+      "t": "It needs a question mark.",
+      "ok": false,
+      "why": "Is anyone asking anything?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My essay, version 5",
+   "items": [
+    "Both body paragraphs fit my claim.",
+    "I checked capital letters, commas and periods.",
+    "I checked the spelling of every name."
+   ],
+   "next": "Next week, you’ll write the ending, and your essay will be done.",
+   "min": 150
+  },
+  "carry": [
+   {
+    "lid": "13.3",
+    "title": "My essay"
+   }
+  ],
+  "fill": true,
+  "studio": {
+   "label": "Your essay",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true,
+   "compareLid": "13.1"
+  }
+ }
+}
