@@ -17,7 +17,7 @@ import sys, os, re, json, csv, hashlib, argparse, glob
 AUDIO_EXT = ('.mp3', '.wav', '.m4a')
 NOT_SPEECH_DIRS = ('records', 'radio')          # music + real historical recordings
 NOT_SPEECH_PREFIX = ('music-', 'real-', 'v-signal')
-OLD_SLOT_DIRS = ('welcome', 'wgrd', 'dol', 'grammar', 'morph', 'read', 'spelling', 'vocab', 'workshop', 'turn', 'chapter', 'wordconn', 'watch')  # early layout: folder = slot, voice not recorded
+OLD_SLOT_DIRS = ('welcome', 'wgrd', 'dol', 'grammar', 'morph', 'read', 'spelling', 'vocab', 'workshop', 'turn', 'chapter', 'wordconn', 'watch', 'ww')  # early layout: folder = slot, voice not recorded
 
 DEFAULT_VOICE = {'optima-3rd-math': 'opti', 'optima-3rd-science': 'opti', 'optima-3rd-social-studies': 'opti',
                  'optima-4th-social-studies': 'g4ss teacher', 'optima-5th-social-studies': 'ms avery', 'optima-5th-science': 'keeper'}
