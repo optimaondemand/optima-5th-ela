@@ -11,17 +11,40 @@ NOTE = '<div class="%s" style="font-weight:700;margin-top:10px;">📓 Write it i
 def boxes(s): return [x for x in re.findall(r'<textarea[^>]*\bid="([^"]+)"', re.sub(r'<script.*?</script>', '', s, flags=re.S)) if x != 'gatheredOutput']
 def rm(s, pat, n=None, flags=re.S):
     s, c = re.subn(pat, '', s, flags=flags); assert n is None or c in (n if isinstance(n, tuple) else (n,)), (pat, c); return s
+LINES = [   # Check Your Work lines that named a different day's job, or a box that is gone
+    ('I revised one paragraph from my adventure draft for voice.', 'I chose one paragraph and listed three spots to change.'),
+    ('I revised one dialogue exchange in my adventure draft to sound more like the character.', 'I rewrote my paragraph, starting with the dialogue.'),
+    ('I replaced at least one vague detail in my adventure draft with a specific one.', 'I checked my paragraph five ways and made one detail specific.'),
+    ('I made my final revision pass — adding one specific Fleischman technique to my writing.', 'I finished my paragraph and told my biggest change.'),
+    ('I started the final version of my published adventure story.', 'I made three notes for my ending.'),
+    ('I edited my published adventure story using the full conventions checklist.', 'I wrote my ending.'),
+    ('I completed the final editing pass on my published adventure story.', 'I put my whole story together and checked it.'),
+    ('I wrote my envelope and pasted my final letter.', 'I finished my letter and added my envelope.'),
+    ('I wrote my Word Gift and my P.S.', 'I added my Word Gift and my P.S. to my letter.')]
 LAB = r'(?:\s*<div class="journal-label">(?:(?!</div>).)*</div>)?'
 def page2(s):   # weeks 25-32: pause boxes, no list of ids in gatherAnswers (it reads every box with a label)
     B = boxes(s); sw = [b for b in B if b in SWYK][0]; keep = [sw] + KEEP
     if 'journal-q4' in B:   # 28.4: the extra question keeps its words and its frame, all in one step
         s, c = re.subn(r'</p>\s*<div class="textbox-prompt">((?:(?!</div>).)*)</div>\s*<textarea[^>]*id="journal-q4"[^>]*></textarea>', r'<br><br>\1<br><br>📓 <strong>Write it in your reading journal.</strong></p>', s, flags=re.S); assert c == 1; B.remove('journal-q4')
+    if 'journal-pc1' in B:   # 32.1: five postcards in two boxes
+        i = s.index('📮 Postcard 1:'); i = s.rindex('<div class="swyk"', 0, i); e = i
+        for _ in range(5): e = balanced(s, s.index('<div class="swyk"', e))
+        assert s[i:e].count('<textarea') == 5
+        T = ['The Witch of Blackbird Pond', 'Johnny Tremain', 'Carry On, Mr. Bowditch', 'How I Became a Ghost', 'By the Great Horn Spoon!']
+        def card(q, lab, ts, first):
+            ph = '&#10;&#10;'.join('%s&#10;Pitch: ...&#10;Quote: &quot;...&quot; (Chapter __)&#10;Read this if you...' % t for t in ts)
+            how = '<p style="margin:8px 0 0;">For each book, write three lines:<br><strong>1.</strong> a pitch: what the book is about, in under 15 words<br><strong>2.</strong> a short quote copied exactly from the book, with its chapter<br><strong>3.</strong> &ldquo;Read this if you&hellip;&rdquo;</p>' if first else '<p style="margin:8px 0 0;">Write the same three lines for each book: a pitch, a quote with its chapter, and &ldquo;Read this if you&hellip;&rdquo;</p>'
+            return '<div class="swyk" style="margin-bottom:12px;">\n        <div class="swyk-label">📮 %s</div>\n        <div class="swyk-prompt">%s%s</div>\n        <textarea class="journal-box" id="%s" data-label="Book %s: %s" rows="10" placeholder="%s" oninput="autoSave(this,\'dot-%s\');"></textarea>\n        <div class="journal-label">&#128211; <span class="saved-dot" id="dot-%s"></span></div>\n      </div>' % (lab, ' &middot; '.join('<em>%s</em>' % t for t in ts), how, q, lab, '; '.join(ts), ph, q, q)
+        s = s[:i] + card('journal-q2', 'Postcards 1, 2 and 3', T[:3], True) + '\n      ' + card('journal-q3', 'Postcards 4 and 5', T[3:], False) + s[e:]
+        B = boxes(s)
     for b in [b for b in B if b not in keep]:
         new = '' if b in ('journal-rwm-reader', 'journal-rwm-writer') else NOTE % ('rwm-step-text' if b == 'journal-rwm-mimic' else 'socratic-q')
+        if b in ('journal-gift', 'journal-ps'): new = '<p style="font-weight:700;margin:10px 0 0;">✉️ You’ll type this at the end of your letter, on the Assignment tab. You can plan it in your reading journal first.</p>'   # 32.3
         if b.startswith('pt'): new = '<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p>'
         s, c = re.subn(r'[ \t]*<textarea[^>]*id="%s"[^>]*></textarea>%s' % (re.escape(b), LAB), lambda m: new, s, flags=re.S); assert c == 1, (b, c)
-    s = re.sub(r'[ \t]*<div class="turn-in-item"[^>]*><div class="turn-in-check"></div><div[^>]*>I answered the Read Like a Writer box (?:(?!</div>).)*</div></div>\n?', '', s, flags=re.S)
+    s = re.sub(r'[ \t]*<div class="turn-in-item"[^>]*><div class="turn-in-check"></div><div[^>]*>I answered the Read Like a Writer box(?:(?!</div>).)*</div></div>\n?', '', s, flags=re.S)
     s = s.replace('I argued the other side and answered it with evidence.', 'I argued the other side in my reading journal.')
+    for x, y in LINES: s = s.replace(x, y)
     b = boxes(s); assert sorted(b) == sorted(keep), b; body = re.sub(r'<script.*?</script>', '', s, flags=re.S); assert body.count('<div') == body.count('</div>') and 'I answered the Read Like a Writer' not in body
     return s
 def page(s):
@@ -50,6 +73,7 @@ def page(s):
 def how(D):
     for h in D['how']:
         if h['match'] == 'Vocabulary': h['do'] = ['In your reading journal, write one sentence for each word.' if x == 'Write one sentence for each word.' else x for x in h['do']]
+        if h['match'] == 'Word Gift': h['do'] = ['Choose three roots. Plan a word and a tip for each one.', 'Plan your P.S.', 'You will type them at the end of your letter, on the Assignment tab.']
     return D
 if __name__ == '__main__':
     go = '--apply' in sys.argv

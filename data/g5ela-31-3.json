@@ -81,13 +81,15 @@
    "why": "Finishing the draft first gives you something whole to revise."
   },
   {
-   "match": "Comparison Project",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read the Revision Checklist.",
-    "Revise all five paragraphs.",
-    "Paste the revised essay, with one change noted at the top."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Put all five paragraphs in the box, and check them with the list.",
+    "Tap the three check lines."
    ],
-   "why": "A checklist catches what your eyes skip."
+   "why": "You can’t check an essay until it’s all in one place."
   }
  ],
  "glossary": [
@@ -256,5 +258,143 @@
   "date": "1799",
   "license": "Public domain (Naval History and Heritage Command, NH 1697, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Mount_Vernon_(ship,_1798)_-_Michele_Felice_Corn%C3%A8_-_NH_1697.tiff"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex counts his howevers",
+   "doc": "However, the boy calls for help, and nobody comes. However, the lion doesn’t even call. However, the mouse hears him roar and comes running. She helps him.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I put all five paragraphs together, and I’m on the last line of the checklist. Transitions."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I see one that you like. How many times did you use it?",
+     "find": "However"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Three times in a row. Oops."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s a good word! It’s just tired. What does the first sentence need?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Nothing. It’s the first one.",
+     "find": "However, the boy calls for help, and nobody comes.",
+     "text": "When the boy calls for help, nobody comes."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And the lion? Is he the same, or different?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Different. In contrast.",
+     "find": "However, the lion doesn’t even call. However, the mouse hears him roar and comes running.",
+     "text": "In contrast, the lion doesn’t even have to ask. The mouse hears him roar and comes running."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Now, check your evidence. How does she help?",
+     "find": "She helps him."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She chews through the ropes.",
+     "find": "She helps him.",
+     "text": "She chews through the ropes until he’s free."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You fixed two things on the list. Pick one, and write it at the top."
+    }
+   ],
+   "end": "Now it’s your turn. Put it all together, and go down the list.",
+   "ask": {
+    "who": "writer",
+    "q": "Which line of the checklist will be the hardest for you?",
+    "opts": [
+     {
+      "t": "A claim with both parts",
+      "reply": "Good to know. Look for the word however or while. Is there something on each side of it?"
+     },
+     {
+      "t": "Exact evidence",
+      "reply": "Good to know. Open the book, and find the real moment."
+     },
+     {
+      "t": "My real voice",
+      "reply": "Good to know. Use only a few of the exact words, and then tell how they fit."
+     },
+     {
+      "t": "Transitions",
+      "reply": "Good to know. Circle them all. If you see the same one twice, trade it."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you trade it for?",
+    "opts": [
+     {
+      "t": "However, the tortoise tries hard, and however, the pig does, too.",
+      "ok": false,
+      "why": "Two howevers, and nothing’s different! Which word means that they match?"
+     },
+     {
+      "t": "They both try very, very hard.",
+      "ok": false,
+      "why": "I believe you. What do they do?"
+     },
+     {
+      "t": "The tortoise never stops to rest; similarly, the pig is still building after dark.",
+      "ok": true,
+      "why": "I can see them both working, and similarly tells me that they match."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My comparison essay: all five paragraphs",
+   "items": [
+    "All five paragraphs are in the box.",
+    "I used the whole checklist.",
+    "I wrote one change at the top."
+   ],
+   "next": "Next time, you’ll make two last changes and turn it in.",
+   "min": 200
+  },
+  "carry": [
+   {
+    "lid": "31.2",
+    "title": "My comparison: paragraphs 1 and 2"
+   }
+  ],
+  "fill": true
  }
 }

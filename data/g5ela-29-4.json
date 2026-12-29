@@ -100,13 +100,15 @@
    "why": "Naming a writer's moves lets you borrow them."
   },
   {
-   "match": "Writer",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read your paragraph out loud once more.",
-    "Put the final version in the box.",
-    "Copy your work and paste it into Canvas."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Finish your new paragraph in the box, and write one sentence about your biggest change.",
+    "Tap the three check lines."
    ],
-   "why": "Voice, dialogue and description are what make an adventure sound like nobody else's."
+   "why": "Today, you finish your paragraph and turn it in."
   }
  ],
  "glossary": [
@@ -279,5 +281,146 @@
   "date": "1852",
   "license": "Public domain (Bancroft Library, University of California, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Wenderoth_Miners_cabin.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex looks at the brown kitchen",
+   "doc": "Old: Maya went to the kitchen. “I am sorry about the crackers,” she said. “I am very angry,” said the cook. Something was cooking. He gave her a pot.\n\nNew: Maya knocked on the kitchen door with two fingers. “It was me,” said Maya. “All eleven boxes.”",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Wow. Look at the old one. The cook sounds like a robot."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He was a very polite robot. What’s the biggest thing you changed?",
+     "find": "“I am very angry,”"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I stopped telling people how he feels. I let him say what hurt him."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You could put that right in your sentence. Now listen to the new one. Does anything bump?"
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "Here. Maya, and then said Maya. It’s the same name two times.",
+     "find": "said Maya"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "We know who it is. I’ll say she.",
+     "find": "“It was me,” said Maya.",
+     "text": "“It was me,” she said."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s smooth. You can take the old one out now."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Bye, robot.",
+     "find": "Old: Maya went to the kitchen. “I am sorry about the crackers,” she said. “I am very angry,” said the cook. Something was cooking. He gave her a pot.\n\nNew: "
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "He did his job. Without him, you wouldn’t have this one."
+    }
+   ],
+   "end": "Now it’s your turn. Look at both, and see how much you changed.",
+   "ask": {
+    "who": "writer",
+    "q": "What changed the most?",
+    "opts": [
+     {
+      "t": "The talking",
+      "reply": "Good. What did they say before? What do they say now?"
+     },
+     {
+      "t": "The details",
+      "reply": "Good. Which one would you be sad to lose?"
+     },
+     {
+      "t": "The sentences",
+      "reply": "Good. Which one did you make shorter, and what did it do?"
+     },
+     {
+      "t": "Not much",
+      "reply": "Put them next to each other, and read them both out loud. Listen for the difference."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells us something?",
+    "opts": [
+     {
+      "t": "I made it better.",
+      "ok": false,
+      "why": "I’m glad! What did you do?"
+     },
+     {
+      "t": "I took out “he was cold” and showed him blowing on his fingers.",
+      "ok": true,
+      "why": "I know what was there, I know what’s there now, and I know why it’s better."
+     },
+     {
+      "t": "I changed some words.",
+      "ok": false,
+      "why": "Which ones? What do they do now?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished paragraph",
+   "items": [
+    "Only my finished paragraph is left.",
+    "I read it out loud, and nothing bumps.",
+    "I told my biggest change and why I made it."
+   ],
+   "next": "Next week, you’ll finally write the ending!",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "29.3",
+    "title": "My paragraph: five checks"
+   }
+  ],
+  "fill": true,
+  "studio": {
+   "label": "Your paragraph",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true
+  }
  }
 }

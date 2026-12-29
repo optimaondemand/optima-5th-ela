@@ -88,13 +88,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read the five checklist points.",
-    "Check your paragraph one point at a time.",
-    "Write the revised paragraph."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check your new paragraph with the list, and fix it in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Voice, dialogue and description are what make an adventure sound like nobody else's."
+   "why": "Revising means looking at one kind of thing at a time."
   }
  ],
  "glossary": [
@@ -283,5 +285,144 @@
   "date": "1848",
   "license": "Public domain (Missouri Historical Society, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Grizzly_Bear_(Ursus_Ferox,_Lewis_and_Clark),_Males_-_DPLA_-_edb0e3872e4a559d97d65bfa2b718d46.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex looks in the pot",
+   "doc": "Maya went to the kitchen. “It was me,” said Maya. “All eleven boxes.” The cook didn’t turn around. “They said it was me,” he said. “My own captain.” Something was cooking. He gave her a pot.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "The talking’s good now. I’m on number three, a clear detail."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I see one. What’s in there?",
+     "find": "Something was cooking."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Onion soup. It makes Maya’s eyes water.",
+     "find": "Something was cooking.",
+     "text": "Onion soup hissed on the stove, and Maya’s eyes stung."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Is it only the onions? I love that I can’t tell. What about the way that she comes in?",
+     "find": "Maya went to the kitchen."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She’s nervous. So she’d knock, but not very hard.",
+     "find": "Maya went to the kitchen.",
+     "text": "Maya knocked on the kitchen door with two fingers."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Two fingers! Now I know how big she feels. Do you have a short sentence for the big moment?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The last one. I’ll make it shorter.",
+     "find": "He gave her a pot.",
+     "text": "He held out a pot."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "He doesn’t say that he forgives her. He just holds out a pot. It’s five words, and it’s my favorite part."
+    }
+   ],
+   "end": "Now it’s your turn. Go down the list, one check at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "Which detail is the blurriest?",
+    "opts": [
+     {
+      "t": "A thing",
+      "reply": "Good. Name it. It isn’t a hat, it’s a jipijapa hat."
+     },
+     {
+      "t": "A place",
+      "reply": "Good. What would you bump into if the lights went out?"
+     },
+     {
+      "t": "A sound or a smell",
+      "reply": "Good. What else sounds or smells like that?"
+     },
+     {
+      "t": "A feeling",
+      "reply": "Good. Where does your hero feel it? In the knees? In the stomach?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one can you see?",
+    "opts": [
+     {
+      "t": "She stirred the beans with the spoon that had her name burned into it.",
+      "ok": true,
+      "why": "I’d know that spoon anywhere, and I think I’d know her, too."
+     },
+     {
+      "t": "She was cooking some food with a thing.",
+      "ok": false,
+      "why": "What food? What thing? I want to come over, but I can’t see it."
+     },
+     {
+      "t": "The kitchen was nice.",
+      "ok": false,
+      "why": "I’m sure it was. What would I notice first?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My paragraph: five checks",
+   "items": [
+    "I checked all five things.",
+    "I traded a blurry detail for a clear one.",
+    "There’s a short sentence at the biggest moment."
+   ],
+   "next": "Next time, you’ll choose the final version.",
+   "min": 90
+  },
+  "carry": [
+   {
+    "lid": "29.2",
+    "title": "My paragraph, rewritten"
+   }
+  ],
+  "fill": true,
+  "studio": {
+   "label": "Your paragraph",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true
+  }
  }
 }

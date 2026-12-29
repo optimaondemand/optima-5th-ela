@@ -596,13 +596,15 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
    "why": "Looking back at the whole book shows how its parts fit together."
   },
   {
-   "match": "Writer",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read your whole story out loud one last time.",
-    "Put the final version in the box with its title.",
-    "Copy your work and paste it into Canvas."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Read your story one last time, and publish it in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A strong ending ties together what happened, who your hero became and what the story means."
+   "why": "Today, you turn in a whole adventure story that you made up yourself."
   }
  ],
  "glossary": [
@@ -758,6 +760,142 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   "date": "painted 1878 (the city in 1850)",
   "license": "Public domain (Oakland Museum of California, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:%27View_of_San_Francisco_in_1850%27,_1878,_oil_on_canvas_painting_by_George_Henry_Burgess,_1878.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex signs the back",
+   "doc": "Nine Miles\n\nMaya pulled up her red scarf. The water was already over her ankle.\n\n“She asked me the same thing,” he said. Maya’s breath froze on her green scarf.\n\nNote to my reader:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I called it Nine Miles, because that’s how close she was the whole time."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I love it. It makes me want to know, nine miles from what?",
+     "find": "Nine Miles"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "And I found a mistake! I read it out loud to my sister, and she caught it."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The scarf was red, and then it was green.",
+     "find": "green scarf",
+     "text": "red scarf"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Your sister listens well. Read to her again. Now, will you sign the back?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "What should I say?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Something that you want a reader to know. It could be how you got the idea, or what was hard."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I didn’t know how it ended until last week.",
+     "find": "Note to my reader:",
+     "text": " I didn’t know what bumped the boat, either. I had to write the ending to find out."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s the best secret about writing, and now they’ll know it, too. Alex, you wrote a real story.",
+     "find": "I had to write the ending to find out."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I know! Can I write another one?"
+    }
+   ],
+   "end": "Now it’s your turn. Read it one last time, and sign the back.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you want your reader to know?",
+    "opts": [
+     {
+      "t": "Where the idea came from",
+      "reply": "Good. Tell them the true part."
+     },
+     {
+      "t": "What was hard",
+      "reply": "Good. Somebody else is stuck on that right now, and it’ll help them."
+     },
+     {
+      "t": "My favorite line",
+      "reply": "Good. Tell them why, but don’t explain the joke."
+     },
+     {
+      "t": "Nothing",
+      "reply": "That’s fine. Your story already says it."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which note would you like to find?",
+    "opts": [
+     {
+      "t": "The end.",
+      "ok": false,
+      "why": "We can tell. What’s something that only you know?"
+     },
+     {
+      "t": "I hope you liked it, sorry if it’s bad.",
+      "ok": false,
+      "why": "Never say that you’re sorry! You wrote a whole story. What are you proud of?"
+     },
+     {
+      "t": "My grandmother really does have that spoon.",
+      "ok": true,
+      "why": "Now I have to go back and read about the spoon again."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My published story",
+   "items": [
+    "My story has a title and an ending.",
+    "I read it all out loud and fixed what I heard.",
+    "I’m ready for somebody to read it."
+   ],
+   "next": "You planned it, you wrote it, and you published it. Next week, you’ll put two of this year’s books side by side.",
+   "min": 250
+  },
+  "carry": [
+   {
+    "lid": "30.3",
+    "title": "My whole story"
+   }
+  ],
+  "fill": true
  }
 }</script>
 </head>
@@ -1292,11 +1430,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
       <div class="pause-columns">
         <div><div class="socratic-box"><div class="socratic-label">⏸️ The Moment That Changed Everything</div><p class="socratic-q">Looking back at all 18 chapters: which single moment, scene, or exchange do you think changed the relationship between Jack and Praiseworthy the most? Explain.</p></div>
-        <textarea class="journal-box standalone" id="pt1" placeholder="The moment that changed everything was..." oninput="autoSave(this,'dot-pt1');" style="min-height:70px;margin-top:8px;"></textarea>
-        <div class="journal-label">📓 <span class="saved-dot" id="dot-pt1"></span></div></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p></div>
         <div><div class="socratic-box"><div class="socratic-label">⏸️ The Line That Sums It Up</div><p class="socratic-q">Near the end, Praiseworthy says, &ldquo;Out here, one man is as good as another.&rdquo; Jack answers, &ldquo;Only more so.&rdquo; What do these two lines say about how both characters changed in California? Use one moment from earlier in the book.</p></div>
-        <textarea class="journal-box standalone" id="pt2" placeholder="These two lines show that..." oninput="autoSave(this,'dot-pt2');" style="min-height:70px;margin-top:8px;"></textarea>
-        <div class="journal-label">📓 <span class="saved-dot" id="dot-pt2"></span></div></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p></div>
       </div>
 
       <div class="swyk" style="margin-top:18px;margin-bottom:12px;">
@@ -1325,44 +1461,49 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="rwm-sentence">They looked very much like a family. They felt like a family. They were a family. <span style="font-size:13px;color:#5A6B8C;">(Chapter 18)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
       <div class="rwm-step-text">This is the last line of the whole novel. What has the story been building toward?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" data-label="Read Like a Writer: As a Reader" placeholder="I notice..." oninput="autoSave(this,'dot-journal-rwm-reader');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-reader"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
       <div class="rwm-step-text">On your own this time. How does this ending connect the adventure, the characters and the theme? Think about the three sentences, and the one word that changes from the first to the last.</div>
-      <textarea class="journal-box" id="journal-rwm-writer" data-label="Read Like a Writer: As a Writer" placeholder="The writer..." oninput="autoSave(this,'dot-journal-rwm-writer');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-writer"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Write 2&ndash;3 sentences: explain how this ending connects adventure, character and theme, then write one ending sentence for your own story that uses the same move.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" data-label="Read Like a Writer: Try It" placeholder="My sentences..." oninput="autoSave(this,'dot-journal-rwm-mimic');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-mimic"></span></div>
+<div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div>
     </div>
   </div>
 
 <div class="tab-next-wrap"><p class="tab-transition-voice">🏆 Unit complete! Submit your final published work.</p>
   <button class="tab-next-btn" onclick="markDone('reading');switchTab('assignment')">Continue to 📬 Publish →</button></div>
-</div><div class="tab-panel" id="tab-assignment"><div class="activity bl-gold" data-std="ELA.5.C.1.2 ELA.5.C.1.5" data-std-id="30.4-11" style="margin-bottom:20px;">
-  <div class="activity-head" style="background:#FFF8E8;border-bottom:1.5px solid #E2E8F4;">
-    <div class="activity-num" style="background:#F9A825;color:#0E1C42;">✍️</div>
-    <div style="flex:1;"><div class="activity-title">Writer&rsquo;s Workshop &middot; Week 30 &middot; PUBLISHED ✓</div>
-    <div class="activity-sub">You did it — your adventure is complete.</div></div>
-  </div>
-  <div class="activity-body">
-    <div class="workshop-progress">
-      <span class="wp-step done">✓ Plan</span><span class="wp-step done">✓ Draft</span>
-      <span class="wp-step done">✓ Build Middle</span><span class="wp-step done">✓ Literary Response</span>
-      <span class="wp-step done">✓ Revise</span><span class="wp-step done">✓ Publish</span>
+</div><div class="tab-panel" id="tab-assignment">  <div class="activity bl-sage" data-std="ELA.5.C.1.2 ELA.5.C.1.5" data-std-id="30.4-11" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">The ending of your adventure story</div></div></div>
+    <div class="activity-body">
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>publish your adventure story</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">When my grandmother finished a quilt, she signed the back. Her stitches were tiny, and most people never saw them. She put her name, and the year, and sometimes a few words, like, I ran out of blue. That was my favorite part. You can sign the back of your story today, too.</p></div>
+        <p class="g5w-arc-k">Your adventure story: publish it</p><ol class="g5w-arc"><li class="done">Plan the ending</li><li class="done">Write it</li><li class="done">Put it together</li><li class="now">Publish it</li></ol>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Alex signs the back</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which note is worth signing?</h3>
+      <p class="g5w-ww-say">Leo’s writer wants to add one line at the end.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: publish it</h3>
+      <p class="g5w-ww-say">Your whole story is already in the box.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Read your story out loud, from the title to the last line. Fix any mistakes that you hear. If you’d like to, add a <strong>note to your reader</strong> at the very end.</p>
+        <div class="textbox-prompt" style="background:#FFF8E8;color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">Before you turn it in, check: <strong>names</strong> · <strong>capital letters</strong> · <strong>the marks around talking</strong> · <strong>end marks</strong>.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My published story" rows="8" placeholder="If your story didn’t show up, paste it here, with its title at the top.
+
+Note to my reader:" oninput="autoSave(this,'dot-writing');gatherAnswers();updateProgress();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
-    <div class="callout callout-info"><span class="callout-icon">&#128204;</span><p><strong>Today&rsquo;s step: Submit.</strong> Read your whole story out loud one last time, ending and all. Then put the final version in the box below with its title.</p></div>
-    <div class="callout callout-think"><span class="callout-icon">🏆</span>
-      <p><strong>Your adventure is published.</strong> Put it in the box below. It goes to your teacher when you copy your work into Canvas. If you have any final words to share — about the story, or about this unit — write them below the story.</p>
-    </div>
-    <div class="textbox-prompt">Paste or type your final published adventure here. Include the title. Add a note to your reader if you like.</div>
-    <textarea class="journal-box" id="journal-writing" data-label="PUBLISHED ADVENTURE — final version submitted" placeholder="Title: ___&#10;&#10;[Your final adventure]&#10;&#10;---&#10;Note to reader (optional): ..." style="min-height:220px;" oninput="autoSave(this,'dot-writing');"></textarea>
-    <div class="journal-label">📓 <span class="saved-dot" id="dot-writing"></span></div>
-  </div>
-</div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered the Read Like a Writer box on the Reading tab.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three synthesis questions — including my final reflection.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Vocabulary Choice Board Show What You Know (I wrote which option at the top).</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I submitted my final published adventure story.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">🎉 I finished By the Great Horn Spoon! — six weeks, 18 chapters, and a long voyage home.</div></div></div></div></div><div class="gathered-card">
+  </div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three synthesis questions — including my final reflection.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Vocabulary Choice Board Show What You Know (I wrote which option at the top).</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I submitted my final published adventure story.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">🎉 I finished By the Great Horn Spoon! — six weeks, 18 chapters, and a long voyage home.</div></div></div></div></div><div class="gathered-card">
   <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
   <div class="gathered-body">
     <p class="gathered-intro">Everything you typed is collected here.</p>
@@ -2148,6 +2289,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-30-4-btghs-synthesis.html", "lesson": "30.4", "week": 30, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.2", "ELA.5.R.1.4", "ELA.5.R.3.2", "ELA.5.V.1.2", "ELA.5.V.1.3"], "lesson_tags": {"FL": ["ELA.5.R.1.2", "ELA.5.C.3.1", "ELA.5.R.3.2", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(8)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(D)", "110.7(b)(9)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.RC.9.RL", "5.W.8.P", "5.RC.3.RF", "5.RC.13.RL", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S", "5.W.7.P"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.2.B.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.C", "5.W.1.C"], "AL": ["23", "39", "40", "23b", "R5", "12e", "1", "R2", "34", "R4"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.CS.5", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "30.4-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "30.4-02", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "30.4-03", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.2", "ELA.5.R.3.2"], "TX": ["110.7(b)(8)(A)", "110.7(b)(7)(D)"], "AR": ["5.RC.9.RL", "5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23", "23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "30.4-04", "title": "Poetry Corner", "FL": ["ELA.5.R.1.4"], "TX": ["110.7(b)(9)(B)", "110.7(b)(10)(D)"], "AR": ["5.RC.13.RL"], "MO": ["5.R.2.B.a"], "AL": ["R5"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "30.4-05", "title": "🔬 Morphology: Unit Root Review — Explain", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "30.4-06", "title": "📚 Vocabulary Show What You Know: Choice Board", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "30.4-07", "title": "✏️ Grammar: Editing — Explain One Rule", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "30.4-08", "title": "🔠 Spelling: Editing — Explain Why It Matters", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "30.4-09", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "30.4-10", "title": "Unit Synthesis: The Full Arc", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "30.4-11", "title": "Writer’s Workshop · Week 30 · PUBLISHED ✓", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-30-4-btghs-synthesis.html", "lesson": "30.4", "week": 30, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.2", "ELA.5.R.1.4", "ELA.5.R.3.2", "ELA.5.V.1.2", "ELA.5.V.1.3"], "lesson_tags": {"FL": ["ELA.5.R.1.2", "ELA.5.C.3.1", "ELA.5.R.3.2", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(8)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(D)", "110.7(b)(9)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.RC.9.RL", "5.W.8.P", "5.RC.3.RF", "5.RC.13.RL", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S", "5.W.7.P"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.2.B.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.C", "5.W.1.C"], "AL": ["23", "39", "40", "23b", "R5", "12e", "1", "R2", "34", "R4"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.CS.5", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "30.4-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "30.4-02", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "30.4-03", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.2", "ELA.5.R.3.2"], "TX": ["110.7(b)(8)(A)", "110.7(b)(7)(D)"], "AR": ["5.RC.9.RL", "5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23", "23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "30.4-04", "title": "Poetry Corner", "FL": ["ELA.5.R.1.4"], "TX": ["110.7(b)(9)(B)", "110.7(b)(10)(D)"], "AR": ["5.RC.13.RL"], "MO": ["5.R.2.B.a"], "AL": ["R5"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "30.4-05", "title": "🔬 Morphology: Unit Root Review — Explain", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "30.4-06", "title": "📚 Vocabulary Show What You Know: Choice Board", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "30.4-07", "title": "✏️ Grammar: Editing — Explain One Rule", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "30.4-08", "title": "🔠 Spelling: Editing — Explain Why It Matters", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "30.4-09", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "30.4-10", "title": "Unit Synthesis: The Full Arc", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "30.4-11", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}]}</script>
 </body>
 </html>

@@ -118,13 +118,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read today's step.",
-    "Write your conclusion paragraph in the box.",
-    "Use the frames if you get stuck."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your ending in the box, with at least 5 sentences.",
+    "Tap the three check lines."
    ],
-   "why": "A strong ending ties together what happened, who your hero became and what the story means."
+   "why": "Readers remember what they saw longer than what they were told."
   }
  ],
  "glossary": [
@@ -282,5 +284,141 @@
   "date": "1849",
   "license": "Public domain (via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Bruff%27s_Mountain_Camp_in_California,_1849.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex looks up",
+   "doc": "At last, the fog went away and there was the arch. Maya was so happy. She learned that being right isn’t enough. The end.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I used all three notes. It’s kind of short for a whole ending."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’ve waited so long to see this. Can I see it?",
+     "find": "there was the arch"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s really tall. It’s so blue that it looks like there’s a light inside.",
+     "find": "At last, the fog went away and there was the arch.",
+     "text": "At last, the fog tore open. The arch rose straight up out of the water, so blue that it seemed to have a light inside."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Oh, wow. You told me this next part. What does she do that I can see?",
+     "find": "Maya was so happy. She learned that being right isn’t enough."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She lifts up the camera, and then she puts it down.",
+     "find": "Maya was so happy. She learned that being right isn’t enough. The end.",
+     "text": "Maya lifted her camera. Then, slowly, she put it down."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And she asks him. She’s never asked before she did something.",
+     "text": "\n“If we tell them,” she said, “what will happen to it?”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And what does Dr. Fenn do? He’s been waiting for somebody to ask that."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He takes out his photo. The one he turned around.",
+     "text": "\nDr. Fenn took an old photo out of his coat. Two people were standing under the arch, and one of them was Maya’s mother. “She asked me the same thing,” he said."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You kept that photo hidden since week 25. I need a minute."
+    }
+   ],
+   "end": "Now it’s your turn. Use your three notes, and let us see it happen.",
+   "ask": {
+    "who": "writer",
+    "q": "What will we see your hero do?",
+    "opts": [
+     {
+      "t": "Something my hero couldn’t do before",
+      "reply": "Good. Put it near the end, and don’t explain it."
+     },
+     {
+      "t": "Go home",
+      "reply": "Good. What looks different now, even though it’s all the same?"
+     },
+     {
+      "t": "Give something away",
+      "reply": "Good. How much did your hero want it at the beginning?"
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Look at your first scene. What if something from it happened again, in a new way?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which ending shows us?",
+    "opts": [
+     {
+      "t": "Leo set out two cups. Then he thought about the guard, and he set out a third.",
+      "ok": true,
+      "why": "He used to do everything alone. Now he saves a place for somebody."
+     },
+     {
+      "t": "Leo learned that friends are important.",
+      "ok": false,
+      "why": "That’s true, and you told me. What could he do instead?"
+     },
+     {
+      "t": "Then they had dinner, and it was good.",
+      "ok": false,
+      "why": "I like dinner. What’s different about Leo at this table?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My ending: first draft",
+   "items": [
+    "The big problem is over.",
+    "You can see how my hero changed.",
+    "I didn’t explain what it means. I showed it."
+   ],
+   "next": "Next time, you’ll put your whole story together.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "30.1",
+    "title": "My ending plan"
+   },
+   {
+    "lid": "27.4",
+    "title": "My finished middle"
+   }
+  ]
  }
 }

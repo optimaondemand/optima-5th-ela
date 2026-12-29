@@ -577,13 +577,15 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read today's step.",
-    "Copy one paragraph from your adventure draft into the box.",
-    "List three spots to change: voice, dialogue, description."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Put one paragraph in the box, and list three spots to change.",
+    "Tap the three check lines."
    ],
-   "why": "Voice, dialogue and description are what make an adventure sound like nobody else's."
+   "why": "It’s easier to make a story stronger when you work on one small part."
   }
  ],
  "glossary": [
@@ -818,6 +820,138 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   "date": "1850s",
   "license": "Public domain (via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Charles_Christian_Nahl,_Bergbau_mit_dem_Langen_Tom.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex picks one drawer",
+   "doc": "My paragraph: Maya went to the kitchen. “I am sorry about the crackers,” she said. “I am very angry,” said the cook. Something was cooking. He gave her a pot.\n\n1. Voice: it’s bad\n2. Dialogue:\n3. Description:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I picked the part where Maya says she’s sorry to the cook. It was more fun in my head."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s how you know it’s the right one. What’s bad about it?",
+     "find": "it’s bad"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It doesn’t sound like Maya. She acts first. She wouldn’t just go to the kitchen.",
+     "find": "it’s bad",
+     "text": "“Maya went to the kitchen” could be anybody."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. You said which words. Now, listen to the cook. Would he say this?",
+     "find": "“I am very angry,”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "No! He’d be too angry to say it.",
+     "find": "2. Dialogue:",
+     "text": " The cook shouldn’t say that he’s angry. He should sound angry."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can’t wait to hear him. One more. What’s cooking?",
+     "find": "Something was cooking."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I don’t know. I should decide.",
+     "find": "3. Description:",
+     "text": " What’s on the stove? What does it smell like?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You didn’t fix a thing, and I can already see how much better it’ll be."
+    }
+   ],
+   "end": "Now it’s your turn. Choose one paragraph, and look closely.",
+   "ask": {
+    "who": "writer",
+    "q": "Which paragraph will you choose?",
+    "opts": [
+     {
+      "t": "The one where people talk",
+      "reply": "Good. Cover up the names. Can you tell who’s talking?"
+     },
+     {
+      "t": "The scariest part",
+      "reply": "Good. Is there a short sentence in there? Is there a sound?"
+     },
+     {
+      "t": "The one I like the least",
+      "reply": "Good choice. It has the most room to grow."
+     },
+     {
+      "t": "They’re all fine",
+      "reply": "Then pick the one that matters most. That’s where readers will be looking."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which note tells him what to work on?",
+    "opts": [
+     {
+      "t": "This part is boring.",
+      "ok": false,
+      "why": "Poor Leo! Which words? What should he do about it?"
+     },
+     {
+      "t": "The guard says “I am sad,” and a guard wouldn’t say that.",
+      "ok": true,
+      "why": "It points at the exact words, and it says why."
+     },
+     {
+      "t": "Great job!",
+      "ok": false,
+      "why": "That’s nice to hear, and it doesn’t tell him where to look. What could be stronger?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My revision plan",
+   "items": [
+    "I chose one paragraph.",
+    "I found three spots, and I named the exact words.",
+    "I said why each one needs work."
+   ],
+   "next": "Next time, you’ll fix the talking first.",
+   "min": 45
+  },
+  "carry": [
+   {
+    "lid": "26.4",
+    "title": "My finished scene"
+   },
+   {
+    "lid": "27.4",
+    "title": "My finished middle"
+   }
+  ]
  }
 }</script>
 </head>
@@ -1394,11 +1528,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
       <div class="reading-guide"><div class="reading-guide-label">📌 Reading Focus</div><p>Chapter 13 settles Jack and Praiseworthy into the diggings: flea traps, coyote holes and prices that are hard to believe. Then comes an auction. Watch how Fleischman uses a misunderstanding for comedy and as a test of character. <strong>Watch what each character does when a small mistake costs real gold.</strong></p></div>
       <div class="pause-columns">
         <div><div class="socratic-box"><div class="socratic-label">⏸️ Pause &amp; Think 1</div><p class="socratic-q">The narrator says Praiseworthy began to &ldquo;enjoy his notoriety.&rdquo; What does this mean — and why might someone enjoy being famous for punching a road agent?</p></div>
-        <textarea class="journal-box standalone" id="pt1" placeholder="..." oninput="autoSave(this,'dot-pt1');" style="min-height:60px;margin-top:8px;"></textarea>
-        <div class="journal-label">📓 <span class="saved-dot" id="dot-pt1"></span></div></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p></div>
         <div><div class="socratic-box"><div class="socratic-label">⏸️ Pause &amp; Think 2</div><p class="socratic-q">The Cheap John auctioneer misunderstands Jack&rsquo;s &ldquo;ate&rdquo; as &ldquo;eight.&rdquo; Pitch-pine Billy tells Jack to pay up rather than break his word. What does this rule of the diggings reveal about the culture of the gold camps?</p></div>
-        <textarea class="journal-box standalone" id="pt2" placeholder="..." oninput="autoSave(this,'dot-pt2');" style="min-height:60px;margin-top:8px;"></textarea>
-        <div class="journal-label">📓 <span class="saved-dot" id="dot-pt2"></span></div></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p></div>
       </div>
       <div class="swyk" style="margin-top:18px;margin-bottom:12px;">
         <div class="swyk-label">📖 Reading Question 1</div><div class="swyk-prompt">At the auction, Jack answers a friend with the word &ldquo;ate,&rdquo; and the auctioneer hears &ldquo;eight.&rdquo; He has to cut into his hard-won nugget to pay. What does his decision to keep his word, even when it hurts, reveal about how Jack has changed since Boston?</div>
@@ -1423,50 +1555,51 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="rwm-sentence">The truth of the matter was that Praiseworthy himself began to enjoy his notoriety. <span style="font-size:13px;color:#5A6B8C;">(Chapter 13)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
       <div class="rwm-step-text">Who seems to be telling you this, and how does the teller feel about Praiseworthy?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" data-label="Read Like a Writer: As a Reader" placeholder="I notice..." oninput="autoSave(this,'dot-journal-rwm-reader');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-reader"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
       <div class="rwm-step-text">This is <strong>voice</strong>. The narrator sounds like a storyteller letting you in on a secret: <em>The truth of the matter was&hellip;</em> He could have written &ldquo;Praiseworthy liked being famous.&rdquo; Instead he uses a big word, <em>notoriety</em>, with a wink. Fancy words used for fun are part of Fleischman&rsquo;s voice.</div>
-      <textarea class="journal-box" id="journal-rwm-writer" data-label="Read Like a Writer: As a Writer" placeholder="The writer..." oninput="autoSave(this,'dot-journal-rwm-writer');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-writer"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Find one sentence in your adventure draft that sounds flat. Rewrite it so it sounds like a storyteller is telling it. You can use it in your Workshop plan.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" data-label="Read Like a Writer: Try It" placeholder="My sentences..." oninput="autoSave(this,'dot-journal-rwm-mimic');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-mimic"></span></div>
+<div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div>
     </div>
   </div>
 
 <div class="tab-next-wrap"><p class="tab-transition-voice">Reading done. Revise your adventure.</p>
   <button class="tab-next-btn" onclick="markDone('reading');switchTab('assignment')">Continue to 📬 Assignment →</button></div>
-</div><div class="tab-panel" id="tab-assignment"><div class="activity bl-gold" data-std="ELA.5.C.1.2 ELA.5.C.1.5 ELA.K12.EE.6.1" data-std-id="29.1-10" style="margin-bottom:20px;">
-  <div class="activity-head" style="background:#FFF8E8;border-bottom:1.5px solid #E2E8F4;">
-    <div class="activity-num" style="background:#F9A825;color:#0E1C42;">✍️</div>
-    <div style="flex:1;"><div class="activity-title">Writer&rsquo;s Workshop &middot; Week 29 &middot; REVISE &middot; Plan</div>
-    <div class="activity-sub">Revise for voice — find where your hero sounds like you instead of them</div></div>
-  </div>
-  <div class="activity-body">
-    <div class="workshop-progress">
-      <span class="wp-step done">✓ Plan</span><span class="wp-step done">✓ Draft</span>
-      <span class="wp-step done">✓ Build Middle</span><span class="wp-step done">✓ Literary Response</span>
-      <span class="wp-step active">⭐ Revise</span>
+</div><div class="tab-panel" id="tab-assignment">  <div class="activity bl-sage" data-std="ELA.5.C.1.2 ELA.5.C.1.5 ELA.K12.EE.6.1" data-std-id="29.1-10" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">Make one part of your story stronger</div></div></div>
+    <div class="activity-body">
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>choose one paragraph, and find three spots to make stronger</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">I tried to clean my whole house in one day. I started in every room, and by dinner, there were more things on the floor than before. So now I pick one drawer. That’s your job today. Pick one drawer. You don’t have to clean it yet. Just open it up and see what’s in there.</p></div>
+        <p class="g5w-arc-k">Your adventure story: make it stronger</p><ol class="g5w-arc"><li class="now">Pick three spots</li><li>Fix the talking</li><li>Five checks</li><li>Finish it</li></ol>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Alex picks one drawer</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which note will help you?</h3>
+      <p class="g5w-ww-say">Leo’s friend wrote notes about his story.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: make your plan</h3>
+      <p class="g5w-ww-say">Here’s your story so far. Read it before you choose.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Choose <strong>one paragraph</strong>, and put it in the box. Under it, list <strong>three spots to change</strong>: one place where the voice is flat, one line of talking, and one detail that isn’t clear.</p>
+        <div class="textbox-prompt" style="background:#FFF8E8;color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">Don’t fix anything yet. Point to the exact words, and tell what’s wrong with them.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My revision plan" rows="8" placeholder="My paragraph:
+
+1. Voice:
+2. Dialogue:
+3. Description:" oninput="autoSave(this,'dot-writing');gatherAnswers();updateProgress();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
-    <div class="callout callout-info" style="margin-top:10px;"><span class="callout-icon">&#128204;</span><p><strong>Today&rsquo;s step: Plan.</strong> Don&rsquo;t rewrite yet. Pick one paragraph from your adventure draft and copy it into the box. Under it, list three spots to change: one place where the voice sounds flat, one line of dialogue, and one vague detail.</p></div>
-    <div class="callout callout-think"><span class="callout-icon">💡</span>
-      <p><strong>This week: revise for voice, dialogue, and description.</strong> Pull out your adventure draft. This week you improve three things: (1) the <em>voice</em> — does your hero sound like themselves? (2) the <em>dialogue</em> — does it sound like real people talking? (3) the <em>description</em> — do you have specific, concrete details rather than vague ones?</p>
-    </div>
-    <div class="key-concept"><div class="key-concept-label">📋 Fleischman&rsquo;s Voice Secrets</div>
-      <p><strong>1. Specific nouns over general ones.</strong> Not &ldquo;a hat&rdquo; — a &ldquo;jipijapa hat.&rdquo; Not &ldquo;a tool&rdquo; but a horn spoon.</p>
-      <p><strong>2. Dialogue that sounds like the character, not the author.</strong> Mountain Jim doesn&rsquo;t say &ldquo;I am very upset.&rdquo; He says &ldquo;Billy-be-hanged!&rdquo;</p>
-      <p><strong>3. Short sentences for impact.</strong> &ldquo;Jack forced it down.&rdquo; Then the longer thought.</p>
-      <p><strong>4. The unexpected detail.</strong> A miner swallows his tobacco cud. The Peruvian cats have Peruvian kittens. The surprising, specific, true-seeming detail.</p>
-    </div>
-    <div class="textbox-prompt">Plan: copy the paragraph you will revise, then list your three spots to change (voice, dialogue, description).</div>
-    <textarea class="journal-box" id="journal-writing" data-label="Writer&#x27;s Workshop: Week 29 REVISE — one paragraph revised for voice/dialogue/description (original + revised)" placeholder="MY PARAGRAPH:&#10;[paste the paragraph here]&#10;&#10;THREE SPOTS TO CHANGE:&#10;1. Voice:&#10;2. Dialogue:&#10;3. Description:" oninput="autoSave(this,&#x27;dot-writing&#x27;);"></textarea>
-    <div class="journal-label">📓 <span class="saved-dot" id="dot-writing"></span></div>
-  </div>
-</div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered the Read Like a Writer box on the Reading tab.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three reading questions about Chapter 13.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Morphology Show What You Know: three sentences using –ous, –ive, and –ity words.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I revised one paragraph from my adventure draft for voice.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Daily Oral Language fix in my reading journal.</div></div></div></div></div><div class="gathered-card">
+  </div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three reading questions about Chapter 13.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Morphology Show What You Know: three sentences using –ous, –ive, and –ity words.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I chose one paragraph and listed three spots to change.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Daily Oral Language fix in my reading journal.</div></div></div></div></div><div class="gathered-card">
   <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
   <div class="gathered-body">
     <p class="gathered-intro">Everything you typed is collected here.</p>
@@ -2252,6 +2385,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-29-1-btghs-ch13.html", "lesson": "29.1", "week": 29, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.3", "ELA.5.R.1.4", "ELA.5.R.3.1", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.6.1"], "lesson_tags": {"FL": ["ELA.5.R.1.3", "ELA.5.C.3.1", "ELA.5.R.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.K12.EE.6.1"], "TX": ["110.7(b)(10)(E)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)", "110.7(b)(11)(C)", "110.7(b)(11)(A)"], "AR": ["5.RC.12.RL", "5.W.8.P", "5.V.6", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S", "5.W.7.P"], "MO": ["5.R.2.A.c", "5.L.1.A", "5.L.1.B", "5.R.2.C.c", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.C", "5.W.1.C", "5.W.1.B.e"], "AL": ["19", "39", "40", "12a", "12e", "1", "R2", "34", "R4", "R6"], "TN": ["5.RL.CS.6", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.CS.4", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3", "5.W.PDW.5", "5.W.PDW.4"], "PR": "pending"}, "blocks": [{"id": "29.1-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "29.1-02", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "29.1-03", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "29.1-04", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.3", "ELA.5.R.3.1"], "TX": ["110.7(b)(10)(E)", "110.7(b)(10)(D)"], "AR": ["5.RC.12.RL", "5.V.6"], "MO": ["5.R.2.A.c", "5.R.2.C.c"], "AL": ["19", "12a"], "TN": ["5.RL.CS.6", "5.RL.CS.4"], "PR": "pending"}, {"id": "29.1-05", "title": "🔬 Morphology: Suffixes –ous, –ive, –ity — Define", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "29.1-06", "title": "📚 Vocabulary: Decode & Discover", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "29.1-07", "title": "✏️ Grammar: Sentence Variety for Style — Define", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "29.1-08", "title": "🔠 Spelling: Word Families — Define", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "29.1-09", "title": "Read: Chapter 13 — “A Bushel of Neckties”", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "29.1-10", "title": "Writer’s Workshop · Week 29 · REVISE · Plan", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.K12.EE.6.1"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)", "110.7(b)(11)(A)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C", "5.W.1.B.e"], "AL": ["34", "R4", "R6"], "TN": ["5.W.TTP.3", "5.W.PDW.5", "5.W.PDW.4"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-29-1-btghs-ch13.html", "lesson": "29.1", "week": 29, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.3", "ELA.5.R.1.4", "ELA.5.R.3.1", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.6.1"], "lesson_tags": {"FL": ["ELA.5.R.1.3", "ELA.5.C.3.1", "ELA.5.R.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.K12.EE.6.1"], "TX": ["110.7(b)(10)(E)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)", "110.7(b)(11)(C)", "110.7(b)(11)(A)"], "AR": ["5.RC.12.RL", "5.W.8.P", "5.V.6", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S", "5.W.7.P"], "MO": ["5.R.2.A.c", "5.L.1.A", "5.L.1.B", "5.R.2.C.c", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.C", "5.W.1.C", "5.W.1.B.e"], "AL": ["19", "39", "40", "12a", "12e", "1", "R2", "34", "R4", "R6"], "TN": ["5.RL.CS.6", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.CS.4", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3", "5.W.PDW.5", "5.W.PDW.4"], "PR": "pending"}, "blocks": [{"id": "29.1-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "29.1-02", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "29.1-03", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "29.1-04", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.3", "ELA.5.R.3.1"], "TX": ["110.7(b)(10)(E)", "110.7(b)(10)(D)"], "AR": ["5.RC.12.RL", "5.V.6"], "MO": ["5.R.2.A.c", "5.R.2.C.c"], "AL": ["19", "12a"], "TN": ["5.RL.CS.6", "5.RL.CS.4"], "PR": "pending"}, {"id": "29.1-05", "title": "🔬 Morphology: Suffixes –ous, –ive, –ity — Define", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "29.1-06", "title": "📚 Vocabulary: Decode & Discover", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "29.1-07", "title": "✏️ Grammar: Sentence Variety for Style — Define", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "29.1-08", "title": "🔠 Spelling: Word Families — Define", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "29.1-09", "title": "Read: Chapter 13 — “A Bushel of Neckties”", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "29.1-10", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.K12.EE.6.1"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)", "110.7(b)(11)(A)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C", "5.W.1.B.e"], "AL": ["34", "R4", "R6"], "TN": ["5.W.TTP.3", "5.W.PDW.5", "5.W.PDW.4"], "PR": "pending"}]}</script>
 </body>
 </html>

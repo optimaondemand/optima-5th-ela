@@ -587,13 +587,15 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
    "why": "A real voice from the time shows what one real person saw, which a novel cannot."
   },
   {
-   "match": "Comparison Project",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read the five-paragraph plan.",
-    "Write paragraph 1 and paragraph 2 in the box.",
-    "Use your claim and categories from Day 1."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your first two paragraphs in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Starting with the opening and one category gets the hardest part done."
+   "why": "When both books are in the same paragraph, readers can see the difference for themselves."
   }
  ],
  "glossary": [
@@ -770,6 +772,133 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   "date": "engraved 1770 (the landing of 1768)",
   "license": "Public domain (Boston Public Library via DPLA and Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Town_of_Boston_in_New_England_and_British_ships_of_war_landing_their_troops,_1768_-_DPLA_-_4ed4e8f50042094f750ac013412bb26d.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex keeps them side by side",
+   "doc": "This essay is about two stories.\n\nThe boy tricks the whole village. He yells “Wolf!” and laughs. He does it again. The lion catches a mouse.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’ve got my first two paragraphs. The first one’s kind of short."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It is. Why would somebody want to read it? Give us something to wonder about.",
+     "find": "This essay is about two stories."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Like, who would come if you called for help?",
+     "find": "This essay is about two stories.",
+     "text": "If you called for help, who would come? In “The Boy Who Cried Wolf” and “The Lion and the Mouse,” the answer depends on what you did before you needed it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’m thinking about who’d come for me! Now, this is all about the boy. How long do I have to wait for the lion?",
+     "find": "The boy tricks the whole village. He yells “Wolf!” and laughs. He does it again."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I should put them in the same sentence.",
+     "find": "The boy tricks the whole village. He yells “Wolf!” and laughs. He does it again. The lion catches a mouse.",
+     "text": "The two stories start with a choice. The boy tricks the whole village for fun, while the lion lets a tiny mouse go free."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "They’re side by side. What does that difference show us?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He wastes everybody’s help. The lion doesn’t even think the mouse can help him.",
+     "text": " The boy thinks only about his joke. In contrast, the lion is kind, even though he doesn’t expect to get anything back."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You told me why it matters. That’s the sentence that most people forget.",
+     "find": "even though he doesn’t expect to get anything back"
+    }
+   ],
+   "end": "Now it’s your turn. Keep both books in the same paragraph.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you open your essay?",
+    "opts": [
+     {
+      "t": "With a question",
+      "reply": "Good. Ask one that isn’t easy to answer."
+     },
+     {
+      "t": "With a moment from one of the books",
+      "reply": "Good. Keep it short, and then bring in the other book."
+     },
+     {
+      "t": "With something true about people",
+      "reply": "Good. Then show how both books prove it."
+     },
+     {
+      "t": "With “This essay is about”",
+      "reply": "You can skip that part. Say your second sentence first."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence would you use?",
+    "opts": [
+     {
+      "t": "The pig is in one story. The tortoise is in another story.",
+      "ok": false,
+      "why": "We know. What do they both do when nobody’s watching?"
+     },
+     {
+      "t": "The pig keeps building while his brothers play, and the tortoise keeps walking while the hare sleeps.",
+      "ok": true,
+      "why": "It’s one idea, with both stories in it. I never had to wait."
+     },
+     {
+      "t": "The pig builds with bricks, which are heavy, and he works for a long time.",
+      "ok": false,
+      "why": "I like this pig. Where’s the tortoise?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My comparison: paragraphs 1 and 2",
+   "items": [
+    "My opening has both titles and my claim.",
+    "Both books are in paragraph 2.",
+    "I told what the difference shows."
+   ],
+   "next": "Next time, you’ll finish the essay and check it.",
+   "min": 90
+  },
+  "carry": [
+   {
+    "lid": "31.1",
+    "title": "My comparison plan"
+   }
+  ]
  }
 }</script>
 </head>
@@ -1351,45 +1480,51 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="rwm-sentence"><strong>Who teaches them:</strong> Johnny Tremain learns from Rab and the Boston Observers, while Nat Bowditch teaches himself from books, one page at a time. <span style="font-size:13px;color:#5A6B8C;font-style:normal;">(model written by Optima from <em>Johnny Tremain</em> and <em>Carry On, Mr. Bowditch</em>)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
       <div class="rwm-step-text">What is the category? Which word joins the two books?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" data-label="Read Like a Writer: As a Reader" placeholder="I notice..." oninput="autoSave(this,'dot-journal-rwm-reader');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-reader"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
       <div class="rwm-step-text">The category comes first, then both books, joined by one word (<em>while</em>). That order tells the reader what to look for before the details arrive.</div>
-      <textarea class="journal-box" id="journal-rwm-writer" data-label="Read Like a Writer: As a Writer" placeholder="The writer..." oninput="autoSave(this,'dot-journal-rwm-writer');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-writer"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Write one sentence for each of your two categories. Use a frame for each one.</div>
       <div class="rwm-frame">In ___ [category], ___ [novel 1] ___; in contrast, ___ [novel 2] ___.<br>Both ___ and ___ ___ when it comes to ___ [category].</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" data-label="Read Like a Writer: Try It" placeholder="My sentences..." oninput="autoSave(this,'dot-journal-rwm-mimic');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-mimic"></span></div>
+<div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div>
     </div>
   </div>
 
 <div class="tab-next-wrap"><p class="tab-transition-voice">Sources gathered. Start your draft now.</p>
   <button class="tab-next-btn" onclick="markDone('reading');switchTab('assignment')">Continue to 📬 Assignment →</button></div>
-</div><div class="tab-panel" id="tab-assignment"><div class="activity bl-gold" data-std="ELA.5.C.1.3 ELA.5.C.1.5" data-std-id="31.2-10" style="margin-bottom:20px;">
-  <div class="activity-head" style="background:#FFF8E8;border-bottom:1.5px solid #E2E8F4;">
-    <div class="activity-num" style="background:#F9A825;color:#0E1C42;">✍️</div>
-    <div style="flex:1;"><div class="activity-title">Comparison Project &middot; Week 31 &middot; DRAFT</div><div class="activity-sub">Write your opening + body paragraphs</div></div>
-  </div>
-  <div class="activity-body">
-    <div class="workshop-progress">
-      <span class="wp-step done">✓ Plan</span><span class="wp-step active">⭐ Draft</span><span class="wp-step">Revise</span><span class="wp-step">Publish</span>
+</div><div class="tab-panel" id="tab-assignment">  <div class="activity bl-sage" data-std="ELA.5.C.1.3 ELA.5.C.1.5" data-std-id="31.2-10" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">Two of this year’s books, side by side</div></div></div>
+    <div class="activity-body">
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>write your opening and your first category</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">My friend tells stories about two trips at the same time. First, the beach was hot. And in the mountains, it snowed. Then at the beach, we lost our shoes. You’d think I’d get mixed up, but I don’t, because he only does one thing at a time. The weather in both places. Then the shoes.</p></div>
+        <p class="g5w-arc-k">A comparison essay</p><ol class="g5w-arc"><li class="done">Claim and plan</li><li class="now">Paragraphs 1 and 2</li><li>All five</li><li>Finish it</li></ol>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Alex keeps them side by side</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which one is side by side?</h3>
+      <p class="g5w-ww-say">The category is what they do when no one’s watching.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: write two paragraphs</h3>
+      <p class="g5w-ww-say">Your plan is right here.</p>
+      <div class="key-concept" style="background:#FFF8E8;border-color:#E9D8A6;margin:10px 0;"><div class="key-concept-label">Your essay has five paragraphs</div><p style="color:#0E1C42;font-size:17px;margin:0;">Today, you’ll write the first two.</p><ol style="margin:4px 0 4px 22px;padding:0;color:#0E1C42;font-size:17px;line-height:1.6;"><li style="margin:0 0 8px;"><strong>Opening:</strong> something to wonder about, both titles, and your claim.</li><li style="margin:0 0 8px;"><strong>Category 1:</strong> both books side by side, and what the difference shows.</li><li style="margin:0 0 8px;"><strong>Category 2:</strong> the same, for your second category.</li><li style="margin:0 0 8px;"><strong>A real voice:</strong> your primary source, and how it fits your books.</li><li style="margin:0 0 8px;"><strong>Closing:</strong> what the two books say together, and why it matters.</li></ol></div>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Write <strong>paragraph 1</strong>, your opening, and <strong>paragraph 2</strong>, your first category. Put both books in paragraph 2, with evidence from each one, and tell what the difference shows.</p>
+        <div class="textbox-prompt" style="background:#FFF8E8;color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">Words for putting books side by side: both · while · in contrast · on the other hand · similarly.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My comparison: paragraphs 1 and 2" rows="8" placeholder="Paragraph 1 (opening):
+
+Paragraph 2 (category 1):" oninput="autoSave(this,'dot-writing');gatherAnswers();updateProgress();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
-    <div class="key-concept"><div class="key-concept-label">📋 Your Essay Structure &mdash; five paragraphs, organized by category</div>
-      <p><strong>1. Opening:</strong> a hook, both novels named, and your comparison claim from Day 1.</p>
-      <p><strong>2. Category 1:</strong> name the category, then both novels side by side, with one piece of evidence from each and what the difference shows.</p>
-      <p><strong>3. Category 2:</strong> the same, for your second category.</p>
-      <p><strong>4. A real voice:</strong> your primary source, and how it fits or complicates your novels.</p>
-      <p><strong>5. Closing:</strong> what the two novels say together, and why it matters.</p>
-    </div>
-    <div class="textbox-prompt">Draft paragraph 1 (your opening) and paragraph 2 (Category 1) today. Use your comparison claim and categories from Day 1.</div>
-    <textarea class="journal-box" id="journal-writing" data-label="Comparison Project DRAFT: Opening + Category 1 paragraph" placeholder="[1. Opening: hook. Both novels named. Comparison claim.]&#10;&#10;[2. Category 1: name the category. Novel 1 evidence. Novel 2 evidence. What the difference shows.]" style="min-height:200px;" oninput="autoSave(this,'dot-writing');"></textarea>
-    <div class="journal-label">📓 <span class="saved-dot" id="dot-writing"></span></div>
-  </div>
-</div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered the Read Like a Writer box.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three source questions, including the three-sentence argument.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Grammar Show What You Know: four labeled comparison sentences.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I drafted my opening and my Category 1 paragraph.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Daily Oral Language fix in my reading journal.</div></div></div></div></div><div class="gathered-card">
+  </div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three source questions, including the three-sentence argument.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Grammar Show What You Know: four labeled comparison sentences.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I drafted my opening and my Category 1 paragraph.</div></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Daily Oral Language fix in my reading journal.</div></div></div></div></div><div class="gathered-card">
   <div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
   <div class="gathered-body">
     <p class="gathered-intro">Everything you typed is collected here.</p>
@@ -2172,6 +2307,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-31-2-comparison-sources.html", "lesson": "31.2", "week": 31, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.R.2.4", "ELA.5.R.3.3", "ELA.5.V.1.2", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.3.3", "ELA.5.R.2.4", "ELA.5.C.3.1", "ELA.K12.EE.1.1", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.C.1.3", "ELA.5.C.1.5"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(C)", "110.7(b)(9)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(12)(C)", "110.7(b)(11)(C)"], "AR": ["5.RC.18.RI", "5.RC.14.RI", "5.W.8.P", "5.RC.2.RF", "5.RC.13.RL", "5.V.7", "5.FR.1.PD", "5.W.1.S", "5.W.7.P"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.R.2.B.a", "5.R.1.B.a", "5.RF.3.A.a", "5.W.2.A", "5.W.1.C"], "AL": ["26c", "26d", "39", "40", "23b", "R5", "12e", "1", "36", "R4"], "TN": ["5.RI.CS.6", "5.RI.IKI.8", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.1", "5.RI.KID.1", "5.RL.CS.5", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.W.TTP.1", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "31.2-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)"], "AR": ["5.RC.18.RI", "5.RC.14.RI"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f"], "AL": ["26c", "26d"], "TN": ["5.RI.CS.6", "5.RI.IKI.8"], "PR": "pending"}, {"id": "31.2-02", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "31.2-03", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)", "110.7(b)(7)(C)"], "AR": ["5.RC.18.RI", "5.RC.14.RI", "5.RC.2.RF"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.R.1.A.a"], "AL": ["26c", "26d", "23b"], "TN": ["5.RI.CS.6", "5.RI.IKI.8", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "31.2-04", "title": "Poetry Corner", "FL": ["ELA.5.R.1.4"], "TX": ["110.7(b)(9)(B)", "110.7(b)(10)(D)"], "AR": ["5.RC.13.RL"], "MO": ["5.R.2.B.a"], "AL": ["R5"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "31.2-05", "title": "✏️ Grammar: Comparison Sentences — Show What You Know", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "31.2-06", "title": "🔬 Morphology: Year-Long Review — Identify", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "31.2-07", "title": "🔠 Spelling: Cumulative Review — Identify Errors", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "31.2-08", "title": "What Good Readers Do", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)"], "AR": ["5.RC.18.RI", "5.RC.14.RI"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f"], "AL": ["26c", "26d"], "TN": ["5.RI.CS.6", "5.RI.IKI.8"], "PR": "pending"}, {"id": "31.2-09", "title": "Read: Three Real Primary Sources", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)"], "AR": ["5.RC.18.RI", "5.RC.14.RI"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f"], "AL": ["26c", "26d"], "TN": ["5.RI.CS.6", "5.RI.IKI.8"], "PR": "pending"}, {"id": "31.2-10", "title": "Comparison Project · Week 31 · DRAFT", "FL": ["ELA.5.C.1.3", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(C)", "110.7(b)(11)(C)"], "AR": ["5.W.1.S", "5.W.7.P"], "MO": ["5.W.2.A", "5.W.1.C"], "AL": ["36", "R4"], "TN": ["5.W.TTP.1", "5.W.PDW.5"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-31-2-comparison-sources.html", "lesson": "31.2", "week": 31, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.R.2.4", "ELA.5.R.3.3", "ELA.5.V.1.2", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.3.3", "ELA.5.R.2.4", "ELA.5.C.3.1", "ELA.K12.EE.1.1", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.C.1.3", "ELA.5.C.1.5"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(C)", "110.7(b)(9)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(12)(C)", "110.7(b)(11)(C)"], "AR": ["5.RC.18.RI", "5.RC.14.RI", "5.W.8.P", "5.RC.2.RF", "5.RC.13.RL", "5.V.7", "5.FR.1.PD", "5.W.1.S", "5.W.7.P"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.R.2.B.a", "5.R.1.B.a", "5.RF.3.A.a", "5.W.2.A", "5.W.1.C"], "AL": ["26c", "26d", "39", "40", "23b", "R5", "12e", "1", "36", "R4"], "TN": ["5.RI.CS.6", "5.RI.IKI.8", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.1", "5.RI.KID.1", "5.RL.CS.5", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.W.TTP.1", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "31.2-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)"], "AR": ["5.RC.18.RI", "5.RC.14.RI"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f"], "AL": ["26c", "26d"], "TN": ["5.RI.CS.6", "5.RI.IKI.8"], "PR": "pending"}, {"id": "31.2-02", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "31.2-03", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)", "110.7(b)(7)(C)"], "AR": ["5.RC.18.RI", "5.RC.14.RI", "5.RC.2.RF"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.R.1.A.a"], "AL": ["26c", "26d", "23b"], "TN": ["5.RI.CS.6", "5.RI.IKI.8", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "31.2-04", "title": "Poetry Corner", "FL": ["ELA.5.R.1.4"], "TX": ["110.7(b)(9)(B)", "110.7(b)(10)(D)"], "AR": ["5.RC.13.RL"], "MO": ["5.R.2.B.a"], "AL": ["R5"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "31.2-05", "title": "✏️ Grammar: Comparison Sentences — Show What You Know", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "31.2-06", "title": "🔬 Morphology: Year-Long Review — Identify", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "31.2-07", "title": "🔠 Spelling: Cumulative Review — Identify Errors", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "31.2-08", "title": "What Good Readers Do", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)"], "AR": ["5.RC.18.RI", "5.RC.14.RI"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f"], "AL": ["26c", "26d"], "TN": ["5.RI.CS.6", "5.RI.IKI.8"], "PR": "pending"}, {"id": "31.2-09", "title": "Read: Three Real Primary Sources", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)"], "AR": ["5.RC.18.RI", "5.RC.14.RI"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f"], "AL": ["26c", "26d"], "TN": ["5.RI.CS.6", "5.RI.IKI.8"], "PR": "pending"}, {"id": "31.2-10", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.3", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(C)", "110.7(b)(11)(C)"], "AR": ["5.W.1.S", "5.W.7.P"], "MO": ["5.W.2.A", "5.W.1.C"], "AL": ["36", "R4"], "TN": ["5.W.TTP.1", "5.W.PDW.5"], "PR": "pending"}]}</script>
 </body>
 </html>

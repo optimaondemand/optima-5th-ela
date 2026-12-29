@@ -84,18 +84,22 @@
   {
    "match": "Word Gift",
    "do": [
-    "Write three roots, each with a word and a tip.",
-    "Write your P.S. in the second box."
+    "Choose three roots. Plan a word and a tip for each one.",
+    "Plan your P.S.",
+    "You will type them at the end of your letter, on the Assignment tab."
    ],
    "why": "A Word Gift hands a new reader a tool they can use all year."
   },
   {
-   "match": "Letter Packet",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read the four checks.",
-    "Write your revised letter in the box, with your Word Gift and P.S."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Revise your letter in the box, and add your Word Gift and P.S. at the end.",
+    "Tap the three check lines."
    ],
-   "why": "Putting every part together shows you what the reader will get."
+   "why": "The honest parts and the small gifts are what somebody will remember."
   }
  ],
  "glossary": [
@@ -230,5 +234,141 @@
   "date": "about 1655",
   "license": "Public domain (Mauritshuis, The Hague, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_Woman_Writing_a_Letter_-_797_-_Mauritshuis.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex adds the good part",
+   "doc": "I liked this book a lot. Oz is strange, but you’re never alone there.\n\nYour friend,\nAlex\n\nWord Gift: tele means far.\n\nP.S. Bye.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I found my vaguest sentence. It’s the first one."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What happened that made you like it?",
+     "find": "I liked this book a lot."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I fell asleep with the light on, and the book was on my face.",
+     "find": "I liked this book a lot.",
+     "text": "I fell asleep with this book on my face."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s funny, and I believe every word. Is there something that you almost didn’t tell them?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I got scared of the flying monkeys. I’m ten.",
+     "find": "I fell asleep with this book on my face.",
+     "text": " (I also slept with the light on, because of the monkeys. You might, too, and that’s okay.)"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Some kid’s going to feel so much better when they read that. Now, how will they use your Word Gift?",
+     "find": "tele means far."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll give them a word and a tip.",
+     "find": "tele means far.",
+     "text": "Tele means far. A telescope lets you see far. If you find tele in a new word, ask what’s far away."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a real present. One more. Is this the cat in the hat?",
+     "find": "P.S. Bye."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No! I’ve got a better one.",
+     "find": "P.S. Bye.",
+     "text": "P.S. If you get stuck, read it out loud in a funny voice. It works every time."
+    }
+   ],
+   "end": "Now it’s your turn. Make it honest, and then put something good at the bottom.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s the thing that you almost didn’t say?",
+    "opts": [
+     {
+      "t": "Something was hard for me",
+      "reply": "Say it. The kid who needs it most will be so glad."
+     },
+     {
+      "t": "A book made me sad, or scared",
+      "reply": "Say it. Then tell them why it was worth it."
+     },
+     {
+      "t": "I didn’t like something",
+      "reply": "You can say that kindly. What would you tell a friend?"
+     },
+     {
+      "t": "I said it all",
+      "reply": "Look at your answer to Revision Question 2. Did it make it into your letter?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you want at the bottom of your letter?",
+    "opts": [
+     {
+      "t": "P.S. Keep a pencil in the book. You’ll argue with somebody by page ten.",
+      "ok": true,
+      "why": "It’s real advice, and it makes me want to open the book."
+     },
+     {
+      "t": "P.S. Work hard and do your best.",
+      "ok": false,
+      "why": "That’s true for everything. What do you know now that you didn’t know in September?"
+     },
+     {
+      "t": "P.S. The end.",
+      "ok": false,
+      "why": "You’ve got one line left! What’s the cat in your hat?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My letter: second draft",
+   "items": [
+    "I made all three changes.",
+    "My Word Gift and my P.S. are at the bottom.",
+    "I read it out loud two times."
+   ],
+   "next": "Next time, you’ll seal it and send it.",
+   "min": 170
+  },
+  "carry": [
+   {
+    "lid": "32.2",
+    "title": "My letter: first draft"
+   }
+  ],
+  "fill": true
  }
 }

@@ -113,12 +113,15 @@
    "why": "The portrait opens your letter. The postcards give you something to choose from."
   },
   {
-   "match": "Letter Packet",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read the three parts of the plan.",
-    "Write your claim, two reasons and a fair point in the box."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your claim, two reasons and one fair point in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A plan keeps both books in every reason."
+   "why": "A real reader can use this. Tell them something that will help."
   }
  ],
  "glossary": [
@@ -282,5 +285,131 @@
   "date": "1877",
   "license": "Public domain (via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:1877-winslow-homer-the-new-novel.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex plans his letter",
+   "doc": "Claim: Read both books.\nReason 1: It’s good.\nFair point:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m writing about The Wizard of Oz and Alice in Wonderland. I read them with my grandpa."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "If I only have time for one, which should I open first?",
+     "find": "Read both books."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Oz. Alice is a lot stranger.",
+     "find": "Read both books.",
+     "text": "Read The Wonderful Wizard of Oz before Alice’s Adventures in Wonderland."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know what to do. Why, though? What happens in both of them that proves it?",
+     "find": "It’s good."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Well, Dorothy makes friends right away. The Scarecrow goes with her. Alice is all by herself."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And how does that feel, when you’re the one reading?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s easier to go somewhere strange when you have a friend.",
+     "find": "It’s good.",
+     "text": "You’re never alone in Oz. The Scarecrow walks with Dorothy. In Wonderland, Alice asks the Cat for help, and it disappears."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "One moment from each book, and one reason. Now be fair. What does Alice do better?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "It’s funnier. The tea party’s the funniest thing I’ve ever read.",
+     "find": "Fair point:",
+     "text": " Alice is funnier. Save the tea party for a bad day."
+    }
+   ],
+   "end": "Now it’s your turn. Pick two books, and tell somebody where to start.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you choose which book comes first?",
+    "opts": [
+     {
+      "t": "The one that I couldn’t stop reading",
+      "reply": "Good. Where were you in the book when it happened?"
+     },
+     {
+      "t": "The one that’s easier to start",
+      "reply": "Good. What makes the other one harder at first?"
+     },
+     {
+      "t": "The one that helps with the other",
+      "reply": "Good. What do you learn in the first one that you need for the second?"
+     },
+     {
+      "t": "I can’t choose",
+      "reply": "Think of a real kid you know. Which one would you hand to them?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one could go in the letter?",
+    "opts": [
+     {
+      "t": "Oz is better than Alice.",
+      "ok": false,
+      "why": "Somebody’s going to ask you why. What happens in each one?"
+     },
+     {
+      "t": "In Oz, somebody always has a plan. In Wonderland, the watch at the tea party can’t even tell time.",
+      "ok": true,
+      "why": "I got one moment from each, and I can feel the difference."
+     },
+     {
+      "t": "In Oz, there’s a tin man, and he needs oil.",
+      "ok": false,
+      "why": "I love him. What about the other book?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My letter plan",
+   "items": [
+    "My claim tells which book to read first.",
+    "Each reason has a moment from both books.",
+    "I was fair to the other book."
+   ],
+   "next": "Next time, you’ll write the whole letter.",
+   "min": 50
+  }
  }
 }

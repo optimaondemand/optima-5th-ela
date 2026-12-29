@@ -9,8 +9,8 @@ for w in sys.argv[2:]:
     assert 'Each lesson has five boxes to turn in' in s, w
     if "These aren’t turned in" not in s and 'Not turned in:' not in s:
         if int(w) >= 25:
-            s, a = re.subn(r"response, the Read Like a Writer box and (the Writer" + Q + "s Workshop step)", r"response, and \1", s)
-            s, b = re.subn(r'(<div class="box-label">📖 Read Like a Writer, every day</div>(?:(?!</div>).)*)(</div>)', r"\1 Your student answers in the reading journal. These aren’t turned in.\2", s, flags=re.S); assert (a, b) == (1, 1), (w, a, b)
+            s, a = re.subn(r"response, the Read Like a Writer box and (the Writer" + Q + "s Workshop step|that day" + Q + "s part of the essay)", r"response, and \1", s)
+            s, b = re.subn(r'(<div class="box-label">📖 Read Like a Writer[^<]*</div>(?:(?!</div>).)*)(</div>)', r"\1 Your student answers in the reading journal. These aren’t turned in.\2", s, flags=re.S); assert (a, b) == (0 if w == "32" else 1, 1), (w, a, b)
         else:
             s, a = re.subn(r"the grammar response, the Read Like a Writer box and (that day" + Q + "s Writer" + Q + "s Workshop step)", r"the grammar response, and \1", s)
             s, b = re.subn(r"<strong>Days 2 and 3:</strong> the Read Like a Writer responses on a sentence from the book", "<strong>Not turned in:</strong> Read Like a Writer on Days 2 and 3, and the word sentences on Day 4. They go in a reading journal, a notebook of any kind", s)
