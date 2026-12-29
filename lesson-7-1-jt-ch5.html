@@ -764,7 +764,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"
@@ -1248,86 +1248,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   </div>
 </div>
 
-<!-- ═══════════ HERO BANNER SVG ═══════════ -->
-<div class="hero-visual">
-<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="shopGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0E1018"/>
-      <stop offset="70%" stop-color="#1A1428"/>
-      <stop offset="100%" stop-color="#0A0C10"/>
-    </linearGradient>
-    <radialGradient id="lampGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#D4A843" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#D4A843" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="920" height="260" fill="url(#shopGrad)"/>
-  <!-- Dark workshop wall -->
-  <rect x="0" y="150" width="920" height="110" fill="#0A0808" opacity="0.9"/>
-  <!-- Wood floor planks -->
-  <line x1="0" y1="165" x2="920" y2="165" stroke="#1A1010" stroke-width="1.5"/>
-  <line x1="0" y1="185" x2="920" y2="185" stroke="#1A1010" stroke-width="1"/>
-  <line x1="180" y1="150" x2="180" y2="260" stroke="#1A1010" stroke-width="1"/>
-  <line x1="400" y1="150" x2="400" y2="260" stroke="#1A1010" stroke-width="1"/>
-  <line x1="680" y1="150" x2="680" y2="260" stroke="#1A1010" stroke-width="1"/>
-  <!-- Printing press (center-left) -->
-  <rect x="220" y="80" width="100" height="90" rx="4" fill="#2A1810" opacity="0.95"/>
-  <rect x="230" y="70" width="80" height="20" rx="3" fill="#1A1008" opacity="0.9"/>
-  <rect x="240" y="110" width="60" height="40" rx="2" fill="#3A2010" opacity="0.85"/>
-  <rect x="248" y="115" width="44" height="28" fill="#0A0600" opacity="0.8"/>
-  <!-- Press screw -->
-  <rect x="265" y="55" width="10" height="60" rx="3" fill="#2A1808"/>
-  <rect x="255" y="75" width="30" height="6" rx="2" fill="#1A1004"/>
-  <!-- Type tray -->
-  <rect x="310" y="120" width="80" height="50" rx="2" fill="#1A1208" opacity="0.8"/>
-  <rect x="318" y="127" width="64" height="36" fill="#0A0800" opacity="0.85"/>
-  <!-- Lamplight -->
-  <ellipse cx="360" cy="95" rx="80" ry="60" fill="url(#lampGlow)" opacity="0.8">
-    <animate attributeName="opacity" values="0.8;0.5;0.9;0.6;0.8" dur="3s" repeatCount="indefinite"/>
-  </ellipse>
-  <!-- Hanging lantern -->
-  <rect x="354" y="18" width="12" height="30" rx="3" fill="#D4A843" opacity="0.7"/>
-  <ellipse cx="360" cy="55" rx="16" ry="20" fill="#F9A825" opacity="0.6">
-    <animate attributeName="opacity" values="0.6;0.35;0.7;0.45;0.6" dur="3s" repeatCount="indefinite"/>
-  </ellipse>
-  <line x1="360" y1="12" x2="360" y2="18" stroke="#8B6914" stroke-width="2"/>
-  <!-- Johnny silhouette (small, at press) -->
-  <g transform="translate(250,125)">
-    <circle cx="0" cy="-18" r="9" fill="#0E0804"/>
-    <rect x="-7" y="-9" width="14" height="28" rx="3" fill="#0E0804"/>
-    <line x1="-7" y1="-2" x2="-18" y2="12" stroke="#0E0804" stroke-width="5" stroke-linecap="round"/>
-    <line x1="7" y1="-2" x2="18" y2="8" stroke="#0E0804" stroke-width="5" stroke-linecap="round"/>
-    <line x1="-3" y1="19" x2="-5" y2="35" stroke="#0E0804" stroke-width="5" stroke-linecap="round"/>
-    <line x1="3" y1="19" x2="5" y2="35" stroke="#0E0804" stroke-width="5" stroke-linecap="round"/>
-  </g>
-  <!-- Rab silhouette (taller, reading) -->
-  <g transform="translate(450,118)">
-    <circle cx="0" cy="-22" r="11" fill="#0A0606"/>
-    <rect x="-9" y="-11" width="18" height="35" rx="3" fill="#0A0606"/>
-    <line x1="-9" y1="-4" x2="-22" y2="14" stroke="#0A0606" stroke-width="6" stroke-linecap="round"/>
-    <line x1="9" y1="-4" x2="18" y2="8" stroke="#0A0606" stroke-width="6" stroke-linecap="round"/>
-    <rect x="14" y="3" width="22" height="15" rx="2" fill="#1A0E08" opacity="0.8"/>
-    <line x1="-3" y1="24" x2="-5" y2="44" stroke="#0A0606" stroke-width="6" stroke-linecap="round"/>
-    <line x1="3" y1="24" x2="5" y2="42" stroke="#0A0606" stroke-width="6" stroke-linecap="round"/>
-  </g>
-  <!-- Stacks of paper -->
-  <rect x="530" y="135" width="50" height="30" rx="2" fill="#E8DCC8" opacity="0.15"/>
-  <rect x="530" y="130" width="50" height="8" rx="1" fill="#E8DCC8" opacity="0.1"/>
-  <!-- Window with night sky -->
-  <rect x="750" y="30" width="80" height="110" rx="4" fill="#0A1020" opacity="0.7"/>
-  <rect x="750" y="30" width="80" height="110" rx="4" fill="none" stroke="#3A2A18" stroke-width="3"/>
-  <line x1="790" y1="30" x2="790" y2="140" stroke="#3A2A18" stroke-width="1.5"/>
-  <line x1="750" y1="85" x2="830" y2="85" stroke="#3A2A18" stroke-width="1.5"/>
-  <!-- Stars through window -->
-  <circle cx="762" cy="48" r="1" fill="#E8DCC8" opacity="0.6"/>
-  <circle cx="806" cy="60" r="0.8" fill="#E8DCC8" opacity="0.5"/>
-  <circle cx="775" cy="72" r="0.7" fill="#E8DCC8" opacity="0.45"/>
-  <!-- Title -->
-  <rect x="310" y="8" width="300" height="36" rx="8" fill="#0A0808" opacity="0.85"/>
-  <text x="460" y="31" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#D4A843" opacity="0.9">&#x2692;&#xFE0F; Johnny Tremain &mdash; Ch. 5</text>
-</svg>
-</div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">

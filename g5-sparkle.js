@@ -85,7 +85,7 @@
   /* one audio at a time; stop the page's own read-aloud first */
   var nowPlaying = null;
   function play(url, btn) {
-    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+    g5wHush();
     document.querySelectorAll('.g5-film video').forEach(function (o) { try { o.pause(); } catch (e) {} });
     if (nowPlaying) { nowPlaying.pause(); if (nowPlaying._btn) nowPlaying._btn.classList.remove('g5-playing'); if (nowPlaying._btn === btn) { nowPlaying = null; return; } }
     var a = new Audio(url); a._btn = btn; nowPlaying = a;
@@ -121,7 +121,7 @@
     });
     v.addEventListener('error', bad); se.addEventListener('error', bad);
     v.addEventListener('play', function () {
-      try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+      g5wHush();
       if (nowPlaying) { try { nowPlaying.pause(); if (nowPlaying._btn) nowPlaying._btn.classList.remove('g5-playing'); } catch (e) {} nowPlaying = null; }
       document.querySelectorAll('.g5-film video').forEach(function (o) { if (o !== v) o.pause(); });
     });
@@ -159,7 +159,7 @@
     r.innerHTML = '<span class="g5-rib-ico" aria-hidden="true">📖</span><span class="g5-rib-t">My book</span><span class="g5-rib-dots">' + dots + '</span>';
   }
 
-  /* ── 3. Listen cards: Mason, the G5 ELA guide (portrait assets/companions/mason-v2.jpg) ── */
+  /* ── 3. Listen cards: Mr. Johnson, the G5 ELA guide (portrait assets/companions/mason-v2.jpg) ── */
   function buildListen() {
     if (!D.listen) return;
     ['page', 'warmup', 'words', 'reading', 'assignment'].forEach(function (tab) {
@@ -167,16 +167,16 @@
       var slot = c.clip || ('listen-' + tab);
       var play_ = h('button', { 'class': 'g5-listen-play', type: 'button', hidden: 'hidden', 'aria-label': 'Play' }, ['▶ Listen']);
       var words_ = h('details', { 'class': 'g5-listen-words' }, [h('summary', { text: 'Read the words instead' }), h('p', { text: c.text })]);
-      var main_ = h('div', { 'class': 'g5-listen-main' }, [h('div', { 'class': 'g5-listen-t', text: 'Mason' }), play_, words_]);
+      var main_ = h('div', { 'class': 'g5-listen-main' }, [h('div', { 'class': 'g5-listen-t', text: 'Mr. Johnson' }), play_, words_]);
       var card = h('div', { 'class': 'g5-listen', 'data-tab': tab }, [
         h('img', { 'class': 'g5-listen-av', src: 'assets/companions/mason-v2.jpg', alt: '' }), main_
       ]);
       play_.addEventListener('click', function () { play(audioUrl(slot), play_); });
       var filmOn = false, audioOk = false;
       fileExists(audioUrl(slot), function (ok) { audioOk = ok; if (ok) { if (!filmOn) play_.hidden = false; words_.querySelector('summary').textContent = 'Read the words'; } else if (!filmOn) { words_.open = true; } });
-      /* Mason's film: the same name under assets/video/ (…/g5ela-21-1-listen-words.mp4 beside the .mp3).
+      /* Mr. Johnson's film: the same name under assets/video/ (…/g5ela-21-1-listen-words.mp4 beside the .mp3).
          It carries the voice, so it replaces the Listen button. Hidden until it loads; if it fails, the audio stays. */
-      var film = filmControl(videoUrl(slot), 'Mason: ' + tab);
+      var film = filmControl(videoUrl(slot), 'Mr. Johnson: ' + tab);
       if (film) {
         main_.insertBefore(film.fig, words_);
         film.ready(function () { filmOn = true; play_.hidden = true; words_.open = false; words_.querySelector('summary').textContent = 'Read the words'; card.classList.add('g5-has-film'); });
@@ -2520,7 +2520,7 @@
     paint();
   }
 
-  /* ── the year board: one painted path, one space per week, Mason walks it ──
+  /* ── the year board: one painted path, one space per week, Mr. Johnson walks it ──
      Replaces the page's old chapter tracker on the Reading tab. The art is
      assets/maps/year-board.jpg; BOARD.spaces are measured off it in PATH order
      (tools/g5sparkle/measure_board.py), so a repaint means re-measuring.
@@ -2645,7 +2645,7 @@
   /* ── Virtue Watch, active: the page's own Virtue Watch introduces the virtue; after the
      reading, one short job at the end of the Reading tab. The kind changes across the week
      (DATA.virtue.kind): sort (Courage or not?), log (tap the bravest moment + one line),
-     meter (slide how brave, one line, then Mason's take), best (bravest of the week).
+     meter (slide how brave, one line, then Mr. Johnson's take), best (bravest of the week).
      The week's answers are kept together (oao.g5ela.virtue.wk<NN>) and go into My Work. */
   function buildVirtue() {
     var V = D.virtue; if (!V || !V.kind) return;
@@ -2836,7 +2836,7 @@
   }
 
 
-  /* ══ WRITER'S WORKSHOP ROUTINE (Dec 26 2026), the approved G3/G4 routine with Mason and Alex.
+  /* ══ WRITER'S WORKSHOP ROUTINE (Dec 26 2026), the approved G3/G4 routine with Mr. Johnson and Alex.
      On only when DATA has "ww":
        ww = { who:{guide,writer}, demo:{title,doc,moves:[{who,act,say,find,text}],end,ask}, guess:[{id,q,opts:[{t,ok,why}]}],
               check:{box,title,items,next,min}, carry:[{lid,title}], fill:true, studio:{...} }
@@ -2848,6 +2848,7 @@
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
   };
   function audioStopAll() {
+    g5wHush();
     if (nowPlaying) { try { nowPlaying.pause(); if (nowPlaying._btn) nowPlaying._btn.classList.remove('g5-playing'); } catch (e) {} nowPlaying = null; }
     document.querySelectorAll('.g5-film video').forEach(function (o) { try { o.pause(); } catch (e) {} });
     try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {}
@@ -2857,7 +2858,7 @@
     return '<span class="g5w-face g5w-face-' + who + '" style="width:' + size + 'px;height:' + size + 'px" aria-hidden="true">' +
       (pic ? '<img src="' + esc(pic) + '" alt="">' : esc(G5W_WHO[who].name.charAt(0))) + '</span>';
   }
-  var G5W_WHO = { guide: { name: 'Mason', pitch: 0.92, rate: 0.95, male: true }, writer: { name: 'Alex', pitch: 1.2, rate: 1 }, me: { name: 'You', pitch: 1, rate: 1 } };
+  var G5W_WHO = { guide: { name: 'Mr. Johnson', pitch: 0.92, rate: 0.95, male: true }, writer: { name: 'Alex', pitch: 1.2, rate: 1 }, me: { name: 'You', pitch: 1, rate: 1 } };
   var G5W_NB = 'oao.g5ela.ww.nb';
   function g5wSay(text, who, done) {
     var w = G5W_WHO[who] || G5W_WHO.guide;
@@ -2871,6 +2872,23 @@
       u.onend = u.onerror = function () { if (done) done(); };
       q.speak(u);
     } catch (e) { if (done) done(); }
+  }
+  /* a recorded Workshop line (tools/g5sparkle/attach_ww.py puts the paths in DATA). No file: the browser voice reads it.
+     g5wHush stops both kinds. */
+  var g5wAu = null;
+  function g5wHush() {
+    var a = g5wAu; g5wAu = null; if (a) { try { a.pause(); } catch (e) {} }
+    document.querySelectorAll('.g5w-hear-eg.on').forEach(function (b) { b.classList.remove('on'); });
+    try { if ('speechSynthesis' in window) speechSynthesis.cancel(); } catch (e) {}
+  }
+  function g5wPlay(src, text, who, done) {
+    g5wHush(); if (nowPlaying) { try { nowPlaying.pause(); if (nowPlaying._btn) nowPlaying._btn.classList.remove('g5-playing'); } catch (e) {} nowPlaying = null; }
+    document.querySelectorAll('.g5-film video').forEach(function (o) { try { o.pause(); } catch (e) {} });
+    if (!src) { g5wSay(text, who, done); return; }
+    var a = new Audio(clip(src)), fell = false; g5wAu = a;
+    var fall = function () { if (fell || g5wAu !== a) return; fell = true; g5wAu = null; if (text) g5wSay(text, who, done); else if (done) done(); };
+    a.onended = function () { if (g5wAu === a) { g5wAu = null; if (done) done(); } };
+    a.onerror = fall; var p = a.play(); if (p && p.catch) p.catch(fall);
   }
   function g5wSpeak(text, onWord, onEnd) {
     if (!('speechSynthesis' in window)) { if (onEnd) onEnd(); return null; }
@@ -3181,16 +3199,16 @@
           b.onclick = function () {
             var k = +b.dataset.k, o = A.opts[k]; mine = { k: k, t: o.t }; Sparkle.set(KEY, mine); paint();
             if (window.innerWidth <= 760) { var lb = askB.lastElementChild, r = lb && lb.getBoundingClientRect(); if (r && r.bottom > innerHeight - 110) scrollBy({ top: r.bottom - innerHeight + 130, behavior: 'smooth' }); }
-            var clip = A.clips && A.clips[k]; if (clip) { var au = new Audio(clip); au.onerror = function () { g5wSay(o.reply, who); }; au.play().catch(au.onerror); } else g5wSay(o.reply, who);
+            g5wPlay(A.clips && A.clips[k], o.reply, who);
           };
         });
       }
       paint();
       /* the caller speaks the question, after the demo's closing line; recorded clip only */
-      return mine || !A.clip ? null : function () { if (Sparkle.get(KEY, null)) return; new Audio(A.clip).play().catch(function () {}); };
+      return mine || !A.clip ? null : function () { if (Sparkle.get(KEY, null)) return; g5wPlay(A.clip, '', who); };
     }
     function show(n, animate) {
-      token++; var my = token; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel();
+      token++; var my = token; clearTimeout(timer); g5wHush();
       cur = n;
       stepL.textContent = n < 0 || n >= N ? '' : 'Part ' + (n + 1) + ' of ' + N;
       box.querySelector('.g5w-demo-back').disabled = n < 0; box.querySelector('.g5w-demo-next').disabled = n >= N;
@@ -3202,8 +3220,7 @@
         if (animate && wasPlaying) {
           var then = function () { if (my === token && sayAsk) sayAsk(); };
           if (!D.end) then();
-          else if (D.endClip) { var ae = new Audio(D.endClip); ae.onended = then; ae.onerror = function () { g5wSay(D.end, D.endWho || 'guide', then); }; ae.play().catch(ae.onerror); }
-          else g5wSay(D.end, D.endWho || 'guide', then);
+          else g5wPlay(D.endClip, D.end, D.endWho || 'guide', then);
         }
         return;
       }
@@ -3221,16 +3238,15 @@
       var moveDone = function () { after(); moved = true; both(); };
       if (mv.act === 'type' || mv.act === 'replace') setTimeout(function () { typeIn(mv.text, moveDone, my); }, mv.act === 'replace' ? 900 : 300);
       else setTimeout(moveDone, mv.act === 'none' ? 100 : 900);
-      var clip = D.clips && D.clips[n];
-      if (clip) { var au = new Audio(clip); au.onended = function () { spoken = true; both(); }; au.onerror = function () { g5wSay(mv.say, mv.who, function () { spoken = true; both(); }); }; au.play().catch(au.onerror); }
-      else g5wSay(mv.say || '', mv.who, function () { spoken = true; both(); });
+      g5wPlay(D.clips && D.clips[n], mv.say || '', mv.who, function () { spoken = true; both(); });
     }
     /* leaving the step stops the talk */
     document.addEventListener('click', function (e) {
-      if (playing && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) { playing = false; token++; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel(); playB.textContent = '▶ Play'; }
+      if (g5wAu && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) g5wHush();
+      if (playing && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) { playing = false; token++; clearTimeout(timer); g5wHush(); playB.textContent = '▶ Play'; }
     });
     playB.addEventListener('click', function () {
-      if (playing) { playing = false; token++; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel(); playB.textContent = '▶ Play'; return; }
+      if (playing) { playing = false; token++; clearTimeout(timer); g5wHush(); playB.textContent = '▶ Play'; return; }
       audioStopAll(); playing = true; playB.textContent = '⏸ Pause'; show(cur >= N - 1 ? 0 : cur + 1, true);
     });
     box.querySelector('.g5w-demo-next').addEventListener('click', function () { playing = false; playB.textContent = '▶ Play'; show(Math.min(N, cur + 1), true); });
@@ -3339,10 +3355,9 @@
     goal.querySelectorAll('.g5w-hear-eg').forEach(function (b) {
       b.onclick = function () {
         if (b.classList.contains('on')) { audioStopAll(); b.classList.remove('on'); return; }
-        audioStopAll(); b.classList.add('on');
+        audioStopAll();
         var txt = b.parentNode.querySelector('.g5w-eg-t').textContent, off = function () { b.classList.remove('on'); };
-        if (W.goalClip) { var au = new Audio(clip(W.goalClip)); au.onended = off; au.onerror = function () { g5wSay(txt, 'guide', off); }; nowPlaying = au; au.play().catch(au.onerror); }
-        else g5wSay(txt, 'guide', off);
+        g5wPlay(W.goalClip, txt, 'guide', off); b.classList.add('on');
       };
     });
     if (W.demo) g5wDemo(W.demo);

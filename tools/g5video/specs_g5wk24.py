@@ -1,4 +1,4 @@
-# G5 ELA Word Study films, week 24 (How I Became a Ghost Ch. 28-29 + source study), Mason. Reuses each lesson's listen-words clip.
+# G5 ELA Word Study films, week 24 (How I Became a Ghost Ch. 28-29 + source study), Mr. Johnson. Reuses each lesson's listen-words clip.
 # Fresh examples only (replanting, inspector, hopeful, a casual/formal pair): checked against week 24's pages, DATA and check-in.
 # No Choctaw words or names on screen.
 def LAB(t): return '<div class="lab">%s</div>' % t

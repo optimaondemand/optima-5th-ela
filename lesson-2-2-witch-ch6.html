@@ -709,7 +709,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"
@@ -1067,136 +1067,6 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   </div>
 </div>
 
-<!-- ═══════════ HERO BANNER SVG ═══════════ -->
-<div class="hero-visual">
-<svg viewBox="0 0 920 280" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="roomGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1A1510"/>
-      <stop offset="40%" stop-color="#2A2218"/>
-      <stop offset="100%" stop-color="#3A2E20"/>
-    </linearGradient>
-    <linearGradient id="tableGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#6B4226"/>
-      <stop offset="100%" stop-color="#4A2E18"/>
-    </linearGradient>
-    <radialGradient id="candleGlow" cx="0.5" cy="0.3" r="0.7">
-      <stop offset="0%" stop-color="#F9A825" stop-opacity="0.35"/>
-      <stop offset="60%" stop-color="#C7922C" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#1A1510" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="candleGlow2" cx="0.5" cy="0.3" r="0.7">
-      <stop offset="0%" stop-color="#F9A825" stop-opacity="0.25"/>
-      <stop offset="60%" stop-color="#C7922C" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#1A1510" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <!-- Dark room -->
-  <rect width="920" height="280" fill="url(#roomGrad)"/>
-  <!-- Wall paneling -->
-  <rect x="0" y="0" width="920" height="120" fill="#2A2218" opacity="0.6"/>
-  <line x1="0" y1="120" x2="920" y2="120" stroke="#4A3828" stroke-width="3" opacity="0.5"/>
-  <!-- Window -->
-  <rect x="60" y="20" width="80" height="90" rx="4" fill="#1A2D5A" opacity="0.6"/>
-  <line x1="100" y1="20" x2="100" y2="110" stroke="#3A2E20" stroke-width="3"/>
-  <line x1="60" y1="65" x2="140" y2="65" stroke="#3A2E20" stroke-width="3"/>
-  <rect x="770" y="20" width="80" height="90" rx="4" fill="#1A2D5A" opacity="0.5"/>
-  <line x1="810" y1="20" x2="810" y2="110" stroke="#3A2E20" stroke-width="3"/>
-  <line x1="770" y1="65" x2="850" y2="65" stroke="#3A2E20" stroke-width="3"/>
-  <!-- Table -->
-  <rect x="180" y="160" width="560" height="20" rx="3" fill="url(#tableGrad)"/>
-  <rect x="200" y="180" width="12" height="80" fill="#4A2E18"/>
-  <rect x="708" y="180" width="12" height="80" fill="#4A2E18"/>
-  <!-- Plates/dishes -->
-  <ellipse cx="320" cy="158" rx="22" ry="6" fill="#E8E0D4" opacity="0.6"/>
-  <ellipse cx="460" cy="158" rx="22" ry="6" fill="#E8E0D4" opacity="0.6"/>
-  <ellipse cx="600" cy="158" rx="22" ry="6" fill="#E8E0D4" opacity="0.6"/>
-  <!-- Candle left -->
-  <rect x="380" y="130" width="6" height="28" rx="2" fill="#E8DCC8"/>
-  <ellipse cx="383" cy="128" rx="5" ry="8" fill="#F9A825" opacity="0.9">
-    <animate attributeName="ry" values="8;6;8;7;8" dur="2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.9;0.7;0.9;0.8;0.9" dur="2s" repeatCount="indefinite"/>
-  </ellipse>
-  <circle cx="383" cy="100" r="50" fill="url(#candleGlow)">
-    <animate attributeName="r" values="50;45;50;48;50" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <!-- Candle right -->
-  <rect x="530" y="130" width="6" height="28" rx="2" fill="#E8DCC8"/>
-  <ellipse cx="533" cy="128" rx="5" ry="7" fill="#F9A825" opacity="0.85">
-    <animate attributeName="ry" values="7;8;6;7;7" dur="2.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.85;0.95;0.7;0.85;0.85" dur="2.5s" repeatCount="indefinite"/>
-  </ellipse>
-  <circle cx="533" cy="100" r="45" fill="url(#candleGlow2)">
-    <animate attributeName="r" values="45;42;45;43;45" dur="2.5s" repeatCount="indefinite"/>
-  </circle>
-  <!-- Matthew standing angrily (left of center) -->
-  <g transform="translate(280,70)">
-    <!-- Body -->
-    <rect x="-8" y="30" width="16" height="50" rx="4" fill="#3B5998" opacity="0.9"/>
-    <!-- Head -->
-    <circle cx="0" cy="22" r="12" fill="#D4A87A"/>
-    <!-- Hair -->
-    <ellipse cx="0" cy="16" rx="12" ry="6" fill="#4A3828"/>
-    <!-- Raised arm/fist -->
-    <line x1="8" y1="40" x2="22" y2="28" stroke="#D4A87A" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="24" cy="26" r="4" fill="#D4A87A"/>
-    <!-- Other arm on table -->
-    <line x1="-8" y1="50" x2="-20" y2="62" stroke="#D4A87A" stroke-width="4" stroke-linecap="round"/>
-    <!-- Subtle anger wobble -->
-    <animateTransform attributeName="transform" type="translate" values="280,70;280,69;280,70" dur="1.5s" repeatCount="indefinite"/>
-  </g>
-  <!-- Bulkeley seated (right of center) -->
-  <g transform="translate(600,90)">
-    <!-- Body seated -->
-    <rect x="-12" y="20" width="24" height="45" rx="5" fill="#2A2218"/>
-    <!-- Head -->
-    <circle cx="0" cy="12" r="13" fill="#D4A87A"/>
-    <!-- Wig -->
-    <ellipse cx="0" cy="6" rx="14" ry="8" fill="#C8B898"/>
-    <ellipse cx="-12" cy="14" rx="4" ry="10" fill="#C8B898"/>
-    <ellipse cx="12" cy="14" rx="4" ry="10" fill="#C8B898"/>
-    <!-- Collar -->
-    <ellipse cx="0" cy="22" rx="14" ry="4" fill="#E8E0D4"/>
-    <!-- Arms crossed -->
-    <line x1="-12" y1="35" x2="-22" y2="45" stroke="#D4A87A" stroke-width="4" stroke-linecap="round"/>
-    <line x1="12" y1="35" x2="22" y2="45" stroke="#D4A87A" stroke-width="4" stroke-linecap="round"/>
-  </g>
-  <!-- Rachel (far left, seated, watching) -->
-  <g transform="translate(210,95)">
-    <rect x="-8" y="18" width="16" height="40" rx="4" fill="#6B4A50"/>
-    <circle cx="0" cy="10" r="10" fill="#D4A87A"/>
-    <ellipse cx="0" cy="5" rx="10" ry="5" fill="#5A3A1E"/>
-    <!-- Bonnet -->
-    <path d="M-10,6 Q0,-4 10,6" fill="#E8DCC8" stroke="none"/>
-  </g>
-  <!-- Mercy (next to Rachel, gentle posture) -->
-  <g transform="translate(240,100)">
-    <rect x="-6" y="16" width="12" height="35" rx="3" fill="#7A6A5A"/>
-    <circle cx="0" cy="9" r="9" fill="#D4A87A"/>
-    <ellipse cx="0" cy="4" rx="9" ry="4.5" fill="#6B4A30"/>
-  </g>
-  <!-- Kit (observing from corner) -->
-  <g transform="translate(160,88)">
-    <rect x="-7" y="20" width="14" height="42" rx="3" fill="#C7922C" opacity="0.85"/>
-    <circle cx="0" cy="12" r="10" fill="#D4A87A"/>
-    <ellipse cx="0" cy="6" rx="10" ry="5" fill="#3A2818"/>
-  </g>
-  <!-- John Holbrook (far right, standing with book) -->
-  <g transform="translate(700,80)">
-    <rect x="-7" y="22" width="14" height="48" rx="3" fill="#3A4A6B"/>
-    <circle cx="0" cy="14" r="10" fill="#D4A87A"/>
-    <ellipse cx="0" cy="8" rx="10" ry="5" fill="#4A3828"/>
-    <!-- Book in hand -->
-    <rect x="-12" y="50" width="10" height="14" rx="2" fill="#5A3A1E"/>
-  </g>
-  <!-- Judith (seated near John, profile) -->
-  <g transform="translate(670,100)">
-    <rect x="-6" y="16" width="12" height="35" rx="3" fill="#8B5A6A"/>
-    <circle cx="0" cy="9" r="9" fill="#D4A87A"/>
-    <ellipse cx="0" cy="4" rx="9" ry="4.5" fill="#4A2818"/>
-  </g>
-</svg>
-</div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">

@@ -7,8 +7,8 @@
  "clips": {
   "brief": {
    "file": "assets/audio/guide/mason/g5ela-25-vr-brief.mp3",
-   "prompt": "[warmly] Welcome to a brand new book and a brand new Story Expedition. I’m Mason. It is 1849, and a ship is sailing for the gold fields of California. Hidden in two potato barrels below decks are a twelve year old boy and a very proper butler. [curious] Today you’ll build their hiding place. Then tell me about the choice Jack makes.",
-   "transcript": "Welcome to a brand new book and a brand new Story Expedition. I’m Mason. It is 1849, and a ship is sailing for the gold fields of California. Hidden in two potato barrels below decks are a twelve year old boy and a very proper butler. Today you’ll build their hiding place. Then tell me about the choice Jack makes."
+   "prompt": "[warmly] Welcome to a brand new book and a brand new Story Expedition. I’m Mr. Johnson. It is 1849, and a ship is sailing for the gold fields of California. Hidden in two potato barrels below decks are a twelve year old boy and a very proper butler. [curious] Today you’ll build their hiding place. Then tell me about the choice Jack makes.",
+   "transcript": "Welcome to a brand new book and a brand new Story Expedition. I’m Mr. Johnson. It is 1849, and a ship is sailing for the gold fields of California. Hidden in two potato barrels below decks are a twelve year old boy and a very proper butler. Today you’ll build their hiding place. Then tell me about the choice Jack makes."
   },
   "alt": {
    "file": "assets/audio/guide/mason/g5ela-25-vr-alt.mp3",

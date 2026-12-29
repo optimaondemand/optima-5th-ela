@@ -7,8 +7,8 @@
  "clips": {
   "brief": {
    "file": "assets/audio/guide/mason/g5ela-20-vr-brief.mp3",
-   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mason. Chapter 13 happens in one cold night. Around a circle of blankets, two people share secrets they have kept for a long time. [curious] Then someone wakes Isaac in the moonlight. Today you’ll build that circle. Then tell me what the two secrets are, and why they are so hard to say.",
-   "transcript": "Welcome to your Story Expedition. I’m Mason. Chapter 13 happens in one cold night. Around a circle of blankets, two people share secrets they have kept for a long time. Then someone wakes Isaac in the moonlight. Today you’ll build that circle. Then tell me what the two secrets are, and why they are so hard to say."
+   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. Chapter 13 happens in one cold night. Around a circle of blankets, two people share secrets they have kept for a long time. [curious] Then someone wakes Isaac in the moonlight. Today you’ll build that circle. Then tell me what the two secrets are, and why they are so hard to say.",
+   "transcript": "Welcome to your Story Expedition. I’m Mr. Johnson. Chapter 13 happens in one cold night. Around a circle of blankets, two people share secrets they have kept for a long time. Then someone wakes Isaac in the moonlight. Today you’ll build that circle. Then tell me what the two secrets are, and why they are so hard to say."
   },
   "alt": {
    "file": "assets/audio/guide/mason/g5ela-20-vr-alt.mp3",

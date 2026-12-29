@@ -7,7 +7,7 @@ Magellan's expedition; Selk'nam, Yaghan, Kawesqar, Haush), maritimeheritage.org 
 (left New York Oct 1848; Rio de Janeiro, the Strait of Magellan, Callao; San Francisco Feb 28, 1849).
 Bethany's choices: hook "A free ticket home?" (26.1), Through the Strait game (no word is an answer on that day's
 page), wow = the real Strait route (kept apart from the novel), virtue self-control.
-Q4 audio is paused: the Listen texts are Mason scripts, written to stay at or under 1,000 characters a lesson."""
+Q4 audio is paused: the Listen texts are Mr. Johnson scripts, written to stay at or under 1,000 characters a lesson."""
 import json, sys
 LOOK = ("Your ship sails west through the Strait of Magellan, a narrow passage at the bottom of South America. "
         "At each narrows, tap the channel with the word that really fits. Each narrows you pass lights a fire on Tierra del Fuego, the Land of Fire.")
@@ -137,7 +137,7 @@ D[3] = {
  "virtue": {"name": "self-control", "kind": "meter", "title": "The self-control meter", "intro": "Think about one moment from Chapter 6.",
    "moment": "Jack thinks of the potato idea. But Praiseworthy tells the two men the idea is so simple that “a boy could have thought of it.” Jack remained silent, but stuck his hands in his pockets and felt proud of himself.",
    "ask": "How much self-control does Jack show here? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He shows this much because…",
-   "take": "Mason's take: a lot. Jack could have shouted that it was his idea. He kept quiet and let the good news belong to the two men."},
+   "take": "Mr. Johnson's take: a lot. Jack could have shouted that it was his idea. He kept quiet and let the good news belong to the two men."},
 }
 D[4] = {
  "listen": {

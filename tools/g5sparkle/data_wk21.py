@@ -3,7 +3,7 @@
 Every book line checked against planning docs/hbg_ocr.txt. Bethany's choices: hook "Is good-bye ever final?"
 (chi pisa lachike, on 21.2 where Ch. 17 is read), The Spyglass game, 1800s woods / river / night paintings,
 virtue courage (the pages' own). Ch. 18 is Isaac's death: every line here is calm and plain.
-Listen texts are Mason scripts (recorded later); Choctaw words are never in them."""
+Listen texts are Mr. Johnson scripts (recorded later); Choctaw words are never in them."""
 import json
 A = 'assets/art/hbg/'
 LOOK = ("Isaac sees what other people cannot see. In this game, a brass spyglass looks at one word at a time. "
@@ -148,7 +148,7 @@ D[3] = {
  "virtue": {"name": "courage", "kind": "meter", "title": "The courage meter", "intro": "Think about one moment from Chapter 18.",
    "moment": "Isaac watches his family grieve. He wants to float back into his body and tell them he is all right. Then he remembers his father's words about the bloody footprints, and he does not go back.",
    "ask": "How much courage did Isaac show? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He showed this much because…",
-   "take": "Mason's take: a lot. Going back would have felt easier. Isaac kept his eyes on where he was going, the way his father taught him in Chapter 10."},
+   "take": "Mr. Johnson's take: a lot. Going back would have felt easier. Isaac kept his eyes on where he was going, the way his father taught him in Chapter 10."},
 }
 D[4] = {
  "listen": {

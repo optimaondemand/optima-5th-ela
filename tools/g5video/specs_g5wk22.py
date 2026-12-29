@@ -1,4 +1,4 @@
-# G5 ELA Word Study films, week 22 (How I Became a Ghost Ch. 20-23), Mason. Reuses each lesson's listen-words clip.
+# G5 ELA Word Study films, week 22 (How I Became a Ghost Ch. 20-23), Mr. Johnson. Reuses each lesson's listen-words clip.
 # Fresh examples only (telescope, photon, biology, monograph, telephone): checked against week 22's pages, DATA and check-in.
 # Day 1 names no root: the spelling sort wants students to notice graph / chron / log first.
 def LAB(t): return '<div class="lab">%s</div>' % t

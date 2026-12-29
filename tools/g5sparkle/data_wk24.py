@@ -4,7 +4,7 @@ source study), Nov 22 2026. Every book line checked against planning docs/hbg_oc
 1830 treaty and Harkins's 1831 letter (see scope_wk24.py). Bethany's choices: hook "The person who hurt you is
 in danger" (24.1), Ears of Corn game (take a long word apart; the words are not on the pages or the check-in),
 plates found by Claude (Audubon, King, Boisseau, Catlin), virtue courage (the pages' own). Listen texts are
-Mason scripts; Choctaw words and Choctaw names are never in them. Each lesson's four Listen clips stay at or
+Mr. Johnson scripts; Choctaw words and Choctaw names are never in them. Each lesson's four Listen clips stay at or
 under 1,000 characters."""
 import json, sys
 A = 'assets/art/hbg/'
@@ -137,7 +137,7 @@ D[3] = {
  "virtue": {"name": "courage", "kind": "meter", "title": "The courage meter", "intro": "Think about one moment from real history, in Source B.",
    "moment": "George W. Harkins, a real Choctaw chief, wrote in 1831: “my people are dear to me, with them I must go.” He wrote that he could not stay behind and leave them to struggle alone.",
    "ask": "How much courage did Harkins show? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He showed this much because…",
-   "take": "Mason's take: a great deal. He chose a hard road so his people would not walk it without him."},
+   "take": "Mr. Johnson's take: a great deal. He chose a hard road so his people would not walk it without him."},
 }
 D[4] = {
  "listen": {

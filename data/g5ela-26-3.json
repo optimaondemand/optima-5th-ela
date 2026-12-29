@@ -205,7 +205,7 @@
   "ask": "How much self-control does Jack show here? Slide to show.",
   "line": "Tell why in one sentence.",
   "placeholder": "He shows this much because…",
-  "take": "Mason's take: a lot. Jack could have shouted that it was his idea. He kept quiet and let the good news belong to the two men."
+  "take": "Mr. Johnson's take: a lot. Jack could have shouted that it was his idea. He kept quiet and let the good news belong to the two men."
  },
  "art": {
   "tab": "top",
@@ -222,7 +222,7 @@
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"

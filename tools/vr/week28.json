@@ -6,7 +6,7 @@
  "chapters": "Chapter 11",
  "title": "Hangtown at Last",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. It comes from the saying in the book’s title: By the Great Horn Spoon!"
  },
  "journal": {
-  "kicker": "Mason’s word card",
+  "kicker": "Mr. Johnson’s word card",
   "h": "A new name in the diggings",
   "body": [
    "After 15,000 miles, Jack finally reaches the gold diggings. On his first day, he gets something he did not expect: a new name.",
@@ -37,7 +37,7 @@
    "*Why? He is afraid the miner will take the name back if he does not drink it all.",
    "Today’s expedition: build Jack’s first day at the diggings."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Hangtown</b>: the gold rush town where Jack and Praiseworthy finally reach the diggings. Its store shacks stand on wood pilings."
  },
  "mission": {
@@ -312,13 +312,13 @@
  },
  "playtestPara": "Jack expected the diggings to make him rich fast. Instead, he gets icy feet, terrible coffee and only a thimbleful of gold.",
  "scripts": {
-  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. After fifteen thousand miles, Jack finally reaches the gold diggings. [amused] It is cold, it is muddy, and the coffee is terrible. But he gets a brand new name. Today you’ll build his first day in the diggings. Then tell me how it is different from what Jack expected.",
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. After fifteen thousand miles, Jack finally reaches the gold diggings. [amused] It is cold, it is muddy, and the coffee is terrible. But he gets a brand new name. Today you’ll build his first day in the diggings. Then tell me how it is different from what Jack expected.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Today you’re a diggings detective. Each riddle starts with one clue. Try to solve it fast, or show more clues if you need them. Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You built Jack’s first day in the diggings and explained the gap between his dream and the real thing. Another horn spoon for your field notes."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."

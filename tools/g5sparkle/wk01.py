@@ -95,7 +95,7 @@ PG[1] = dict(file='lesson-1-1-witch-ch1.html', chapters='Chapter 1', ch='Ch. 1',
   + Q(3, 'By the end of Chapter 1, Kit has heard warnings from Nat and John Holbrook, and she knows what Goodwife Cruff is saying about her. What might Kit face in Connecticut?', 'Choose at least 2 of these people. Tell what each one’s words warn us about.', 'Q3: Warnings', 'These warnings tell me that Kit will...'),
  wwsub='Write from Kit’s perspective', checks=['I answered all 3 chapter questions with details from the book.', 'I finished the Morphology Show What You Know.', 'I wrote as Kit in Writer’s Workshop.', 'I copied my work and pasted it in Canvas.'])
 D[1] = dict(
- listen=dict(warmup=dict(text='Hi, I’m Mason. This year I’ll read along with you. Our first book starts on a ship in sixteen eighty-seven. A girl named Kit looks at America for the first time, and she isn’t impressed. Choose a reading lens before you meet her.'),
+ listen=dict(warmup=dict(text='Hi, I’m Mr. Johnson. This year I’ll read along with you. Our first book starts on a ship in sixteen eighty-seven. A girl named Kit looks at America for the first time, and she isn’t impressed. Choose a reading lens before you meet her.'),
   words=dict(text='A long word is really small pieces stuck together. Take the word unlucky. Luck is the base word. Add a y, and lucky means you have luck. Put un in front, and now you don’t. In Word Study today, find the base word first. The other pieces only change it.'),
   reading=dict(text='Read Chapter 1 in your book. Kit does something kind, and people get angry. When you get there, stop and ask yourself why. What do they know that she doesn’t? Then come back for the Virtue Watch at the end of this tab.'),
   assignment=dict(text='You have three questions about the chapter. Go back to the book and find the exact spot for each one. After that, you’ll stand on the deck and write as Kit. Alex will share some writing first, and ask you for help.')),
@@ -439,4 +439,4 @@ for d in (1, 2, 3, 4):
     json.dump(D[d], open(os.path.join(OUT, 'data', 'g5ela-1-%d.json' % d), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     lt = D[d]['listen']; lc = [len(lt[k]['text']) for k in ('warmup', 'words', 'reading', 'assignment')]
     wc = len(X['example']) + sum(len(m['say']) for m in X['demo']['moves']) + len(X['demo']['end']) + len(X['demo']['ask']['q']) + sum(len(o['reply']) for o in X['demo']['ask']['opts'])
-    print('1.%d ok; Mason %s = %d; workshop %d' % (d, lc, sum(lc), wc)); assert sum(lc) <= 950, sum(lc)
+    print('1.%d ok; Mr. Johnson %s = %d; workshop %d' % (d, lc, sum(lc), wc)); assert sum(lc) <= 950, sum(lc)

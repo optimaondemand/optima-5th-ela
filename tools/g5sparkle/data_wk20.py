@@ -2,7 +2,7 @@
 """Write data/g5ela-20-{1..4,fluency}.json (week 20, How I Became a Ghost Ch. 12-15), Nov 21 2026.
 Every book line checked against planning docs/hbg_ocr.txt. Bethany's choices: hook "keep a secret or tell?",
 trip points Ch. 12 (Nita: "You can find my sister") and Ch. 15 (the Choctaw Council), Council Fire game,
-1800s winter and night paintings. Listen texts are Mason scripts (recorded later)."""
+1800s winter and night paintings. Listen texts are Mr. Johnson scripts (recorded later)."""
 import json
 A = 'assets/art/hbg/'
 LOOK = ("On the walk, families gather around a fire every night. In this game, each pair of related words is a log. "
@@ -139,7 +139,7 @@ D[3] = {
  "virtue": {"name": "justice", "kind": "meter", "title": "The justice meter", "intro": "Think about one moment from Chapter 14.",
    "moment": "The soldiers laughed about the deaths in Joseph's town. Joseph escaped. Instead of running far away, he followed the walkers and found where the same soldiers hold Naomi.",
    "ask": "How much did Joseph act for justice? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He acted this much because…",
-   "take": "Mason's take: a lot. Joseph could have stayed far away from those soldiers. He came back to help a girl they had taken. In Chapter 13 he says, “Right now, we need to find Naomi.”"},
+   "take": "Mr. Johnson's take: a lot. Joseph could have stayed far away from those soldiers. He came back to help a girl they had taken. In Chapter 13 he says, “Right now, we need to find Naomi.”"},
 }
 D[4] = {
  "listen": {

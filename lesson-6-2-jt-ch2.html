@@ -699,7 +699,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"
@@ -1190,134 +1190,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   </div>
 </div>
 
-<!-- ═══════════ HERO BANNER SVG ═══════════ -->
-<div class="hero-visual">
-<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="forgeGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1A0A00"/>
-      <stop offset="50%" stop-color="#2A1200"/>
-      <stop offset="100%" stop-color="#3A1800"/>
-    </linearGradient>
-    <radialGradient id="fireGlow" cx="0.45" cy="0.6" r="0.5">
-      <stop offset="0%" stop-color="#D4A843" stop-opacity="0.6"/>
-      <stop offset="40%" stop-color="#8B2500" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#1A0A00" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="silverGlow" cx="0.5" cy="0.3" r="0.4">
-      <stop offset="0%" stop-color="#E8E8E8" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#C0C0C0" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#1A0A00" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <!-- Dark forge background -->
-  <rect width="920" height="260" fill="url(#forgeGrad)"/>
-  <!-- Brick wall texture -->
-  <g opacity="0.15">
-    <rect x="0" y="0" width="60" height="20" rx="2" fill="#8B4513" stroke="#5A2D0E" stroke-width="0.5"/>
-    <rect x="65" y="0" width="60" height="20" rx="2" fill="#8B4513" stroke="#5A2D0E" stroke-width="0.5"/>
-    <rect x="130" y="0" width="60" height="20" rx="2" fill="#8B4513" stroke="#5A2D0E" stroke-width="0.5"/>
-    <rect x="30" y="24" width="60" height="20" rx="2" fill="#A0522D" stroke="#5A2D0E" stroke-width="0.5"/>
-    <rect x="95" y="24" width="60" height="20" rx="2" fill="#A0522D" stroke="#5A2D0E" stroke-width="0.5"/>
-    <rect x="195" y="0" width="60" height="20" rx="2" fill="#8B4513" stroke="#5A2D0E" stroke-width="0.5"/>
-    <rect x="160" y="24" width="60" height="20" rx="2" fill="#A0522D" stroke="#5A2D0E" stroke-width="0.5"/>
-  </g>
-  <!-- Fire glow on walls -->
-  <circle cx="420" cy="200" r="250" fill="url(#fireGlow)"/>
-  <!-- Furnace -->
-  <rect x="350" y="140" width="120" height="80" rx="8" fill="#4A2010" stroke="#6B3020" stroke-width="2"/>
-  <rect x="360" y="148" width="100" height="40" rx="4" fill="#8B2500" opacity="0.8">
-    <animate attributeName="opacity" values="0.8;0.6;0.9;0.7;0.8" dur="2s" repeatCount="indefinite"/>
-  </rect>
-  <!-- Fire in furnace -->
-  <g transform="translate(410,158)">
-    <ellipse cx="0" cy="0" rx="30" ry="18" fill="#D4A843" opacity="0.7">
-      <animate attributeName="ry" values="18;14;18;16;18" dur="1.2s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="0" cy="-5" rx="18" ry="12" fill="#F9A825" opacity="0.6">
-      <animate attributeName="ry" values="12;9;12;10;12" dur="0.9s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="0" cy="-8" rx="8" ry="6" fill="#FFD54F" opacity="0.5">
-      <animate attributeName="ry" values="6;4;6" dur="0.7s" repeatCount="indefinite"/>
-    </ellipse>
-  </g>
-  <!-- Overturned crucible -->
-  <g transform="translate(440,135) rotate(25)">
-    <path d="M-12,0 L-15,-30 L15,-30 L12,0 Z" fill="#6B4226" stroke="#4A2E18" stroke-width="1.5"/>
-    <ellipse cx="0" cy="-30" rx="15" ry="5" fill="#5A3A1E"/>
-  </g>
-  <!-- Molten silver spilling arc -->
-  <g>
-    <path d="M455,120 Q480,90 520,105 Q560,120 580,150" fill="none" stroke="#E0E0E0" stroke-width="6" stroke-linecap="round" opacity="0.8">
-      <animate attributeName="opacity" values="0.8;0.5;0.9;0.6;0.8" dur="1.5s" repeatCount="indefinite"/>
-    </path>
-    <path d="M455,120 Q475,95 510,108" fill="none" stroke="#F5F5F5" stroke-width="3" stroke-linecap="round" opacity="0.6">
-      <animate attributeName="opacity" values="0.6;0.3;0.7;0.4;0.6" dur="1.8s" repeatCount="indefinite"/>
-    </path>
-    <!-- Silver droplets -->
-    <circle cx="540" cy="125" r="3" fill="#D0D0D0" opacity="0.7">
-      <animate attributeName="cy" values="125;145;165" dur="2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.7;0.5;0" dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="560" cy="130" r="2" fill="#E0E0E0" opacity="0.6">
-      <animate attributeName="cy" values="130;155;180" dur="2.3s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.6;0.4;0" dur="2.3s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-  <!-- Hand reaching out -->
-  <g transform="translate(510,140)">
-    <path d="M0,0 L-25,15 L-30,25 L-20,30 L-5,20 L10,12 Z" fill="#D4A87A" opacity="0.85"/>
-    <!-- Burn glow on hand -->
-    <circle cx="-10" cy="20" r="12" fill="#8B2500" opacity="0.3">
-      <animate attributeName="opacity" values="0.3;0.15;0.3" dur="1.5s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-  <!-- Johnny (figure, stumbling back) -->
-  <g transform="translate(550,100)">
-    <rect x="-10" y="20" width="20" height="40" rx="4" fill="#5A3A1E" opacity="0.85"/>
-    <circle cx="0" cy="12" r="12" fill="#D4A87A" opacity="0.85"/>
-    <ellipse cx="0" cy="6" rx="12" ry="5" fill="#6B4226" opacity="0.5"/>
-  </g>
-  <!-- Workbench with tools -->
-  <rect x="180" y="180" width="140" height="8" rx="2" fill="#5A3A1E"/>
-  <rect x="200" y="188" width="6" height="32" rx="1" fill="#4A2E18"/>
-  <rect x="300" y="188" width="6" height="32" rx="1" fill="#4A2E18"/>
-  <!-- Hammers and tools on bench -->
-  <rect x="210" y="170" width="4" height="18" rx="1" fill="#888" transform="rotate(-15,212,179)"/>
-  <rect x="230" y="172" width="3" height="14" rx="1" fill="#777" transform="rotate(10,231,179)"/>
-  <!-- Silver basin (unfinished) on bench -->
-  <ellipse cx="270" cy="175" rx="18" ry="8" fill="#C0C0C0" opacity="0.6" stroke="#A0A0A0" stroke-width="1"/>
-  <!-- Shelf with crucibles -->
-  <rect x="700" y="60" width="150" height="6" rx="1" fill="#5A3A1E" opacity="0.6"/>
-  <g transform="translate(720,40)" opacity="0.5">
-    <path d="M-6,20 L-8,0 L8,0 L6,20 Z" fill="#6B4226"/>
-  </g>
-  <g transform="translate(760,42)" opacity="0.5">
-    <path d="M-6,18 L-8,0 L8,0 L6,18 Z" fill="#6B4226"/>
-  </g>
-  <!-- Window with moonlight -->
-  <rect x="80" y="30" width="70" height="55" rx="4" fill="#0E1C42" opacity="0.5"/>
-  <line x1="115" y1="30" x2="115" y2="85" stroke="#3A2818" stroke-width="3"/>
-  <line x1="80" y1="57" x2="150" y2="57" stroke="#3A2818" stroke-width="3"/>
-  <circle cx="98" cy="44" r="2" fill="#F9A825" opacity="0.3"/>
-  <!-- Sparks from furnace -->
-  <circle cx="395" cy="130" r="1.5" fill="#F9A825" opacity="0.8">
-    <animate attributeName="cy" values="130;100;70" dur="3s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.8;0.4;0" dur="3s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="425" cy="125" r="1" fill="#FFD54F" opacity="0.7">
-    <animate attributeName="cy" values="125;90;55" dur="3.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.7;0.3;0" dur="3.5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="380" cy="135" r="1.2" fill="#D4A843" opacity="0.6">
-    <animate attributeName="cy" values="135;105;75" dur="2.8s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.6;0.3;0" dur="2.8s" repeatCount="indefinite"/>
-  </circle>
-  <!-- Floor -->
-  <rect x="0" y="220" width="920" height="40" fill="#2A1200" opacity="0.6"/>
-  <line x1="0" y1="220" x2="920" y2="220" stroke="#4A2E18" stroke-width="2" opacity="0.5"/>
-</svg>
-</div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">

@@ -6,7 +6,7 @@
  "chapters": "Primary and Secondary Sources",
  "title": "The Real Gold Rush",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,14 +28,14 @@
   "line": "Only Story Expedition travelers earn this one. A compass for the last stretch of this year’s expedition."
  },
  "journal": {
-  "kicker": "A postcard from Mason",
+  "kicker": "A postcard from Mr. Johnson",
   "h": "Greetings from Coloma, California!",
   "body": [
    "Dear expedition team, this week we visit a real place. In January 1848, Henry Bigler was working at a sawmill James Marshall was building for John Sutter. Marshall found gold in the mill’s tailrace, the channel where water runs out under the mill, and Bigler wrote about it in his diary that same day.",
    "A year later, Jack and Praiseworthy sail for those same gold fields. But they come from a writer’s imagination.",
    "Today’s expedition: build the real place and the story place side by side."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Primary source</b>: something made at the time by a person who was there, like a diary, a letter or a news report."
  },
  "mission": {
@@ -295,13 +295,13 @@
  },
  "playtestPara": "A primary source like Henry Bigler’s diary can tell me what really happened on the day gold was found. A novel can tell me how Jack and Praiseworthy felt, but the diary cannot.",
  "scripts": {
-  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. This week we leave the novels for a moment and visit a real place: the sawmill where gold was found in 1848. A man named Henry Bigler wrote about it in his diary that same day. [curious] Today you’ll build the real place beside the story place. Then tell me what each one can teach you.",
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. This week we leave the novels for a moment and visit a real place: the sawmill where gold was found in 1848. A man named Henry Bigler wrote about it in his diary that same day. [curious] Today you’ll build the real place beside the story place. Then tell me what each one can teach you.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each sentence about this week’s sources is missing a word. Remember: a primary source is made by someone who was there. Pick the right word, then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You built the real gold rush beside the story one and compared them. That trail compass is yours. [softly] One more week to go."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Henry Bigler’s diary (1848) and Bayard Taylor’s Eldorado (1850) are in the public domain. By the Great Horn Spoon! is by Sid Fleischman (1963)."

@@ -703,7 +703,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"
@@ -1196,139 +1196,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   </div>
 </div>
 
-<!-- ═══════════ HERO BANNER SVG ═══════════ -->
-<div class="hero-visual">
-<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="roomGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1C0F0A"/>
-      <stop offset="50%" stop-color="#2A1810"/>
-      <stop offset="100%" stop-color="#3A2018"/>
-    </linearGradient>
-    <radialGradient id="candleGlow1" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#D4A843" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#8B2500" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="candleGlow2" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#D4A843" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#8B2500" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="windowLight" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#D4A843" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#D4A843" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <!-- Dark paneled room background -->
-  <rect width="920" height="260" fill="url(#roomGrad)"/>
-  <!-- Dark wood floor -->
-  <rect x="0" y="180" width="920" height="80" fill="#1A0C08" opacity="0.9"/>
-  <!-- Floor planks -->
-  <line x1="0" y1="195" x2="920" y2="195" stroke="#2A1510" stroke-width="1.5" opacity="0.6"/>
-  <line x1="0" y1="215" x2="920" y2="215" stroke="#2A1510" stroke-width="1.5" opacity="0.5"/>
-  <line x1="0" y1="235" x2="920" y2="235" stroke="#2A1510" stroke-width="1.5" opacity="0.4"/>
-  <!-- Vertical plank lines -->
-  <line x1="150" y1="180" x2="150" y2="260" stroke="#2A1510" stroke-width="1" opacity="0.4"/>
-  <line x1="300" y1="180" x2="300" y2="260" stroke="#2A1510" stroke-width="1" opacity="0.4"/>
-  <line x1="450" y1="180" x2="450" y2="260" stroke="#2A1510" stroke-width="1" opacity="0.4"/>
-  <line x1="600" y1="180" x2="600" y2="260" stroke="#2A1510" stroke-width="1" opacity="0.4"/>
-  <line x1="750" y1="180" x2="750" y2="260" stroke="#2A1510" stroke-width="1" opacity="0.4"/>
-  <!-- Left tall window -->
-  <rect x="60" y="20" width="90" height="150" rx="4" fill="#1A3A5A" opacity="0.55"/>
-  <rect x="60" y="20" width="90" height="150" rx="4" fill="none" stroke="#5A3A20" stroke-width="3"/>
-  <!-- Window arch -->
-  <path d="M60,45 Q105,10 150,45" fill="none" stroke="#5A3A20" stroke-width="2.5" opacity="0.8"/>
-  <!-- Window mullions -->
-  <line x1="105" y1="20" x2="105" y2="170" stroke="#5A3A20" stroke-width="1.5" opacity="0.7"/>
-  <line x1="60" y1="95" x2="150" y2="95" stroke="#5A3A20" stroke-width="1.5" opacity="0.7"/>
-  <!-- Window light glow -->
-  <ellipse cx="105" cy="95" rx="60" ry="80" fill="url(#windowLight)"/>
-  <!-- Right tall window -->
-  <rect x="770" y="20" width="90" height="150" rx="4" fill="#1A3A5A" opacity="0.5"/>
-  <rect x="770" y="20" width="90" height="150" rx="4" fill="none" stroke="#5A3A20" stroke-width="3"/>
-  <path d="M770,45 Q815,10 860,45" fill="none" stroke="#5A3A20" stroke-width="2.5" opacity="0.8"/>
-  <line x1="815" y1="20" x2="815" y2="170" stroke="#5A3A20" stroke-width="1.5" opacity="0.7"/>
-  <line x1="770" y1="95" x2="860" y2="95" stroke="#5A3A20" stroke-width="1.5" opacity="0.7"/>
-  <ellipse cx="815" cy="95" rx="60" ry="80" fill="url(#windowLight)"/>
-  <!-- Central long table (dark mahogany) -->
-  <rect x="240" y="155" width="440" height="30" rx="4" fill="#2A1008" opacity="0.95"/>
-  <rect x="245" y="153" width="430" height="6" rx="2" fill="#3A1A10" opacity="0.8"/>
-  <!-- Table legs -->
-  <rect x="260" y="185" width="12" height="30" fill="#1A0804" opacity="0.9"/>
-  <rect x="648" y="185" width="12" height="30" fill="#1A0804" opacity="0.9"/>
-  <!-- Silver cup on table (evidence) -->
-  <ellipse cx="460" cy="160" rx="14" ry="5" fill="#C8B060" opacity="0.85"/>
-  <rect x="453" y="130" width="14" height="30" rx="3" fill="#C8B060" opacity="0.85"/>
-  <ellipse cx="460" cy="130" rx="10" ry="4" fill="#D4A843" opacity="0.9"/>
-  <ellipse cx="460" cy="130" rx="7" ry="2.5" fill="#E8C860" opacity="0.7"/>
-  <!-- Cup reflection/glow -->
-  <ellipse cx="460" cy="155" rx="20" ry="8" fill="url(#candleGlow1)" opacity="0.6"/>
-  <!-- Rising Eye crest engraved on cup -->
-  <ellipse cx="460" cy="145" rx="4" ry="2.5" fill="none" stroke="#8B6914" stroke-width="1" opacity="0.7"/>
-  <line x1="460" y1="140" x2="460" y2="150" stroke="#8B6914" stroke-width="0.8" opacity="0.5"/>
-  <!-- Candle left of table -->
-  <rect x="310" y="138" width="7" height="20" rx="2" fill="#E8E0C8" opacity="0.9"/>
-  <ellipse cx="313" cy="136" rx="4" ry="6" fill="#F9A825" opacity="0.8">
-    <animate attributeName="opacity" values="0.8;0.5;0.9;0.6;0.8" dur="2.3s" repeatCount="indefinite"/>
-  </ellipse>
-  <ellipse cx="313" cy="140" rx="28" ry="22" fill="url(#candleGlow1)" opacity="0.7">
-    <animate attributeName="opacity" values="0.7;0.4;0.8;0.5;0.7" dur="2.3s" repeatCount="indefinite"/>
-  </ellipse>
-  <!-- Candle right of table -->
-  <rect x="600" y="138" width="7" height="20" rx="2" fill="#E8E0C8" opacity="0.9"/>
-  <ellipse cx="603" cy="136" rx="4" ry="6" fill="#F9A825" opacity="0.8">
-    <animate attributeName="opacity" values="0.6;0.9;0.5;0.8;0.6" dur="1.9s" repeatCount="indefinite"/>
-  </ellipse>
-  <ellipse cx="603" cy="140" rx="28" ry="22" fill="url(#candleGlow2)" opacity="0.65">
-    <animate attributeName="opacity" values="0.65;0.4;0.7;0.45;0.65" dur="1.9s" repeatCount="indefinite"/>
-  </ellipse>
-  <!-- Lyte silhouette — large, seated behind table, imposing -->
-  <g transform="translate(540,110)">
-    <!-- Body (large/heavy) -->
-    <rect x="-22" y="10" width="44" height="50" rx="6" fill="#0E0806" opacity="0.97"/>
-    <!-- Head -->
-    <circle cx="0" cy="4" r="16" fill="#0E0806" opacity="0.97"/>
-    <!-- Wig (white powdered) -->
-    <ellipse cx="0" cy="-4" rx="19" ry="12" fill="#2A2A2A" opacity="0.85"/>
-    <ellipse cx="-18" cy="8" rx="8" ry="14" fill="#252525" opacity="0.7"/>
-    <ellipse cx="18" cy="8" rx="8" ry="14" fill="#252525" opacity="0.7"/>
-    <!-- Coat collar -->
-    <rect x="-14" y="18" width="8" height="12" rx="2" fill="#1A1410" opacity="0.8"/>
-    <rect x="6" y="18" width="8" height="12" rx="2" fill="#1A1410" opacity="0.8"/>
-    <!-- Gold cuff glint -->
-    <rect x="19" y="46" width="10" height="5" rx="2" fill="#8B6914" opacity="0.7"/>
-  </g>
-  <!-- Johnny silhouette — small, standing before table -->
-  <g transform="translate(370,128)">
-    <circle cx="0" cy="0" r="9" fill="#1A0E08" opacity="0.97"/>
-    <rect x="-7" y="8" width="14" height="32" rx="3" fill="#1A0E08" opacity="0.97"/>
-    <!-- Hat -->
-    <rect x="-8" y="-8" width="16" height="4" rx="2" fill="#120A06"/>
-    <rect x="-5.5" y="-16" width="11" height="10" rx="2" fill="#120A06"/>
-    <!-- Arms at sides, slightly tense -->
-    <line x1="-7" y1="16" x2="-13" y2="32" stroke="#1A0E08" stroke-width="5" stroke-linecap="round"/>
-    <line x1="7" y1="16" x2="12" y2="32" stroke="#1A0E08" stroke-width="5" stroke-linecap="round"/>
-    <!-- Legs -->
-    <line x1="-3" y1="40" x2="-5" y2="57" stroke="#1A0E08" stroke-width="5" stroke-linecap="round"/>
-    <line x1="3" y1="40" x2="5" y2="57" stroke="#1A0E08" stroke-width="5" stroke-linecap="round"/>
-  </g>
-  <!-- Dust motes floating (subtle) -->
-  <circle cx="200" cy="80" r="1" fill="#D4A843" opacity="0.3">
-    <animate attributeName="cy" values="80;60;80" dur="7s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.3;0.1;0.3" dur="7s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="680" cy="100" r="1.2" fill="#D4A843" opacity="0.25">
-    <animate attributeName="cy" values="100;75;100" dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.25;0.08;0.25" dur="9s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="430" cy="50" r="0.8" fill="#D4A843" opacity="0.2">
-    <animate attributeName="cy" values="50;30;50" dur="11s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.2;0.05;0.2" dur="11s" repeatCount="indefinite"/>
-  </circle>
-  <!-- Title plaque -->
-  <rect x="350" y="8" width="220" height="36" rx="8" fill="#1A0C08" opacity="0.85"/>
-  <text x="460" y="31" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#D4A843" opacity="0.9">&#x2692;&#xFE0F; Johnny Tremain</text>
-</svg>
-</div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">

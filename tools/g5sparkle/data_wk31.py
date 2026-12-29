@@ -5,7 +5,7 @@ By the Great Horn Spoon! project doc (Ch. 1, 2, 4, 8, 13, 16, 17). Real people: 
 Navigator, 1802), Paul Revere (1735-1818), James Otis, Samuel Adams and Joseph Warren (all appear in Johnny Tremain), Pushmataha (about
 1764-1824), James Marshall and John Sutter (gold at Sutter's sawmill, January 24, 1848).
 Bethany's choices: hook on 31.1 (Kit and Jack on one ship); virtue wisdom; Two Books, One Root (memory game: two words with one root,
-a thread between two worlds on a shelf); 'Who was real?' card on 31.2. Q4 audio paused: Listen texts are Mason scripts, at or under
+a thread between two worlds on a shelf); 'Who was real?' card on 31.2. Q4 audio paused: Listen texts are Mr. Johnson scripts, at or under
 1,000 characters a lesson."""
 import json, re, sys, html, io
 SHELF = [{"id": "witch", "name": "Witch"}, {"id": "jt", "name": "Johnny Tremain"}, {"id": "bow", "name": "Bowditch"},

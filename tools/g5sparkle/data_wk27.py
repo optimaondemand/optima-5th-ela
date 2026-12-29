@@ -9,7 +9,7 @@ Population estimate 150,000 (1848) to 30,000 (1870): A. L. Kroeber, Handbook of 
 Qing law required Chinese men to wear the queue; California's Foreign Miners' Tax began in 1850 (and again in 1852).
 Bethany's choices: hook "$38 in a dollar-a-bucket city" (27.2), Race to the Golden Gate (no answer word is on that day's page),
 wow = the ships left in the harbor + the real Niantic (27.2), virtue generosity, brisk and light, Arrival plates, hard-history notes.
-Q4 audio is paused: the Listen texts are Mason scripts, written to stay at or under 1,000 characters a lesson."""
+Q4 audio is paused: the Listen texts are Mr. Johnson scripts, written to stay at or under 1,000 characters a lesson."""
 import json, sys
 LOOK = ("The Lady Wilma has no coal. Each right answer throws a plank of lumber in her furnace, and she surges toward the Golden Gate. "
         "A miss lets the Sea Raven creep up.")
@@ -153,7 +153,7 @@ D[3] = {
  "virtue": {"name": "generosity", "kind": "meter", "title": "The generosity meter", "intro": "Think about one moment from Chapter 9.",
    "moment": "On the riverboat, Jack polishes his new horn spoon. Praiseworthy had let him buy it on the wharf with a pinch of gold dust, even though money is tight.",
    "ask": "How generous is Praiseworthy here? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He is this generous because…",
-   "take": "Mason's take: quite generous. It is a small gift, but Praiseworthy is careful with every grain. Spending a pinch on Jack's horn spoon shows he cares how Jack feels, not just about the money."},
+   "take": "Mr. Johnson's take: quite generous. It is a small gift, but Praiseworthy is careful with every grain. Spending a pinch on Jack's horn spoon shows he cares how Jack feels, not just about the money."},
 }
 D[4] = {
  "listen": {

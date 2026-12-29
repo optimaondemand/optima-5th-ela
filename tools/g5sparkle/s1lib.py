@@ -14,7 +14,7 @@ def nid(p):
 def P(t): return '      <p>%s</p>\n' % t
 def KC(label, body, style=''): return '      <div class="key-concept"%s>\n        <div class="key-concept-label">%s</div>\n        %s\n      </div>\n' % (' style="%s"' % style if style else '', label, body)
 def CALL(t, icon='👉'):
-    if icon == '💛': return '      <div class="callout callout-info" style="background:#FFF6D6;border-color:#E8C65A;"><span class="callout-icon">💛</span><p>%s</p></div>\n' % t   # Mason calls this one the yellow note (week 5 on)
+    if icon == '💛': return '      <div class="callout callout-info" style="background:#FFF6D6;border-color:#E8C65A;"><span class="callout-icon">💛</span><p>%s</p></div>\n' % t   # Mr. Johnson calls this one the yellow note (week 5 on)
     return '      <div class="callout callout-info"><span class="callout-icon">%s</span><p>%s</p></div>\n' % (icon, t)
 def SEC(t): return '      <h3 class="chapter-section-title">%s</h3>\n' % t
 def REVEAL(i, btn, body): return ('      <button class="dol-check-btn" onclick="document.getElementById(\'%s\').classList.toggle(\'show\')">%s</button>\n      <div class="dol-answer" id="%s">\n        %s\n      </div>\n') % (i, btn, i, body)
@@ -106,7 +106,7 @@ def ww_data(X):
         elif mv['act'] == 'replace': doc = doc[:j] + mv['text'] + doc[j + len(f):]
         elif mv['act'] == 'strike': doc = doc[:j] + doc[j + len(f):]
     assert len(X['demo']['ask']['opts']) == 4 and sum(o['ok'] for o in X['guess']['opts']) == 1 and all(o['why'] for o in X['guess']['opts']) and len(X['items']) == 3
-    d = dict(who=dict(guide=dict(name='Mason'), writer=dict(name='Alex')), demo=X['demo'], guess=[dict(id='ww', **X['guess'])],
+    d = dict(who=dict(guide=dict(name='Mr. Johnson'), writer=dict(name='Alex')), demo=X['demo'], guess=[dict(id='ww', **X['guess'])],
              check=dict(box='journal-writing', title=X['title'], items=X['items'], next=X['next'], min=X.get('min', 40)))
     if X.get('carry'): d['carry'] = [dict(lid=l, title=t) for l, t in X['carry']]
     if X.get('fill'): d['fill'] = True
@@ -255,7 +255,7 @@ def run(week, PG, D, PATH, SRC, OUT):
         json.dump(D[d], open(os.path.join(OUT, 'data', 'g5ela-%d-%d.json' % (week, d)), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
         lt = D[d]['listen']; T = [lt[k]['text'] for k in ('warmup', 'words', 'reading', 'assignment')]; lc = [len(t) for t in T]
         wc = len(X['example']) + sum(len(m['say']) for m in X['demo']['moves']) + len(X['demo']['end']) + len(X['demo']['ask']['q']) + sum(len(o['reply']) for o in X['demo']['ask']['opts'])
-        print('%d.%d ok; Mason %s = %d; words %s; workshop %d' % (week, d, lc, sum(lc), [len(t.split()) for t in T], wc))
+        print('%d.%d ok; Mr. Johnson %s = %d; words %s; workshop %d' % (week, d, lc, sum(lc), [len(t.split()) for t in T], wc))
         if sum(lc) > 950 or min(len(t.split()) for t in T) < 40: bad = True; print('   ^^ CARD LENGTH')
     if bad: sys.exit('fix the card lengths')
 def ITEM(show, full, opts, a, yes, hint, **k):   # word-game item with one gap; hint is shown on any wrong tap

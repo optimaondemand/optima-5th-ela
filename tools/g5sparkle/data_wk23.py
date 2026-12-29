@@ -3,7 +3,7 @@
 Every book line checked against planning docs/hbg_ocr.txt. Bethany's choices: hook "Your leader just hurt one of
 your own" (on 23.2, Ch. 25), Raise Your Voice game (voc/voke + dict cloze; the lines are made up, not from the
 book), plates found by Claude (Monet, Friedrich x2, Catesby), virtue justice (the pages' own). Listen texts are
-Mason scripts; Choctaw words are never in them. Each lesson's four Listen clips stay at or under 1,000 characters."""
+Mr. Johnson scripts; Choctaw words are never in them. Each lesson's four Listen clips stay at or under 1,000 characters."""
 import json, sys
 A = 'assets/art/hbg/'
 C = 'https://commons.wikimedia.org/wiki/File:'
@@ -143,7 +143,7 @@ D[3] = {
  "virtue": {"name": "justice", "kind": "meter", "title": "The justice meter", "intro": "Think about one moment from Chapter 26.",
    "moment": "Leader demands Ruth's little girl. Ruth does not argue. She carries Nita's body, wrapped in a blanket, lays it by the fire, and says, “Here is my daughter.”",
    "ask": "How much justice did Ruth show? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "She showed this much because…",
-   "take": "Mason's take: a lot. She told the truth calmly, and the soldiers had to see what had happened."},
+   "take": "Mr. Johnson's take: a lot. She told the truth calmly, and the soldiers had to see what had happened."},
 }
 D[4] = {
  "listen": {

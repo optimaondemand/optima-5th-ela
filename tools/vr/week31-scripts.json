@@ -7,8 +7,8 @@
  "clips": {
   "brief": {
    "file": "assets/audio/guide/mason/g5ela-31-vr-brief.mp3",
-   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mason. This week we leave the novels for a moment and visit a real place: the sawmill where gold was found in 1848. A man named Henry Bigler wrote about it in his diary that same day. [curious] Today you’ll build the real place beside the story place. Then tell me what each one can teach you.",
-   "transcript": "Welcome to your Story Expedition. I’m Mason. This week we leave the novels for a moment and visit a real place: the sawmill where gold was found in 1848. A man named Henry Bigler wrote about it in his diary that same day. Today you’ll build the real place beside the story place. Then tell me what each one can teach you."
+   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. This week we leave the novels for a moment and visit a real place: the sawmill where gold was found in 1848. A man named Henry Bigler wrote about it in his diary that same day. [curious] Today you’ll build the real place beside the story place. Then tell me what each one can teach you.",
+   "transcript": "Welcome to your Story Expedition. I’m Mr. Johnson. This week we leave the novels for a moment and visit a real place: the sawmill where gold was found in 1848. A man named Henry Bigler wrote about it in his diary that same day. Today you’ll build the real place beside the story place. Then tell me what each one can teach you."
   },
   "alt": {
    "file": "assets/audio/guide/mason/g5ela-31-vr-alt.mp3",

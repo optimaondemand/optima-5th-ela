@@ -703,7 +703,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"
@@ -1197,70 +1197,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   </div>
 </div>
 
-<!-- ═══════════ HERO BANNER SVG ═══════════ -->
-<div class="hero-visual">
-<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="rideNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#080C18"/><stop offset="100%" stop-color="#0E1420"/></linearGradient>
-    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#E8E0C0" stop-opacity="0.4"/><stop offset="100%" stop-color="#E8E0C0" stop-opacity="0"/></radialGradient>
-    <radialGradient id="lanternTop" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#F9A825" stop-opacity="0.9"/><stop offset="100%" stop-color="#F9A825" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="920" height="260" fill="url(#rideNight)"/>
-  <!-- Ground / road -->
-  <rect x="0" y="200" width="920" height="60" fill="#080C0A" opacity="0.95"/>
-  <!-- Stars -->
-  <circle cx="100" cy="30" r="1.5" fill="#E8E0C0" opacity="0.8"/>
-  <circle cx="200" cy="15" r="1" fill="#E8E0C0" opacity="0.6"/>
-  <circle cx="350" cy="40" r="1.5" fill="#E8E0C0" opacity="0.7"/>
-  <circle cx="820" cy="25" r="1" fill="#E8E0C0" opacity="0.6"/>
-  <circle cx="880" cy="50" r="1.5" fill="#E8E0C0" opacity="0.8"/>
-  <!-- Moon -->
-  <circle cx="130" cy="55" r="32" fill="#E8E0C0" opacity="0.85"/>
-  <ellipse cx="130" cy="55" rx="32" ry="32" fill="none" stroke="#C8C0A0" stroke-width="2"/>
-  <ellipse cx="145" cy="55" rx="22" ry="30" fill="url(#rideNight)" opacity="0.7"/>
-  <ellipse cx="130" cy="55" rx="70" ry="65" fill="url(#moonGlow)"/>
-  <!-- Church tower (North Church) -->
-  <rect x="680" y="20" width="60" height="180" rx="3" fill="#1A1410" opacity="0.98"/>
-  <polygon points="680,22 710,0 740,22" fill="#120E0C"/>
-  <!-- Two lanterns in belfry -->
-  <ellipse cx="700" cy="55" rx="9" ry="12" fill="#F9A825" opacity="0.95">
-    <animate attributeName="opacity" values="0.95;0.6;1;0.7;0.95" dur="1.5s" repeatCount="indefinite"/>
-  </ellipse>
-  <ellipse cx="720" cy="55" rx="9" ry="12" fill="#F9A825" opacity="0.9">
-    <animate attributeName="opacity" values="0.9;0.55;0.98;0.65;0.9" dur="1.8s" repeatCount="indefinite"/>
-  </ellipse>
-  <ellipse cx="710" cy="60" rx="45" ry="40" fill="url(#lanternTop)">
-    <animate attributeName="opacity" values="0.85;0.5;0.95;0.6;0.85" dur="1.7s" repeatCount="indefinite"/>
-  </ellipse>
-  <!-- Church windows -->
-  <rect x="695" y="80" width="30" height="50" rx="14" fill="#C87A10" opacity="0.3"/>
-  <!-- Horse and rider (Paul Revere) galloping left to right -->
-  <!-- Body of horse -->
-  <ellipse cx="420" cy="185" rx="95" ry="32" fill="#0C0A08" opacity="0.95"/>
-  <!-- Horse head + neck -->
-  <ellipse cx="510" cy="165" rx="30" ry="20" fill="#0C0A08" opacity="0.95"/>
-  <line x1="490" y1="158" x2="530" y2="148" stroke="#0C0A08" stroke-width="14" stroke-linecap="round"/>
-  <!-- Mane -->
-  <path d="M490,150 Q485,135 495,130 Q490,120 505,118" fill="none" stroke="#1A1208" stroke-width="5" stroke-linecap="round"/>
-  <!-- Horse legs (galloping) -->
-  <line x1="350" y1="210" x2="330" y2="245" stroke="#0C0A08" stroke-width="9" stroke-linecap="round"/>
-  <line x1="370" y1="213" x2="345" y2="248" stroke="#0C0A08" stroke-width="9" stroke-linecap="round"/>
-  <line x1="460" y1="210" x2="480" y2="245" stroke="#0C0A08" stroke-width="9" stroke-linecap="round"/>
-  <line x1="440" y1="213" x2="465" y2="248" stroke="#0C0A08" stroke-width="9" stroke-linecap="round"/>
-  <!-- Rider (Revere) -->
-  <ellipse cx="430" cy="148" rx="22" ry="16" fill="#100E0C" opacity="0.95"/>
-  <circle cx="430" cy="132" r="14" fill="#100E0C" opacity="0.95"/>
-  <!-- Rider's coat flowing -->
-  <path d="M410,152 Q395,170 398,188" fill="none" stroke="#1A1208" stroke-width="8" stroke-linecap="round"/>
-  <!-- Lantern in rider's hand -->
-  <ellipse cx="470" cy="155" rx="8" ry="10" fill="#F9A825" opacity="0.8">
-    <animate attributeName="opacity" values="0.8;0.45;0.9;0.5;0.8" dur="2s" repeatCount="indefinite"/>
-  </ellipse>
-  <!-- Title -->
-  <rect x="270" y="218" width="380" height="34" rx="8" fill="#04060A" opacity="0.92"/>
-  <text x="460" y="240" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#D4A843">&#x1F40E; Johnny Tremain &mdash; Ch. 10 &middot; &lsquo;Disperse, Ye Rebels!&rsquo;</text>
-</svg>
-</div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">

@@ -1,4 +1,4 @@
-# G5 ELA Word Study films, weeks 25-32 (By the Great Horn Spoon! + year-end review), Mason. Reuses each lesson's listen-words clip.
+# G5 ELA Word Study films, weeks 25-32 (By the Great Horn Spoon! + year-end review), Mr. Johnson. Reuses each lesson's listen-words clip.
 # Fresh examples only, each checked as absent from that week's lesson pages, DATA and check-in (Dec 14 2026):
 # 25 audiotape, orate, fort (fool's gold) | 26 collude, illusory, nothin', goin' | 27 occur, recur, tractor, protractor, vacation, permission
 # 28 fortress, comfort, evaluate, softness, sadness | 29 festive, massive, possible/possibility, sensitive/sensitivity

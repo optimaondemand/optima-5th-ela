@@ -7,7 +7,7 @@ about 1,000 people at Coloma by July 1848; the reconstructed mill); Henry Bigler
 markers; PBS American Experience and the Library of Congress (Chinese gold-seekers, the queue, the 1852 foreign miners' tax);
 Benjamin Madley, Journal of American History (2024) (Native Hawaiians in the Gold Rush). California had no state courts until 1850.
 Bethany's choices: hook on 30.2 ('your real name'); virtue hope; Jack's Letter Home (proofreading; letters made up, only events already
-read); Sutter's Mill card on 30.1 (the crowd trial in one calm line); 1963 notes on 30.2 and 30.3. Q4 audio paused: Listen texts are Mason
+read); Sutter's Mill card on 30.1 (the crowd trial in one calm line); 1963 notes on 30.2 and 30.3. Q4 audio paused: Listen texts are Mr. Johnson
 scripts, at or under 1,000 characters a lesson."""
 import json, re, sys, html, io
 LOOK = ("This letter is made up for the game, the way Jack writes letters home in Chapters 2 and 3. "
@@ -152,7 +152,7 @@ D[3] = {
  "virtue": {"name": "hope", "kind": "meter", "title": "The hope meter", "intro": "Think about one moment from Chapter 18.",
    "moment": "The partners have just lost every bit of their gold in the bay. Jack says it is gone forever. Praiseworthy grins and says, “Mere bits of colored metal. We have our good health, damp as it may be at the moment.”",
    "ask": "How much hope does Praiseworthy show here? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He shows this much hope because…",
-   "take": "Mason's take: a great deal. He has just lost a fortune, and he looks at what he still has instead. A few minutes later Jack is the one with a plan: maybe they can work their passage home. Hope is catching."},
+   "take": "Mr. Johnson's take: a great deal. He has just lost a fortune, and he looks at what he still has instead. A few minutes later Jack is the one with a plan: maybe they can work their passage home. Hope is catching."},
 }
 D[4] = {
  "readnow": {"text": "No new chapter today. Keep your book close so you can look back at the whole novel.", "step": "Look back at the novel"},

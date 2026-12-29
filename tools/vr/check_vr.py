@@ -55,8 +55,8 @@ for k in ('brief', 'alt', 'saved'):
     if k == 'brief' and not 40 <= nw <= 75: errs.append('brief is %d words (40-70)' % nw)
     if re.search(r'\b(good morning|good night|tonight|this morning|this afternoon|this evening)\b', t, re.I): errs.append('time of day in ' + k)
 
-# 5b. guide is Mason; scripts never speak as Isaac or a Choctaw character (Bethany, Nov 2026)
-if D['guide']['folder'] != 'mason': errs.append('G5 ELA VR guide must be Mason')
+# 5b. guide is Mr. Johnson; scripts never speak as Isaac or a Choctaw character (Bethany, Nov 2026)
+if D['guide']['folder'] != 'mason': errs.append('G5 ELA VR guide must be Mr. Johnson')
 if re.search(r"\b(I am|I'm|I’m) (Isaac|Luke|Nita|Joseph)\b", ' '.join(D['scripts'].values())): errs.append('a script speaks as a book character')
 
 # 6. student-facing text: words, dashes, banned words

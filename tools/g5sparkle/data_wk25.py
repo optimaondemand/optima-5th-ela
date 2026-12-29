@@ -4,7 +4,7 @@ Nov 22 2026. Every book line checked against the By the Great Horn Spoon! text (
 LOC, NPS, PBS, Calisphere and NLM (see fix_wk25.py). Bethany's choices: hook "Pick your route" (25.1), The
 Assayer's Scale game (HEAR / SPEAK / FOOL'S GOLD; no word is an answer on that day's page), plates found by
 Claude (Ensigns & Thayer 1849 map, Lane Boston Harbor 1854, Currier 1849, Lane Becalmed 1860), virtue loyalty.
-Q4 audio is paused: the Listen texts are Mason scripts, written to stay at or under 1,000 characters a lesson."""
+Q4 audio is paused: the Listen texts are Mr. Johnson scripts, written to stay at or under 1,000 characters a lesson."""
 import json, sys
 A = 'assets/art/btghs/'
 C = 'https://commons.wikimedia.org/wiki/File:'
@@ -133,7 +133,7 @@ D[3] = {
  "virtue": {"name": "loyalty", "kind": "meter", "title": "The loyalty meter", "intro": "Think about one moment from Chapter 2.",
    "moment": "Praiseworthy has the idea for the coal-dust trick. But he tells the captain, “Master Jack here has hit upon a scheme to expose the rascal.” Jack only got the pig dusty.",
    "ask": "How loyal is Praiseworthy to his partner here? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He shows this much because…",
-   "take": "Mason's take: very loyal. He shares the credit so his young partner can stand tall."},
+   "take": "Mr. Johnson's take: very loyal. He shares the credit so his young partner can stand tall."},
 }
 D[4] = {
  "listen": {

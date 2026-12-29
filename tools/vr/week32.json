@@ -6,7 +6,7 @@
  "chapters": "Fluency and Portfolio",
  "title": "A Gallery of the Year",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. Your last token of the year. Keep your compass for the next expedition."
  },
  "journal": {
-  "kicker": "Mason’s packing list",
+  "kicker": "Mr. Johnson’s packing list",
   "h": "What I am packing from this year",
   "body": [
    "Our expedition is almost over. Here is what I am packing to take with me:",
@@ -39,7 +39,7 @@
    "*A stack of field notes stamps",
    "Today’s expedition: build a gallery of our year, one object for each book, for a 5th grader who has not read them yet."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Gallery</b>: a room or a path where things are set out for people to look at and learn from."
  },
  "mission": {
@@ -207,13 +207,13 @@
  },
  "playtestPara": "My favorite book this year was How I Became a Ghost, because Isaac keeps his promise to Nita. A future 5th grader should look forward to the part where Jumper makes a big splash.",
  "scripts": {
-  "brief": "[warmly] Welcome to your very last Story Expedition of the year. I’m Mason. Five books, two tokens, and a whole stack of field notes stamps. [thoughtfully] Today you’ll build a gallery of our year, one object for each book, for a 5th grader who has not read them yet. Then tell them about your favorite.",
+  "brief": "[warmly] Welcome to your very last Story Expedition of the year. I’m Mr. Johnson. Five books, two tokens, and a whole stack of field notes stamps. [thoughtfully] Today you’ll build a gallery of our year, one object for each book, for a 5th grader who has not read them yet. Then tell them about your favorite.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each riddle is about one of the five books we read this year. Start with one clue, and show more if you need them. Then plan your 2 sentences for a future 5th grader.",
   "saved": "[pleased] Video submitted! You built a gallery of our whole year. Your last trail compass is yours. [softly] Thank you for coming on every expedition with me."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. The year’s books: The Witch of Blackbird Pond (Elizabeth George Speare), Johnny Tremain (Esther Forbes), Carry On, Mr. Bowditch (Jean Lee Latham), How I Became a Ghost (Tim Tingle), By the Great Horn Spoon! (Sid Fleischman)."

@@ -6,7 +6,7 @@
  "chapters": "Chapter 17",
  "title": "Staking the Claim",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. It is your last horn spoon for this book. By the Great Horn Spoon, you made it!"
  },
  "journal": {
-  "kicker": "Mason’s riddle card",
+  "kicker": "Mr. Johnson’s riddle card",
   "h": "What marks the corner of the claim?",
   "body": [
    "Before you build, solve my riddle. Here is the life story of one very important object:",
@@ -37,7 +37,7 @@
    "#In Chapter 17, it is tattered, and it marks a corner of the partners’ claim.",
    "Turn the card over: it is Praiseworthy’s black umbrella. Today’s expedition: stake the claim where the partners finally strike gold."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Claim</b>: a piece of land a miner marks off as his own, so he can dig there for gold."
  },
  "mission": {
@@ -182,13 +182,13 @@
  },
  "playtestPara": "To strike gold, Jack and Praiseworthy keep digging their pit until they hit bedrock. This shows that they never give up and work together as partners.",
  "scripts": {
-  "brief": "[warmly] Welcome to your last Story Expedition for this book. I’m Mason. In Chapter 17, the partners stake a claim, and a very old friend marks one corner of it: Praiseworthy’s tattered umbrella. [excited] They dig and dig until they strike gold. Today you’ll build that claim. Then tell me what it shows about Jack and Praiseworthy.",
+  "brief": "[warmly] Welcome to your last Story Expedition for this book. I’m Mr. Johnson. In Chapter 17, the partners stake a claim, and a very old friend marks one corner of it: Praiseworthy’s tattered umbrella. [excited] They dig and dig until they strike gold. Today you’ll build that claim. Then tell me what it shows about Jack and Praiseworthy.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. You finished the book, so let’s look back at the whole adventure. Put seven big moments in order, from the potato barrels to the gold. Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You staked the claim and explained what it shows about two true partners. That is your last horn spoon for this book. [laughs] By the Great Horn Spoon, well done!"
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."

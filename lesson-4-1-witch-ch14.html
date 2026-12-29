@@ -698,7 +698,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"
@@ -1061,106 +1061,6 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   </div>
 </div>
 
-<!-- ═══════════ HERO BANNER SVG ═══════════ -->
-<div class="hero-visual">
-<svg viewBox="0 0 920 280" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C2B280"/>
-      <stop offset="40%" stop-color="#D4C9A8"/>
-      <stop offset="100%" stop-color="#E8DCC0"/>
-    </linearGradient>
-    <linearGradient id="kitchenWall" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#8B7D6B"/>
-      <stop offset="100%" stop-color="#6B5D4B"/>
-    </linearGradient>
-    <linearGradient id="warmLight" x1="0.5" y1="0" x2="0.5" y2="1">
-      <stop offset="0%" stop-color="#F9D485" stop-opacity="0.3"/>
-      <stop offset="100%" stop-color="#C7922C" stop-opacity="0.05"/>
-    </linearGradient>
-  </defs>
-  <!-- Interior background -->
-  <rect width="920" height="280" fill="#3A2A1A"/>
-  <!-- Warm ambient glow -->
-  <rect width="920" height="280" fill="url(#warmLight)"/>
-  <!-- Wall -->
-  <rect x="0" y="0" width="920" height="180" fill="url(#kitchenWall)" opacity="0.5"/>
-  <!-- Floor -->
-  <rect x="0" y="180" width="920" height="100" fill="#5A4A3A"/>
-  <line x1="0" y1="180" x2="920" y2="180" stroke="#4A3A2A" stroke-width="2"/>
-  <!-- Fireplace glow -->
-  <ellipse cx="820" cy="200" rx="60" ry="40" fill="#C7922C" opacity="0.15"/>
-  <rect x="780" y="140" width="100" height="60" fill="#4A3A2A" rx="3"/>
-  <rect x="790" y="155" width="80" height="40" fill="#1A0A00" rx="2"/>
-  <!-- Fire flicker -->
-  <g opacity="0.7">
-    <ellipse cx="830" cy="188" rx="12" ry="8" fill="#F9A825">
-      <animate attributeName="rx" values="12;15;10;12" dur="2s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="820" cy="185" rx="8" ry="12" fill="#E8B830" opacity="0.6">
-      <animate attributeName="ry" values="12;15;10;12" dur="1.5s" repeatCount="indefinite"/>
-    </ellipse>
-  </g>
-  <!-- Bench with children -->
-  <rect x="120" y="195" width="300" height="12" fill="#6B4226" rx="2"/>
-  <rect x="130" y="207" width="8" height="30" fill="#5A3A1A"/>
-  <rect x="402" y="207" width="8" height="30" fill="#5A3A1A"/>
-  <!-- Children on bench (small figures) -->
-  <g>
-    <circle cx="170" cy="186" r="6" fill="#F5DEB3"/>
-    <rect x="165" y="192" width="10" height="12" fill="#5A4A3A" rx="1"/>
-    <circle cx="210" cy="184" r="6" fill="#DEB887"/>
-    <rect x="205" y="190" width="10" height="14" fill="#4A3A2A" rx="1"/>
-    <circle cx="250" cy="186" r="5.5" fill="#F5DEB3"/>
-    <rect x="245.5" y="192" width="9" height="12" fill="#6B5B4B" rx="1"/>
-    <circle cx="290" cy="185" r="6" fill="#DEB887"/>
-    <rect x="285" y="191" width="10" height="13" fill="#5A4A3A" rx="1"/>
-    <circle cx="330" cy="187" r="5.5" fill="#F5DEB3"/>
-    <rect x="325.5" y="193" width="9" height="11" fill="#4A3A2A" rx="1"/>
-    <circle cx="370" cy="184" r="6" fill="#DEB887"/>
-    <rect x="365" y="190" width="10" height="14" fill="#5A4A3A" rx="1"/>
-  </g>
-  <!-- Child acting (standing, gesturing) -->
-  <g>
-    <circle cx="500" cy="168" r="7" fill="#F5DEB3"/>
-    <rect x="494" y="175" width="12" height="18" fill="#6B4226" rx="2"/>
-    <!-- Arm gesture -->
-    <line x1="506" y1="180" x2="520" y2="170" stroke="#F5DEB3" stroke-width="3" stroke-linecap="round">
-      <animateTransform attributeName="transform" type="rotate" values="-5,506,180;10,506,180;-5,506,180" dur="3s" repeatCount="indefinite"/>
-    </line>
-  </g>
-  <!-- Kit figure (directing, arms out) -->
-  <circle cx="580" cy="162" r="8" fill="#F5DEB3"/>
-  <rect x="573" y="170" width="14" height="20" fill="#C7922C" rx="2"/>
-  <!-- Kit's arms outstretched -->
-  <line x1="573" y1="176" x2="555" y2="168" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
-  <line x1="587" y1="176" x2="605" y2="168" stroke="#C7922C" stroke-width="3" stroke-linecap="round"/>
-  <!-- Mercy on bench (seated, watching) -->
-  <circle cx="680" cy="185" r="7" fill="#F5DEB3"/>
-  <rect x="674" y="192" width="12" height="16" fill="#3B5998" rx="2"/>
-  <rect x="670" y="195" width="30" height="10" fill="#6B4226" rx="2"/>
-  <!-- Hornbooks hanging from wall -->
-  <g opacity="0.6">
-    <rect x="150" y="80" width="16" height="22" fill="#C2B280" rx="1"/>
-    <line x1="158" y1="78" x2="158" y2="70" stroke="#8B7D6B" stroke-width="1.5"/>
-    <rect x="220" y="75" width="16" height="22" fill="#C2B280" rx="1"/>
-    <line x1="228" y1="73" x2="228" y2="65" stroke="#8B7D6B" stroke-width="1.5"/>
-    <rect x="300" y="82" width="16" height="22" fill="#C2B280" rx="1"/>
-    <line x1="308" y1="80" x2="308" y2="72" stroke="#8B7D6B" stroke-width="1.5"/>
-  </g>
-  <!-- Window with light -->
-  <rect x="60" y="60" width="50" height="70" fill="#8FAEC0" rx="2" opacity="0.4"/>
-  <line x1="85" y1="60" x2="85" y2="130" stroke="#6B5D4B" stroke-width="2"/>
-  <line x1="60" y1="95" x2="110" y2="95" stroke="#6B5D4B" stroke-width="2"/>
-  <!-- Drifting dust motes in light -->
-  <circle cx="90" cy="110" r="1.5" fill="#F9D485" opacity="0.4">
-    <animateTransform attributeName="transform" type="translate" values="0,0;8,-15;16,-30" dur="7s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="75" cy="100" r="1" fill="#F9D485" opacity="0.3">
-    <animateTransform attributeName="transform" type="translate" values="0,0;5,-12;10,-24" dur="9s" repeatCount="indefinite"/>
-  </circle>
-</svg>
-</div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">

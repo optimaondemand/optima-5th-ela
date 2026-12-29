@@ -1,4 +1,4 @@
-# G5 ELA week 1 films (The Witch of Blackbird Pond Ch. 1-4), Mason. Each film reuses that lesson's own Listen clip.
+# G5 ELA week 1 films (The Witch of Blackbird Pond Ch. 1-4), Mr. Johnson. Each film reuses that lesson's own Listen clip.
 # Fresh examples only: unlucky is not a word on any week 1 page, in DATA, or on the Check-In.
 def LAB(t): return '<div class="lab">%s</div>' % t
 def ASK(t): return '<div class="ask">%s</div>' % t
@@ -18,7 +18,7 @@ V['g5ela-1-1-listen-words'] = dict(title='Word Study', sub='Take a word apart', 
  dict(at='In Word Study today', items=[(None, LAB('Find the base word first')), ('find the base', ROW(TILE('?'), TILE('base word', 'key'), TILE('?')))]),
 ])
 V['g5ela-1-1-listen-warmup'] = dict(title='Warm-Up', sub='Before you read', scenes=[
- dict(at=None, items=[(None, SAY('Hi, I’m <b>Mason</b>.')), ('This year', LAB('I’ll read along with you.'))]),
+ dict(at=None, items=[(None, SAY('Hi, I’m <b>Mr. Johnson</b>.')), ('This year', LAB('I’ll read along with you.'))]),
  dict(at='Our first book', items=[(None, PIC('ship.jpg')), ('sixteen', WD('1687'))]),
  dict(at='A girl named Kit', items=[(None, ASK('Kit Tyler, age 16')), ('looks at America', SAY('She sees America for the first time.')), ('and she isn', SAY('She isn’t impressed.'))]),
  dict(at='Choose a reading lens', items=[(None, LAB('🔍 Choose a reading lens')), (None, ROW(CARD('1', 'Notice the details'), CARD('2', 'Compare worlds'), CARD('3', 'Predict trouble')))]),

@@ -272,7 +272,7 @@
   "ask": "How much integrity does the road agent show here? Slide to show.",
   "line": "Tell why in one sentence.",
   "placeholder": "He shows this much integrity because…",
-  "take": "Mason's take: more than you might expect from a robber. He doesn't have to give the coat back, and Jack's gun isn't even loaded. But he stole it in the first place. Fleischman lets a bad man do one right thing, and leaves you to weigh it."
+  "take": "Mr. Johnson's take: more than you might expect from a robber. He doesn't have to give the coat back, and Jack's gun isn't even loaded. But he stole it in the first place. Fleischman lets a bad man do one right thing, and leaves you to weigh it."
  },
  "art": {
   "tab": "top",
@@ -289,7 +289,7 @@
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"

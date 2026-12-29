@@ -699,7 +699,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"
@@ -1185,114 +1185,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   </div>
 </div>
 
-<!-- ═══════════ HERO BANNER SVG ═══════════ -->
-<div class="hero-visual">
-<svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="roomGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1A1510"/>
-      <stop offset="60%" stop-color="#2A1E10"/>
-      <stop offset="100%" stop-color="#3A2818"/>
-    </linearGradient>
-    <radialGradient id="candleGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#C7922C" stop-opacity="0.6"/>
-      <stop offset="40%" stop-color="#C7922C" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#1A1510" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="candleGlow2" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#C7922C" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#1A1510" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <!-- Dark colonial meeting room -->
-  <rect width="700" height="220" fill="url(#roomGrad)"/>
-  <!-- Wood paneling lines -->
-  <line x1="0" y1="50" x2="700" y2="50" stroke="#3A2818" stroke-width="1.5" opacity="0.3"/>
-  <line x1="0" y1="100" x2="700" y2="100" stroke="#3A2818" stroke-width="1.5" opacity="0.2"/>
-  <!-- Floor -->
-  <rect x="0" y="165" width="700" height="55" fill="#2A1A0A" opacity="0.5"/>
-  <line x1="0" y1="165" x2="700" y2="165" stroke="#4A3828" stroke-width="2" opacity="0.4"/>
-  <!-- Large table -->
-  <rect x="150" y="120" width="400" height="15" rx="3" fill="#5A3A1E"/>
-  <rect x="170" y="135" width="8" height="40" rx="2" fill="#4A2E18"/>
-  <rect x="522" y="135" width="8" height="40" rx="2" fill="#4A2E18"/>
-  <!-- Candle glow on table -->
-  <circle cx="350" cy="100" r="120" fill="url(#candleGlow)"/>
-  <circle cx="250" cy="105" r="80" fill="url(#candleGlow2)"/>
-  <circle cx="450" cy="105" r="80" fill="url(#candleGlow2)"/>
-  <!-- Candles on table -->
-  <g transform="translate(350,95)">
-    <rect x="-3" y="0" width="6" height="22" rx="2" fill="#E8DCC8"/>
-    <ellipse cx="0" cy="-4" rx="4" ry="8" fill="#C7922C" opacity="0.9">
-      <animate attributeName="ry" values="8;6;8;7;8" dur="1.5s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="0" cy="-6" rx="2" ry="4" fill="#FFD54F" opacity="0.7">
-      <animate attributeName="ry" values="4;3;4" dur="1s" repeatCount="indefinite"/>
-    </ellipse>
-  </g>
-  <g transform="translate(250,100)">
-    <rect x="-2" y="0" width="4" height="18" rx="1.5" fill="#E8DCC8"/>
-    <ellipse cx="0" cy="-3" rx="3" ry="6" fill="#C7922C" opacity="0.8">
-      <animate attributeName="ry" values="6;5;6" dur="1.8s" repeatCount="indefinite"/>
-    </ellipse>
-  </g>
-  <g transform="translate(450,100)">
-    <rect x="-2" y="0" width="4" height="18" rx="1.5" fill="#E8DCC8"/>
-    <ellipse cx="0" cy="-3" rx="3" ry="6" fill="#C7922C" opacity="0.8">
-      <animate attributeName="ry" values="6;5;6" dur="2s" repeatCount="indefinite"/>
-    </ellipse>
-  </g>
-  <!-- Charter document on table -->
-  <rect x="310" y="108" width="80" height="14" rx="2" fill="#F5EEE4" opacity="0.8"/>
-  <line x1="318" y1="112" x2="382" y2="112" stroke="#3B5998" stroke-width="1" opacity="0.4"/>
-  <line x1="318" y1="116" x2="370" y2="116" stroke="#3B5998" stroke-width="1" opacity="0.3"/>
-  <!-- Seal on charter -->
-  <circle cx="385" cy="118" r="4" fill="#8B2020" opacity="0.6"/>
-  <!-- Colonist figures (silhouettes around table) -->
-  <!-- Matthew (standing, center-left) -->
-  <g transform="translate(230,80)">
-    <rect x="-8" y="15" width="16" height="38" rx="4" fill="#3B5998" opacity="0.85"/>
-    <circle cx="0" cy="8" r="10" fill="#D4A87A" opacity="0.8"/>
-    <ellipse cx="0" cy="2" rx="10" ry="5" fill="#2A1E10"/>
-  </g>
-  <!-- William (standing right, slightly apart) -->
-  <g transform="translate(480,82)">
-    <rect x="-7" y="14" width="14" height="36" rx="3" fill="#3B5998" opacity="0.75"/>
-    <circle cx="0" cy="7" r="9" fill="#D4A87A" opacity="0.8"/>
-    <ellipse cx="0" cy="2" rx="9" ry="4.5" fill="#2A1E10"/>
-  </g>
-  <!-- Seated colonists -->
-  <g transform="translate(300,95)" opacity="0.6">
-    <rect x="-6" y="10" width="12" height="25" rx="3" fill="#4A3828"/>
-    <circle cx="0" cy="5" r="7" fill="#D4A87A" opacity="0.7"/>
-  </g>
-  <g transform="translate(400,95)" opacity="0.6">
-    <rect x="-6" y="10" width="12" height="25" rx="3" fill="#4A3828"/>
-    <circle cx="0" cy="5" r="7" fill="#D4A87A" opacity="0.7"/>
-  </g>
-  <!-- Kit watching from doorway -->
-  <g transform="translate(600,85)">
-    <rect x="-7" y="18" width="14" height="35" rx="3" fill="#C7922C" opacity="0.7"/>
-    <circle cx="0" cy="10" r="9" fill="#D4A87A" opacity="0.7"/>
-    <ellipse cx="0" cy="4" rx="9" ry="5" fill="#3A2818" opacity="0.8"/>
-  </g>
-  <!-- Door frame around Kit -->
-  <rect x="580" y="40" width="4" height="130" fill="#5A3A1E" opacity="0.5"/>
-  <rect x="620" y="40" width="4" height="130" fill="#5A3A1E" opacity="0.5"/>
-  <rect x="580" y="38" width="44" height="6" fill="#5A3A1E" opacity="0.5"/>
-  <!-- Window (dark, nighttime) -->
-  <rect x="50" y="30" width="60" height="50" rx="3" fill="#0E1C42" opacity="0.4"/>
-  <line x1="80" y1="30" x2="80" y2="80" stroke="#3A2818" stroke-width="2"/>
-  <line x1="50" y1="55" x2="110" y2="55" stroke="#3A2818" stroke-width="2"/>
-  <!-- Stars in window -->
-  <circle cx="62" cy="42" r="1.5" fill="#F9A825" opacity="0.5"/>
-  <circle cx="95" cy="38" r="1" fill="#F9A825" opacity="0.4"/>
-  <!-- Red coat soldier visible outside (small) -->
-  <g transform="translate(80,68)" opacity="0.3">
-    <rect x="-3" y="0" width="6" height="10" rx="1" fill="#CC3333"/>
-  </g>
-</svg>
-</div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">

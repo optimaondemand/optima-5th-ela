@@ -226,12 +226,12 @@
   "ask": "How much justice did Ruth show? Slide to show.",
   "line": "Tell why in one sentence.",
   "placeholder": "She showed this much because…",
-  "take": "Mason's take: a lot. She told the truth calmly, and the soldiers had to see what had happened."
+  "take": "Mr. Johnson's take: a lot. She told the truth calmly, and the soldiers had to see what had happened."
  },
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"

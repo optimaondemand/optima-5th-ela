@@ -8,7 +8,7 @@ History 111.1 (2024), Native Hawaiians in the Gold Rush; Kanaka Creek (Sierra Co
 Experience and Calisphere (Native population about 150,000 in 1848 to about 30,000 by 1870; Chinese miners on abandoned claims;
 the 1852 $3-a-month foreign miners' tax aimed at Chinese miners); Oakland Museum of California (Miwok woman washing gold in a basket).
 Bethany's choices: hook on 29.2 (leaving vs coming back); virtue integrity (keeping your word); Climb Out of the Coyote Hole (a bucket of
-pay dirt climbs the rope; no mascot); 1963 notes on 29.1-29.3; real-history card on 29.1. Q4 audio paused: Listen texts are Mason
+pay dirt climbs the rope; no mascot); 1963 notes on 29.1-29.3; real-history card on 29.1. Q4 audio paused: Listen texts are Mr. Johnson
 scripts, at or under 1,000 characters a lesson."""
 import json, re, sys, html, io
 LOOK = ("A coyote hole is a deep shaft miners dug straight down to bedrock, where heavy gold settles. "
@@ -163,7 +163,7 @@ D[3] = {
  "virtue": {"name": "integrity", "kind": "meter", "title": "The integrity meter", "intro": "Think about one moment from Chapter 15.",
    "moment": "The road agent stole Cut-Eye Higgins's linen coat in the holdup. When Jack says it belongs to someone he knows, the man says it gives him a bad conscience to wear it, and he gives it back.",
    "ask": "How much integrity does the road agent show here? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He shows this much integrity because…",
-   "take": "Mason's take: more than you might expect from a robber. He doesn't have to give the coat back, and Jack's gun isn't even loaded. But he stole it in the first place. Fleischman lets a bad man do one right thing, and leaves you to weigh it."},
+   "take": "Mr. Johnson's take: more than you might expect from a robber. He doesn't have to give the coat back, and Jack's gun isn't even loaded. But he stole it in the first place. Fleischman lets a bad man do one right thing, and leaves you to weigh it."},
 }
 D[4] = {
  "readnow": {"text": "No new chapter today. Keep Chapters 13 to 15 open in your book as you study Fleischman's voice.", "step": "Study the voice"},

@@ -7,8 +7,8 @@
  "clips": {
   "brief": {
    "file": "assets/audio/guide/mason/g5ela-32-vr-brief.mp3",
-   "prompt": "[warmly] Welcome to your very last Story Expedition of the year. I’m Mason. Five books, two tokens, and a whole stack of field notes stamps. [thoughtfully] Today you’ll build a gallery of our year, one object for each book, for a 5th grader who has not read them yet. Then tell them about your favorite.",
-   "transcript": "Welcome to your very last Story Expedition of the year. I’m Mason. Five books, two tokens, and a whole stack of field notes stamps. Today you’ll build a gallery of our year, one object for each book, for a 5th grader who has not read them yet. Then tell them about your favorite."
+   "prompt": "[warmly] Welcome to your very last Story Expedition of the year. I’m Mr. Johnson. Five books, two tokens, and a whole stack of field notes stamps. [thoughtfully] Today you’ll build a gallery of our year, one object for each book, for a 5th grader who has not read them yet. Then tell them about your favorite.",
+   "transcript": "Welcome to your very last Story Expedition of the year. I’m Mr. Johnson. Five books, two tokens, and a whole stack of field notes stamps. Today you’ll build a gallery of our year, one object for each book, for a 5th grader who has not read them yet. Then tell them about your favorite."
   },
   "alt": {
    "file": "assets/audio/guide/mason/g5ela-32-vr-alt.mp3",

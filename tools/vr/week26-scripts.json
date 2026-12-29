@@ -7,8 +7,8 @@
  "clips": {
   "brief": {
    "file": "assets/audio/guide/mason/g5ela-26-vr-brief.mp3",
-   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 5, the passengers ride out thirty seven days of storms. Everyone thinks they are going around Cape Horn. [curious] But Captain Swain has a secret. Today you’ll build the narrow, stormy shortcut he chose. Then tell me how Praiseworthy keeps everyone calm.",
-   "transcript": "Welcome to your Story Expedition. I’m Mason. In Chapter 5, the passengers ride out thirty seven days of storms. Everyone thinks they are going around Cape Horn. But Captain Swain has a secret. Today you’ll build the narrow, stormy shortcut he chose. Then tell me how Praiseworthy keeps everyone calm."
+   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. In Chapter 5, the passengers ride out thirty seven days of storms. Everyone thinks they are going around Cape Horn. [curious] But Captain Swain has a secret. Today you’ll build the narrow, stormy shortcut he chose. Then tell me how Praiseworthy keeps everyone calm.",
+   "transcript": "Welcome to your Story Expedition. I’m Mr. Johnson. In Chapter 5, the passengers ride out thirty seven days of storms. Everyone thinks they are going around Cape Horn. But Captain Swain has a secret. Today you’ll build the narrow, stormy shortcut he chose. Then tell me how Praiseworthy keeps everyone calm."
   },
   "alt": {
    "file": "assets/audio/guide/mason/g5ela-26-vr-alt.mp3",

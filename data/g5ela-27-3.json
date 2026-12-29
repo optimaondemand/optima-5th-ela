@@ -266,7 +266,7 @@
   "ask": "How generous is Praiseworthy here? Slide to show.",
   "line": "Tell why in one sentence.",
   "placeholder": "He is this generous because…",
-  "take": "Mason's take: quite generous. It is a small gift, but Praiseworthy is careful with every grain. Spending a pinch on Jack's horn spoon shows he cares how Jack feels, not just about the money."
+  "take": "Mr. Johnson's take: quite generous. It is a small gift, but Praiseworthy is careful with every grain. Spending a pinch on Jack's horn spoon shows he cares how Jack feels, not just about the money."
  },
  "art": {
   "tab": "top",
@@ -283,7 +283,7 @@
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"

@@ -703,7 +703,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"
@@ -1189,58 +1189,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   </div>
 </div>
 
-<!-- ═══════════ HERO BANNER SVG ═══════════ -->
-<div class="hero-visual">
-<svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="quietRoom" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0C0E10"/><stop offset="100%" stop-color="#141618"/></linearGradient>
-    <radialGradient id="windowLight" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#D4C090" stop-opacity="0.6"/><stop offset="100%" stop-color="#D4C090" stop-opacity="0"/></radialGradient>
-    <radialGradient id="dustGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0%" stop-color="#C8A870" stop-opacity="0.3"/><stop offset="100%" stop-color="#C8A870" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="920" height="260" fill="url(#quietRoom)"/>
-  <!-- Floor -->
-  <rect x="0" y="200" width="920" height="60" fill="#0C0E0A" opacity="0.98"/>
-  <!-- Window (large, upper left) with spring light -->
-  <rect x="60" y="25" width="170" height="185" rx="6" fill="#D4C090" opacity="0.18"/>
-  <rect x="60" y="25" width="170" height="185" rx="6" fill="none" stroke="#3A2C14" stroke-width="6"/>
-  <!-- Window pane dividers -->
-  <line x1="145" y1="25" x2="145" y2="210" stroke="#3A2C14" stroke-width="4"/>
-  <line x1="60" y1="118" x2="230" y2="118" stroke="#3A2C14" stroke-width="4"/>
-  <!-- Light rays from window -->
-  <ellipse cx="145" cy="112" rx="200" ry="180" fill="url(#windowLight)"/>
-  <ellipse cx="145" cy="112" rx="120" ry="100" fill="url(#dustGlow)"/>
-  <!-- Armchair with pillows (Rab) -->
-  <rect x="380" y="140" width="120" height="80" rx="12" fill="#2A1C0C" opacity="0.95"/>
-  <rect x="370" y="125" width="140" height="50" rx="10" fill="#3A2810" opacity="0.95"/>
-  <!-- Pillow on chair -->
-  <rect x="395" y="130" width="90" height="35" rx="8" fill="#4A3820" opacity="0.8"/>
-  <!-- Figure slumped in chair (Rab's silhouette) -->
-  <ellipse cx="440" cy="128" rx="22" ry="16" fill="#1A1208" opacity="0.85"/>
-  <circle cx="440" cy="112" r="15" fill="#1A1208" opacity="0.85"/>
-  <!-- Chair arms -->
-  <rect x="370" y="165" width="20" height="40" rx="5" fill="#2A1C0C"/>
-  <rect x="490" y="165" width="20" height="40" rx="5" fill="#2A1C0C"/>
-  <!-- Chair legs -->
-  <rect x="385" y="215" width="10" height="20" rx="3" fill="#1A1008"/>
-  <rect x="475" y="215" width="10" height="20" rx="3" fill="#1A1008"/>
-  <!-- Musket leaning against wall (right) -->
-  <line x1="680" y1="55" x2="670" y2="210" stroke="#2A1C0C" stroke-width="8" stroke-linecap="round"/>
-  <ellipse cx="680" cy="56" rx="10" ry="8" fill="#2A1C0C" opacity="0.9"/>
-  <!-- Small table with basin nearby -->
-  <rect x="580" y="185" width="70" height="12" rx="4" fill="#2A1C0C" opacity="0.85"/>
-  <rect x="593" y="197" width="8" height="20" rx="2" fill="#1A1008"/>
-  <rect x="629" y="197" width="8" height="20" rx="2" fill="#1A1008"/>
-  <!-- Basin on table -->
-  <ellipse cx="615" cy="185" rx="25" ry="8" fill="#1E1A14" opacity="0.7"/>
-  <!-- Dust motes in window light (animated) -->
-  <circle cx="180" cy="90" r="2" fill="#D4C090" opacity="0.5"><animate attributeName="cy" values="90;75;90" dur="4s" repeatCount="indefinite"/></circle>
-  <circle cx="155" cy="130" r="1.5" fill="#D4C090" opacity="0.4"><animate attributeName="cy" values="130;115;130" dur="5s" repeatCount="indefinite"/></circle>
-  <circle cx="200" cy="110" r="1.5" fill="#D4C090" opacity="0.35"><animate attributeName="cy" values="110;95;110" dur="3.5s" repeatCount="indefinite"/></circle>
-  <!-- Title -->
-  <rect x="265" y="218" width="390" height="34" rx="8" fill="#04060A" opacity="0.92"/>
-  <text x="460" y="240" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#D4A843">&#x2694;&#xFE0F; Johnny Tremain &mdash; Ch. 12 &middot; A Man Can Stand Up</text>
-</svg>
-</div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">

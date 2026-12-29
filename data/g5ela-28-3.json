@@ -333,7 +333,7 @@
   "ask": "How honest is Praiseworthy here? Slide to show.",
   "line": "Tell why in one sentence.",
   "placeholder": "He is this honest because…",
-  "take": "Mason's take: somewhere in the middle. He tries to tell the truth first, and he never lies about the punch itself. But then he plays along with a tall tale, and he winks while he does it. Fleischman makes it funny, and leaves you to decide where honesty ends and a good joke begins."
+  "take": "Mr. Johnson's take: somewhere in the middle. He tries to tell the truth first, and he never lies about the punch itself. But then he plays along with a tall tale, and he winks while he does it. Fleischman makes it funny, and leaves you to decide where honesty ends and a good joke begins."
  },
  "art": {
   "tab": "top",
@@ -350,7 +350,7 @@
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"

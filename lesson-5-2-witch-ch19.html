@@ -703,7 +703,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
  "ww": {
   "who": {
    "guide": {
-    "name": "Mason"
+    "name": "Mr. Johnson"
    },
    "writer": {
     "name": "Alex"
@@ -1189,118 +1189,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   </div>
 </div>
 
-<!-- ═══════════ HERO BANNER SVG ═══════════ -->
-<div class="hero-visual">
-<svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="roomGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1A1510"/>
-      <stop offset="60%" stop-color="#2A1E10"/>
-      <stop offset="100%" stop-color="#3A2818"/>
-    </linearGradient>
-    <radialGradient id="candleGlow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0%" stop-color="#C7922C" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#C7922C" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#1A1510" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <!-- Dark Town House interior -->
-  <rect width="700" height="220" fill="url(#roomGrad)"/>
-  <!-- Wood paneling -->
-  <line x1="0" y1="45" x2="700" y2="45" stroke="#3A2818" stroke-width="1.5" opacity="0.3"/>
-  <line x1="0" y1="90" x2="700" y2="90" stroke="#3A2818" stroke-width="1" opacity="0.15"/>
-  <!-- Floor -->
-  <rect x="0" y="170" width="700" height="50" fill="#2A1A0A" opacity="0.5"/>
-  <line x1="0" y1="170" x2="700" y2="170" stroke="#4A3828" stroke-width="2" opacity="0.4"/>
-  <!-- Magistrate's raised table -->
-  <rect x="240" y="100" width="220" height="12" rx="3" fill="#5A3A1E"/>
-  <rect x="260" y="112" width="8" height="38" rx="2" fill="#4A2E18"/>
-  <rect x="432" y="112" width="8" height="38" rx="2" fill="#4A2E18"/>
-  <!-- Candle glow -->
-  <circle cx="350" cy="80" r="100" fill="url(#candleGlow)"/>
-  <!-- Candle on table -->
-  <g transform="translate(350,78)">
-    <rect x="-3" y="0" width="6" height="20" rx="2" fill="#E8DCC8"/>
-    <ellipse cx="0" cy="-4" rx="4" ry="7" fill="#C7922C" opacity="0.9">
-      <animate attributeName="ry" values="7;5;7;6;7" dur="1.5s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="0" cy="-6" rx="2" ry="3.5" fill="#FFD54F" opacity="0.7">
-      <animate attributeName="ry" values="3.5;2.5;3.5" dur="1s" repeatCount="indefinite"/>
-    </ellipse>
-  </g>
-  <!-- Magistrate Captain Talcott (seated center behind table) -->
-  <g transform="translate(350,68)">
-    <rect x="-10" y="12" width="20" height="30" rx="4" fill="#3B5998" opacity="0.9"/>
-    <circle cx="0" cy="5" r="11" fill="#D4A87A" opacity="0.85"/>
-    <ellipse cx="0" cy="-1" rx="11" ry="5" fill="#2A1E10"/>
-    <!-- Wig suggestion -->
-    <ellipse cx="0" cy="2" rx="13" ry="7" fill="#8B8080" opacity="0.3"/>
-  </g>
-  <!-- Dr. Bulkeley (seated left of magistrate) -->
-  <g transform="translate(280,75)" opacity="0.7">
-    <rect x="-7" y="10" width="14" height="26" rx="3" fill="#4A3828"/>
-    <circle cx="0" cy="4" r="8" fill="#D4A87A" opacity="0.8"/>
-  </g>
-  <!-- Rev. Woodbridge (seated right of magistrate) -->
-  <g transform="translate(420,75)" opacity="0.7">
-    <rect x="-7" y="10" width="14" height="26" rx="3" fill="#4A3828"/>
-    <circle cx="0" cy="4" r="8" fill="#D4A87A" opacity="0.8"/>
-  </g>
-  <!-- Matthew (among selectmen, left side) -->
-  <g transform="translate(180,85)">
-    <rect x="-8" y="14" width="16" height="35" rx="4" fill="#3B5998" opacity="0.8"/>
-    <circle cx="0" cy="7" r="9" fill="#D4A87A" opacity="0.8"/>
-    <ellipse cx="0" cy="1" rx="9" ry="4.5" fill="#2A1E10"/>
-  </g>
-  <!-- Crowd (left cluster) -->
-  <g opacity="0.5">
-    <g transform="translate(60,90)"><rect x="-5" y="8" width="10" height="22" rx="2" fill="#4A3828"/><circle cx="0" cy="3" r="6" fill="#D4A87A" opacity="0.6"/></g>
-    <g transform="translate(80,92)"><rect x="-5" y="8" width="10" height="20" rx="2" fill="#3A2818"/><circle cx="0" cy="3" r="6" fill="#D4A87A" opacity="0.6"/></g>
-    <g transform="translate(100,88)"><rect x="-5" y="8" width="10" height="24" rx="2" fill="#4A3828"/><circle cx="0" cy="3" r="6" fill="#D4A87A" opacity="0.6"/></g>
-    <g transform="translate(120,94)"><rect x="-5" y="8" width="10" height="18" rx="2" fill="#3A2818"/><circle cx="0" cy="3" r="6" fill="#D4A87A" opacity="0.6"/></g>
-  </g>
-  <!-- Crowd (right cluster) -->
-  <g opacity="0.5">
-    <g transform="translate(540,90)"><rect x="-5" y="8" width="10" height="22" rx="2" fill="#4A3828"/><circle cx="0" cy="3" r="6" fill="#D4A87A" opacity="0.6"/></g>
-    <g transform="translate(560,93)"><rect x="-5" y="8" width="10" height="19" rx="2" fill="#3A2818"/><circle cx="0" cy="3" r="6" fill="#D4A87A" opacity="0.6"/></g>
-    <g transform="translate(580,89)"><rect x="-5" y="8" width="10" height="23" rx="2" fill="#4A3828"/><circle cx="0" cy="3" r="6" fill="#D4A87A" opacity="0.6"/></g>
-  </g>
-  <!-- Prudence (small girl, center-front, reading from large Bible) -->
-  <g transform="translate(350,140)">
-    <!-- Large open Bible in her hands -->
-    <rect x="-18" y="-2" width="36" height="24" rx="2" fill="#F5EEE4" opacity="0.9"/>
-    <line x1="350" y1="-2" x2="350" y2="22" stroke="#8B6914" stroke-width="1" opacity="0" transform="translate(-350,0)"/>
-    <line x1="-12" y1="4" x2="-2" y2="4" stroke="#3B5998" stroke-width="0.8" opacity="0.4"/>
-    <line x1="-12" y1="8" x2="-4" y2="8" stroke="#3B5998" stroke-width="0.8" opacity="0.3"/>
-    <line x1="2" y1="4" x2="12" y2="4" stroke="#3B5998" stroke-width="0.8" opacity="0.4"/>
-    <line x1="2" y1="8" x2="10" y2="8" stroke="#3B5998" stroke-width="0.8" opacity="0.3"/>
-    <!-- Prudence (small figure) -->
-    <rect x="-6" y="-22" width="12" height="22" rx="3" fill="#C7922C" opacity="0.85"/>
-    <circle cx="0" cy="-28" r="7" fill="#D4A87A" opacity="0.9"/>
-    <!-- Hair -->
-    <ellipse cx="0" cy="-31" rx="7" ry="4" fill="#8B6914" opacity="0.5"/>
-    <!-- Glow around Prudence -->
-    <circle cx="0" cy="-10" r="35" fill="#C7922C" opacity="0.08"/>
-  </g>
-  <!-- Nat (standing in doorway, right side) -->
-  <g transform="translate(620,82)">
-    <rect x="-8" y="16" width="16" height="36" rx="3" fill="#3B5998" opacity="0.75"/>
-    <circle cx="0" cy="9" r="9" fill="#D4A87A" opacity="0.8"/>
-    <ellipse cx="0" cy="3" rx="9" ry="5" fill="#2A1E10" opacity="0.7"/>
-  </g>
-  <!-- Door frame around Nat -->
-  <rect x="600" y="40" width="4" height="130" fill="#5A3A1E" opacity="0.5"/>
-  <rect x="640" y="40" width="4" height="130" fill="#5A3A1E" opacity="0.5"/>
-  <rect x="600" y="38" width="44" height="6" fill="#5A3A1E" opacity="0.5"/>
-  <!-- Window -->
-  <rect x="30" y="25" width="50" height="40" rx="3" fill="#0E1C42" opacity="0.4"/>
-  <line x1="55" y1="25" x2="55" y2="65" stroke="#3A2818" stroke-width="2"/>
-  <line x1="30" y1="45" x2="80" y2="45" stroke="#3A2818" stroke-width="2"/>
-  <!-- Light through window -->
-  <circle cx="45" cy="35" r="1.5" fill="#F9A825" opacity="0.4"/>
-  <circle cx="68" cy="32" r="1" fill="#F9A825" opacity="0.3"/>
-</svg>
-</div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
