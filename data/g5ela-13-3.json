@@ -336,8 +336,28 @@
       "t": "None of them",
       "reply": "Tap the editing glasses and make sure. They’ll show you if three in a row start the same way."
      }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-13-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-13-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-13-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-13-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-13-3-ww-ask-reply-4.mp3"
     ]
-   }
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-13-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-13-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-13-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-13-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-13-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-13-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-13-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-13-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-13-3-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-13-3-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-13-3-ww-demo-end.mp3"
   },
   "guess": [
    {
@@ -391,6 +411,7 @@
    ],
    "stronger": true,
    "compareLid": "13.1"
-  }
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-13-3-ww-goal.mp3"
  }
 }

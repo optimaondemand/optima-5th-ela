@@ -333,8 +333,28 @@
       "t": "All of it",
       "reply": "Then do one sentence at a time. What do you believe about listening to both sides?"
      }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-16-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-16-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-16-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-16-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-16-3-ww-ask-reply-4.mp3"
     ]
-   }
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-16-3-ww-demo-end.mp3"
   },
   "guess": [
    {
@@ -379,6 +399,7 @@
     "lid": "16.2",
     "title": "One day, two sides"
    }
-  ]
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-16-3-ww-goal.mp3"
  }
 }

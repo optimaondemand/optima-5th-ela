@@ -335,8 +335,27 @@
       "t": "I don’t know yet",
       "reply": "Start with the hero. What does your hero want the most? Where would it be hard to get?"
      }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-25-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-25-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-25-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-25-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-25-1-ww-ask-reply-4.mp3"
     ]
-   }
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-25-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-25-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-25-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-25-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-25-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-25-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-25-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-25-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-25-1-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-25-1-ww-demo-end.mp3"
   },
   "guess": [
    {
@@ -371,6 +390,7 @@
    ],
    "next": "Next time, you’ll give your hero a hard choice.",
    "min": 25
-  }
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-25-1-ww-goal.mp3"
  }
 }

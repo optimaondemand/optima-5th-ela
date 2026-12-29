@@ -322,8 +322,27 @@
       "t": "The last sentence",
       "reply": "Tell us what you see now that you didn’t see at the start."
      }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-22-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-22-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-22-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-22-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-22-2-ww-ask-reply-4.mp3"
     ]
-   }
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-22-2-ww-demo-end.mp3"
   },
   "guess": [
    {
@@ -364,6 +383,7 @@
     "lid": "22.1",
     "title": "My claim and evidence"
    }
-  ]
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-22-2-ww-goal.mp3"
  }
 }

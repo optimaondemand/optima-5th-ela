@@ -342,8 +342,27 @@
       "t": "I’m not sure yet",
       "reply": "Read your plan out loud to someone. If they ask you a question, that’s the part that needs help."
      }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-10-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-10-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-10-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-10-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-10-4-ww-ask-reply-4.mp3"
     ]
-   }
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-10-4-ww-demo-end.mp3"
   },
   "guess": [
    {
@@ -392,6 +411,7 @@
     "lid": "10.3",
     "title": "Proof for Body 2"
    }
-  ]
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-10-4-ww-goal.mp3"
  }
 }

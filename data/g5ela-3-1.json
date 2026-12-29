@@ -363,8 +363,25 @@
       "t": "I’m not sure yet",
       "reply": "Look at Mercy’s face at the end of the scene. Does that change your mind?"
      }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-3-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-3-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-3-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-3-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-3-1-ww-ask-reply-4.mp3"
     ]
-   }
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-3-1-ww-demo-end.mp3"
   },
   "guess": [
    {
@@ -405,6 +422,7 @@
     "lid": "2.4",
     "title": "Two hopes"
    }
-  ]
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-3-1-ww-goal.mp3"
  }
 }
