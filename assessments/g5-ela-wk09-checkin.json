@@ -1,0 +1,175 @@
+{
+ "id": "g5-ela-wk09-checkin",
+ "title": "Week 9 Check-In · Carry On, Mr. Bowditch",
+ "chapters": "Ch. 1–4",
+ "description": "This week you started Carry On, Mr. Bowditch. You worked on how a true story gets told, appositives, the roots nav, naut and port, and vowels that hide in long words. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 4",
+  "text": "School was going to start in the morning. Father told Nat that he’d have to stay home and mind the shop. Maybe, he said, Nat could go back when times were better. He didn’t look at Nat when he said it. Then he picked up his hat and went out.\nLate that night, Mother asked Nat to take a walk with her. They stood on the wharf in the dark. She showed him how to find the North Star and how to tell time by the Big Dipper. She said that if you look at the stars long enough, your troubles seem smaller.\nNat told her that it was all right about school. Mother didn’t answer him. She kept looking at the sky.",
+  "cite": "Retold from Carry On, Mr. Bowditch by Jean Lee Latham, Chapter 4"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence has the commas in the right places?",
+   "options": [
+    "Pepper our parrot, can say hello.",
+    "Pepper, our parrot, can say hello.",
+    "Pepper, our parrot can say hello.",
+    "Pepper our, parrot, can say hello."
+   ],
+   "answer": 1,
+   "from": "9.1–9.2 Grammar",
+   "status": "changed (the old question was about active and passive voice, which isn’t in the scope this week)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write this the right way. Add the marks and capital letters it needs.",
+   "excerpt": "ms. gomez my piano teacher lives on elm street",
+   "key": "Ms. Gomez, my piano teacher, lives on Elm Street.",
+   "from": "9.2–9.3 Grammar",
+   "status": "changed (matches this week’s grammar)"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Turn these two sentences into one sentence with an appositive. Then write one of your own about someone you know.",
+   "excerpt": "Nat had one shilling. Nat was a six-year-old boy.",
+   "key": "Two sentences. (1) Nat, a six-year-old boy, had one shilling. (or close to it) (2) An appositive with the commas it needs.",
+   "from": "9.3–9.4 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does the root port mean? Use the meaning to explain the word import.",
+   "key": "Port means carry. When you import something, you carry it into a country.",
+   "from": "9.1–9.4 Morphology",
+   "status": "changed (one clear task)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does scarce mean?",
+   "excerpt": "Water was so scarce that year that each family got only one bucket a day.",
+   "options": [
+    "dirty",
+    "hard to find",
+    "free",
+    "too hot"
+   ],
+   "answer": 1,
+   "from": "9.4 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word clutched in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses clutched to mean held tightly, with a clue. Ex.: She clutched the railing so hard that her fingers hurt.",
+   "from": "9.2 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Find the Beat",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Which beat is the loudest in each word? Write each word, and put the loud beat in capital letters. For example: na-vi-GA-tion.",
+   "key": "ho-RI-zon, MAR-i-ner, cal-cu-LA-tion (the loud beat is what counts)",
+   "from": "9.1 Spelling and word game",
+   "status": "changed (the old question tested ai and a_e, which aren’t in the scope this week)",
+   "excerpt": "horizon     mariner     calculation"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Someone doesn’t know if it’s metal or metel. How could the word metallic help? Explain it in your own words.",
+   "key": "In metallic, the second beat is loud (me-TAL-lic), so you can hear the a.",
+   "from": "9.2–9.3 Spelling",
+   "status": "changed"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "memory",
+   "from": "9.2–9.4 Spelling",
+   "status": "changed",
+   "excerpt": "ocean     memery     history"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How can you tell that Father feels bad about what he’s doing? Use one detail from the passage.",
+   "key": "Any one: he doesn’t look at Nat, he says maybe Nat can go back someday, he leaves the house right away.",
+   "from": "9.4 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "Fact or Imagined?",
+   "type": "essay_question",
+   "points": 2,
+   "text": "This is a true story, but the author imagined some of it. Name one part of the passage that she could have looked up, and one part that she probably imagined. Tell how you know.",
+   "key": "2 pts: one checkable fact (Nat left school to work for his father) and one imagined part (what Mother said, or what they did on the wharf), with a reason. 1 pt: only one part, or no reason.",
+   "from": "9.1–9.4 Reading; What Good Readers Do",
+   "status": "changed (matches this week’s reading skill)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model skips some time and then tells you what still hasn’t happened. Write your own sentence that works the same way.",
+   "key": "One sentence that starts with a time clue and tells what someone still hadn’t done. Ex.: The first snowy day, when I looked for my gloves, I still hadn’t found the left one.",
+   "from": "9.2–9.3 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "The first hot day, when I opened the pool, I still hadn’t learned to dive."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Claim and Source",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Someone asks, Why are libraries important? Write a one-sentence claim that answers the question. Then name one kind of source where you could look for proof.",
+   "key": "A claim that answers the question with a reason, and one real kind of source (a library’s website, a book, a museum, an expert). Not “the internet.”",
+   "from": "9.1–9.4 Writer’s Workshop",
+   "status": "changed (a new question, so students can’t reuse their essay)"
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Somebody in this chapter tells Nat the truth about himself, and it isn’t a teacher or a captain. It’s a kid. I’ve needed to hear what she says, too. There’s a famous poem about the sea first. Read it out loud, and see if you can hear the waves."
+  },
+  "words": {
+   "text": "A chef makes pancakes at our school. She used to be a wrestler. I can hook those together. A chef who used to be a wrestler makes pancakes at our school. Now it’s one sentence, and it’s a lot more fun, because you get the surprise in the middle."
+  },
+  "reading": {
+   "text": "Read Chapter 10. It covers two whole years, so look for the time clues. When Nat climbs up to the roof in the dark, slow down. He doesn’t say, I’m sorry. He does something better. After that, pick the most patient moment you found."
+  },
+  "assignment": {
+   "text": "Question three asks about cost, and I don’t mean money. Think about what Nat didn’t get to do. Then you’ll write your introduction. It’s only five sentences, and you already have the first one and the last one. That’s not bad!"
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Keeping on isn’t free. It costs something."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "There’s a person in it and a thing in it. Look at the word after each one."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "It’s about somebody who can’t stay on land."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the roots.",
+    "Look at the first part.",
+    "Tap the meaning."
+   ],
+   "why": "The first part tells you what’s being measured or looked at."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Two of these words have more than one meaning."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Look at the noun before the gap.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You’ll use this in your introduction today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Tap a long word.",
+    "Tap its base word.",
+    "Say one of them out loud."
+   ],
+   "why": "Three of these words are about Nat’s favorite things."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 10.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 10 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "The last question could help you with your essay."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your introduction in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Your reader needs a few facts before they’re ready for your claim."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "introduction",
+   "meaning": "the first paragraph of an essay"
+  },
+  {
+   "word": "claim",
+   "meaning": "an answer or opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "patience",
+  "kind": "log",
+  "title": "The most patient moment",
+  "intro": "Here are three moments from Chapter 10. Tap the one that shows the most patience.",
+  "options": [
+   {
+    "t": "Mr. Jordy won’t let Nat say French words the wrong way. He teaches him how to say them."
+   },
+   {
+    "t": "Nat promises Elizabeth that she can ask all the questions she wants. For weeks, he explains things to her."
+   },
+   {
+    "t": "Elizabeth won’t come down from the roof. Nat doesn’t tell her to. He shows her how to tell time by the stars until she’s ready."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It shows patience because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "cargo",
+  "icon": "📦",
+  "unit": [
+   "box",
+   "boxes"
+  ],
+  "allDone": "That’s all of today’s boxes.",
+  "aria": "A sailing ship tied up at a wharf in winter. Boxes are stacked on the wharf. Each right answer moves one box onto the ship.",
+  "title": "Load the Henry",
+  "sub": "This week’s word game · 6 boxes today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six boxes are on the ship if you played last time. Here are six more. Look for the word in the middle that can stand alone.",
+  "how": {
+   "do": [
+    "Read the word.",
+    "Find the base word inside it.",
+    "Tap the one that’s cut in the right places.",
+    "Tap Next box."
+   ],
+   "why": "If you cut a word at its seams, every piece means something."
+  },
+  "ask": "Which one is cut in the right places?",
+  "doneLine": "Half of the boxes are on board when both days are done.",
+  "items": [
+   {
+    "show": "carelessness",
+    "full": "carelessness",
+    "opts": [
+     "care·less·ness",
+     "carel·ess·ness"
+    ],
+    "a": 0,
+    "yes": "The base word is care.",
+    "no": {
+     "1": "What’s the first word you see? Can it stand alone?"
+    }
+   },
+   {
+    "show": "uncomfortable",
+    "full": "uncomfortable",
+    "opts": [
+     "unc·omfort·able",
+     "un·comfort·able"
+    ],
+    "a": 1,
+    "yes": "The base word is comfort. Now you know why there’s an o and an r in it.",
+    "no": {
+     "0": "What do you call the feeling of a warm blanket?"
+    }
+   },
+   {
+    "show": "reconstruction",
+    "full": "reconstruction",
+    "opts": [
+     "re·construct·ion",
+     "recon·struct·ion"
+    ],
+    "a": 0,
+    "yes": "To construct is to build. To reconstruct is to build again.",
+    "no": {
+     "1": "Which one has a word in the middle that means build?"
+    }
+   },
+   {
+    "show": "unhappiness",
+    "full": "unhappiness",
+    "opts": [
+     "unh·appi·ness",
+     "un·happi·ness"
+    ],
+    "a": 1,
+    "yes": "The base word is happy. The y turned into an i.",
+    "no": {
+     "0": "What’s the opposite of sad? Look for it in the middle."
+    }
+   },
+   {
+    "show": "international",
+    "full": "international",
+    "opts": [
+     "in·ternat·ional",
+     "inter·nation·al"
+    ],
+    "a": 1,
+    "yes": "Inter- means between. It’s between nations.",
+    "no": {
+     "0": "Look for a word that means country."
+    }
+   },
+   {
+    "show": "disappearance",
+    "full": "disappearance",
+    "opts": [
+     "dis·appear·ance",
+     "disap·pear·ance"
+    ],
+    "a": 0,
+    "yes": "The base word is appear. Now you can see why there’s one s and two p’s.",
+    "no": {
+     "1": "Pear is a word. But is this word about fruit?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/homer-dads-coming.jpg",
+  "title": "Dad’s Coming!",
+  "alt": "A painting of a beach. A small boy in a straw hat sits on an old rowboat and looks out at the sea. A woman holding a baby stands beside him. There are white sails far away on the water.",
+  "look": "Winslow Homer painted this family in 1873. They’re watching for a boat to come home. Families in Salem did the same thing. Some of them stood on their roofs, so that they could see farther. Look at the boy and the woman. Are they both looking at the same thing? What might each one be thinking?",
+  "lookBtn": "Tap to learn about this family",
+  "creator": "Winslow Homer",
+  "date": "1873",
+  "license": "Public domain (National Gallery of Art, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Winslow_Homer,_Dad%27s_Coming!,_1873,_NGA_79891.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex opens the door",
+   "doc": "In 1768, the mail ships from England were about two weeks slower than other ships, and nobody in charge knew why. Benjamin Franklin learned from people who knew more than he did, and then he tested what they said.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I put my hook and my claim together. Am I done?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I went from slow ships to Benjamin Franklin, and I got a little lost. Who is he?",
+     "find": "Benjamin Franklin learned"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He was in charge of the mail in America! That’s why he cared.",
+     "find": "nobody in charge knew why.",
+     "text": " Benjamin Franklin, who helped run the mail for the American colonies, wanted to find out."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now it fits together. And look, you used who. What else does your reader need to know?",
+     "find": "who helped run the mail for the American colonies,"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "That he was a scientist, too.",
+     "find": "wanted to find out.",
+     "text": " He was also a scientist who loved a hard question."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Last, does this sound like your big idea?",
+     "find": "Benjamin Franklin learned from people"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll say why he was great. That’s my question.",
+     "find": "Benjamin Franklin learned from people who knew more than he did,",
+     "text": "What made him great was that he learned from people who knew more than he did,"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Read it from the top. Every sentence hands you to the next one."
+    }
+   ],
+   "end": "Now it’s your turn. Your claim and your hook are above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What does your reader need to know before your claim?",
+    "opts": [
+     {
+      "t": "When and where Nat lived",
+      "reply": "Yes. A reader needs to know that it was more than 200 years ago, in a town full of ships."
+     },
+     {
+      "t": "Why he left school",
+      "reply": "Yes. That makes the rest of it more amazing."
+     },
+     {
+      "t": "What navigation is",
+      "reply": "Yes. Not everybody knows that word. Explain it in a few words."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Pretend that you’re telling your grandmother about him. What would she ask first?"
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Hook: An octopus named Inky once escaped down a drainpipe. Claim: Octopuses are some of the smartest animals in the sea. What goes in between?",
+    "opts": [
+     {
+      "t": "Inky lived in an aquarium in New Zealand, and he had figured out how to open his tank.",
+      "ok": false,
+      "why": "We don’t know that he opened it. What do we need, to get from Inky to all octopuses?"
+     },
+     {
+      "t": "Octopuses don’t have any bones, so they can squeeze through tiny spaces, but they have to find the way out first.",
+      "ok": true,
+      "why": "It explains the escape, and it gets us ready for smart."
+     },
+     {
+      "t": "I like squid, too.",
+      "ok": false,
+      "why": "Now we’re thinking about squid. Does that help?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My introduction",
+   "items": [
+    "My hook is the first sentence.",
+    "I told who he was, and when and where he lived.",
+    "My claim is the last sentence."
+   ],
+   "next": "Next time, you’ll write your first body paragraph.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My final claim"
+   },
+   {
+    "lid": "11.1",
+    "title": "My hook"
+   }
+  ]
+ }
+}

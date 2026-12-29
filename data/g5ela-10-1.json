@@ -1,0 +1,430 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "I have to be honest with you. This is a sad one, and it goes by fast. There’s a yellow note on the Reading tab, and I’d like you to read it before you open your book. Fix a sentence first. Then we’ll go find Nat. He’s out in a storm."
+  },
+  "words": {
+   "text": "My tooth fell out in second grade. That’s over, so I say fell. A shark grows new teeth all its life. That’s still happening, so I say grows. Two teeth, two different times. When you write a fact, stop and ask if it’s finished or still going on."
+  },
+  "reading": {
+   "text": "Read Chapter 5. This week’s virtue is diligence. It means that you keep working at something, carefully, day after day. Nat is going to need it. Watch his face when he reads that paper, and watch how he hides it from Mary."
+  },
+  "assignment": {
+   "text": "After the questions, you’ll make a map for your essay. It’s only four lines. I like this part, because you can move things around and it doesn’t cost you anything. Alex writes the same thing twice, and then he catches it."
+  }
+ },
+ "hook": {
+  "q": "You hear your parents talking about you in the next room. What do you do?",
+  "options": [
+   {
+    "t": "Go in and ask",
+    "reply": "That takes nerve. Nat thinks about it, too."
+   },
+   {
+    "t": "Listen as hard as I can",
+    "reply": "So does Nat. But he only hears half of it."
+   },
+   {
+    "t": "Pull the covers over my head",
+    "reply": "It’s warm under there. You’ll have to find out sometime."
+   }
+  ],
+  "reveal": {
+   "line": "But that wouldn’t be fair. This was Father’s surprise.",
+   "cite": "Chapter 5",
+   "then": "Nat decides to wait and let Father tell him. Find out if he heard it right."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Problems are what push a life story along."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Check that both verbs happen at the same time."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the six words.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Nat is about to fill a lot of notebooks."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "The last two will come up all week."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Look at the dark verbs.",
+    "Tap Now check your thinking.",
+    "Tap the right verb."
+   ],
+   "why": "Your essay will have both kinds in it."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the three groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "There’s no way to hear the difference, so you have to know it."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 5.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 5 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You can’t see what he did about it until you name the problem."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fill in your map in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "It’s a lot easier to move a line than a whole paragraph."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "apprentice",
+   "meaning": "a young person who works for someone to learn a job"
+  },
+  {
+   "word": "claim",
+   "meaning": "an answer or opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "diligence",
+  "kind": "sort",
+  "title": "Diligent or not?",
+  "intro": "Diligence means that you keep working, carefully and steadily, even when it’s dull or hard. Read each moment from Chapter 5. Then tap your answer.",
+  "items": [
+   {
+    "t": "Nat hurries home from an errand in a storm. He has a thin coat, and he can hardly see.",
+    "ok": true,
+    "why": "It’s a miserable day for it, and he does the job anyway."
+   },
+   {
+    "t": "Dr. Bentley walks to Nat’s house to tell his mother that he should be in school.",
+    "ok": false,
+    "why": "It’s very kind. Diligence is about work that you keep doing, day after day."
+   },
+   {
+    "t": "Father says that he’ll do better. Two years later, he says it again.",
+    "ok": false,
+    "why": "He means it, and he’s hurting. But saying it isn’t the same as doing it."
+   },
+   {
+    "t": "Nat finds his slate and pencil. He goes to Mr. Walsh’s right away to start learning bookkeeping.",
+    "ok": true,
+    "why": "He doesn’t want to do it. He starts that same day."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "oars",
+  "icon": "🚣",
+  "unit": [
+   "pull",
+   "pulls"
+  ],
+  "allDone": "That’s all of today’s pulls.",
+  "aria": "A sailing ship on flat, still water. A rowboat in front of it is tied to it with a rope. Each right answer pulls the ship closer to the harbor.",
+  "title": "Sail by Ash Breeze",
+  "sub": "This week’s word game · 6 pulls today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "There’s no wind, and this ship is stuck. The sailors have tied a rope to a rowboat, and they’re pulling her with their oars. Oars are made of ash wood, so sailors call it an ash breeze. You’ll hear about it in Chapter 6. Every word you spell right is one pull.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at how it ends.",
+    "Tap the right spelling.",
+    "Tap Next pull."
+   ],
+   "why": "You’re using the -er and -or rules with new words."
+  },
+  "ask": "Who does it? Which spelling is right?",
+  "doneLine": "Come back next lesson and pull some more.",
+  "items": [
+   {
+    "show": "explore → ?",
+    "full": "explorer",
+    "opts": [
+     "explorer",
+     "exploror"
+    ],
+    "a": 0,
+    "yes": "Explore doesn’t end in -ate, -ct or -it, so it takes -er.",
+    "no": {
+     "1": "Look at the end of explore. Is it one of the special endings?"
+    }
+   },
+   {
+    "show": "create → ?",
+    "full": "creator",
+    "opts": [
+     "creater",
+     "creator"
+    ],
+    "a": 1,
+    "yes": "Create ends in -ate, so it takes -or.",
+    "no": {
+     "0": "Look at the last three letters of create."
+    }
+   },
+   {
+    "show": "collect → ?",
+    "full": "collector",
+    "opts": [
+     "collector",
+     "collecter"
+    ],
+    "a": 0,
+    "yes": "Collect ends in -ct, so it takes -or.",
+    "no": {
+     "1": "Look at the last two letters of collect."
+    }
+   },
+   {
+    "show": "farm → ?",
+    "full": "farmer",
+    "opts": [
+     "farmor",
+     "farmer"
+    ],
+    "a": 1,
+    "yes": "Farm takes -er, like most words do.",
+    "no": {
+     "0": "Look at the end of farm. Is it one of the special endings?"
+    }
+   },
+   {
+    "show": "visit → ?",
+    "full": "visitor",
+    "opts": [
+     "visitor",
+     "visiter"
+    ],
+    "a": 0,
+    "yes": "Visit ends in -it, so it takes -or.",
+    "no": {
+     "1": "Look at the last two letters of visit."
+    }
+   },
+   {
+    "show": "dance → ?",
+    "full": "dancer",
+    "opts": [
+     "dancor",
+     "dancer"
+    ],
+    "a": 1,
+    "yes": "Dance takes -er. The silent e is already there, so you just add an r.",
+    "no": {
+     "0": "Look at the end of dance. Is it one of the special endings?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/homer-northeaster.jpg",
+  "title": "Northeaster",
+  "alt": "A painting of a huge green and white wave breaking on dark rocks under a gray sky. Spray shoots high into the air.",
+  "look": "Winslow Homer painted this storm on the coast of Maine in 1895. It’s called a northeaster, and this chapter starts with one. A few years after he finished it, Homer went back and painted over two men he’d put in it. Why do you think he took them out? What does the painting feel like with only the sea?",
+  "lookBtn": "Tap to learn about this storm",
+  "creator": "Winslow Homer",
+  "date": "1895, reworked by 1901",
+  "license": "Public domain (The Metropolitan Museum of Art, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Northeaster_MET_DT1545.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex draws his map",
+   "doc": "Beginning:\nBody 1:\nBody 2:\nEnding:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Do I have to write whole sentences?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Not today. Use just a few words for each part."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The beginning is easy. My claim goes there.",
+     "find": "Beginning:",
+     "text": " my claim about Franklin"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Then Franklin was a great scientist.",
+     "find": "Body 1:",
+     "text": " he was a great scientist"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s your whole claim again. Which half of it goes first?",
+     "find": "he was a great scientist"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Oh, right. The learning part.",
+     "find": "he was a great scientist",
+     "text": "he learned from people who knew more"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And then the testing part.",
+     "find": "Body 2:",
+     "text": " he tested what they said"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Why does that one go second?",
+     "find": "he tested what they said"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Because he had to hear about it before he could test it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You put them in an order that makes sense. What’s left?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The ending. Why it still matters.",
+     "find": "Ending:",
+     "text": " why we should still do this"
+    }
+   ],
+   "end": "Now it’s your turn. Your claim is above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part of your claim will go first?",
+    "opts": [
+     {
+      "t": "The part that happened first",
+      "reply": "That works well for a life story. It keeps your reader from getting lost."
+     },
+     {
+      "t": "The strongest part",
+      "reply": "You could. Some writers save it for last, so it’s the one you remember."
+     },
+     {
+      "t": "The part that’s easier to understand",
+      "reply": "Smart. Then your reader is ready for the harder part."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tell both parts to someone out loud. Which one did you say first? Try that."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "An essay says that dogs are good helpers. What should the two middle parts be?",
+    "opts": [
+     {
+      "t": "Dogs are helpful, then dogs are very helpful",
+      "ok": false,
+      "why": "That’s the same part two times. What are two different ways they help?"
+     },
+     {
+      "t": "Dogs that find lost people, then dogs that guide people who are blind",
+      "ok": true,
+      "why": "Each part is a different kind of help. You can prove both of them."
+     },
+     {
+      "t": "Dogs that find lost people, then cats",
+      "ok": false,
+      "why": "What does the second part have to do with the claim?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My essay map",
+   "items": [
+    "My claim is in the beginning.",
+    "Body 1 and Body 2 are different.",
+    "I know why they’re in this order."
+   ],
+   "next": "Next time, you’ll pick the best proof for Body 1.",
+   "min": 15
+  },
+  "carry": [
+   {
+    "lid": "9.3",
+    "title": "My two kinds of evidence"
+   },
+   {
+    "lid": "9.4",
+    "title": "My final claim"
+   }
+  ]
+ }
+}

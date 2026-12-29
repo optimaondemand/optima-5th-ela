@@ -179,13 +179,34 @@ def build(src, dst, L):
         body = re.sub(r'(\n      </div>\n)(      <div class="spotter-game">)', lambda m: m.group(1) + SEC('Try the next ones') + m.group(2), body)  # one short step at a time
         if tab == 'reading': body = '  ' + tracker + '\n\n' + body
         s = s[:i] + '<div class="tab-panel%s" id="tab-%s">\n\n%s</div>' % (' active' if tab == 'warmup' else '', tab, body) + s[j:]
-    if L.get('objs'):
+    if L.get('objs') and isinstance(L['objs'][0], tuple):   # (icon, label, text): the whole list is rewritten (weeks 9 on: the old pages had 3 to 5 lines, and one was never closed)
+        o = list(re.finditer(r'<div class="obj-line"><span class="obj-icon">.*?</span>\s*<span>.*?</span>(?:\s*</div>)?', s, re.S)); a, b = o[0].start(), o[-1].end()
+        s = s[:a] + '\n          '.join('<div class="obj-line"><span class="obj-icon">%s</span><span><strong>%s:</strong> %s</span></div>' % x for x in L['objs']) + s[b:]
+        if len(o) > 1 and not o[0].group(0).endswith('</div>'):   # the line that was never closed had its close at the end of the card
+            k = s.index('</div>', s.index(L['objs'][-1][2]) + len(L['objs'][-1][2] + '</span></div>')); s = s[:k] + s[k + 6:]
+    elif L.get('objs'):
         o = list(re.finditer(r'(<div class="obj-line">.*?<strong>[^<]*</strong>)(.*?)(</span></div>)', s, re.S)); assert len(o) == len(L['objs']), len(o)
         for m, t in reversed(list(zip(o, L['objs']))): s = s[:m.start(2)] + ' ' + t + s[m.end(2):]
+    if L.get('wonder'):   # weeks 9 on: the overview card and the four tiles are rewritten with the page
+        i = s.index('<div class="intro-card theme-question">'); j = balanced(s, i)
+        s = s[:i] + '<div class="intro-card theme-question">\n        <div class="intro-card-head"><div class="intro-card-head-icon">❓</div><div><div class="intro-card-head-label">Big Question</div><div class="intro-card-head-title">%s</div></div></div>\n        <div class="intro-card-body"><p>%s</p></div>\n      </div>' % L['wonder'] + s[j:]
+        i = s.index('<div class="intro-card theme-objectives">')
+        s = s[:i] + re.sub(r'(intro-card-head-label">).*?(</div>\s*<div class="intro-card-head-title">).*?(</div>)', lambda m: m.group(1) + 'Today’s Objectives' + m.group(2) + 'By the end of this lesson' + m.group(3), s[i:], count=1, flags=re.S)
+        i = s.index('<div class="info-strip">'); j = balanced(s, i)
+        s = s[:i] + '<div class="info-strip">\n%s</div>' % ''.join('  <div class="info-cell">\n    <div class="info-icon" style="background:%s;">%s</div>\n    <div><div class="info-label">%s</div><div class="info-value">%s</div><div class="info-detail">%s</div></div>\n  </div>\n' % ((c,) + t) for c, t in zip(('#EEF4FF', '#FFF8E1', '#F3E5F5', '#E0F2F1'), L['cells'])) + s[j:]
+        i, j = panel_span(s, 'assignment')
+        while '<div class="turn-in-card">' in s[j:]:   # week 11 had a second checklist under the tabs, with lines from the old lesson
+            a = s.index('<div class="turn-in-card">', j); s = s[:a].rstrip() + '\n\n' + s[balanced(s, a):].lstrip()
     q, who = L['quote']
     s, n = re.subn(r'(<div class="quote-strip-text">).*?(</div>)', lambda m: m.group(1) + '“' + q + '”' + m.group(2), s, count=1, flags=re.S); assert n == 1, 'quote'
     s, n = re.subn(r'(<div class="quote-strip-(?:source|attr|cite)[^"]*">).*?(</div>)', lambda m: m.group(1) + who + m.group(2), s, count=1, flags=re.S); assert n == 1, 'quote source'
-    a = s.index('/* ───── GATHER ALL ANSWERS'); b = s.index('/* ───── COPY', a); s = s[:a] + gather_js(*L['gather']) + '\n' + s[b:]
+    if '/* ───── GATHER ALL ANSWERS' in s: a = s.index('/* ───── GATHER ALL ANSWERS'); b = s.index('/* ───── COPY', a); s = s[:a] + gather_js(*L['gather']) + '\n' + s[b:]
+    else:   # weeks 10 and 11: no marker, so swap the function itself
+        a = s.index('function gatherAnswers(){'); d = 0
+        for m in re.finditer(r'[{}]', s[a:]):
+            d += 1 if m.group(0) == '{' else -1
+            if d == 0: b = a + m.end(); break
+        s = s[:a] + gather_js(*L['gather']) + s[b:]
     s = s.replace('Florida B.E.S.T.', 'CPALMS')
     o = 'pairs[mk].push(it.textContent.trim());'; assert o in s
     s = s.replace('          ' + o, "          pairs[mk][it.classList.contains('is-word') ? 'unshift' : 'push'](it.textContent.replace('🔊', '').trim());", 1)
@@ -220,7 +241,7 @@ def run(week, PG, D, PATH, SRC, OUT):
         p, X = PG[d], PG[d]['ww']; title = p.get('wwtitle', 'Part C: Writer’s Workshop')
         panels = dict(warmup=p['warmup'], words=p['words'], reading=p['reading'],
             assignment=ACT('bl-teal', 'A', 'Part A: Chapter Thinking', 'Answer in complete sentences. Use evidence from the text.', p['qs']) + WW(title, p['wwsub'], PATH, d, X) + FINISH(p['checks']))
-        build(os.path.join(SRC, p['file']), os.path.join(OUT, p['file']), dict(panels=panels, quote=p['quote'], objs=p.get('objs'), boxes=[p['swyk'], 'journal-q1', 'journal-q2', 'journal-q3', 'journal-writing'],
+        build(os.path.join(SRC, p['file']), os.path.join(OUT, p['file']), dict(panels=panels, quote=p['quote'], objs=p.get('objs'), wonder=p.get('wonder'), cells=p.get('cells'), boxes=[p['swyk'], 'journal-q1', 'journal-q2', 'journal-q3', 'journal-writing'],
             gather=('LESSON %d.%d: %s, %s' % (week, d, BOOK['caps'], p['chapters']), [('SHOW WHAT YOU KNOW: ' + SWN[p['swyk']], [p['swyk']]), ('CHAPTER THINKING', ['journal-q1', 'journal-q2', 'journal-q3']), (title.split(': ', 1)[1].upper(), ['journal-writing'])]), subs=p.get('subs', [])))
         D[d]['ww'] = ww_data(X)
         for k in D[d]['how']:   # every "what to do" line must find its activity on the page

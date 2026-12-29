@@ -6,6 +6,7 @@ rd = lambda f: open(os.path.join(SRC, f), encoding='utf8', newline='').read()
 def wr(f, s, crlf=False):
     os.makedirs(os.path.dirname(os.path.join(OUT, f)) or '.', exist_ok=True)
     open(os.path.join(OUT, f), 'w', encoding='utf8', newline='').write(s.replace('\r\n', '\n').replace('\n', '\r\n') if crlf else s)
+CK = lambda w: 'check-in' if 9 <= w <= 14 else 'checkin'   # the Bowditch check-in pages are named lesson-9-check-in.html, and Canvas links to that name
 BK = dict(key='witch', title='The Witch of Blackbird Pond', by='Elizabeth George Speare')
 def book(key, title, by): BK.update(key=key, title=title, by=by)
 e = lambda t: html.escape(t, quote=False)
@@ -33,12 +34,12 @@ def from5(kind, week, s, chapters):   # week 5's page as the frame, with this pa
     own = [re.search(r'<div class="standards-codes"><span class="%s-code">.*?</div>' % k, s, re.S).group(0) for k in ('fl', 'tx')]
     s, crlf = load('lesson-5-%s.html' % kind)
     for k, o in zip(('fl', 'tx'), own): s, n = re.subn(r'<div class="standards-codes"><span class="%s-code">.*?</div>' % k, lambda m: o, s, count=1, flags=re.S); assert n == 1
-    for x, y in (('Week 5', 'Week %d' % week), ('Lesson 5', 'Lesson %d' % week), ('The Witch of Blackbird Pond', BK['title']), ('Elizabeth George Speare', BK['by']), ('Chapters 18–21', chapters.replace('Ch.', 'Chapters')), ('Ch. 18–21', chapters), ('🕊️', '⚒️')): s = s.replace(x, y)
+    for x, y in (('Week 5', 'Week %d' % week), ('Lesson 5', 'Lesson %d' % week), ('The Witch of Blackbird Pond', BK['title']), ('Elizabeth George Speare', BK['by']), ('Chapters 18–21', chapters.replace('Ch.', 'Chapters')), ('Ch. 18–21', chapters), ('🕊️', '⛵' if BK['key'] == 'bowditch' else '⚒️')): s = s.replace(x, y)
     return s, crlf
 
 def fluency(week, intro, chapter, where, start, stop, words, steps, checks):
     f = 'lesson-%d-fluency.html' % week; s, crlf = load(f)
-    if week in (7, 8): s, crlf = from5('fluency', week, s, chapter)
+    if week in (7, 8) or 9 <= week <= 14: s, crlf = from5('fluency', week, s, chapter)
     s = header(s)
     a = s.index('  <!-- Intro -->'); b = s.index('<!-- ═══════════ FOOTER', a)
     st = ''.join('    <div class="step">\n      <div class="step-num">%d</div>\n      <div class="step-content">\n        <div class="step-label">%s</div>\n        <div class="step-detail">%s</div>\n      </div>\n    </div>\n' % (i + 1, t, d) for i, (t, d) in enumerate(steps + [('Record it and turn it in', 'Record yourself one time all the way through. Then upload your recording to this assignment in Canvas.')]))
@@ -104,8 +105,8 @@ def checkin(week, chapters, desc, passage, qs, heads, old_chapters):
         rows += '<div class="q %s"><div class="h"><span class="n">%d</span> %s · %s · %d pt</div><p>%s</p>%s%s%s<div class="m">Taught in: %s<br>Audit: %s</div></div>' % ('' if x['status'].startswith('kept') else 'new', x['n'], e(x['section']), 'Multiple choice (auto-graded)' if opts else 'Written (teacher-graded)', x['points'], e(x['text']), '<p><i>%s</i></p>' % e(x['excerpt']) if x.get('excerpt') else '', opts, '<p class="ok">Key: %s</p>' % e(x['key']) if x.get('key') else '', e(x['from']), e(x['status']))
     wr('assessments/g5-ela-wk%02d-checkin-key.html' % week, '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>G5 Week %d Check-In Key</title>' % week + '<style>body{font:16px/1.5 system-ui,sans-serif;max-width:820px;margin:0 auto;padding:16px;background:#F0F2F8;color:#24324F}h1{font-size:22px;color:#0E1C42}.q,.psg{background:#fff;border:1px solid #D9E0F0;border-radius:10px;padding:12px 16px;margin:12px 0}.q.new{border-left:5px solid #2B5BA8}.psg{background:#FFF8E6}.h{font-weight:700;color:#0E1C42}.n{display:inline-block;background:#0E1C42;color:#fff;border-radius:50%;width:26px;height:26px;text-align:center;line-height:26px;margin-right:6px}.ok{color:#24502A;font-weight:700}.m{font-size:14px;color:#55617E;margin-top:6px}</style></head><body><h1>' + e(Q['title']) + '</h1><p>' + e(desc) + '</p><p><b>' + chapters + ' · 13 questions · 14 points.</b> Blue edge = changed or fixed from the old Check-In.</p>' + rows + '</body></html>')
 
-    f = 'lesson-%d-checkin.html' % week; s, crlf = load(f)
-    if week in (6, 7, 8): s, crlf = from5('checkin', week, s, chapters); old_chapters = chapters   # these three pages each had a different build, and week 6 had no place to copy answers
+    f = 'lesson-%d-%s.html' % (week, CK(week)); s, crlf = load(f)
+    if 6 <= week <= 14: s, crlf = from5('checkin', week, s, chapters); old_chapters = chapters   # these three pages each had a different build, and week 6 had no place to copy answers
     s = header(s)
     CLS = {'Grammar': ('grammar', '📝'), 'Morphology & Vocabulary': ('morph', '🔬'), 'Spelling': ('spelling', '🔤'), 'Reading': ('reading', '📖'), 'Writing': ('writing', '✍️')}
     out, ids, mcs, sec = [], [], [], None

@@ -1,0 +1,413 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Before anything else, I want you to know that this chapter is hard. There’s a yellow note on the Reading tab. Please don’t skip it. We’ll go slowly, and we’ll do the easy things first. Fix a sentence, and then pick a lens."
+  },
+  "words": {
+   "text": "The man is waving at us. Which man? There are ten of them! The man who has a parrot on his head is waving at us. Oh, him. I told you which one with a few extra words, and I started them with who, because he’s a person. The parrot would be a that."
+  },
+  "reading": {
+   "text": "Read Chapter 9. This week’s virtue is patience. It means that you can wait, or try again, and not take it out on people. Nat does pretty well at first. After Lizza, he can’t do it anymore. See who’s patient with him when he needs it."
+  },
+  "assignment": {
+   "text": "Take your time with these questions. It’s all right if you’re still sad. When you get to Writer’s Workshop, you’ll write just one sentence for your essay, the very first one. Alex tries three, and his first try is a real snooze."
+  }
+ },
+ "hook": {
+  "q": "Someone you love is hurting. They snap at you. What do you do?",
+  "options": [
+   {
+    "t": "Snap back",
+    "reply": "It’s hard not to. David has the chance, and he doesn’t."
+   },
+   {
+    "t": "Leave them alone",
+    "reply": "Sometimes that helps. Sometimes it feels lonely."
+   },
+   {
+    "t": "Stay close and stay quiet",
+    "reply": "David would shake your hand."
+   }
+  ],
+  "reveal": {
+   "line": "People that can use their brains are lucky.",
+   "cite": "David Martin, Chapter 9",
+   "then": "David says this on the worst night of Nat’s life. See if you think he’s right."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You can’t see perseverance on an easy day."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Look for the extra bit about Elizabeth."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the two rows.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Nat’s whole life is measuring and looking."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Two of these are words about fire and ships, and they say something about Nat, too."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Look at the dark words.",
+    "Tap Now check your thinking.",
+    "Tap the group of words."
+   ],
+   "why": "It’s another way to add a fact without a new sentence."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the three groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "A long word isn’t hard if you do it in pieces."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 9.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 9 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re looking at what Nat holds on to."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write two hooks in the box, and choose one.",
+    "Tap the three check lines."
+   ],
+   "why": "Your first sentence decides if anyone reads the second one."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "hook",
+   "meaning": "a first sentence that makes the reader want to keep going"
+  },
+  {
+   "word": "perseverance",
+   "meaning": "keeping on when something is hard"
+  }
+ ],
+ "virtue": {
+  "name": "patience",
+  "kind": "sort",
+  "title": "Patient or not?",
+  "intro": "Patience means that you can wait, or try again, without getting angry at people. Read each moment from Chapter 9. Then tap your answer.",
+  "items": [
+   {
+    "t": "Nat reads Newton’s book one word at a time. He thinks that it will take him ten years, and he keeps at it.",
+    "ok": true,
+    "why": "He isn’t in a rush. He just does the next word."
+   },
+   {
+    "t": "A girl is struggling with the door in the wind. Nat snaps, “Shut the door, can’t you?”",
+    "ok": false,
+    "why": "He’s sad and tired, and he doesn’t even look up to see who it is. He helps her a second later."
+   },
+   {
+    "t": "Nat shoves past David on the wharf. David walks next to him all over town, and he doesn’t say a word.",
+    "ok": true,
+    "why": "He knows that Nat isn’t really angry at him. He stays anyway."
+   },
+   {
+    "t": "“She needn’t worry,” Nat says about Mary, in a harsh voice.",
+    "ok": false,
+    "why": "He’s hurting, and it comes out as anger. He says that he’s sorry when they get to the house."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "cargo",
+  "icon": "📦",
+  "unit": [
+   "box",
+   "boxes"
+  ],
+  "allDone": "That’s all of today’s boxes.",
+  "aria": "A sailing ship tied up at a wharf in winter. Boxes are stacked on the wharf. Each right answer moves one box onto the ship.",
+  "title": "Load the Henry",
+  "sub": "This week’s word game · 6 boxes today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "This is the Henry, the ship you’ll read about at the end of the week. She can’t sail until all 24 boxes are on board. Every word that you take apart in the right place loads one box.",
+  "how": {
+   "do": [
+    "Read the word.",
+    "Find the base word inside it.",
+    "Tap the one that’s cut in the right places.",
+    "Tap Next box."
+   ],
+   "why": "If you cut a word at its seams, every piece means something."
+  },
+  "ask": "Which one is cut in the right places?",
+  "doneLine": "Come back next lesson and load some more.",
+  "items": [
+   {
+    "show": "disagreement",
+    "full": "disagreement",
+    "opts": [
+     "dis·agree·ment",
+     "disa·gree·ment"
+    ],
+    "a": 0,
+    "yes": "The base word is agree.",
+    "no": {
+     "1": "What’s the word in the middle? Can it stand alone?"
+    }
+   },
+   {
+    "show": "unfriendly",
+    "full": "unfriendly",
+    "opts": [
+     "unf·riend·ly",
+     "un·friend·ly"
+    ],
+    "a": 1,
+    "yes": "The base word is friend.",
+    "no": {
+     "0": "What’s the word in the middle? Can it stand alone?"
+    }
+   },
+   {
+    "show": "replacement",
+    "full": "replacement",
+    "opts": [
+     "re·place·ment",
+     "rep·lace·ment"
+    ],
+    "a": 0,
+    "yes": "The base word is place. To replace is to put in a new one.",
+    "no": {
+     "1": "Lace is a word. But does this word have anything to do with lace?"
+    }
+   },
+   {
+    "show": "preheated",
+    "full": "preheated",
+    "opts": [
+     "preh·eat·ed",
+     "pre·heat·ed"
+    ],
+    "a": 1,
+    "yes": "The base word is heat. Pre- means before.",
+    "no": {
+     "0": "Eat is a word. But what do you do to an oven?"
+    }
+   },
+   {
+    "show": "misunderstand",
+    "full": "misunderstand",
+    "opts": [
+     "mis·under·stand",
+     "misun·der·stand"
+    ],
+    "a": 0,
+    "yes": "Understand is made of two words, and mis- means wrongly.",
+    "no": {
+     "1": "Look for two small words after the prefix."
+    }
+   },
+   {
+    "show": "hopefulness",
+    "full": "hopefulness",
+    "opts": [
+     "hop·eful·ness",
+     "hope·ful·ness"
+    ],
+    "a": 1,
+    "yes": "The base word is hope.",
+    "no": {
+     "0": "Hop is a word. But is this word about hopping?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/map-sampler.jpg",
+  "title": "Map Sampler",
+  "alt": "A piece of tan cloth with a map of England and Wales sewn on it in colored thread. Every county has its name in tiny black stitches.",
+  "look": "A girl in England made this around 1790, about when this chapter takes place. It’s called a sampler. Girls learned to sew by making them, and this one learned her geography, too. Every letter is stitched by hand. In this chapter, Elizabeth says that Nat’s brain needs something like this. Find out why.",
+  "lookBtn": "Tap to learn about this map",
+  "creator": "Unknown maker, England",
+  "date": "about 1790",
+  "license": "Public domain (Cooper Hewitt, Smithsonian Design Museum, via Wikimedia Commons); cropped",
+  "url": "https://commons.wikimedia.org/wiki/File:Map_Sampler_(England),_ca._1790_(CH_18489503).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex tries three hooks",
+   "doc": "In this essay, I will tell you about Benjamin Franklin.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s my first sentence. It’s okay, right?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s true. Does it make you want to read the next one?",
+     "find": "In this essay, I will tell you about"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Not really. I’ll try a question."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "How about this?",
+     "find": "In this essay, I will tell you about Benjamin Franklin.",
+     "text": "Have you ever wondered why a letter takes so long to come?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s better. Now try a surprising fact, so you can choose."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. The slow mail ships!",
+     "find": "Have you ever wondered why a letter takes so long to come?",
+     "text": "In 1768, the mail ships from England were about two weeks slower than other ships."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Why? See, you’ve got me asking. Can you add the mystery?",
+     "find": "about two weeks slower than other ships."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Nobody in charge knew the reason. I’ll say that.",
+     "find": "about two weeks slower than other ships.",
+     "text": "about two weeks slower than other ships, and nobody in charge knew why."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I have to read the next sentence now. That’s a hook.",
+     "find": "nobody in charge knew why."
+    }
+   ],
+   "end": "Now it’s your turn. Your plan is above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "Which kind of hook do you want to try first?",
+    "opts": [
+     {
+      "t": "A question",
+      "reply": "Good. Ask one that your reader can’t answer with only yes or no."
+     },
+     {
+      "t": "A surprising fact",
+      "reply": "Good. What surprised you the most about Nat? Start there."
+     },
+     {
+      "t": "A scene",
+      "reply": "Good. Put us in one place at one moment. What can we see or hear?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Tell someone the most amazing thing you know about Nat. The first thing you say could be your hook."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Three essays are about octopuses. Which one starts with a hook?",
+    "opts": [
+     {
+      "t": "This essay is about octopuses.",
+      "ok": false,
+      "why": "Now we know the topic. Do we want to read more?"
+     },
+     {
+      "t": "In 2016, an octopus named Inky squeezed down a drainpipe and escaped to the sea.",
+      "ok": true,
+      "why": "It’s true, and now you want to know how he did it."
+     },
+     {
+      "t": "Octopuses are animals.",
+      "ok": false,
+      "why": "That’s a fact, but does it surprise you?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My hook",
+   "items": [
+    "I tried two different kinds of hooks.",
+    "My hook is true.",
+    "I told why I chose the one I like best."
+   ],
+   "next": "Next time, your hook turns into a whole introduction.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "10.4",
+    "title": "My whole plan"
+   }
+  ]
+ }
+}

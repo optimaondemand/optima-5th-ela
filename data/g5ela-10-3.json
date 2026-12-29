@@ -1,0 +1,383 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "I counted the notebooks in this chapter, and I lost track. Nat goes to a rope shop, and that night he starts a notebook about rope. He’s that kind of kid. Fix a sentence and pick your lens. Then see if you can keep up with him. I couldn’t."
+  },
+  "words": {
+   "text": "Dinosaurs lived a long time ago. Then a museum digs one up, and people love it. Did you get lost? Lived is long ago, but digs is right now. Try this. A museum dug one up last year, and people still love it. Every verb knows what time it is."
+  },
+  "reading": {
+   "text": "Read Chapter 7. There’s a funny part in the middle, when Nat goes to look up one little thing. There’s a sad part, too, with Lizza at the door. You’ll come back after that, and I’ll ask how diligent he is. I think it’s harder than it looks."
+  },
+  "assignment": {
+   "text": "The first question asks you to make a chain, and that’s how a good essay works, too. One thing leads to the next. Alex finds out that one piece of his proof is only a cool fact. It’s hard to cut those. I’ve cried over a few."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You’re looking for how one answer leads to the next question."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Something happened before something else in the first one."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the roots.",
+    "Type the missing word.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll use at least one of these when you talk about your essay."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You’ll want almanac when you write about Nat."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the word in dark letters.",
+    "Look for a time clue.",
+    "Type the verb that fits."
+   ],
+   "why": "Some past forms don’t follow the rule."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the base word.",
+    "Type the doer.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "If you can explain it, you really know it."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 7.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 7 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "All three of these are about how Nat learns."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fill in the five lines in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "New proof keeps your reader interested."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "surveying",
+   "meaning": "measuring land so that you can make a map of it"
+  },
+  {
+   "word": "evidence",
+   "meaning": "facts and details that prove your point"
+  }
+ ],
+ "virtue": {
+  "name": "diligence",
+  "kind": "meter",
+  "title": "How much diligence?",
+  "intro": "",
+  "moment": "Mr. Ropes sends Nat to find out one small fact. Nat gets so interested that he spends the whole afternoon copying pages, and none of his work at the shop gets done. Mr. Ropes tells him not to worry about it. After supper, Nat goes back to the chandlery anyway, and he finishes.",
+  "ask": "How much diligence does Nat show here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as he can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I said a lot, but I didn’t go all the way up. He forgot about his job for an entire afternoon! That’s not very diligent. But then he was told that he didn’t have to finish, and he went back in the dark and did it. I’d hire him."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "oars",
+  "icon": "🚣",
+  "unit": [
+   "pull",
+   "pulls"
+  ],
+  "allDone": "That’s all of today’s pulls.",
+  "aria": "A sailing ship on flat, still water. A rowboat in front of it is tied to it with a rope. Each right answer pulls the ship closer to the harbor.",
+  "title": "Sail by Ash Breeze",
+  "sub": "This week’s word game · 6 pulls today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Twelve pulls are done if you’ve played both days. You can see the harbor now. Look at how each word ends.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at how it ends.",
+    "Tap the right spelling.",
+    "Tap Next pull."
+   ],
+   "why": "You’re using the -er and -or rules with new words."
+  },
+  "ask": "Who does it? Which spelling is right?",
+  "doneLine": "There are only six pulls left.",
+  "items": [
+   {
+    "show": "translate → ?",
+    "full": "translator",
+    "opts": [
+     "translater",
+     "translator"
+    ],
+    "a": 1,
+    "yes": "Translate ends in -ate, so it takes -or.",
+    "no": {
+     "0": "Look at the last three letters of translate."
+    }
+   },
+   {
+    "show": "drum → ?",
+    "full": "drummer",
+    "opts": [
+     "drummer",
+     "drumer"
+    ],
+    "a": 0,
+    "yes": "Drum takes -er, and the m doubles.",
+    "no": {
+     "1": "Think of drumming. How many m’s does it have?"
+    }
+   },
+   {
+    "show": "invent → ?",
+    "full": "inventor",
+    "opts": [
+     "inventor",
+     "inventer"
+    ],
+    "a": 0,
+    "yes": "This one doesn’t end in -ate, -ct or -it. It’s one to remember: an inventor.",
+    "no": {
+     "1": "This one breaks the rule. Think of the ending in actor."
+    }
+   },
+   {
+    "show": "lead → ?",
+    "full": "leader",
+    "opts": [
+     "leador",
+     "leader"
+    ],
+    "a": 1,
+    "yes": "Lead takes -er, like most words do.",
+    "no": {
+     "0": "Look at the end of lead. Is it one of the special endings?"
+    }
+   },
+   {
+    "show": "profess → ?",
+    "full": "professor",
+    "opts": [
+     "professer",
+     "professor"
+    ],
+    "a": 1,
+    "yes": "Words that end in -ess, such as profess, take -or, too.",
+    "no": {
+     "0": "Think of someone who teaches at a college. It ends like actor."
+    }
+   },
+   {
+    "show": "compose → ?",
+    "full": "composer",
+    "opts": [
+     "composer",
+     "composor"
+    ],
+    "a": 0,
+    "yes": "A composer writes music. Compose takes -er. The e is already there.",
+    "no": {
+     "1": "Look at the end of compose. Is it one of the special endings?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/johnson-boyhood-of-lincoln.jpg",
+  "title": "The Boyhood of Lincoln",
+  "alt": "A picture of a boy in a dark log cabin. He sits on a stool by the fireplace and holds a book up to the light of the fire.",
+  "look": "This isn’t Nat. It’s another boy who had to leave school and who taught himself at night. He grew up to be President Abraham Lincoln. Eastman Johnson painted this in 1868. The only light in the room comes from the fire. What does the light touch? Why do you think he painted it that way?",
+  "lookBtn": "Tap to learn about this reader",
+  "creator": "Eastman Johnson (print by L. Prang & Co.)",
+  "date": "1868",
+  "license": "Public domain (Library of Congress, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Eastman_Johnson,_The_boyhood_of_Lincoln,_an_evening_in_the_log_hut,_1868.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mason"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex needs something new",
+   "doc": "Body 2: He tested what people told him.\nA. In 1768, he asked Captain Folger about the current.\nB. In 1775, he measured how warm the ocean was on his way home from England.\nC. He invented bifocal glasses.\nMy best two:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I found three more. I think they’re all good."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Where have I seen this one before?",
+     "find": "In 1768, he asked Captain Folger about the current."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Oops. That’s in Body 1. I’ve got another one. He measured the water again the next year.",
+     "find": "In 1768, he asked Captain Folger about the current.",
+     "text": "In 1776, he measured the ocean again on another trip."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. That’s new, and it fits. What about this one?",
+     "find": "He invented bifocal glasses."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "He did! They’re really cool."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "They are. Does it show that he tested what people told him?"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "No. It’s just a cool fact.",
+     "find": "\nC. He invented bifocal glasses."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "So I’ll use B and A. He measured it two times, because he wanted to be sure.",
+     "find": "My best two:",
+     "text": " B and A, because he checked it two times to be sure."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s what a scientist does. You’ve just proved your point.",
+     "find": "he checked it two times to be sure."
+    }
+   ],
+   "end": "Now it’s your turn. Your map and your proof for Body 1 are above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you do if you can’t find three?",
+    "opts": [
+     {
+      "t": "Reread a chapter",
+      "reply": "Good. Chapter 7 has a lot in it. Look at his notebooks."
+     },
+     {
+      "t": "Check From the record",
+      "reply": "Good. That’s your second source, and it’s short."
+     },
+     {
+      "t": "Change my point a little",
+      "reply": "You can do that. If there isn’t any proof, it might not be the right point."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with one. Ask what Nat did in Chapter 7 that nobody told him to do."
+     }
+    ]
+   }
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Body 1 says that a park is good for kids, because it has a playground. What proof should go in Body 2?",
+    "opts": [
+     {
+      "t": "Older people walk there every day.",
+      "ok": true,
+      "why": "It’s a new group of people and a new reason."
+     },
+     {
+      "t": "The playground has three slides.",
+      "ok": false,
+      "why": "That’s still the playground. Is it a new idea?"
+     },
+     {
+      "t": "Kids like to play.",
+      "ok": false,
+      "why": "That’s true, but it goes with Body 1."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Proof for Body 2",
+   "items": [
+    "None of these are in Body 1.",
+    "I wrote a chapter or a source for each one.",
+    "I told why I picked my best two."
+   ],
+   "next": "Next time, you’ll put it all together in one plan.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "10.1",
+    "title": "My essay map"
+   },
+   {
+    "lid": "10.2",
+    "title": "Proof for Body 1"
+   }
+  ]
+ }
+}
