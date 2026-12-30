@@ -270,6 +270,7 @@
   "intro": "Think about one moment from Chapter 15.",
   "moment": "The road agent stole Cut-Eye Higgins's linen coat in the holdup. When Jack says it belongs to someone he knows, the man says it gives him a bad conscience to wear it, and he gives it back.",
   "ask": "How much integrity does the road agent show here? Slide to show.",
+  "scale": ["None", "A little", "Some", "A lot", "A great deal"],
   "line": "Tell why in one sentence.",
   "placeholder": "He shows this much integrity because…",
   "take": "Mr. Johnson's take: more than you might expect from a robber. He doesn't have to give the coat back, and Jack's gun isn't even loaded. But he stole it in the first place. Fleischman lets a bad man do one right thing, and leaves you to weigh it."

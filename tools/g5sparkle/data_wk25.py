@@ -133,7 +133,7 @@ D[3] = {
  "virtue": {"name": "loyalty", "kind": "meter", "title": "The loyalty meter", "intro": "Think about one moment from Chapter 2.",
    "moment": "Praiseworthy has the idea for the coal-dust trick. But he tells the captain, “Master Jack here has hit upon a scheme to expose the rascal.” Jack only got the pig dusty.",
    "ask": "How loyal is Praiseworthy to his partner here? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He shows this much because…",
-   "take": "Mr. Johnson's take: very loyal. He shares the credit so his young partner can stand tall."},
+   "take": "Mr. Johnson's take: very loyal. He shares the credit so his young partner can feel proud."},
 }
 D[4] = {
  "listen": {

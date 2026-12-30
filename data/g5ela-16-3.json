@@ -119,6 +119,7 @@
   "title": "How much integrity did it take?",
   "moment": "George W. Harkins was about 21 years old. His people were leaving their home, and he was leading hundreds of them. Some Americans were saying that the Choctaw wanted to go. He could have kept quiet. He wrote a letter and signed his own name to it, and newspapers printed it.",
   "ask": "How much integrity did it take? Slide the marker.",
+  "scale": ["None", "A little", "Some", "A lot", "A great deal"],
   "line": "Tell why you put it there.",
   "placeholder": "I put it there because...",
   "take": "I’d put it all the way at the top. He knew that it wouldn’t bring his home back. He told the truth anyway, so that nobody could say later that they didn’t know. We’re still reading it today."

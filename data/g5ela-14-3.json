@@ -114,6 +114,7 @@
   "title": "How wise was it?",
   "moment": "The dato raises the price at the last minute. Nat slams the lid on his money chest and says that he’ll buy pepper somewhere else. He sends Lupe away to call the boat. Now he’s alone in a crowd of angry men, and he doesn’t speak their language.",
   "ask": "How wise was Nat? Slide the marker.",
+  "scale": ["Not wise", "A little wise", "Somewhat wise", "Wise", "Very wise"],
   "line": "Tell why you put it there.",
   "placeholder": "I put it there because...",
   "take": "It worked, so it’s easy to say that it was wise. But I keep thinking about those five minutes. If one person had lost his temper, the Putnam wouldn’t have had a captain. I’d put it in the middle. I think that Nat would, too."

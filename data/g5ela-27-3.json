@@ -264,6 +264,7 @@
   "intro": "Think about one moment from Chapter 9.",
   "moment": "On the riverboat, Jack polishes his new horn spoon. Praiseworthy had let him buy it on the wharf with a pinch of gold dust, even though money is tight.",
   "ask": "How generous is Praiseworthy here? Slide to show.",
+  "scale": ["Not generous", "A little generous", "Somewhat generous", "Generous", "Very generous"],
   "line": "Tell why in one sentence.",
   "placeholder": "He is this generous because…",
   "take": "Mr. Johnson's take: quite generous. It is a small gift, but Praiseworthy is careful with every grain. Spending a pinch on Jack's horn spoon shows he cares how Jack feels, not just about the money."
