@@ -5,7 +5,7 @@ Forced alignment with pocketsphinx (pip install pocketsphinx; its English model 
 Prints the new script. Cuts sit in the pause before/after each removed sentence; joins keep ~0.45 s of quiet."""
 import sys, re, subprocess, json
 from pocketsphinx import Decoder
-EXTRA = {  # words the bundled dictionary lacks (CMU phones)
+EXTRA = {'inperfect': 'IH N P ER F IH K T',   # words the bundled dictionary lacks (CMU phones)
     'curr': 'K ER', 'curs': 'K ER S', 'diggings': 'D IH G IH NG Z', "letter's": 'L EH T ER Z', 'lud': 'L UW D', 'lus': 'L UW S', 'misspellings': 'M IH S S P EH L IH NG Z', 'ris': 'R IH S',
     'ment': 'M EH N T', 'sist': 'S IH S T', 'dict': 'D IH K T', 'lev': 'L EH V', 'struct': 'S T R AH K T', 'opti': 'AA P T IY', 'contrite': 'K AH N T R AY T', 'jemmy': 'JH EH M IY', 'inter': 'IH N T ER',
     'cutwater': 'K AH T W AO T ER', 'ish': 'IH SH', 'tle': 'T AH L', 'dle': 'D AH L', 'mulishness': 'M Y UW L IH SH N AH S',

@@ -91,7 +91,7 @@ for key, spec in V.items():
         hl = [{'t': t_of(a), 'sel': s} for a, s in sc.get('hl', [])]
         scenes.append({'t': t0, 'items': items, 'hl': hl, 'layout': sc.get('layout', ''), 'dots': t_of(sc['dots']) if sc.get('dots') else None})
     caps = []
-    for m in re.finditer(r'[^.?!:]+[.?!:]?', text):
+    for m in re.finditer(r'[^.?!:]+[.?!:]?[”"]?', text):
         s = m.group(0).strip()
         if s: caps.append({'t': t_of(s[:25], m.start() + (len(m.group(0)) - len(m.group(0).lstrip()))) if m.start() else 0.0, 'text': s})
     # MERGE_SHORT: a caption of 3 letters or fewer (the S. of P.S.) joins the one before it
