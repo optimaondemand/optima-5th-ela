@@ -7,7 +7,7 @@ the letters first ran in The Pioneer, San Francisco, 1854-55. Lowell's "Wind and
 p. 221, on Wikisource.
 Bethany's choices: hook "Which book first?" on 32.1; virtue wisdom; The Year's Map (a journey/lighting game: five stops, one per
 novel, each lit by a word from a root taught in that book's unit); "Letters that crossed time" card on 32.2; letter-and-reader
-paintings. Q4 audio paused: Listen texts are Mason scripts, at or under 1,000 characters a lesson."""
+paintings. Q4 audio paused: Listen texts are Mr. Johnson scripts, at or under 1,000 characters a lesson."""
 import json, re, sys, html, io
 STOPS = [{"name": "The Witch of Blackbird Pond", "place": "Wethersfield", "icon": "📜"}, {"name": "Johnny Tremain", "place": "Boston", "icon": "⚒️"},
          {"name": "Carry On, Mr. Bowditch", "place": "Salem", "icon": "🧭"}, {"name": "How I Became a Ghost", "place": "Mississippi", "icon": "🐕"},

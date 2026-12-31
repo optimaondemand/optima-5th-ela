@@ -1,0 +1,400 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "This is the famous one. You might know how it ends, but you haven’t been there with Johnny, listening for a whistle in the dark. There’s a funny old poem about it first. And not everybody in this chapter gets treated fairly."
+  },
+  "words": {
+   "text": "The dog chased the squirrels until it got tired. It means the dog. There’s only one dog. The dog chased the squirrels until they got tired. Now it’s the squirrels! I changed one little word, and somebody else is out of breath. Always check who you’re pointing at."
+  },
+  "reading": {
+   "text": "Read Chapter 6. The yellow note tells you about the costumes and about a man who gets hurt, so please read that first. When they get to the ships, slow down. Notice how quiet it is. I wouldn’t have expected it to be quiet."
+  },
+  "assignment": {
+   "text": "Today you’ll do the hardest part of an essay, and that’s explaining. You already have the proof. It’s in the box, waiting for you. Ask yourself, so what? Then write down what you’d say. Alex asks himself that three times."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A big event looks different to everybody who was there."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Ask how many people there are before you choose a pronoun."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "It’s about the same night you’re going to read about."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the roots.",
+    "Look at the prefix.",
+    "Tap the meaning."
+   ],
+   "why": "The prefix is like an arrow. It points the way."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You’ll meet every one of these before the ships do."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the two rules.",
+    "Tap what’s wrong.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You’re learning to read like someone who wasn’t there."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the trick.",
+    "Cover the ending.",
+    "Sort the eight words."
+   ],
+   "why": "Watch out for a leg that isn’t really a leg."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 6.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 6 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re looking at one night from more than one side."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Add your explanation right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Your explanation is where your own thinking shows up."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perspective",
+   "meaning": "the way one person sees things"
+  }
+ ],
+ "virtue": {
+  "name": "self-control",
+  "kind": "log",
+  "title": "The most self-control",
+  "intro": "Here are three moments from Chapter 6. Tap the one that shows the most self-control.",
+  "options": [
+   {
+    "t": "The men throw away a fortune in tea, but they don’t hurt anything else on the ship. They even sweep the deck."
+   },
+   {
+    "t": "Johnny can’t hear what’s going on inside the church. He doesn’t blow his whistle until he’s sure of the words."
+   },
+   {
+    "t": "Huge crowds stand on the wharf all night. They watch without making a sound."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It shows self-control because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "tea",
+  "icon": "📦",
+  "unit": [
+   "chest",
+   "chests"
+  ],
+  "allDone": "That’s all of today’s chests.",
+  "aria": "A wooden ship at a dock at night with chests of tea stacked on its deck. Each right answer sends one chest into the harbor.",
+  "title": "Salt-Water Tea",
+  "sub": "This week’s word game · 6 chests today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six chests are in the harbor if you played last time. Here come six more. Keep looking for the whole word.",
+  "how": {
+   "do": [
+    "Read the start of the word.",
+    "Ask if it’s a whole word.",
+    "Tap the right spelling.",
+    "Tap Next chest."
+   ],
+   "why": "You’re using the whole-word trick with new words."
+  },
+  "ask": "Which ending does it take?",
+  "doneLine": "Half of the deck is clear when both days are done.",
+  "items": [
+   {
+    "show": "suit_",
+    "full": "suitable",
+    "opts": [
+     "suitable",
+     "suitible"
+    ],
+    "a": 0,
+    "yes": "Suit is a word, so it takes -able.",
+    "no": {
+     "1": "Read the part that’s left. Can you use it in a sentence?"
+    }
+   },
+   {
+    "show": "gull_",
+    "full": "gullible",
+    "opts": [
+     "gullable",
+     "gullible"
+    ],
+    "a": 1,
+    "yes": "A gull is a bird, but this word means easy to fool. It takes -ible.",
+    "no": {
+     "0": "This word isn’t about a bird. So the piece that’s left doesn’t count."
+    }
+   },
+   {
+    "show": "profit_",
+    "full": "profitable",
+    "opts": [
+     "profitible",
+     "profitable"
+    ],
+    "a": 1,
+    "yes": "Profit is a word, so it takes -able.",
+    "no": {
+     "0": "Read the part that’s left. Can you use it in a sentence?"
+    }
+   },
+   {
+    "show": "elig_",
+    "full": "eligible",
+    "opts": [
+     "eligible",
+     "eligable"
+    ],
+    "a": 0,
+    "yes": "Elig isn’t a word, so it takes -ible.",
+    "no": {
+     "1": "Is elig a word all by itself?"
+    }
+   },
+   {
+    "show": "consider_",
+    "full": "considerable",
+    "opts": [
+     "considerible",
+     "considerable"
+    ],
+    "a": 1,
+    "yes": "Consider is a word, so it takes -able.",
+    "no": {
+     "0": "Read the part that’s left. Can you use it in a sentence?"
+    }
+   },
+   {
+    "show": "feas_",
+    "full": "feasible",
+    "opts": [
+     "feasible",
+     "feasable"
+    ],
+    "a": 0,
+    "yes": "It means that it can be done. Feas isn’t a word, so it takes -ible.",
+    "no": {
+     "1": "Is feas a word all by itself?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/currier-destruction-of-tea.jpg",
+  "title": "The Destruction of Tea at Boston Harbor",
+  "alt": "A colored print of men throwing boxes of tea from a tall ship while a big crowd on the dock waves hats and cheers.",
+  "look": "Nathaniel Currier made this print in 1846, more than 70 years after the Tea Party. He wasn’t there. He shows it in the daytime, with everybody cheering. Now read Chapter 6. How many things are different? This is why it helps to ask who made a picture, and when.",
+  "lookBtn": "Tap to learn about this picture",
+  "creator": "Nathaniel Currier",
+  "date": "1846",
+  "license": "Public domain, via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex explains it",
+   "doc": "One reason Mr. Lapham is a good master is that he tries to teach Johnny more than silver. In Chapter 1, he has Johnny read Bible verses about pride. Then he asks Johnny to stand up and explain what they mean.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’ve got my reason and my proof. It just sort of ends, though."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What does this show me about Mr. Lapham?",
+     "find": "explain what they mean."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "It shows that he wants Johnny to think about it, not just read it.",
+     "find": "explain what they mean.",
+     "text": " This shows that he wants Johnny to think about the words, not just say them."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. Now go one step deeper. Why would a master care about that?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Because he could have been working! They had an order to fill.",
+     "find": "not just say them.",
+     "text": " He could have used that time to sell more silver."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So why didn’t he?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He thinks that a boy’s heart matters more than a spoon.",
+     "find": "to sell more silver.",
+     "text": " He thinks that how a boy lives is more important than how many spoons he makes."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Look at that. Your explanation is longer than your proof. That’s how it should be.",
+     "find": "This shows that"
+    }
+   ],
+   "end": "Now it’s your turn. Your paragraph is waiting in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you explain your proof?",
+    "opts": [
+     {
+      "t": "This shows that...",
+      "reply": "Good. Finish it with something about Johnny, not just what happened."
+     },
+     {
+      "t": "This matters because...",
+      "reply": "Good. Tell how it helps him or hurts him."
+     },
+     {
+      "t": "If he hadn’t...",
+      "reply": "Smart. Tell what would have been different. That’s a strong kind of explaining."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your proof out loud. Then ask yourself, so what? Whatever you answer, write that down."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-7-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-7-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-7-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-7-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-7-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-7-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-7-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-7-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-7-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-7-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-7-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-7-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-7-2-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-7-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "My neighbor walks two miles a day with her dog. Which sentence explains that?",
+    "opts": [
+     {
+      "t": "She walks in the park near my house.",
+      "ok": false,
+      "why": "That’s one more fact. What do the walks prove?"
+     },
+     {
+      "t": "Two miles is 10,560 feet.",
+      "ok": false,
+      "why": "It’s true! But what does it have to do with getting a dog?"
+     },
+     {
+      "t": "This shows that a dog can get you moving when you’d rather sit.",
+      "ok": true,
+      "why": "It tells what the proof means for everybody, not just for her."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 1, explained",
+   "items": [
+    "I explained what my evidence shows.",
+    "I went one step deeper and told why it matters.",
+    "I checked my details in the book."
+   ],
+   "next": "Next time, you’ll make this paragraph smoother and clearer.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "7.1",
+    "title": "Body paragraph 1"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-7-2-ww-goal.mp3"
+ }
+}

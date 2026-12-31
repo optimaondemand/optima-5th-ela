@@ -88,11 +88,13 @@
    "use": "You will use it in reading question 1."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step and the checklist.",
-    "Check your plan one item at a time and fix what is missing.",
-    "Add one thing that isn't what it seems."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check your plan and add one surprise in the box.",
+    "Tap the three check lines."
    ],
    "why": "A good plan makes the draft next week much easier."
   }
@@ -201,8 +203,162 @@
   "intro": "Think about one moment from Chapter 2.",
   "moment": "Praiseworthy has the idea for the coal-dust trick. But he tells the captain, “Master Jack here has hit upon a scheme to expose the rascal.” Jack only got the pig dusty.",
   "ask": "How loyal is Praiseworthy to his partner here? Slide to show.",
+  "scale": ["Not loyal", "A little loyal", "Somewhat loyal", "Loyal", "Very loyal"],
   "line": "Tell why in one sentence.",
   "placeholder": "He shows this much because…",
-  "take": "Mason's take: very loyal. He shares the credit so his young partner can stand tall."
+  "take": "Mr. Johnson's take: very loyal. He shares the credit so his young partner can feel proud."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex hides a surprise",
+   "doc": "Dr. Fenn: He’s a scientist on the ship. He’s mean.\nNot what it seems: A monster comes out of the ice.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my surprise. Nobody will see it coming!"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s true, because it came out of nowhere. Is there someone in your story already who could surprise us?",
+     "find": "A monster comes out of the ice."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "There’s Dr. Fenn. He keeps saying that the blue arch is fake."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Why would he say that? What if he had a reason?",
+     "find": "He’s mean."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Maybe he’s seen it! And he promised not to tell.",
+     "find": "A monster comes out of the ice.",
+     "text": "Dr. Fenn says the arch is fake. The truth is that he saw it with Maya’s mother, and he’s trying to protect it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now I want to go back and read everything that he said. How could we find a small clue early on?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He could have an old photo, and he turns it around when Maya walks in.",
+     "find": "and he’s trying to protect it.",
+     "text": " Clue: He turns a photo around when Maya walks in."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’d notice that. And then I’d forget it, until later.",
+     "find": "Clue:"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "So he isn’t mean. I’m taking that out.",
+     "find": " He’s mean."
+    }
+   ],
+   "end": "Now it’s your turn. Check your plan, and then hide something in it.",
+   "ask": {
+    "who": "writer",
+    "q": "What could be different from the way it looks?",
+    "opts": [
+     {
+      "t": "A person",
+      "reply": "Good. What do they seem to want? What do they really want?"
+     },
+     {
+      "t": "A plan",
+      "reply": "Good. In Chapter 2, Praiseworthy’s plan wasn’t what it seemed. Who’s being fooled in yours?"
+     },
+     {
+      "t": "An object or a place",
+      "reply": "Good. Let your hero walk right past it the first time."
+     },
+     {
+      "t": "I don’t like surprises",
+      "reply": "Then make it a small one. Who’s kinder than they look?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-25-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-25-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-25-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-25-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-25-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-25-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which surprise makes you look back?",
+    "opts": [
+     {
+      "t": "The guard knows that the ice is too thin to walk on.",
+      "ok": true,
+      "why": "He wasn’t being mean. He was saving Leo’s life, and now it all makes sense."
+     },
+     {
+      "t": "The guard is really a robot from space.",
+      "ok": false,
+      "why": "I didn’t see that coming, and I still don’t see why. What’s already in the story?"
+     },
+     {
+      "t": "The guard is grumpy.",
+      "ok": false,
+      "why": "We knew that. Why is he grumpy?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My adventure plan, with a surprise",
+   "items": [
+    "I can say yes to all four questions.",
+    "I added one thing that isn’t what it seems.",
+    "I left a small clue."
+   ],
+   "next": "Next time, you’ll finish your plan and turn it in.",
+   "min": 65
+  },
+  "carry": [
+   {
+    "lid": "25.2",
+    "title": "My adventure plan, with a hard choice"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-25-3-ww-goal.mp3"
  }
 }

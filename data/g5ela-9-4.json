@@ -1,0 +1,409 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "I don’t agree with the title of this chapter, and I don’t think the author does, either. See what you think by the end. We’re going to read the poem about the book one more time, too. It sounds different to me after I know what happens to Nat."
+  },
+  "words": {
+   "text": "I could write, Duke is a hero. Duke is a firehouse dog. Duke hates baths. Or I could write, Duke, the hero of the firehouse, hates baths. Hear that? The funny part gets to land at the end. The commas move the facts out of the way of the joke."
+  },
+  "reading": {
+   "text": "Read Chapter 4. A lot of time goes by, so watch for the words that tell you when. The last two pages are the ones I remember most. Nat and his mother go out to look at the stars. After that, choose the most responsible moment of the week."
+  },
+  "assignment": {
+   "text": "Question three asks what the author was thinking. You can’t call her up, but she left clues in every scene she picked. Then you’ll finish your claim. It has to hold up a whole essay. Alex had to let something go."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The author chose every moment you’ve read."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "People are talking in this one, so check the marks."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "A poem can mean more the second time."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Tap a word.",
+    "Tap what the root is doing.",
+    "Answer the question out loud."
+   ],
+   "why": "You can break down almost any word like this."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These words tell you what a war does to a town."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both of them out loud.",
+    "Tap the best answer.",
+    "Try one of your own out loud."
+   ],
+   "why": "You’re the writer now, so you get to choose."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Say the word.",
+    "Think of a relative.",
+    "Tap the right spelling."
+   ],
+   "why": "You’ve practiced this all week."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 4.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 4 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "You’re putting four chapters together."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A clear claim makes the rest of the essay easier."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "evidence",
+   "meaning": "facts and details that prove your point"
+  },
+  {
+   "word": "claim",
+   "meaning": "an answer or opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "responsibility",
+  "kind": "best",
+  "title": "Responsibility this week",
+  "intro": "You’ve watched for responsibility in four chapters. Here are three moments from Chapter 4. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Before he sails, Hab leaves Nat a note. It says, “You’re the oldest boy now.”"
+   },
+   {
+    "t": "Nat works in the barrel shop all summer, until he’s almost too tired to eat."
+   },
+   {
+    "t": "Nat has just lost school. He tells his mother that it’s all right, so she won’t worry."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "stars",
+  "icon": "⭐",
+  "unit": [
+   "star",
+   "stars"
+  ],
+  "allDone": "That’s all of today’s stars.",
+  "aria": "A dark sky over a wharf. Each right answer lights one star. When all 24 are lit, you can see the Big Dipper and the North Star.",
+  "title": "Light the Sky",
+  "sub": "This week’s word game · the last 6 stars",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six stars are still dark. Finish them, and you’ll see the same sky that Nat sees in Chapter 4.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Listen for the loudest beat.",
+    "Tap the one that sounds right.",
+    "Tap Next star."
+   ],
+   "why": "You’re training your ear with new words from the sea and the sky."
+  },
+  "ask": "Which one has the loud beat in the right place?",
+  "doneLine": "If you’ve done all four days, look for the Big Dipper. The two stars at the end of the cup point to the North Star.",
+  "items": [
+   {
+    "show": "Antarctic",
+    "full": "AntARCtic",
+    "opts": [
+     "ANT-arc-tic",
+     "Ant-ARC-tic",
+     "Ant-arc-TIC"
+    ],
+    "a": 1,
+    "yes": "The second beat is loud: Ant-ARC-tic.",
+    "no": {
+     "0": "Say, the Antarctic Ocean. Which beat is the loudest?",
+     "2": "Say, the Antarctic Ocean. Which beat is the loudest?"
+    }
+   },
+   {
+    "show": "aboard",
+    "full": "aBOARD",
+    "opts": [
+     "a-BOARD",
+     "A-board"
+    ],
+    "a": 0,
+    "yes": "All aboard! The second beat is loud.",
+    "no": {
+     "1": "Call it out like a train conductor. Which part do you yell?"
+    }
+   },
+   {
+    "show": "hurricane",
+    "full": "HURricane",
+    "opts": [
+     "hur-RI-cane",
+     "hur-ri-CANE",
+     "HUR-ri-cane"
+    ],
+    "a": 2,
+    "yes": "The first beat is loud.",
+    "no": {
+     "0": "Say, Hurricane season starts in June. Where does your voice get loud?",
+     "1": "Say, Hurricane season starts in June. Where does your voice get loud?"
+    }
+   },
+   {
+    "show": "destination",
+    "full": "destiNAtion",
+    "opts": [
+     "DES-ti-na-tion",
+     "des-ti-NA-tion",
+     "des-TI-na-tion"
+    ],
+    "a": 1,
+    "yes": "The loud beat comes right before -tion.",
+    "no": {
+     "0": "It works like expedition. Which beat comes right before -tion?",
+     "2": "It works like expedition. Which beat comes right before -tion?"
+    }
+   },
+   {
+    "show": "aquarium",
+    "full": "aQUARium",
+    "opts": [
+     "a-QUAR-i-um",
+     "A-quar-i-um",
+     "a-quar-i-UM"
+    ],
+    "a": 0,
+    "yes": "The second beat is loud: a-QUAR-i-um.",
+    "no": {
+     "1": "Say, We saw sharks at the aquarium. Clap when your voice gets loud.",
+     "2": "Say, We saw sharks at the aquarium. Clap when your voice gets loud."
+    }
+   },
+   {
+    "show": "seaweed",
+    "full": "SEAweed",
+    "opts": [
+     "sea-WEED",
+     "SEA-weed"
+    ],
+    "a": 1,
+    "yes": "It’s made of two words, and the first one is louder.",
+    "no": {
+     "0": "It works like lighthouse. Which part is louder?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/hall-ursa-major.jpg",
+  "title": "Ursa Major, the Great Bear",
+  "alt": "An old hand-colored card of a golden bear with a long tail. Small black stars are drawn all over the bear, and dotted lines go around it.",
+  "look": "This star card was made in London around 1825. It came in a set, and people held the cards up to a light so that the stars would shine through. Seven of the bear’s stars make the Big Dipper. Look for the big black stars in its tail and its back. Can you find the cup and the handle?",
+  "lookBtn": "Tap to learn about this star card",
+  "creator": "Sidney Hall",
+  "date": "about 1825",
+  "license": "Public domain (Library of Congress, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Ursa_Major.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex finishes his claim",
+   "doc": "What made Benjamin Franklin a great scientist was that he asked questions and listened to people that others ignored. Someone might say that Franklin didn’t discover the Gulf Stream, because a sailor told him about it. But the sailors had told other people, and those people didn’t listen. Franklin did.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My second kind of proof is that he tested things. It isn’t in my claim at all."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Then let’s make room for it. What could you take out?",
+     "find": "he asked questions and listened to people that others ignored."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll make the first part shorter.",
+     "find": "he asked questions and listened to people that others ignored.",
+     "text": "he learned from people who knew more than he did, and then he tested what they said."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I can see two paragraphs in there. What are they?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "One about learning from people, and one about testing."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Do you still need this part in your claim?",
+     "find": "Someone might say that Franklin didn’t discover the Gulf Stream, because a sailor told him about it."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "No. It helped me think, but it isn’t the claim.",
+     "find": " Someone might say that Franklin didn’t discover the Gulf Stream, because a sailor told him about it. But the sailors had told other people, and those people didn’t listen. Franklin did."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s in your notebook if you need it. Now you’ve got one strong sentence. You can build on that."
+    }
+   ],
+   "end": "Now it’s your turn. Your claim is in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you change first?",
+    "opts": [
+     {
+      "t": "I’ll name both kinds of evidence",
+      "reply": "Good. Look in your notebook for the two kinds you picked."
+     },
+     {
+      "t": "I’ll take out what I don’t need",
+      "reply": "Good. The argument did its job. You can let it go."
+     },
+     {
+      "t": "I’ll make a word stronger",
+      "reply": "Good. Words like good, nice and smart are tired. What do you really mean?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Put your finger on the word because. What comes after it? It should have two parts."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-9-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-9-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-9-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-9-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-9-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-9-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-9-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-9-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-9-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-9-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-9-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-9-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-9-4-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-9-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Three people wrote about their grandmothers. Which claim has two parts?",
+    "opts": [
+     {
+      "t": "My grandmother is brave.",
+      "ok": false,
+      "why": "That’s a good start. What would the paragraphs be about?"
+     },
+     {
+      "t": "My grandmother is brave, because she moved here alone and she learned a new language at 60.",
+      "ok": true,
+      "why": "One paragraph could be about moving. The next one could be about the language."
+     },
+     {
+      "t": "My grandmother is brave and also very brave.",
+      "ok": false,
+      "why": "It has two parts, but they’re the same part."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My final claim",
+   "items": [
+    "My claim answers the question.",
+    "I can see two paragraphs in it.",
+    "I took out what I didn’t need."
+   ],
+   "next": "You have a claim. Next week, you’ll plan the whole essay around it.",
+   "min": 25
+  },
+  "carry": [
+   {
+    "lid": "9.2",
+    "title": "My claim and the other side"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-9-4-ww-goal.mp3"
+ }
+}

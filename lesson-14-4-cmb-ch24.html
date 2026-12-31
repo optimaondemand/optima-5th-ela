@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Optima Academy Online — Lesson 14.4: Carry On, Mr. Bowditch (Ch. 24)</title><style>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Optima Academy Online — Lesson 14.4: Carry On, Mr. Bowditch (Ch. 24) (Sparkle)</title><style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E1C42;line-height:1.6;-webkit-font-smoothing:antialiased;}
 .page-wrap{max-width:920px;margin:0 auto;background:#fff;box-shadow:0 0 40px rgba(14,28,66,.08);  padding: 0 18px;
@@ -529,367 +529,415 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 .dol-model-sentence{background:#fff;border:1.5px solid #E2E8F4;border-left:4px solid #C8962A;border-radius:10px;padding:14px 18px;font-family:Georgia,serif;font-size:17px;color:#0E1C42;line-height:1.7;margin-bottom:8px;cursor:default;}
 .dol-fix-sentence{background:#FFF8E1;border:1.5px solid #FFE082;border-left:4px solid #F9A825;border-radius:10px;padding:14px 18px;font-family:Georgia,serif;font-size:17px;color:#0E1C42;line-height:1.7;margin-bottom:10px;}
 
-.umap-row{display:flex;align-items:flex-start;justify-content:center;padding:18px 16px 14px;gap:0;overflow-x:auto;}.umap-stop{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:80px;flex:1;}.umap-circle{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;border:3px solid rgba(200,150,42,.15);background:rgba(255,255,255,.04);}.umap-label{font-size:11px;color:rgba(255,255,255,.5);font-weight:700;text-align:center;}.umap-sub{font-size:10px;color:rgba(200,150,42,.4);text-align:center;}.umap-done .umap-circle{border-color:rgba(200,150,42,.4);background:rgba(200,150,42,.1);opacity:.65;}.umap-active .umap-circle{border-color:#C8962A;background:rgba(200,150,42,.25);box-shadow:0 0 14px rgba(200,150,42,.4);}.umap-active .umap-label{color:#C8962A;}.umap-active .umap-sub{color:#D4A843;}.umap-future .umap-circle{opacity:.25;}.umap-connector{flex:1;height:3px;background:rgba(200,150,42,.2);margin-top:23px;min-width:8px;}</style></head><body><canvas id="confettiCanvas"></canvas><button class="back-to-top" id="backToTop">&#9650; Back to Top</button><span id="pageTop" style="position:absolute;top:0;left:0;width:1px;height:1px;"></span><div class="page-wrap"><div class="progress-wrap"><span class="progress-label">&#x1F4D6; Lesson Progress</span><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><span class="progress-pct" id="progressPct">0%</span></div><div class="header"><div class="header-brand"><div class="header-logo"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy"></div><div><div class="header-org">Optima Academy Online</div><div class="header-sub">An Education Experience Company</div></div></div><div class="header-title"><em>Carry On, Mr. Bowditch</em> &mdash; Chapter 24</div><div class="header-badge"><span class="header-badge-icon">&#x1F52D;</span><span class="header-badge-text">Lesson 14.4</span></div></div><div class="hero-visual"><svg viewBox="0 0 920 260" xmlns="http://www.w3.org/2000/svg">
-
-<!-- ═══════════════════════════════════════════════════════════════════════
-     OPTIMA READ-ALOUD PLAYER — drop-in snippet for GitHub-hosted lesson pages
-     ═══════════════════════════════════════════════════════════════════════ -->
-<div id="optima-read-aloud">
-<style>
-    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
-    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
-    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
-    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
-    #ora-play:hover:enabled { background: #1B2D5E; }
-    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
-    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
-    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
-    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
-    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
-    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
-    #ora-status { font-size: 12px; color: #666; }
-    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
-</style>
-    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
-    <div class="ora-controls">
-        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
-        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
-        <label class="ora-speed">Speed
-            <select id="ora-rate" aria-label="Reading speed">
-                <option value="0.8">Slower</option>
-                <option value="1" selected>Normal</option>
-                <option value="1.25">Faster</option>
-            </select>
-        </label>
-        <span id="ora-status" role="status" aria-live="polite"></span>
-    </div>
-<style id="g5kit-v1">
-.g5-sel{outline:3px solid #8B3A20;outline-offset:2px;}
-.g5-bad{background:#FBE3E3 !important;border-color:#D9534F !important;}
-.g5-fb{display:none;margin-top:12px;padding:10px 14px;border-radius:10px;background:#E9F8F0;color:#1E7A47;border:1px solid #34B76F;font-weight:700;}
-.g5-task{background:#FFFCF0;border:1px solid #F5E6C8;border-left:4px solid #8B3A20;border-radius:10px;padding:12px 16px;margin:12px 0;font-family:Georgia,serif;}
-.g5-match .root-match-item{cursor:pointer;}
-</style>
-<script>
-function g5Pick(el){var g=el.closest('.g5-sort');if(!g||el.classList.contains('placed'))return;
-g.querySelectorAll('.sort-chip').forEach(function(c){c.classList.remove('g5-sel');});
-el.classList.add('g5-sel');}
-function g5Drop(col){var g=col.closest('.g5-sort');if(!g)return;
-var sel=g.querySelector('.sort-chip.g5-sel');if(!sel)return;
-if(sel.getAttribute('data-group')!==col.getAttribute('data-col')){
-sel.classList.add('g5-bad');var s=sel;setTimeout(function(){s.classList.remove('g5-bad');},500);return;}
-sel.classList.remove('g5-sel');sel.classList.add('placed');col.appendChild(sel);
-if(g.querySelectorAll('.sort-chip:not(.placed)').length===0){
-var sc=g.querySelector('.sort-score');if(sc){sc.classList.add('show');sc.style.display='block';}}
-g5Save(g);}
-function g5Spot(el,sid){var s=document.getElementById(sid);if(!s||s.getAttribute('data-done')==='true')return;
-var r=document.getElementById(sid+'-result');
-if(el.getAttribute('data-correct')==='true'){el.classList.add('correct-reveal');
-if(r){r.innerHTML=el.getAttribute('data-explain')||'\u2705 Correct.';r.className='spotter-result show win';r.style.display='block';}
-var need=s.querySelectorAll('.spotter-word[data-correct="true"]').length;
-var got=s.querySelectorAll('.spotter-word.correct-reveal').length;
-if(got>=need)s.setAttribute('data-done','true');g5SaveSpot(s);}
-else{el.classList.add('wrong-reveal');
-if(r){r.innerHTML=el.getAttribute('data-explain')||'Not quite \u2014 try again.';r.className='spotter-result show miss';r.style.display='block';}
-var w=el;setTimeout(function(){w.classList.remove('wrong-reveal');},1200);}}
-function g5Match(el){var g=el.closest('.g5-match');if(!g||el.classList.contains('matched'))return;
-var sel=g.querySelector('.root-match-item.g5-sel');
-if(!sel){el.classList.add('g5-sel');return;}
-if(sel===el){el.classList.remove('g5-sel');return;}
-if(sel.getAttribute('data-match')===el.getAttribute('data-match')&&sel.classList.contains('is-word')!==el.classList.contains('is-word')){
-sel.classList.remove('g5-sel');sel.classList.add('matched');el.classList.add('matched');
-if(g.querySelectorAll('.root-match-item:not(.matched)').length===0){
-var f=g.querySelector('.g5-fb');if(f)f.style.display='block';}
-g5Save(g);}
-else{el.classList.add('g5-bad');sel.classList.add('g5-bad');var a=sel,b=el;
-setTimeout(function(){a.classList.remove('g5-bad','g5-sel');b.classList.remove('g5-bad');},500);}}
-function g5Fill(btn){var g=btn.closest('.g5-fill');if(!g)return;var ok=true;
-g.querySelectorAll('.fillin-input').forEach(function(i){
-var a=(i.getAttribute('data-answer')||'').trim().toLowerCase();
-if(i.value.trim().toLowerCase()===a){i.classList.add('correct');i.classList.remove('wrong');i.disabled=true;}
-else{i.classList.add('wrong');i.classList.remove('correct');ok=false;
-setTimeout(function(){i.classList.remove('wrong');},600);}});
-if(ok){var f=g.querySelector('.g5-fb');if(f)f.style.display='block';}g5Save(g);}
-/* ---- per-game save / restore. Keyed by this page and this game's own id,
-   so no game can ever be handed another game's state. ---- */
-function g5MatchAny(el){var g=el.closest('.match-game')||el.closest('.match-grid');if(!g)return;
-if(el.classList.contains('matched'))return;
-var sel=g.querySelector('.match-item.selected');
-if(!sel){el.classList.add('selected');return;}
-if(sel===el){el.classList.remove('selected');return;}
-if(sel.getAttribute('data-match')===el.getAttribute('data-match')&&sel.classList.contains('is-word')!==el.classList.contains('is-word')){
-sel.classList.remove('selected');sel.classList.add('matched');el.classList.add('matched');
-if(g.querySelectorAll('.match-item:not(.matched)').length===0){
-var fb=g.querySelector('.match-feedback');
-if(!fb){var gg=g.closest('.match-game');if(gg)fb=gg.querySelector('.match-feedback');}
-if(fb){fb.classList.add('show');fb.style.display='block';}}
-g5SaveAny(g);}
-else{el.classList.add('g5-bad');sel.classList.add('g5-bad');var a=sel,b=el;
-setTimeout(function(){a.classList.remove('g5-bad','selected');b.classList.remove('g5-bad');},500);}}
-function g5AnyKey(g){var t=(document.title||'ela').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
-var grid=g.querySelector('.match-grid')||g;
-return 'g5kit-'+t+'-any-'+(g.id||grid.id||(grid.textContent||'').slice(0,24).replace(/[^a-zA-Z0-9]+/g,''));}
-function g5SaveAny(g){try{localStorage.setItem(g5AnyKey(g),JSON.stringify(
-[].map.call(g.querySelectorAll('.match-item.matched'),function(c){return c.getAttribute('data-match')+'|'+(c.classList.contains('is-word')?'w':'l');})));}catch(e){}}
-function g5RestoreAny(){document.querySelectorAll('.match-game').forEach(function(g){
-if(!g.querySelector('.match-item[onclick*="g5MatchAny"]'))return;
-var v;try{v=JSON.parse(localStorage.getItem(g5AnyKey(g))||'null');}catch(e){v=null;}
-if(!v||!v.length)return;
-v.forEach(function(k){var p=k.split('|');
-var it=[].filter.call(g.querySelectorAll('.match-item'),function(x){
-return x.getAttribute('data-match')===p[0]&&(x.classList.contains('is-word')?'w':'l')===p[1];})[0];
-if(it)it.classList.add('matched');});
-if(g.querySelectorAll('.match-item:not(.matched)').length===0){
-var fb=g.querySelector('.match-feedback');if(fb){fb.classList.add('show');fb.style.display='block';}}});}
-function g5Key(g){var t=(document.title||'ela').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
-return 'g5kit-'+t+'-'+(g.id||'');}
-function g5Save(g){if(!g||!g.id)return;var st={};
-if(g.classList.contains('g5-sort'))st.placed=[].map.call(g.querySelectorAll('.sort-chip.placed'),function(c){return c.textContent;});
-if(g.classList.contains('g5-match'))st.matched=[].map.call(g.querySelectorAll('.root-match-item.matched'),function(c){return c.getAttribute('data-match')+'|'+(c.classList.contains('is-word')?'w':'l');});
-if(g.classList.contains('g5-fill'))st.vals=[].map.call(g.querySelectorAll('.fillin-input'),function(i){return i.value;});
-try{localStorage.setItem(g5Key(g),JSON.stringify(st));}catch(e){}}
-function g5Restore(){document.querySelectorAll('.g5-sort,.g5-match,.g5-fill').forEach(function(g){
-var st;try{st=JSON.parse(localStorage.getItem(g5Key(g))||'null');}catch(e){st=null;}
-if(!st)return;
-if(st.placed)st.placed.forEach(function(txt){
-var c=[].filter.call(g.querySelectorAll('.sort-chip'),function(x){return x.textContent===txt&&!x.classList.contains('placed');})[0];
-if(!c)return;var col=g.querySelector('.sort-col-drop[data-col="'+c.getAttribute('data-group')+'"]');
-if(col){c.classList.add('placed');col.appendChild(c);}});
-if(st.matched)st.matched.forEach(function(k){var p=k.split('|');
-var it=[].filter.call(g.querySelectorAll('.root-match-item'),function(x){
-return x.getAttribute('data-match')===p[0]&&(x.classList.contains('is-word')?'w':'l')===p[1];})[0];
-if(it)it.classList.add('matched');});
-if(st.vals){var ins=g.querySelectorAll('.fillin-input');
-st.vals.forEach(function(v,i){if(ins[i]&&v)ins[i].value=v;});}
-if(g.classList.contains('g5-sort')&&g.querySelectorAll('.sort-chip:not(.placed)').length===0){
-var sc=g.querySelector('.sort-score');if(sc){sc.classList.add('show');sc.style.display='block';}}
-if(g.classList.contains('g5-match')&&g.querySelectorAll('.root-match-item:not(.matched)').length===0){
-var f=g.querySelector('.g5-fb');if(f)f.style.display='block';}});}
-function g5SaveSpot(s){if(!s.id)return;
-var t=(document.title||'ela').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
-try{localStorage.setItem('g5kit-'+t+'-'+s.id,JSON.stringify(
-[].map.call(s.querySelectorAll('.spotter-word.correct-reveal'),function(w){return w.textContent;})));}catch(e){}}
-function g5RestoreSpot(){var t=(document.title||'ela').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
-document.querySelectorAll('.spotter-sentence').forEach(function(s){
-if(!s.id||!s.querySelector('.spotter-word[onclick*="g5Spot"]'))return;
-var v;try{v=JSON.parse(localStorage.getItem('g5kit-'+t+'-'+s.id)||'null');}catch(e){v=null;}
-if(!v||!v.length)return;
-v.forEach(function(txt){var w=[].filter.call(s.querySelectorAll('.spotter-word'),function(x){
-return x.textContent===txt&&x.getAttribute('data-correct')==='true'&&!x.classList.contains('correct-reveal');})[0];
-if(w)w.classList.add('correct-reveal');});
-var need=s.querySelectorAll('.spotter-word[data-correct="true"]').length;
-var got=s.querySelectorAll('.spotter-word.correct-reveal').length;
-if(got>=need){s.setAttribute('data-done','true');
-var r=document.getElementById(s.id+'-result');
-if(r){r.innerHTML='\u2705 Answered.';r.className='spotter-result show win';r.style.display='block';}}});}
-function g5RestoreAll(){g5Restore();g5RestoreSpot();g5RestoreAny();}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',g5RestoreAll);else g5RestoreAll();
-</script>
-
-<script>
-(function () {
-    "use strict";
-    var playBtn  = document.getElementById("ora-play");
-    var stopBtn  = document.getElementById("ora-stop");
-    var rateSel  = document.getElementById("ora-rate");
-    var statusEl = document.getElementById("ora-status");
-
-    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
-        playBtn.disabled = true;
-        rateSel.disabled = true;
-        statusEl.textContent = "Read-aloud is not supported in this browser.";
-        return;
+.umap-row{display:flex;align-items:flex-start;justify-content:center;padding:18px 16px 14px;gap:0;overflow-x:auto;}.umap-stop{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:80px;flex:1;}.umap-circle{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;border:3px solid rgba(200,150,42,.15);background:rgba(255,255,255,.04);}.umap-label{font-size:11px;color:rgba(255,255,255,.5);font-weight:700;text-align:center;}.umap-sub{font-size:10px;color:rgba(200,150,42,.4);text-align:center;}.umap-done .umap-circle{border-color:rgba(200,150,42,.4);background:rgba(200,150,42,.1);opacity:.65;}.umap-active .umap-circle{border-color:#C8962A;background:rgba(200,150,42,.25);box-shadow:0 0 14px rgba(200,150,42,.4);}.umap-active .umap-label{color:#C8962A;}.umap-active .umap-sub{color:#D4A843;}.umap-future .umap-circle{opacity:.25;}.umap-connector{flex:1;height:3px;background:rgba(200,150,42,.2);margin-top:23px;min-width:8px;}</style>
+<script type="application/json" id="oao-lesson">{"grade": 5, "subject": "ela", "book": "cmb", "week": 14, "day": 4, "bookTitle": "Carry On, Mr. Bowditch", "chapters": "Chapter 24"}</script>
+<script type="application/json" id="oao-data">{
+ "listen": {
+  "warmup": {
+   "text": "Here we are, at the last chapter. I’ve read it five times, and my hands still sweat. I know how it ends! It doesn’t help. Fix one sentence, pick your last lens for this book, and find a quiet place to read."
+  },
+  "words": {
+   "text": "No dogs please. That sign was at the park, and I felt bad for the dogs. No dogs please? That’s so sad! I bet some dogs please very well. What they needed was, No dogs, please. One comma, and the dogs get their feelings back."
+  },
+  "reading": {
+   "text": "Read Chapter 24. Go fast when the men are calling the numbers. Go slowly on the last page. Nat uses everything he’s ever learned, and he’s calm, because he trusts it. That’s wisdom to me. When you’re done, pick the best moment of the week."
+  },
+  "assignment": {
+   "text": "You did it. You read a whole life, and you wrote about it. Take your time with question three. I really want to know what you think. Then plan your talk. Alex is bringing a map. Whatever you do next, don’t get becalmed. It’s been good sailing with you."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A good ending makes the beginning mean more."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Look for a verb that sounds wrong."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the parts.",
+    "Put their meanings together.",
+    "Tap what the word means.",
+    "Answer the question out loud."
+   ],
+   "why": "You can take a word apart, and you can build one, too."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These are the words for being lost, and for being very, very still."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the note.",
+    "Tap your answer.",
+    "Answer the last question out loud."
+   ],
+   "why": "You fix your writing because you want people to trust it."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the sentence.",
+    "Use what you know.",
+    "Tap the right spelling."
+   ],
+   "why": "If you can spell these, you can spell anything."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 24.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 24 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at the whole book."
+   ],
+   "why": "You’re deciding what this book will mean to you."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Plan your talk in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "You did all this work. Somebody should hear about it."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perseverance",
+   "meaning": "keeping on when something is hard"
+  },
+  {
+   "word": "becalmed",
+   "meaning": "stuck on the ocean with no wind"
+  }
+ ],
+ "virtue": {
+  "name": "wisdom",
+  "kind": "best",
+  "title": "Wisdom this week",
+  "intro": "You’ve watched for wisdom in the last four chapters. Here are three moments. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Polly says that Nat isn’t only trying to save one ship. He’s trying to save all of them. (Chapter 21)"
+   },
+   {
+    "t": "Nat waits for weeks in the heat. He doesn’t overpay, and he doesn’t lose his temper. (Chapter 23)"
+   },
+   {
+    "t": "In the fog, Nat trusts his watch, his compass and his math, even when the men are screaming. (Chapter 24)"
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "fog",
+  "icon": "🌫️",
+  "unit": [
+   "cloud",
+   "clouds"
+  ],
+  "allDone": "That’s all of today’s clouds.",
+  "aria": "Salem Harbor at night, covered by thick white fog. Each right answer clears away one cloud. A lighthouse, a ship and a big white house are hiding behind it.",
+  "title": "Clear the Fog",
+  "sub": "This week’s word game · the last 6 clouds",
+  "after": "Spelling",
+  "total": 24,
+  "look": "There are only six clouds left between that ship and home. Polly is waiting in the big white house.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next cloud."
+   ],
+   "why": "These words come from everything you’ve learned since Week 9."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "If you’ve done all four days, the fog is gone. Welcome home, Putnam!",
+  "items": [
+   {
+    "show": "The phone _ our dinner.",
+    "full": "interrupted",
+    "opts": [
+     "interupted",
+     "interrupted"
+    ],
+    "a": 1,
+    "yes": "inter + rupt + ed. There’s an r on each side of the seam.",
+    "no": {
+     "0": "Inter ends in r, and rupt starts with r. Did you keep both of them?"
     }
-
-    var LABEL_PLAY   = "▶️ Listen";
-    var LABEL_PAUSE  = "⏸️ Pause";
-    var LABEL_RESUME = "▶️ Resume";
-    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
-    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
-
-    var queue = [];
-    var idx = 0;
-    var playing = false, paused = false, stopping = false;
-    var currentBlock = null;
-    var currentUtterance = null;
-
-    var voices = [];
-    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
-    loadVoices();
-    if ("onvoiceschanged" in window.speechSynthesis) {
-        window.speechSynthesis.onvoiceschanged = loadVoices;
+   },
+   {
+    "show": "A simple matter of _.",
+    "full": "mathematics",
+    "opts": [
+     "mathematics",
+     "mathmatics"
+    ],
+    "a": 0,
+    "yes": "There’s an e hiding in the middle. You’ve read these words a lot.",
+    "no": {
+     "1": "Say it slowly, one beat at a time. Which vowel is hiding?"
     }
-    function pickVoice() {
-        if (!voices.length) loadVoices();
-        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
-        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
-            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
-            || en.filter(function (v) { return v.default; })[0]
-            || en[0] || null;
+   },
+   {
+    "show": "I got this book at the _.",
+    "full": "library",
+    "opts": [
+     "libary",
+     "library"
+    ],
+    "a": 1,
+    "yes": "There are two r’s. The first one is easy to miss.",
+    "no": {
+     "0": "Say it slowly. Lots of people skip an r."
     }
-
-    function isVisible(el) {
-        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+   },
+   {
+    "show": "The _ stood on the deck.",
+    "full": "captain",
+    "opts": [
+     "captain",
+     "captin"
+    ],
+    "a": 0,
+    "yes": "It ends like mountain and fountain.",
+    "no": {
+     "1": "It ends the same way as mountain. How do you spell that?"
     }
-
-    function collectQueue() {
-        var root = document.querySelector("[data-readaloud-root]")
-                || document.querySelector(".canvas-frame")
-                || document.body;
-        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
-        var items = [];
-        var node;
-        while ((node = walker.nextNode())) {
-            if (!/\S/.test(node.textContent)) continue;
-            var el = node.parentElement;
-            if (!el || el.closest(SKIP_SEL)) continue;
-            if (!isVisible(el)) continue;
-            var block = el.closest(BLOCK_SEL) || root;
-            var last = items[items.length - 1];
-            if (last && last.el === block) last.text += " " + node.textContent;
-            else items.push({ el: block, text: node.textContent });
-        }
-        var q = [];
-        items.forEach(function (item) {
-            var clean = item.text.replace(/[\u{1F600}-\u{1F64F}\u{1F300}-\u{1F5FF}\u{1F680}-\u{1F6FF}\u{1F1E0}-\u{1F1FF}\u{1F900}-\u{1F9FF}\u{1FA00}-\u{1FA6F}\u{1FA70}-\u{1FAFF}\u{2600}-\u{27BF}\u{2300}-\u{23FF}\u{2B50}\u{2B55}\u{25A0}-\u{25FF}\u{2702}-\u{27B0}\u{FE00}-\u{FE0F}\u{200D}\u{20E3}\u{E0020}-\u{E007F}]/gu, "").replace(/\s+/g, " ").trim();
-            if (!clean) return;
-            var sentences = clean.match(/[^.!?]+[.!?]+["”’')\]]*\s*|[^.!?]+$/g) || [clean];
-            sentences.forEach(function (s) {
-                s = s.trim();
-                if (s) q.push({ el: item.el, text: s });
-            });
-        });
-        return q;
+   },
+   {
+    "show": "A train is one kind of _.",
+    "full": "transportation",
+    "opts": [
+     "transpertation",
+     "transportation"
+    ],
+    "a": 1,
+    "yes": "Port is in the middle, and it means carry.",
+    "no": {
+     "0": "Look for the root that means carry."
     }
-
-    function highlight(el) {
-        if (el === currentBlock) return;
-        clearHighlight();
-        currentBlock = el;
-        if (el && el !== document.body) {
-            el.classList.add("ora-highlight");
-            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
-        }
+   },
+   {
+    "show": "The _ is still on at Baker’s Island.",
+    "full": "lighthouse",
+    "opts": [
+     "lighthouse",
+     "lightouse"
+    ],
+    "a": 0,
+    "yes": "light + house. Keep every letter.",
+    "no": {
+     "1": "It’s two words put together. Did you keep all of both?"
     }
-    function clearHighlight() {
-        if (currentBlock) currentBlock.classList.remove("ora-highlight");
-        currentBlock = null;
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/lane-ship-in-fog.jpg",
+  "title": "Ship in Fog, Gloucester Harbor",
+  "alt": "A painting of a dark sailing ship sitting still on calm water. Orange and gray fog covers everything, and the sun glows through it. Two people are in a small rowboat in front.",
+  "look": "Fitz Henry Lane painted this around 1860 in Gloucester, Massachusetts. That’s only a few miles from Salem, so it’s the same coast and the same kind of fog. He was born there, and he knew it well. This fog is thin and golden. The one in this chapter is so thick that you can’t see the front of the ship. How would you feel in that little rowboat?",
+  "lookBtn": "Tap to learn about this place",
+  "creator": "Fitz Henry Lane",
+  "date": "about 1860",
+  "license": "Public domain (Princeton University Art Museum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Lane,_Fitz_Henry,_Ship_in_Fog,_Gloucester_Harbor,_ca._1860.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex plans his talk",
+   "doc": "Read my essay out loud. Show a picture of Benjamin Franklin.",
+   "moves": [
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Your essay takes about four minutes to read. You have two.",
+     "find": "Read my essay out loud."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "So I have to leave stuff out?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You get to pick your favorites. What’s the one part that you’d tell a friend?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "That the answer was there the whole time, and nobody asked a sailor."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Then I’ll start with my hook, tell about Captain Folger, and end with my last line.",
+     "find": "Read my essay out loud.",
+     "text": "Start: the slow mail ships. Middle: Captain Folger and the Gulf Stream. End: ask a sailor, and then go and check."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s three parts, and they’re all strong. Now, why this picture?",
+     "find": "Show a picture of Benjamin Franklin."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "So people know what he looks like?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Most of them do. What do they need to see to understand your best part?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The map! They can see the Gulf Stream on it. It looks like a river.",
+     "find": "Show a picture of Benjamin Franklin.",
+     "text": "Show the map when I say Gulf Stream."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And you even planned when to show it. That’s what makes people say, oh!"
     }
-
-    function speakNext() {
-        if (idx >= queue.length) { finish("Finished reading this page."); return; }
-        var item = queue[idx];
-        highlight(item.el);
-        var u = new SpeechSynthesisUtterance(item.text);
-        u.rate = parseFloat(rateSel.value) || 1;
-        var v = pickVoice();
-        if (v) u.voice = v;
-        u.onend = function () {
-            if (stopping) return;
-            idx++;
-            speakNext();
-        };
-        u.onerror = function (e) {
-            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
-            idx++;
-            speakNext();
-        };
-        currentUtterance = u;
-        window.speechSynthesis.speak(u);
-        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
-    }
-
-    function finish(message) {
-        playing = false;
-        paused = false;
-        clearHighlight();
-        playBtn.textContent = LABEL_PLAY;
-        stopBtn.disabled = true;
-        statusEl.textContent = message || "";
-        currentUtterance = null;
-    }
-
-    playBtn.addEventListener("click", function () {
-        if (playing && !paused) {
-            window.speechSynthesis.pause();
-            paused = true;
-            playBtn.textContent = LABEL_RESUME;
-            statusEl.textContent = "Paused";
-            return;
-        }
-        if (playing && paused) {
-            window.speechSynthesis.resume();
-            paused = false;
-            playBtn.textContent = LABEL_PAUSE;
-            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
-            return;
-        }
-        queue = collectQueue();
-        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
-        idx = 0;
-        stopping = false;
-        playing = true;
-        paused = false;
-        window.speechSynthesis.cancel();
-        playBtn.textContent = LABEL_PAUSE;
-        stopBtn.disabled = false;
-        speakNext();
-    });
-
-    stopBtn.addEventListener("click", function () {
-        stopping = true;
-        window.speechSynthesis.cancel();
-        finish("");
-    });
-
-    rateSel.addEventListener("change", function () {
-        if (!playing || paused) return;
-        stopping = true;
-        window.speechSynthesis.cancel();
-        setTimeout(function () { stopping = false; speakNext(); }, 60);
-    });
-
-    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
-})();
-</script>
-</div>
-<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
-
-  <defs>
-    <linearGradient id="sky144" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#010810"/><stop offset="100%" stop-color="#050E18"/></linearGradient>
-    <filter id="fog144"><feTurbulence type="fractalNoise" baseFrequency="0.04 0.06" numOctaves="3" seed="12" result="noise"/><feColorMatrix type="matrix" values="0 0 0 0 0.2  0 0 0 0 0.3  0 0 0 0 0.4  0 0 0 0.18 0" result="fogColor" in="noise"/><feComposite operator="in" in="fogColor" in2="SourceGraphic" result="fogMask"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="fogMask"/></feMerge></filter>
-    <radialGradient id="fogCenter" cx="50%" cy="60%" r="55%"><stop offset="0%" stop-color="#2A3A4A" stop-opacity=".7"/><stop offset="60%" stop-color="#0A1A28" stop-opacity=".4"/><stop offset="100%" stop-color="#010810" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="920" height="260" fill="url(#sky144)"/>
-  <!-- Dense fog layers -->
-  <ellipse cx="460" cy="170" rx="480" ry="120" fill="url(#fogCenter)"/>
-  <ellipse cx="200" cy="200" rx="280" ry="80" fill="#1A2A38" opacity=".25"/>
-  <ellipse cx="700" cy="195" rx="260" ry="70" fill="#1A2A38" opacity=".22"/>
-  <ellipse cx="460" cy="210" rx="400" ry="55" fill="#22323E" opacity=".3"/>
-  <!-- Barely visible ship emerging from fog -->
-  <polygon points="200,220 720,220 680,188 240,188" fill="#060E1C" opacity=".7"/>
-  <line x1="360" y1="188" x2="360" y2="90" stroke="#04090E" stroke-width="7" opacity=".6"/>
-  <line x1="520" y1="188" x2="520" y2="108" stroke="#04090E" stroke-width="5" opacity=".5"/>
-  <!-- Fog wisps over ship -->
-  <ellipse cx="460" cy="188" rx="320" ry="42" fill="#1E2E3C" opacity=".35"/>
-  <!-- Tiny light through fog (harbor beacon) -->
-  <circle cx="460" cy="135" r="3" fill="rgba(200,150,42,.6)"/>
-  <circle cx="460" cy="135" r="8" fill="rgba(200,150,42,.12)"/>
-  <circle cx="460" cy="135" r="16" fill="rgba(200,150,42,.06)"/>
-  <!-- Nat silhouette at prow, consulting papers -->
-  <ellipse cx="280" cy="183" rx="9" ry="12" fill="#030810"/>
-  <!-- Fog bottom -->
-  <rect x="0" y="220" width="920" height="40" fill="#04090E"/>
-  <!-- Title -->
-  <text x="680" y="70" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="rgba(255,255,255,.85)" text-anchor="middle">Chapter 24</text>
-  <text x="680" y="96" font-family="Georgia,serif" font-size="15" fill="rgba(200,150,42,.88)" text-anchor="middle" font-style="italic">Man Against the Fog</text>
-  <text x="680" y="120" font-family="Georgia,serif" font-size="11" fill="rgba(180,190,210,.55)" text-anchor="middle">&ldquo;If the fog lifts one half minute, we can see it.&rdquo;</text>
-  <!-- UNIT COMPLETE banner -->
-  <rect x="180" y="18" width="260" height="34" rx="8" fill="rgba(200,150,42,.18)" stroke="rgba(200,150,42,.35)" stroke-width="1.5"/>
-  <text x="310" y="40" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="rgba(200,150,42,.9)" text-anchor="middle">&#x2605; UNIT COMPLETE &#x2605;</text>
-</svg></div>
-<div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
+   ],
+   "end": "Now it’s your turn. Your finished essay is above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What could your audience see or hear?",
+    "opts": [
+     {
+      "t": "A map",
+      "reply": "Good. Show it when you say the name of a place. Point to it."
+     },
+     {
+      "t": "A picture or an object",
+      "reply": "Good. Choose one that proves your best point."
+     },
+     {
+      "t": "A sound",
+      "reply": "Good. A ship’s bell? The wind? Play it for just a few seconds."
+     },
+     {
+      "t": "I don’t know yet",
+      "reply": "Think of the part that’s hardest to imagine. That’s the part they need to see."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-14-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-14-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-14-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-14-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-14-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-14-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-14-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-14-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-14-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-14-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-14-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-14-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-14-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-14-4-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-14-4-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-14-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "What should the speaker show?",
+    "opts": [
+     {
+      "t": "A photo of a big, pretty tree",
+      "ok": false,
+      "why": "It’s nice to look at. Does it help you understand the egg?"
+     },
+     {
+      "t": "A photo of the egg next to a penny",
+      "ok": true,
+      "why": "Now you can really see how small it is."
+     },
+     {
+      "t": "A slide with a lot of words on it",
+      "ok": false,
+      "why": "Everyone will read it, and nobody will listen. What do they need to see?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My presentation plan",
+   "items": [
+    "I picked only my best parts.",
+    "I chose something for people to see or hear.",
+    "I planned when to show it."
+   ],
+   "next": "You finished your research essay. Carry on!",
+   "min": 35
+  },
+  "carry": [
+   {
+    "lid": "14.3",
+    "title": "My final essay"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-14-4-ww-goal.mp3"
+ }
+}</script>
+</head>
+<body><canvas id="confettiCanvas"></canvas><button class="back-to-top" id="backToTop">&#9650; Back to Top</button><span id="pageTop" style="position:absolute;top:0;left:0;width:1px;height:1px;"></span><div class="page-wrap"><div class="progress-wrap"><span class="progress-label">&#x1F4D6; Lesson Progress</span><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><span class="progress-pct" id="progressPct">0%</span></div><div class="header"><div class="header-brand"><div class="header-logo"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy"></div><div><div class="header-org">Optima Academy Online</div><div class="header-sub">An Education Experience Company</div></div></div><div class="header-title"><em>Carry On, Mr. Bowditch</em> &mdash; Chapter 24</div><div class="header-badge"><span class="header-badge-icon">&#x1F52D;</span><span class="header-badge-text">Lesson 14.4</span></div></div><div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
   <span class="standards-toggle-label">Standards Alignment</span>
   <span class="standards-toggle-arrow">&#x25BC;</span>
 </div>
@@ -906,9 +954,31 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   </div>
 </div>
 
-<div class="info-strip"><div class="info-cell"><div class="info-icon" style="background:#EEF4FF;">&#x1F4C5;</div><div><div class="info-label">Week &amp; Day</div><div class="info-value">Week 14 &middot; Day 4</div><div class="info-detail">Unit finale &middot; Publish complete</div></div></div><div class="info-cell"><div class="info-icon" style="background:#FFF8E1;">&#x1F4D6;</div><div><div class="info-label">Reading</div><div class="info-value">Chapter 24</div><div class="info-detail">Man Against the Fog</div></div></div><div class="info-cell"><div class="info-icon" style="background:#EDE7F6;">&#x1F52D;</div><div><div class="info-label">Vocab SWYK</div><div class="info-value">Choice Board</div><div class="info-detail">Six vocabulary words</div></div></div><div class="info-cell"><div class="info-icon" style="background:#FFF3DC;">&#x270D;&#xFE0F;</div><div><div class="info-label">Writer&rsquo;s Workshop</div><div class="info-value">★ Publish</div><div class="info-detail">Presentation planning</div></div></div></div><div class="quote-strip"><div class="quote-strip-text">&ldquo;If the fog lifts one half minute, we can see it.&rdquo;</div><div class="quote-strip-attr">Nat &bull; Chapter 24 &bull; <em>Carry On, Mr. Bowditch</em></div></div><div class="intro-section" id="introSection"><div class="intro-collapsed-bar" onclick="expandIntro()"><span class="intro-collapsed-icon">&#x1F52D;</span><span class="intro-collapsed-text">Lesson 14.4 Overview</span><span class="intro-collapsed-toggle">Show &#x25be;</span></div><div class="intro-content"><div class="intro-2col"><div class="intro-card theme-question"><div class="intro-card-head"><div class="intro-card-head-icon">&#x1F52D;</div><div><div class="intro-card-head-label">Chapter 24</div><div class="intro-card-head-title">What does it mean to know something so well that you no longer need to see it?</div></div></div><div class="intro-card-body"><p>Today you read Chapter 24. Ask: <em>How does theme develop across the whole book?</em></p></div></div><div class="intro-card theme-objectives"><div class="intro-card-head"><div class="intro-card-head-icon">&#x1F3AF;</div><div><div class="intro-card-head-label">Today&rsquo;s Arc &mdash; Synthesize &amp; Publish</div><div class="intro-card-head-title">Chapter 24: Man Against the Fog</div></div></div><div class="intro-card-body"><div class="obj-line"><span class="obj-icon">&#x1F52D;</span><span><strong>Vocab SWYK:</strong> Choice board using all 6 unit vocabulary words.</span></div><div class="obj-line"><span class="obj-icon">&#x270F;&#xFE0F;</span><span><strong>Grammar:</strong> I will <em>explain the importance of</em> editing as a separate, final pass.</span></div><div class="obj-line"><span class="obj-icon">&#x1F4DC;</span><span><strong>Closing Poem:</strong> Longfellow &ldquo;A Psalm of Life&rdquo; closing stanza.</span></div><div class="obj-line"><span class="obj-icon">&#x1F4D6;</span><span><strong>Reading:</strong> I will <em>synthesize</em> the biography and explain why Nathaniel Bowditch&rsquo;s life mattered to people who never met him.</span></div></div></div></div><div class="todays-path"><span class="path-pill p-warmup">&#x1F305; Warm-Up</span><span class="path-arrow">&rarr;</span><span class="path-pill p-words">&#x1F524; Word Study</span><span class="path-arrow">&rarr;</span><span class="path-pill p-reading">&#x1F4D6; Read Ch. 24</span><span class="path-arrow">&rarr;</span><span class="path-pill p-assign">&#x1F4EC; Assignment</span></div><div class="need-strip"><span class="need-strip-label">You'll need:</span><span class="need-chip">&#x1F4D3; Reading Journal</span><span class="need-chip">&#x270F;&#xFE0F; Pencil</span><span class="need-chip">&#x1F4D5; Your Novel</span></div></div></div><div class="tab-bar" id="tabBar"><button class="tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">&#x1F305; Warm-Up<span class="tab-check">&#10003;</span></button><button class="tab-btn" data-tab="words" onclick="switchTab('words')">&#x1F524; Word Study<span class="tab-check">&#10003;</span></button><button class="tab-btn" data-tab="reading" onclick="switchTab('reading')">&#x1F4D6; Reading<span class="tab-check">&#10003;</span></button><button class="tab-btn" data-tab="assignment" onclick="switchTab('assignment')">&#x1F4EC; Assignment<span class="tab-check">&#10003;</span></button></div><div class="tab-panel active" id="tab-warmup">
+<div class="info-strip">
+  <div class="info-cell">
+    <div class="info-icon" style="background:#EEF4FF;">📅</div>
+    <div><div class="info-label">Week</div><div class="info-value">Week 14</div><div class="info-detail">Lesson 14.4 of 4</div></div>
+  </div>
+  <div class="info-cell">
+    <div class="info-icon" style="background:#FFF8E1;">📖</div>
+    <div><div class="info-label">Reading</div><div class="info-value">Chapter 24</div><div class="info-detail">Man Against the Fog</div></div>
+  </div>
+  <div class="info-cell">
+    <div class="info-icon" style="background:#F3E5F5;">✏️</div>
+    <div><div class="info-label">Grammar</div><div class="info-value">Be the Editor</div><div class="info-detail">Capitals, commas and end marks</div></div>
+  </div>
+  <div class="info-cell">
+    <div class="info-icon" style="background:#E0F2F1;">🔠</div>
+    <div><div class="info-label">Spelling</div><div class="info-value">Big Review</div><div class="info-detail">Patterns from Weeks 9 to 13</div></div>
+  </div>
+</div><div class="quote-strip"><div class="quote-strip-text">“I’ll say this for it — I was never becalmed!”</div><div class="quote-strip-attr">— Nat, <em>Carry On, Mr. Bowditch</em></div></div><div class="intro-section" id="introSection"><div class="intro-collapsed-bar" onclick="expandIntro()"><span class="intro-collapsed-icon">&#x1F52D;</span><span class="intro-collapsed-text">Lesson 14.4 Overview</span><span class="intro-collapsed-toggle">Show &#x25be;</span></div><div class="intro-content"><div class="intro-2col"><div class="intro-card theme-question" data-std="ELA.5.R.3.2" data-std-id="14.4-01">
+        <div class="intro-card-head"><div class="intro-card-head-icon">❓</div><div><div class="intro-card-head-label">Big Question</div><div class="intro-card-head-title">How do you find your way when you can’t see?</div></div></div>
+        <div class="intro-card-body"><p>The fog is so thick that a sailor can’t see the front of his own ship.</p></div>
+      </div><div class="intro-card theme-objectives"><div class="intro-card-head"><div class="intro-card-head-icon">&#x1F3AF;</div><div><div class="intro-card-head-label">Today’s Objectives</div><div class="intro-card-head-title">By the end of this lesson</div></div></div><div class="intro-card-body"><div class="obj-line"><span class="obj-icon">📖</span><span><strong>Reading:</strong> I will explain what the whole book says about how to live, and prove it.</span></div>
+          <div class="obj-line"><span class="obj-icon">✏️</span><span><strong>Grammar:</strong> I will edit a whole paragraph.</span></div>
+          <div class="obj-line"><span class="obj-icon">🔠</span><span><strong>Spelling:</strong> I will spell tricky words without help.</span></div>
+          <div class="obj-line"><span class="obj-icon">🌱</span><span><strong>Word parts:</strong> I will build words from prefixes, roots and endings.</span></div></div></div></div><div class="todays-path"><span class="path-pill p-warmup">&#x1F305; Warm-Up</span><span class="path-arrow">&rarr;</span><span class="path-pill p-words">&#x1F524; Word Study</span><span class="path-arrow">&rarr;</span><span class="path-pill p-reading">&#x1F4D6; Read Ch. 24</span><span class="path-arrow">&rarr;</span><span class="path-pill p-assign">&#x1F4EC; Assignment</span></div><div class="need-strip"><span class="need-strip-label">You'll need:</span><span class="need-chip">&#x1F4D3; Reading Journal</span><span class="need-chip">&#x270F;&#xFE0F; Pencil</span><span class="need-chip">&#x1F4D5; Your Novel</span></div></div></div><div class="tab-bar" id="tabBar"><button class="tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">&#x1F305; Warm-Up<span class="tab-check">&#10003;</span></button><button class="tab-btn" data-tab="words" onclick="switchTab('words')">&#x1F524; Word Study<span class="tab-check">&#10003;</span></button><button class="tab-btn" data-tab="reading" onclick="switchTab('reading')">&#x1F4D6; Reading<span class="tab-check">&#10003;</span></button><button class="tab-btn" data-tab="assignment" onclick="switchTab('assignment')">&#x1F4EC; Assignment<span class="tab-check">&#10003;</span></button></div><div class="tab-panel active" id="tab-warmup">
 
-<!-- ═══ INTRODUCTION VIDEO ═══ -->
 <div class="video-placeholder-wrap">
 <!-- slot: g5ela-14-4 -->
 <div class="video-placeholder-inner">
@@ -922,167 +992,285 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 </div>
 </div>
 
-  <div class="activity bl-plum"><div class="activity-head"><div class="activity-num" style="background:#7B5EA7;">&#x1F4DA;</div><div style="flex:1;"><div class="activity-title">What Good Readers Do</div><div class="activity-sub">Synthesize the whole book</div></div></div>
-    <div class="activity-body"><p>This is Day 4 of Week 14 &mdash; the final day of the unit. Chapter 24 is the climax and resolution of everything. As you read it today, you are not reading a chapter; you are completing a six-week conversation with a book. The question for Day 4 is not &ldquo;what happened in Chapter 24&rdquo; but &ldquo;what does the whole story mean?&rdquo; and &ldquo;how does the last chapter prove it?&rdquo;</p>
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:10px 0;">
-<div class="key-concept-label" style="color:#3D5285;">🔍 How to Do It</div>
-<ol style="margin:6px 0 6px 20px;font-size:14px;color:#3A4A6B;line-height:1.8;">
-<li><strong>Put the threads together:</strong> Hold the events, the problem-solving, the perseverance and the technical work in one view.</li>
-<li><strong>State the significance:</strong> Say why this life mattered beyond itself. That is what expository writing about a person has to do.</li>
-<li><strong>Support every claim:</strong> For each thing you say about the whole book, name the chapter you would send a reader to.</li>
-</ol>
-</div>
-<div class="callout callout-info" style="margin-top:10px;"><span class="callout-icon">🎯</span><p><strong>Whole-book thinking:</strong> You have read a life and you are writing about it. In one sentence, say what Nathaniel Bowditch&rsquo;s life changed for people who never met him. Then name the three chapters you would use as evidence, and say why in that order.</p></div>
-      <div class="socratic-box"><div class="socratic-label">&#x1F9E0; Before you read Chapter 24, pause on this</div>
-      <p class="socratic-q">If the whole book is about Nat proving that navigation is &ldquo;a simple matter of mathematics,&rdquo; what kind of final test would perfectly prove it? What conditions would make the proof most dramatic and undeniable?</p>
-      <p class="socratic-q">As you read, ask: how does the fog function as more than just weather? What does the fog represent in the context of the whole book&rsquo;s themes?</p></div></div></div>
-<div class="activity bl-teal"><div class="activity-head"><div class="activity-num" style="background:#00796B;">&#x1F4DD;</div><div style="flex:1;"><div class="activity-title">Daily Oral Language</div><div class="activity-sub">Study the model &mdash; fix the sentence</div></div></div><div class="activity-body"><p style="font-size:14px;color:#7A88A8;font-weight:700;text-transform:uppercase;margin-bottom:8px;">Sentence 1 &mdash; The Correct Model</p><p style="font-size:14px;color:#3A4A6B;margin-bottom:10px;">Tap highlighted words to see what makes them correct.</p><div class="dol-model-sentence" id="dolModel">The final chapter, <span class="dol-highlight-word" onclick="dolWordClick(this,'Chapter title in quotation marks.')"> &ldquo;Man Against the Fog,&rdquo;</span> ends exactly where the book&rsquo;s argument began &mdash; with the claim that a reliable <span class="dol-highlight-word" onclick="dolWordClick(this,'Navigator is a noun formed from navig- (sail) + -ator (one who): the one who guides.')">navigator</span> needs no luck, only mathematics.</div><div class="dol-explanation" id="dolExplanation"></div><p style="font-size:14px;color:#7A88A8;font-weight:700;text-transform:uppercase;margin-top:16px;margin-bottom:8px;">Sentence 2 &mdash; Fix It</p><p style="font-size:14px;color:#3A4A6B;margin-bottom:10px;">Write the corrected sentence in your reading journal.</p><div class="dol-fix-sentence">in man against the fog nat bowditch proves everything he has worked toward since chapter one: that the information in his corrected navigator can guide a ship anywhere on earth</div><button class="dol-check-btn" onclick="document.getElementById('dolAns').classList.toggle('show')">&#x1F50D; Check My Work</button><div class="dol-answer" id="dolAns"><p><strong>Corrected:</strong> In &ldquo;Man Against the Fog,&rdquo; Nat Bowditch proves everything he has worked toward since Chapter 1: that the information in his corrected <em>Navigator</em> can guide a ship anywhere on earth.</p><p style="font-size:13px;color:#7A88A8;font-style:italic;margin-top:8px;">Fixes: chapter title in quotes; capitalize &ldquo;Nat Bowditch&rdquo; and &ldquo;Chapter&rdquo;; colon after the independent clause; <em>Navigator</em> (book title) italicized; period.</p></div></div></div>
-  <div class="activity bl-navy"><div class="activity-head"><div class="activity-num" style="background:#0E3A5C;">&#x1F4DC;</div><div style="flex:1;"><div class="activity-title">Closing Poem</div><div class="activity-sub">The poem that closes a life&rsquo;s work</div></div></div>
+  <div class="activity bl-plum" data-std="ELA.5.R.3.2" data-std-id="14.4-02">
+    <div class="activity-head"><div class="activity-num">📚</div><div style="flex:1;"><div class="activity-title">What Good Readers Do</div><div class="activity-sub">Put the whole book together</div></div></div>
     <div class="activity-body">
-      <p>As the final chapter approaches, here is the poem Longfellow wrote in 1838 &mdash; &ldquo;A Psalm of Life&rdquo; &mdash; the closing stanza of which feels like it was written for Nat Bowditch himself. Read it slowly.</p>
-      <div class="poetry-block"><div class="poetry-label">&#x1F4DC; Closing Poem &mdash; Six Weeks with Nat Bowditch</div><div class="poetry-title">from &ldquo;A Psalm of Life&rdquo; (closing stanza)</div><div class="poetry-author">Henry Wadsworth Longfellow, 1838 &mdash; public domain</div>
-        <div class="poetry-lines">
-          Let us, then, be up and doing,<br>
-          With a heart for any fate;<br>
-          Still achieving, still pursuing,<br>
-          Learn to labor and to wait.
-        </div>
+      <p>This is the last chapter. Almost everything you’ve learned about Nat is in it. The boy who sailed by ash breeze is here. So is the young man who found out that people aren’t numbers, and the teacher, and the friend. As you read, listen for old words that come back. The very last line is one of them. When you get there, you’ll know what it means, because you were there when it started.</p>
+      <div class="key-concept">
+        <div class="key-concept-label">🔍 How to Do It</div>
+        <ol style="margin:6px 0 6px 20px;"><li><strong>What’s different now?:</strong> Compare him to the six-year-old boy in Chapter 1.</li><li><strong>What’s still the same?:</strong> Look for something that he’s always done.</li><li><strong>Why does it matter?:</strong> Ask who’s safer, or better off, because of him.</li></ol>
       </div>
-      <div class="callout callout-tip"><span class="callout-icon">&#x1F4A1;</span><p>Longfellow&rsquo;s four lines could be the subtitle of <em>Carry On, Mr. Bowditch</em>. &ldquo;Still achieving, still pursuing&rdquo; &mdash; Nat never stopped correcting, calculating, teaching. &ldquo;Learn to labor and to wait&rdquo; &mdash; nine years in the chandlery, waiting. The poem says the whole story in four lines.</p></div>
-      <div class="socratic-box"><div class="socratic-label">&#x1F914; Think &mdash; Write in Your Journal</div><p class="socratic-q">Which of Longfellow&rsquo;s four lines fits Nat Bowditch most perfectly, and why? Use specific evidence from the novel to support your choice.</p></div>
-    </div></div>
-  <div class="tab-next-wrap"><p class="tab-transition-voice">Final chapter awaits. Let&rsquo;s finish the Word Study first.</p><button class="tab-next-btn" onclick="switchTab('words')">Continue to &#x1F524; Word Study &rarr;</button></div>
+    </div>
+  </div>
+
+  <div class="activity bl-teal" data-std="ELA.5.C.3.1" data-std-id="14.4-03">
+    <div class="activity-head"><div class="activity-num">✏️</div><div style="flex:1;"><div class="activity-title">Daily Oral Language</div><div class="activity-sub">Study the model, then fix the sentence</div></div></div>
+    <div class="activity-body">
+      <p style="font-size:16px;color:#5B6785;font-weight:800;margin:0 0 6px;">Sentence 1: the correct model</p>
+      <p>Tap each gold word to see why it’s right.</p>
+      <div class="dol-gold"><div class="dol-model-sentence" id="dolModel">“We <span class="dol-highlight-word" onclick="dolWordClick(this,'The apostrophe stands for the letters that are missing from cannot.')">can’t</span> see <span class="dol-highlight-word" onclick="dolWordClick(this,'The first part of what he says stops here. The comma goes inside the quotation marks.')">anything,”</span> Corey said, <span class="dol-highlight-word" onclick="dolWordClick(this,'He’s still in the same sentence, so this word doesn’t need a capital letter.')">“but</span> the captain knows where we are.”</div><div class="dol-explanation" id="dolExplanation"></div></div>
+      <p style="font-size:16px;color:#5B6785;font-weight:800;margin:16px 0 6px;">Sentence 2: fix it</p>
+      <div class="task-box" style="background:none;border:0;padding:0;margin:0;">
+        <p>Find the mistakes. Type the sentence the right way.</p>
+        <div class="dol-fix-sentence">on christmas night polly opened the door and she seen her husband</div>
+        <button class="dol-check-btn" onclick="document.getElementById('dolAns').classList.toggle('show')">🔍 Check My Work</button>
+        <div class="dol-answer" id="dolAns"><p><strong>Corrected:</strong> On Christmas night, Polly opened the door, and she saw her husband.</p><p>Christmas and Polly are names. There’s a comma after the opening. There’s a comma before and, because there’s a complete thought on each side. Seen changes to saw. There’s a period at the end.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-next-wrap">
+    <p class="tab-transition-voice">It’s the last Word Study of the book. Show off a little.</p>
+    <button class="tab-next-btn" onclick="switchTab('words')">Continue to 🔤 Word Study →</button>
+  </div>
 </div><div class="tab-panel" id="tab-words">
-  <div class="activity bl-plum"><div class="activity-head"><div class="activity-num" style="background:#7B5EA7;">1</div><div style="flex:1;"><div class="activity-title">&#x1F9ED; Morphology: Explain the Full System</div><div class="activity-sub">Synthesis &mdash; how do word families and prefixes connect?</div><div style="margin-top:6px;"><span class="rung-chip" style="display:inline-block;background:#E9F8F0;color:#1E7A47;border:1px solid #34B76F;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;">&#9997;&#65039; Word Study Level: Word Engineer</span></div></div></div>
+
+  <div class="activity bl-plum" data-std="ELA.5.V.1.2 ELA.5.F.1.3" data-std-id="14.4-04">
+    <div class="activity-head"><div class="activity-num">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: Word Families</div><div class="activity-sub">Build it yourself</div></div></div>
     <div class="activity-body">
-<!-- morph-notice-first -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x1F9E9;</span><p>Before you start: find the shared part and what it does.</p></div>
-      <div class="callout callout-think"><span class="callout-icon">&#x1F914;</span><p>In your reading journal: explain how the morphology system you&rsquo;ve learned over six weeks works together. How do prefixes (trans-/inter-/sub-, dis-/un-/mis-, etc.) combine with roots (navig-, form-, press-, etc.) to produce word families? Give two examples using CMB unit vocabulary that show the whole system.</p></div>
-      <div class="socratic-box"><div class="socratic-label">&#x1F4A1; Synthesis challenge</div><p class="socratic-q">Can you create a word that combines a prefix from Week 13 (trans-, inter-, or sub-) with a root from Week 14 (navig- or inform-)? What would <em>trans-navigation</em> or <em>sub-inform</em> mean if they were real words? What does this tell you about how word-building works?</p></div>
-    
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#127919;</span><p><strong>Tap the right answer.</strong></p></div><div class="spotter-game" id="g14d4m"><div class="spotter-sentence" id="g14d4ms1"><span style="font-family:Georgia,serif;display:block;margin-bottom:8px;">How do word families and prefixes connect?</span><span class="spotter-word" onclick="g5Spot(this,'g14d4ms1')" data-correct="true" data-explain="&#9989; <em>port</em> is carry. <em>trans&ndash;port</em> carries across, <em>im&ndash;port</em> carries in, <em>ex&ndash;port</em> carries out.">The root gives the meaning; the prefix points it in a direction.</span><span style="display:block;height:6px;"></span><span class="spotter-word" onclick="g5Spot(this,'g14d4ms1')" data-correct="false" data-explain="They work together in almost every long word you meet.">They are separate systems.</span><span style="display:block;height:6px;"></span><div class="spotter-result" id="g14d4ms1-result" style="display:none;"></div></div><div class="spotter-sentence" id="g14d4ms2"><span style="font-family:Georgia,serif;display:block;margin-bottom:8px;">You meet <em>circumnavigate</em> for the first time. What do you do?</span><span class="spotter-word" onclick="g5Spot(this,'g14d4ms2')" data-correct="true" data-explain="&#9989; To sail around. You read a word nobody taught you.">Peel it: <em>circum</em> (around) + <em>nav</em> (ship) + <em>ate</em>.</span><span style="display:block;height:6px;"></span><span class="spotter-word" onclick="g5Spot(this,'g14d4ms2')" data-correct="false" data-explain="Sound will mislead you. The parts will not.">Look for a word that sounds like it.</span><span style="display:block;height:6px;"></span><div class="spotter-result" id="g14d4ms2-result" style="display:none;"></div></div></div>
-</div></div>
-  <div class="activity bl-teal"><div class="activity-head"><div class="activity-num" style="background:#00796B;">2</div><div style="flex:1;"><div class="activity-title">&#x1F52D; Vocabulary SWYK: Choice Board</div><div class="activity-sub">Show What You Know &mdash; your way</div></div></div>
-    <div class="activity-body">      <div class="swyk"><div class="swyk-label">&#x1F52D; Show What You Know &middot; Vocabulary Choice Board</div>
-        <p>Choose one activity. Use all six vocabulary words: <strong>navigate, navigation, navigator, inform, information, informative</strong>.</p>
-        <div class="vocab-choice-grid" id="choiceGrid">
-          <div class="vocab-choice-card" onclick="selectVocabChoice(this,'A')"><div class="vocab-choice-num">Option A</div><div class="vocab-choice-title">&#x1F4CB; Nat&rsquo;s Biography Entry</div><div class="vocab-choice-desc">Write a 5&ndash;6 sentence encyclopedia entry about Nat Bowditch using all six words naturally. Write in third person as if for a reference book.</div></div>
-          <div class="vocab-choice-card" onclick="selectVocabChoice(this,'B')"><div class="vocab-choice-num">Option B</div><div class="vocab-choice-title">&#x1F4CA; Word Family Tree</div><div class="vocab-choice-desc">Draw or describe a word family tree showing how navigate and inform each branch into noun, verb, and adjective forms. Label each branch with the suffix and what it contributes.</div></div>
-          <div class="vocab-choice-card" onclick="selectVocabChoice(this,'C')"><div class="vocab-choice-num">Option C</div><div class="vocab-choice-title">&#x1F9E0; Before &amp; After</div><div class="vocab-choice-desc">Write two paragraphs: (1) how navigation worked BEFORE Nat&rsquo;s corrections, (2) how it worked AFTER. Use all six words across both paragraphs.</div></div>
-          <div class="vocab-choice-card" onclick="selectVocabChoice(this,'D')"><div class="vocab-choice-num">Option D</div><div class="vocab-choice-title">&#x270D;&#xFE0F; The Fog Scene</div><div class="vocab-choice-desc">Write a 5&ndash;6 sentence description of the Chapter 24 fog scene using all six vocabulary words. Stay in Nat&rsquo;s perspective.</div></div>
+      <h3 class="chapter-section-title">Build it yourself</h3>
+      <p>Prefixes, roots and endings fit together like blocks. Tap a set of parts. Then tap what the word means.</p>
+      <div class="match-game gx-match" id="gx-m34" data-end="All five are matched. You’ve got the whole system now.">
+        <div class="match-grid">
+          <div class="match-item is-word" data-match="A" data-why="Across, carry, and an ending that makes it a thing.">trans + port + ation</div>
+          <div class="match-item" data-match="E">easy to carry</div>
+          <div class="match-item is-word" data-match="B" data-why="Look, and an ending for a person.">in + spect + or</div>
+          <div class="match-item" data-match="C">a break in the middle of something</div>
+          <div class="match-item is-word" data-match="C" data-why="Between, break, and an ending that makes it a thing.">inter + rupt + ion</div>
+          <div class="match-item" data-match="D">writing about the earth</div>
+          <div class="match-item is-word" data-match="D" data-why="Earth and write.">geo + graph + y</div>
+          <div class="match-item" data-match="A">the way that people and things get carried around</div>
+          <div class="match-item is-word" data-match="E" data-why="Carry, and an ending that means you can.">port + able</div>
+          <div class="match-item" data-match="B">a person who looks closely</div>
         </div>
-        <div id="vocabChoiceSelected" style="font-size:13px;color:#C8962A;font-weight:700;margin:10px 0;display:none;"></div>
-        <div class="swyk"><div class="swyk-label">&#x1F52D; Complete Your Chosen Option</div>
-        <div class="textbox-prompt">Identify your option at the top. Complete it below.</div>
-        <textarea class="journal-box" id="journal-vocab" data-label="Vocabulary Choice Board SWYK: navigate/navigation/navigator/inform/information/informative" placeholder="I chose Option ___. [Complete your activity here...]" oninput="autoSave(this,'dot-vocab');gatherAnswers();"></textarea>
-        <div class="journal-label">&#x1F4D3; <span class="saved-dot" id="dot-vocab"></span></div></div>    </div></div>
-  </div>
-  <div class="activity bl-gold"><div class="activity-head"><div class="activity-num" style="background:#F9A825;color:#0E1C42;">3</div><div style="flex:1;"><div class="activity-title">&#x270F;&#xFE0F; Grammar: Editing for Conventions</div><div class="activity-sub">Explain &mdash; why editing is the last step, not the first</div><div style="margin-top:6px;"><span class="rung-chip" style="display:inline-block;background:#EEF3FA;color:#2B4C7E;border:1px solid #5A7FBF;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;">&#9997;&#65039; Grammar Level: Sentence Engineer</span></div></div></div>
-    <div class="activity-body">
-<!-- grammar-notice-first -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x1F50E;</span><p>Before you start: read as a hunter, not as a reader.</p></div>
-      <p>Last day of the biography. Now <strong>explain</strong> why editing comes last. Nat did not proofread the <em>Practical Navigator</em> while he was still discovering errors in the tables &mdash; he finished the thinking first. Editing is a different kind of attention from writing, and doing both at once does neither one well.</p>
-      <div class="dol-fix-sentence" style="line-height:2.4;">
-        <p>&#x2610; Every sentence begins with a capital letter and ends with punctuation.</p>
-        <p>&#x2610; <em>Carry On, Mr. Bowditch</em> is italicized every time it appears.</p>
-        <p>&#x2610; Chapter titles (e.g., &ldquo;Man Against the Fog&rdquo;) are in quotation marks.</p>
-        <p>&#x2610; The ship name <em>Putnam</em> (or any ship name) is italicized.</p>
-        <p>&#x2610; Works Cited: Latham, Jean Lee. <em>Carry On, Mr. Bowditch.</em> Houghton Mifflin, 1955.</p>
-        <p>&#x2610; No sentence fragments. Every &ldquo;sentence&rdquo; has a subject and a verb.</p>
+        <p class="gx-fb" aria-live="polite"></p>
       </div>
-      <p style="font-size:13px;color:#7A88A8;font-style:italic;margin-top:10px;">Write in your reading journal: &ldquo;I checked ___ of 6 items. The one I had to fix was ___&rdquo;</p>
-    
-<div class="g5-task"><div style="color:#8B3A20;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px;">Before</div><div style="margin-bottom:10px;">nathaniel bowditch taught himself latin and his book were carried on every american ship</div><div style="color:#1E7A47;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px;">After</div><div>Nathaniel Bowditch taught himself Latin, and his book was carried on every American ship.</div></div><p style="margin-top:10px;color:#3A4A6B;">Four capitals, one comma before the joining word, and <em>were</em> to <em>was</em> for a singular subject. Three different kinds of error, which is why one read-through would have caught one of them.</p><div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#127919;</span><p><strong>Tap the right answer.</strong></p></div><div class="spotter-game" id="g14d4g"><div class="spotter-sentence" id="g14d4gs1"><span style="font-family:Georgia,serif;display:block;margin-bottom:8px;">Why is editing the last step and not the first?</span><span class="spotter-word" onclick="g5Spot(this,'g14d4gs1')" data-correct="true" data-explain="&#9989; Editing before the draft is settled is work you throw away.">Because you cannot polish sentences you are still going to cut.</span><span style="display:block;height:6px;"></span><span class="spotter-word" onclick="g5Spot(this,'g14d4gs1')" data-correct="false" data-explain="It is last because of the order, not because it matters least.">Because it is the least important step.</span><span style="display:block;height:6px;"></span><div class="spotter-result" id="g14d4gs1-result" style="display:none;"></div></div><div class="spotter-sentence" id="g14d4gs2"><span style="font-family:Georgia,serif;display:block;margin-bottom:8px;">Which is correct?</span><span class="spotter-word" onclick="g5Spot(this,'g14d4gs2')" data-correct="false" data-explain="<em>book</em> is singular: <em>was</em>.">His book were carried on every ship.</span><span style="display:block;height:6px;"></span><span class="spotter-word" onclick="g5Spot(this,'g14d4gs2')" data-correct="true" data-explain="&#9989;">His book was carried on every ship.</span><span style="display:block;height:6px;"></span><div class="spotter-result" id="g14d4gs2-result" style="display:none;"></div></div></div>
-</div></div>
-  <div class="activity bl-navy"><div class="activity-head"><div class="activity-num" style="background:#0E3A5C;">4</div><div style="flex:1;"><div class="activity-title">&#x1F524; Spelling: Unit Synthesis</div><div class="activity-sub">What patterns will you remember?</div><div style="margin-top:6px;"><span class="rung-chip" style="display:inline-block;background:#E9F8F0;color:#1E7A47;border:1px solid #34B76F;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;">&#9997;&#65039; Word Study Level: Word Engineer</span></div></div></div>
+      <div class="callout callout-info"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Make up a word for a tool that measures how loud your family is. Use a root that means measure. What would you call it?</p></div>
+    </div>
+  </div>
+
+  <div class="activity bl-teal" data-std="ELA.5.V.1.2" data-std-id="14.4-05">
+    <div class="activity-head"><div class="activity-num">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary</div><div class="activity-sub">Words from Chapter 24</div></div></div>
     <div class="activity-body">
-<!-- spell-notice-first -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x1F5C2;&#xFE0F;</span><p>Before you start: name the pattern before you spell the word.</p></div>
-      <div class="callout callout-think"><span class="callout-icon">&#x270F;&#xFE0F;</span><p>In your reading journal: of the four spelling patterns studied this unit (schwa vowels, -ous/-ious/-eous, assimilation, word families), which one will you use most in your own writing? Why? Give two examples from your daily writing or other classes where this pattern appears.</p></div>
-    
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#127919;</span><p><strong>One last check on the unit&rsquo;s patterns. Tap the correct spelling.</strong></p></div><div class="spotter-game" id="g14d4s"><div class="spotter-sentence" id="g14d4ss1"><span style="font-family:Georgia,serif;display:block;margin-bottom:8px;">Which is right?</span><span class="spotter-word" onclick="g5Spot(this,'g14d4ss1')" data-correct="false" data-explain="Latin root, Latin ending: <em>&ndash;or</em>.">navigater</span><span style="display:block;height:6px;"></span><span class="spotter-word" onclick="g5Spot(this,'g14d4ss1')" data-correct="true" data-explain="&#9989;">navigator</span><span style="display:block;height:6px;"></span><div class="spotter-result" id="g14d4ss1-result" style="display:none;"></div></div><div class="spotter-sentence" id="g14d4ss2"><span style="font-family:Georgia,serif;display:block;margin-bottom:8px;">Which is right?</span><span class="spotter-word" onclick="g5Spot(this,'g14d4ss2')" data-correct="true" data-explain="&#9989; <em>&ndash;ical</em>, both endings stacked.">nautical</span><span style="display:block;height:6px;"></span><span class="spotter-word" onclick="g5Spot(this,'g14d4ss2')" data-correct="false" data-explain="There is no <em>&ndash;cle</em> ending here.">nauticle</span><span style="display:block;height:6px;"></span><div class="spotter-result" id="g14d4ss2-result" style="display:none;"></div></div><div class="spotter-sentence" id="g14d4ss3"><span style="font-family:Georgia,serif;display:block;margin-bottom:8px;">Which is right?</span><span class="spotter-word" onclick="g5Spot(this,'g14d4ss3')" data-correct="false" data-explain="<em>inter</em> + <em>rupt</em> keeps both r&rsquo;s.">interupt</span><span style="display:block;height:6px;"></span><span class="spotter-word" onclick="g5Spot(this,'g14d4ss3')" data-correct="true" data-explain="&#9989;">interrupt</span><span style="display:block;height:6px;"></span><div class="spotter-result" id="g14d4ss3-result" style="display:none;"></div></div><div class="spotter-sentence" id="g14d4ss4"><span style="font-family:Georgia,serif;display:block;margin-bottom:8px;">Which is right?</span><span class="spotter-word" onclick="g5Spot(this,'g14d4ss4')" data-correct="false" data-explain="Stress on the last syllable, so the r doubles.">transfered</span><span style="display:block;height:6px;"></span><span class="spotter-word" onclick="g5Spot(this,'g14d4ss4')" data-correct="true" data-explain="&#9989;">transferred</span><span style="display:block;height:6px;"></span><div class="spotter-result" id="g14d4ss4-result" style="display:none;"></div></div></div>
-</div></div>
-  <div class="tab-next-wrap"><p class="tab-transition-voice">Last chapter awaits. Six weeks of reading, thinking, and writing come down to this.</p><button class="tab-next-btn" onclick="switchTab('reading')">Continue to &#x1F4D6; Reading &rarr;</button></div>
+      <h3 class="chapter-section-title">Words from Chapter 24</h3>
+      <p>Read each line from the book. Use the other words as clues.</p>
+      <div class="spotter-game">
+        <div class="gx-pick" id="gx-p35">
+          <p class="gx-q">“...as though the fog that <strong>shrouded</strong> the world had muffled their words.”<br>What does shrouded mean?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="It’s very quiet. What does the fog do to the world?">shouted at</button><button type="button" class="gx-opt" data-ok="1" data-why="It’s as if someone threw a white blanket over everything.">covered and hid</button><button type="button" class="gx-opt" data-ok="0" data-why="Fog is wet. But what happens to the things that you could see before?">washed</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p36">
+          <p class="gx-q">“The lookouts strained to see what lay before them, and shook their heads in <strong>despair</strong>.”<br>What is despair?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="It does have pair in it! But why are they shaking their heads?">a pair of gloves</button><button type="button" class="gx-opt" data-ok="0" data-why="They’ve been in fog for days. How do they feel by now?">surprise</button><button type="button" class="gx-opt" data-ok="1" data-why="It’s their job to see, and they can’t.">the feeling that there’s no hope</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+      </div>
+      <h3 class="chapter-section-title">Try the next ones</h3>
+      <div class="spotter-game">
+        <div class="gx-pick" id="gx-p37">
+          <p class="gx-q">“His glass never <strong>wavered</strong> from the point toward which he stared.”<br>What does wavered mean?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="1" data-why="He’s sure of where the light will be, so he doesn’t look anywhere else.">moved away or shook</button><button type="button" class="gx-opt" data-ok="0" data-why="His glass is a spyglass. What isn’t it doing?">waved hello</button><button type="button" class="gx-opt" data-ok="0" data-why="He’s holding it very still. What did it never do?">broke</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p38">
+          <p class="gx-q">“Corey <strong>whimpered</strong> and muttered a prayer.”<br>What does whimpered mean?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="He’s praying. How does he feel?">laughed</button><button type="button" class="gx-opt" data-ok="1" data-why="He thinks that they’re about to hit the rocks.">made a small, scared crying sound</button><button type="button" class="gx-opt" data-ok="0" data-why="He does yell later. But this goes with muttered. Is it loud or soft?">yelled</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p39">
+          <p class="gx-q">“Nat was <strong>motionless</strong>.”<br>What does motionless mean?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="Some people get sick from the motion. But look at the ending. What’s missing?">seasick</button><button type="button" class="gx-opt" data-ok="0" data-why="The ending -less means without. Without what?">very quick</button><button type="button" class="gx-opt" data-ok="1" data-why="Everybody else is shuffling their feet. He could be a statue.">not moving at all</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+      </div>
+      <h3 class="chapter-section-title">Match them up</h3>
+      <p>Tap a word. Then tap its meaning.</p>
+      <div class="match-game gx-match" id="gx-m40" data-end="All five are matched.">
+        <div class="match-grid">
+          <div class="match-item is-word" data-match="A" data-why="The fog did this to everything.">shrouded</div>
+          <div class="match-item" data-match="D">cried softly</div>
+          <div class="match-item is-word" data-match="B" data-why="The lookouts feel this.">despair</div>
+          <div class="match-item" data-match="A">wrapped up so you can’t see it</div>
+          <div class="match-item is-word" data-match="C" data-why="Nat’s spyglass never did this.">wavered</div>
+          <div class="match-item" data-match="E">still as a stone</div>
+          <div class="match-item is-word" data-match="D" data-why="Corey does this when he’s afraid.">whimpered</div>
+          <div class="match-item" data-match="B">no hope left</div>
+          <div class="match-item is-word" data-match="E" data-why="This is Nat, waiting for the light.">motionless</div>
+          <div class="match-item" data-match="C">lost its aim</div>
+        </div>
+        <p class="gx-fb" aria-live="polite"></p>
+      </div>
+      <div class="swyk">
+        <div class="swyk-label">🪶 Show What You Know · Vocabulary</div>
+        <div class="swyk-prompt">Choose two words from this week. Write a sentence with each one.</div>
+        <div class="textbox-prompt">Put a clue in each sentence, so a reader could guess the meaning. For example: The deer was motionless until I stepped on a stick.</div>
+        <textarea class="journal-box" id="journal-vocab" data-label="Vocabulary: two sentences" rows="4" placeholder="My first word is..." oninput="autoSave(this,'dot-journal-vocab');gatherAnswers();"></textarea>
+        <div class="journal-label">📓 <span class="saved-dot" id="dot-journal-vocab"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="activity bl-gold" data-std="ELA.5.C.3.1" data-std-id="14.4-06">
+    <div class="activity-head"><div class="activity-num">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Be the Editor</div><div class="activity-sub">Explain why it matters</div></div></div>
+    <div class="activity-body">
+      <div class="key-concept">
+        <div class="key-concept-label">🔎 Somebody was in a hurry</div>
+        <p>dear mr lee my dog ate my homework so I cant turn it in today. He likes fractions the most. Its true you can ask my sister.</p>
+      </div>
+      <p>You can figure it out. But would Mr. Lee believe it?</p>
+      <div class="spotter-game">
+        <div class="gx-pick" id="gx-p41">
+          <p class="gx-q">What’s the first thing you’d fix?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="1" data-why="It’s his name. When you get someone’s name right, they start out on your side.">The capital letters in Dear Mr. Lee</button><button type="button" class="gx-opt" data-ok="0" data-why="That one’s spelled right. Look at the very first line.">The word fractions</button><button type="button" class="gx-opt" data-ok="0" data-why="That one’s fine. What does the reader see first?">The word homework</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p42">
+          <p class="gx-q"><strong>Its true you can ask my sister.</strong> How would you fix it?</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="A comma can’t hold two whole sentences together. And say it is out loud. What’s missing?">Its true, you can ask my sister.</button><button type="button" class="gx-opt" data-ok="1" data-why="It’s means it is, and there are two sentences in there.">It’s true. You can ask my sister.</button><button type="button" class="gx-opt" data-ok="0" data-why="You found the two sentences. But where does the apostrophe go?">Its’ true. You can ask my sister.</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="callout callout-info"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Why do writers fix their mistakes, if people can understand them anyway? What would Nat say?</p></div>
+    </div>
+  </div>
+
+  <div class="activity bl-navy" data-std="ELA.5.C.3.1 ELA.5.F.1.3" data-std-id="14.4-07">
+    <div class="activity-head"><div class="activity-num">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: Big Review</div><div class="activity-sub">Take the last challenge</div></div></div>
+    <div class="activity-body">
+      <h3 class="chapter-section-title">Take the last challenge</h3>
+      <p>These are some of the trickiest words from six weeks. Tap the right spelling.</p>
+      <div class="spotter-game">
+        <div class="gx-pick" id="gx-p43">
+          <p class="gx-q">The museum has a ___ of old maps.</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="Think of collect. How many l’s does it have?">colection</button><button type="button" class="gx-opt" data-ok="0" data-why="The word before it is collect. What letter does it end with?">collecsion</button><button type="button" class="gx-opt" data-ok="1" data-why="collect + ion. There are two l’s.">collection</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p44">
+          <p class="gx-q">It was an ___ mistake.</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="The word before it is accident. What do you add?">accidential</button><button type="button" class="gx-opt" data-ok="1" data-why="accident + al.">accidental</button><button type="button" class="gx-opt" data-ok="0" data-why="An acid is something else! How many c’s are in accident?">acidental</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+      </div>
+      <h3 class="chapter-section-title">Try the next ones</h3>
+      <div class="spotter-game">
+        <div class="gx-pick" id="gx-p45">
+          <p class="gx-q">That’s very ___ of you.</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="You can’t hear this one. It ends in -ible.">responsable</button><button type="button" class="gx-opt" data-ok="0" data-why="Look at the last two letters. How do words like able end?">responsibel</button><button type="button" class="gx-opt" data-ok="1" data-why="It was the virtue in Week 9, too.">responsible</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+        <div class="gx-pick" id="gx-p46">
+          <p class="gx-q">Nat’s ___ surprised everyone.</p>
+          <div class="gx-opts"><button type="button" class="gx-opt" data-ok="0" data-why="There’s an extra r in there. A lot of people do that.">perserverance</button><button type="button" class="gx-opt" data-ok="1" data-why="Persevere is inside it. This whole book is about it.">perseverance</button><button type="button" class="gx-opt" data-ok="0" data-why="So close. The ending is -ance.">perseverence</button></div>
+          <p class="gx-fb" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-next-wrap">
+    <p class="tab-transition-voice">Here we go. Hold on to the rail.</p>
+    <button class="tab-next-btn" onclick="switchTab('reading')">Continue to 📖 Reading →</button>
+  </div>
 </div><div class="tab-panel" id="tab-reading">
-<div class="tracker-card"><div class="tracker-header"><div class="tracker-header-icon">&#x1F5FA;&#xFE0F;</div><div><div class="tracker-header-label">Your Unit Journey</div><div class="tracker-header-title">Six Weeks with <em>Carry On, Mr. Bowditch</em></div></div></div><div class="umap-row"><div class="umap-stop umap-done"><div class="umap-circle">⛵</div><div class="umap-label">Week 9</div><div class="umap-sub">Chs. 1–4</div></div><div class="umap-connector"></div><div class="umap-stop umap-done"><div class="umap-circle">🌊</div><div class="umap-label">Week 10</div><div class="umap-sub">Chs. 5–8</div></div><div class="umap-connector"></div><div class="umap-stop umap-done"><div class="umap-circle">⚓</div><div class="umap-label">Week 11</div><div class="umap-sub">Chs. 9–12</div></div><div class="umap-connector"></div><div class="umap-stop umap-done"><div class="umap-circle">🌙</div><div class="umap-label">Week 12</div><div class="umap-sub">Chs. 13–16</div></div><div class="umap-connector"></div><div class="umap-stop umap-done"><div class="umap-circle">🧭</div><div class="umap-label">Week 13</div><div class="umap-sub">Chs. 17–20</div></div><div class="umap-connector"></div><div class="umap-stop umap-active"><div class="umap-circle">🔭</div><div class="umap-label">Week 14</div><div class="umap-sub">Chs. 21–24</div></div></div><div class="tracker-chapter-label">&#x1F4CD; You are here: <span style="color:#C8962A;font-weight:900;">&#x2605; UNIT COMPLETE</span> &mdash; Six Weeks with Nat Bowditch</div></div>
-  <div class="activity bl-teal"><div class="activity-head"><div class="activity-num" style="background:#00796B;">&#x1F4D5;</div><div style="flex:1;"><div class="activity-title">Read: Chapter 24 &mdash; &ldquo;Man Against the Fog&rdquo;</div><div class="activity-sub">The fog cannot stop what mathematics has already solved</div></div></div>
+
+  <div class="tracker-card"><div class="tracker-header"><div class="tracker-header-icon">&#x1F5FA;&#xFE0F;</div><div><div class="tracker-header-label">Your Unit Journey</div><div class="tracker-header-title">Six Weeks with <em>Carry On, Mr. Bowditch</em></div></div></div><div class="umap-row"><div class="umap-stop umap-done"><div class="umap-circle">⛵</div><div class="umap-label">Week 9</div><div class="umap-sub">Chs. 1–4</div></div><div class="umap-connector"></div><div class="umap-stop umap-done"><div class="umap-circle">🌊</div><div class="umap-label">Week 10</div><div class="umap-sub">Chs. 5–8</div></div><div class="umap-connector"></div><div class="umap-stop umap-done"><div class="umap-circle">⚓</div><div class="umap-label">Week 11</div><div class="umap-sub">Chs. 9–12</div></div><div class="umap-connector"></div><div class="umap-stop umap-done"><div class="umap-circle">🌙</div><div class="umap-label">Week 12</div><div class="umap-sub">Chs. 13–16</div></div><div class="umap-connector"></div><div class="umap-stop umap-done"><div class="umap-circle">🧭</div><div class="umap-label">Week 13</div><div class="umap-sub">Chs. 17–20</div></div><div class="umap-connector"></div><div class="umap-stop umap-active"><div class="umap-circle">🔭</div><div class="umap-label">Week 14</div><div class="umap-sub">Chs. 21–24</div></div></div><div class="tracker-chapter-label">&#x1F4CD; You are here: <span style="color:#C8962A;font-weight:900;">&#x2605; UNIT COMPLETE</span> &mdash; Six Weeks with Nat Bowditch</div></div>
+
+  <div class="activity bl-navy" data-std="ELA.5.R.3.2" data-std-id="14.4-08">
+    <div class="activity-head"><div class="activity-num">📖</div><div style="flex:1;"><div class="activity-title">📖 Reading · Chapter Introduction</div><div class="activity-sub">Christmas in the fog</div></div></div>
     <div class="activity-body">
-      <p>December 25, 1803. Salem Harbor. The fog is so thick no other captain would attempt the approach. The crew is frightened &mdash; Corey panics &mdash; but Nat does not look up from his watch. He knows where they are because he has worked it out by dead reckoning, and one brief glimpse of the light on Baker&rsquo;s Island tells him he is exactly on course. From there, his watch, his compass and the leadsmen&rsquo;s soundings bring the <em>Putnam</em> safely to anchor.</p>
-      <p>This is the book&rsquo;s climax: not a battle, not a storm, but a navigation through thick fog that proves, beyond any possible doubt, that Nat Bowditch&rsquo;s method works. Read it slowly. The fog is not just weather. It is everything that stands between understanding and confusion &mdash; and Nat&rsquo;s mathematics cuts through it.</p>
-      <div class="pause-columns">
-        <div style="display:flex;flex-direction:column;"><div class="socratic-box" style="margin-bottom:0;"><div class="socratic-label">&#x23F8;&#xFE0F; Pause: The Fog</div><p class="socratic-q">What exactly does Nat do to navigate in the fog &mdash; what does he rely on (his dead reckoning, the brief sight of Baker&rsquo;s Island light, his watch, compass and lead soundings), step by step? And why is this moment, this exact scene, the perfect climax for this specific book?</p></div>
-          <textarea class="journal-box standalone" id="journal-pt1" placeholder="Nat navigates the fog by... Step by step: (1) ... (2) ... (3)... This is the perfect climax because the whole book has been building toward proving that..." oninput="autoSave(this,'dot-pt1');" style="margin-top:10px;min-height:70px;"></textarea><div class="journal-label">&#x1F4D3; <span class="saved-dot" id="dot-pt1"></span></div></div>
-        <div style="display:flex;flex-direction:column;"><div class="socratic-box" style="margin-bottom:0;"><div class="socratic-label">&#x1F4A1; What does the fog represent?</div><p class="socratic-q">The fog in Chapter 24 is both literal (real weather) and metaphorical (a symbol). What does it represent in the context of the whole book? What is the &ldquo;fog&rdquo; that Nat has been working to cut through for 24 chapters?</p></div>
-          <textarea class="journal-box standalone" id="journal-pt2" placeholder="Literally, the fog is December weather in Salem Harbor. Metaphorically, the fog represents... For 24 chapters, Nat has been fighting against the fog of... And now, in Chapter 24, his mathematics cuts through it by..." oninput="autoSave(this,'dot-pt2');" style="margin-top:10px;min-height:70px;"></textarea><div class="journal-label">&#x1F4D3; <span class="saved-dot" id="dot-pt2"></span></div></div>
-      </div>
-    </div></div>
-  <div class="tab-next-wrap"><p class="tab-transition-voice">You have finished the book. Now show everything you know.</p><button class="tab-next-btn" onclick="switchTab('assignment')">Continue to &#x1F4EC; Assignment &rarr;</button></div>
+      <p>It’s been more than a year since the Putnam left home. She’s close to Salem now, and close to all of those rocks. Nobody can see a thing. Any other captain would drop the anchor and wait. Read this one all at once if you can. Then read the last page again, slowly.</p>
+      <div class="callout callout-info" style="background:#FFF6D6;border-color:#E8C65A;"><span class="callout-icon">💛</span><p><strong>Before you read:</strong> It’s a scary chapter, but I’ll tell you this much: nobody dies. A frightened young sailor named Corey starts to scream, and Lupe hits him to keep him quiet. That isn’t how anyone should treat a person who’s having a panic. It would never be allowed today.</p></div>
+      <div class="callout callout-info"><span class="callout-icon">🗂️</span><p><strong>From the record:</strong> This really happened. Nathaniel brought the Putnam into Salem Harbor in thick fog on Christmas Day, 1803. He never went on another long voyage. He ran an insurance company, he kept on fixing his book, and he kept on learning until he died in 1838.</p></div>
+      <div class="callout callout-info"><span class="callout-icon">💡</span><p><strong>Good to know:</strong> When the men call out numbers, like “by the deep six,” they’re telling how deep the water is. If the numbers get smaller, the ship is getting close to land. Dead reckoning means figuring out where you are from your speed, your direction and the time.</p></div>
+      <div class="callout callout-info"><span class="callout-icon">⏸️</span><p><strong>Pause &amp; Think when Nat sees the light:</strong> How long did he get to look at it? What did it tell him?</p></div>
+      <div class="callout callout-info"><span class="callout-icon">⏸️</span><p><strong>Pause &amp; Think on the very last line:</strong> Who said that to him first? What does it mean now?</p></div>
+    </div>
+  </div>
+
+  <div class="tab-next-wrap">
+    <p class="tab-transition-voice">You finished the book. I had to sit still for a minute, too.</p>
+    <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to 📬 Assignment →</button>
+  </div>
 </div><div class="tab-panel" id="tab-assignment">
-  <div style="background:linear-gradient(135deg,#0A2A4A,#0E3A5C);border-radius:12px;padding:24px;text-align:center;margin:20px 0;border:2px solid #C8962A;">
-    <div style="font-size:28px;margin-bottom:8px;">&#x1F52D; &#x2B50; &#x1F52D;</div>
-    <div style="font-size:20px;font-weight:900;color:#D4A843;margin-bottom:6px;">Unit Complete &mdash; Six Weeks with Nat Bowditch</div>
-    <div style="font-size:14px;color:rgba(255,255,255,.7);">Chapters 1&ndash;24 &middot; Weeks 9&ndash;14 &middot; <em>Carry On, Mr. Bowditch</em> by Jean Lee Latham</div>
-    <div style="font-size:13px;color:rgba(200,150,42,.8);margin-top:12px;font-style:italic;">&ldquo;A simple matter of mathematics.&rdquo; &mdash; Nat Bowditch (Ch. 15)</div>
-  </div>
-  <div class="callout callout-info" style="margin-bottom:20px;"><span class="callout-icon">&#x1F4EC;</span><p>Answer in complete sentences. For the whole-book question, use evidence from at least three chapters spanning the full six weeks.</p></div>
-  <div class="activity bl-teal"><div class="activity-head"><div class="activity-num" style="background:#00796B;">A</div><div style="flex:1;"><div class="activity-title">Part A: Chapter Thinking</div><div class="activity-sub">Two questions on Chapter 24 + one whole-book question</div></div></div>
+
+  <div class="activity bl-teal" data-std="ELA.5.R.3.2 ELA.K12.EE.3.1" data-std-id="14.4-09">
+    <div class="activity-head"><div class="activity-num">A</div><div style="flex:1;"><div class="activity-title">Part A: Chapter Thinking</div><div class="activity-sub">Answer in complete sentences. Use evidence from the text.</div></div></div>
     <div class="activity-body">
-      <div class="q-block"><div class="q-text"><span class="q-num">1</span>Describe exactly how Nat navigates into Salem Harbor in the fog. What does he use (dead reckoning, the brief sight of Baker&rsquo;s Island light, his watch, compass and lead soundings), what process does he follow, and why can he trust it when he can barely see? Connect his method to what he has been learning since Chapter 5.</div></div>
-      <div class="textbox-prompt">Be specific: what calculation does he use? Connect it to his earlier work.</div>
-      <textarea class="journal-box" id="journal-q1" data-label="Q1: How Nat navigates in the fog (Ch. 24)" placeholder="Nat navigates by... He uses... This works because... Since Chapter 5, he has been learning... so by Chapter 24, he can trust his method in the fog because..." oninput="autoSave(this,'dot-q1');gatherAnswers();"></textarea>
-      <div class="journal-label">&#x1F4D3; <span class="saved-dot" id="dot-q1"></span></div>
-      <div class="q-block" style="margin-top:18px;"><div class="q-text"><span class="q-num">2</span>The fog in Chapter 24 functions as both literal weather and a symbol. What does it represent? What has Nat been working to cut through for all 24 chapters &mdash; and how does navigating through December fog perfectly capture the book&rsquo;s central argument?</div></div>
-      <div class="textbox-prompt">Explain the fog as symbol. Connect it to the book's argument about mathematics.</div>
-      <textarea class="journal-box" id="journal-q2" data-label="Q2: The fog as symbol and the book's central argument" placeholder="Literally the fog is... Symbolically it represents... The book's central argument is that... The fog scene proves this because..." oninput="autoSave(this,'dot-q2');gatherAnswers();"></textarea>
-      <div class="journal-label">&#x1F4D3; <span class="saved-dot" id="dot-q2"></span></div>
-      <div class="q-block" style="margin-top:18px;"><div class="q-text"><span class="q-num">3</span>&#x1F4A1; <strong>Whole-Book Reflective Question:</strong> Trace ONE theme from <em>Carry On, Mr. Bowditch</em> across the entire book. Choose one of these: (a) &ldquo;Sail by ash breeze&rdquo; &mdash; what it means to keep working when conditions are against you. (b) &ldquo;An anchor to windward&rdquo; &mdash; preparing for difficulty before it arrives. (c) &ldquo;A simple matter of mathematics&rdquo; &mdash; that complex things become accessible when explained clearly. Trace your chosen theme through at least four chapters from at least three different weeks.</div></div>
-      <div class="textbox-prompt">Name your theme. Give evidence from 4+ chapters (3+ different weeks).</div>
-      <textarea class="journal-box" id="journal-q3" data-label="Q3: WHOLE-BOOK — Trace one theme across Chapters 1-24" placeholder="I chose theme: '___'. In Chapter ___ (Week 9), this theme appears when... In Chapter ___ (Week 11), it appears when... In Chapter ___ (Week 13), the theme deepens because... By Chapter 24, the theme reaches its full expression when..." oninput="autoSave(this,'dot-q3');gatherAnswers();"></textarea>
-      <div class="journal-label">&#x1F4D3; <span class="saved-dot" id="dot-q3"></span></div>
+      <div class="q-block"><div class="q-text"><span class="q-num">1</span>Nat can’t see anything, but he isn’t guessing. How does he know where the ship is? Name two things that he uses.</div></div>
+      <div class="textbox-prompt">Look at what’s in his hand and what the men are calling out.</div>
+      <textarea class="journal-box" id="journal-q1" data-label="Q1: Finding the way" rows="5" placeholder="Nat knows where he is because..." oninput="autoSave(this,'dot-q1');gatherAnswers();"></textarea>
+      <div class="q-block" style="margin-top:16px;"><div class="q-text"><span class="q-num">2</span>Nat’s last words in the book are, “I was never becalmed!” What does he mean? Who taught him that, and when?</div></div>
+      <div class="textbox-prompt">Look back at Chapter 6.</div>
+      <textarea class="journal-box" id="journal-q2" data-label="Q2: Never becalmed" rows="5" placeholder="When Nat says that he was never becalmed, he means..." oninput="autoSave(this,'dot-q2');gatherAnswers();"></textarea>
+      <div class="q-block" style="margin-top:16px;"><div class="q-text"><span class="q-num">3</span><strong>Look back at the whole book.</strong> What does Nathaniel Bowditch’s life say about how to live when things are hard? Write it as one whole sentence. Then prove it with two moments.</div></div>
+      <div class="textbox-prompt">Choose one moment from Chapters 1 to 12 and one from Chapters 13 to 24.</div>
+      <textarea class="journal-box" id="journal-q3" data-label="Q3: What his life says" rows="5" placeholder="His life says that..." oninput="autoSave(this,'dot-q3');gatherAnswers();"></textarea>
     </div>
   </div>
-  <div class="activity bl-gold" id="writers-workshop" style="margin-top:18px;">
-    <div class="activity-head" style="background:linear-gradient(135deg,#FFF8F0,#FFF3DC);border-bottom:2px solid #F5E6C8;">
-      <div class="activity-num" style="background:#C8962A;border-radius:10px;font-size:16px;">&#x270D;&#xFE0F;</div>
-      <div style="flex:1;"><div class="activity-title">Writer&rsquo;s Workshop &middot; Week 14 &middot; PUBLISH</div><div class="activity-sub">Plan your 2-minute presentation</div></div>
-    </div>
+
+  <div class="activity bl-sage" data-std="ELA.5.C.2.1 ELA.5.C.5.1 ELA.K12.EE.5.1" data-std-id="14.4-10">
+    <div class="activity-head"><div class="activity-num">C</div><div style="flex:1;"><div class="activity-title">Part C: Writer’s Workshop</div><div class="activity-sub">Research essay: Step 6, share it</div></div></div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:12px;"><span style="background:#E8F1E8;color:#2D7A5A;padding:4px 10px;border-radius:6px;font-size:11px;font-weight:700;">&#x2713; Research Claim</span><span style="background:#E8F1E8;color:#2D7A5A;padding:4px 10px;border-radius:6px;font-size:11px;font-weight:700;">&#x2713; Plan</span><span style="background:#E8F1E8;color:#2D7A5A;padding:4px 10px;border-radius:6px;font-size:11px;font-weight:700;">&#x2713; Draft</span><span style="background:#E8F1E8;color:#2D7A5A;padding:4px 10px;border-radius:6px;font-size:11px;font-weight:700;">&#x2713; Add Craft</span><span style="background:#E8F1E8;color:#2D7A5A;padding:4px 10px;border-radius:6px;font-size:11px;font-weight:700;">&#x2713; Revise &amp; Edit</span><span style="background:#C8962A;color:#fff;padding:4px 10px;border-radius:6px;font-size:11px;font-weight:700;">&#x2605; Publish</span></div>
-      <div class="callout callout-info" style="margin:0 0 14px;padding:10px 14px;"><span class="callout-icon">&#x1F3AF;</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Your essay is submitted. Now you plan a short presentation sharing your argument. The presentation has 5 moves &mdash; each timed.</p></div>
-      <div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#C8962A;">&#x1F440; Watch How &mdash; Alex finishes the essay</div>
-        <p style="font-size:14px;margin-bottom:10px;">Alex uses the 5-Move Presentation Map to turn the essay into a spoken argument.</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-          <div style="background:#fff;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#C7627E;font-weight:700;letter-spacing:.5px;margin-bottom:4px;">BEFORE</div><div style="font-style:italic;font-size:13px;">Alex's first idea: I'll just read my essay out loud.</div></div>
-          <div style="background:#fff;border:1px solid #D4ECC8;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#4A7C2E;font-weight:700;letter-spacing:.5px;margin-bottom:4px;">AFTER</div><div style="font-style:italic;font-size:13px;">Alex's 5-move plan: (1) Hook spoken aloud [20 sec]: 'A ship felt its way through thick fog into Salem Harbor on Christmas night, 1803...' (2) Claim [10 sec]: 'What made Nat Bowditch extraordinary was...' (3) Body 1 highlight [30 sec]: One piece of evidence from Body 1, paraphrased. (4) Body 2 highlight [30 sec]: One piece from Body 2, paraphrased. (5) Closing [30 sec]: Return to the fog, why it matters.</div></div>
-        </div>
-        <p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Reading the essay aloud is NOT a presentation &mdash; it's a recitation. Alex's 5-move plan is spoken, paced, and SELECTED. You don't present every paragraph &mdash; you present the heart of your argument.</p>
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>plan a two-minute talk about your essay, with something to look at or listen to</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">You don’t have to read the whole essay. Nobody wants that, not even my dog. Pick the best parts. I’d start with my hook. Then I’d tell about the honey, and I’d hold up a jar of it. When people can see something, they lean in. Two minutes is about ten sentences, so choose the ones you love.</p></div>
+        <p class="g5w-arc-k">Step 6 of your research essay</p><ol class="g5w-arc"><li class="done">Conclusion</li><li class="done">Fix it and add sources</li><li class="done">Put it all together</li><li class="now">Share it</li></ol>
       </div>
-      <div class="key-concept" style="background:#EEF4FF;border-color:#C8D8F0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#0E3A5C;">&#x1F4CB; Today&rsquo;s Tool: 5-Move Presentation Map (2 minutes)</div>
-        <p style="font-size:14px;margin-bottom:10px;">Plan all 5 moves with timing. You will speak, not read.</p>
-        <p style="font-size:13px;font-weight:700;color:#0E3A5C;margin-bottom:6px;">Alex&rsquo;s example (filled):</p>
-        <div style="display:grid;gap:6px;font-size:12px;"><div style="background:#fff;border:1px solid #C8D8F0;border-radius:6px;padding:8px;"><strong>Move 1 (20 sec) &mdash; Hook spoken:</strong> &ldquo;A ship felt its way through thick fog into Salem Harbor on Christmas night, 1803&hellip;&rdquo;</div><div style="background:#fff;border:1px solid #C8D8F0;border-radius:6px;padding:8px;"><strong>Move 2 (10 sec) &mdash; Claim:</strong> &ldquo;What made Nat Bowditch extraordinary was his belief that&hellip;&rdquo;</div><div style="background:#fff;border:1px solid #C8D8F0;border-radius:6px;padding:8px;"><strong>Move 3 (30 sec) &mdash; Body 1 highlight:</strong> One example from Body 1, paraphrased in 2&ndash;3 sentences.</div><div style="background:#fff;border:1px solid #C8D8F0;border-radius:6px;padding:8px;"><strong>Move 4 (30 sec) &mdash; Body 2 highlight:</strong> One example from Body 2, paraphrased.</div><div style="background:#fff;border:1px solid #C8D8F0;border-radius:6px;padding:8px;"><strong>Move 5 (30 sec) &mdash; Closing:</strong> Return to the fog scene. Why it matters.</div></div>
-        <p style="font-size:13px;font-weight:700;color:#0E3A5C;margin-top:12px;margin-bottom:6px;">Your turn &mdash; do the same in your reading journal:</p>
-        <div style="background:#FAFBFF;border:2px dashed #C8D8F0;border-radius:8px;padding:14px;font-size:13px;">Move 1 (hook, 20 sec): ____________________<br>Move 2 (claim, 10 sec): ____________________<br>Move 3 (Body 1 highlight, 30 sec): ____________________<br>Move 4 (Body 2 highlight, 30 sec): ____________________<br>Move 5 (closing, 30 sec): ____________________</div>
+      <h3 class="chapter-section-title g5w-h">Alex plans his talk</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which picture helps the most?</h3>
+      <p class="g5w-ww-say">The talk is about how small a hummingbird’s egg is.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: plan your talk</h3>
+      <p class="g5w-ww-say">Keep it to two minutes. Leave out more than you put in.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Plan your talk in four parts: how you’ll start, your two best points, how you’ll end, and one thing for people to see or hear. Tell when you’ll show it.</p>
+        <div class="textbox-prompt">If you want to try it out, give your talk to someone at home. Set a timer, and look up at them at least three times.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My presentation plan" rows="8" placeholder="Start:
+My two best points:
+End:
+What they’ll see or hear, and when:" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
       </div>
-      <div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-        <div class="key-concept-label" style="color:#6B4FB0;">&#x1FAB6; Sentence Frames You Can Borrow</div>
-        <ul style="margin:0 0 0 18px;font-size:14px;"><li style="margin-bottom:5px;">&ldquo;On December 25, 1803, a ship felt its way through the fog into ___ guided by ___.&rdquo;</li><li style="margin-bottom:5px;">&ldquo;What made Nat Bowditch extraordinary was ___.&rdquo;</li><li style="margin-bottom:5px;">&ldquo;I&rsquo;ll close with the question his story asks all of us: what do you do with knowledge?&rdquo;</li></ul>
-      </div>
-      <div class="callout callout-info" style="background:#E8F5E8;border-color:#A8D8A8;margin:0 0 10px;padding:10px 14px;"><span class="callout-icon">&#x270F;&#xFE0F;</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Alex showed you. Type below.</p></div>
-      <div class="key-concept" style="background:#EAF6FB;border-color:#B6DCEB;margin-bottom:14px;"><div class="key-concept-label" style="color:#0E5A7A;">🎞️ Combine Two Media for Emphasis</div><p style="font-size:14px;">Your voice carries the argument. Two media can make its strongest moments land. Choose <strong>two</strong>: an image (a ship in fog, a sextant, a page of the <em>Practical Navigator</em>), a short line of on-screen text (your claim in large letters), or a sound (waves, a ship&rsquo;s bell). Put each one on a single move &mdash; your two strongest &mdash; not everywhere. Add them to your 5-Move Map.</p></div>
-      <div class="textbox-prompt">Write your presentation hook &mdash; the first 20 seconds you will speak aloud. Make it memorable enough to pull your audience in before you mention Nat Bowditch&rsquo;s name. Then name your two media and the move each one goes with.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writer&apos;s Workshop: Publish (Week 14)" placeholder="My spoken hook (20 seconds): 'On December 25, 1803...' OR 'What would you do if you had to navigate blind...'" oninput="autoSave(this,&apos;dot-writing&apos;);gatherAnswers();"></textarea>
-      <div class="journal-label">&#x1F4D3; <span class="saved-dot" id="dot-writing"></span></div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
   </div>
-<div class="gathered-card"><div class="gathered-header"><div class="gathered-header-icon">&#x1F4CB;</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div><div class="gathered-body"><p class="gathered-intro">Everything you typed is gathered here.</p><textarea class="gathered-output" id="gatheredOutput" readonly></textarea><div class="gathered-actions"><button class="gathered-btn gathered-btn-copy" onclick="copyToClipboard()">&#x1F4CB; Copy</button><button class="gathered-btn gathered-btn-pdf" onclick="downloadPDF()">&#x1F4C4; PDF</button></div><div class="gathered-copied" id="gatheredCopied">Copied!</div></div></div><button class="download-btn" onclick="downloadPDF()">&#x1F4E5; Download All My Work as PDF</button><div class="download-btn-sub">Opens a print-ready page &mdash; save or upload to Canvas</div>
-</div><div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">&#x1F4EC;</div><div><div class="turn-in-header-label">Ready to Submit?</div><div class="turn-in-header-title">Before You Turn In</div></div></div><div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 questions, including the Whole-Book Reflective Question.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed the Vocabulary Choice Board SWYK in Word Study.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my presentation plan in Writer&rsquo;s Workshop, with two media placed on my strongest moves.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I submitted my complete essay via the Writing Workshop page.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied this assignment to Canvas or downloaded the PDF.</div></div></div></div></div><div class="footer"><div class="footer-main"><span>Optima Academy Online</span> &middot; 5th Grade ELA &middot; Week 14 &middot; Lesson 14.4</div><div class="footer-sub"><em>Carry On, Mr. Bowditch</em> &mdash; Chapter 24 &bull; Man Against the Fog &middot; Unit Complete</div><div class="footer-copy">&copy; Optima Academy Online &middot; An Education Experience Company</div></div></div><script>function switchTab(id){document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));var p2=document.getElementById('tab-'+id);if(p2)p2.classList.add('active');var b2=document.querySelector('.tab-btn[data-tab="'+id+'"]');if(b2){b2.classList.add('active','visited');}updateProgress();var intro=document.getElementById('introSection');if(intro){if(id==='warmup')intro.classList.remove('collapsed');else intro.classList.add('collapsed');}if(id==='assignment')gatherAnswers();try{document.getElementById('pageTop').scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}document.documentElement.scrollTop=0;document.body.scrollTop=0;}
+
+  <div class="gathered-card">
+    <div class="gathered-header">
+      <div class="gathered-header-icon">📋</div>
+      <div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Copy Your Work</div></div>
+    </div>
+    <div class="gathered-body">
+      <p class="gathered-intro">Everything you typed is gathered here.</p>
+      <textarea class="gathered-output" id="gatheredOutput" readonly></textarea>
+      <div class="gathered-actions">
+        <button class="gathered-btn gathered-btn-copy" onclick="copyToClipboard()">📋 Copy to Clipboard</button>
+        <button class="gathered-btn gathered-btn-pdf" onclick="downloadPDF()">📄 Download as PDF</button>
+      </div>
+      <div class="gathered-copied" id="gatheredCopied">Copied to clipboard!</div>
+    </div>
+  </div>
+
+  <div class="turn-in-card">
+    <div class="turn-in-header"><div class="turn-in-header-icon">📬</div><div><div class="turn-in-header-label">Ready to Submit?</div><div class="turn-in-header-title">Before You Turn In</div></div></div>
+    <div class="turn-in-body">
+      <p class="turn-in-intro">Check off each item as you finish.</p>
+      <div class="turn-in-checklist" id="checklist">
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 chapter questions with details from the book.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I finished the Vocabulary Show What You Know.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I planned my two-minute talk.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work and pasted it in Canvas.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer"><div class="footer-main"><span>Optima Academy Online</span> &middot; 5th Grade ELA &middot; Week 14 &middot; Lesson 14.4</div><div class="footer-sub"><em>Carry On, Mr. Bowditch</em> &mdash; Chapter 24 &bull; Man Against the Fog &middot; Unit Complete</div><div class="footer-copy">&copy; Optima Academy Online &middot; An Education Experience Company</div></div></div><script>function switchTab(id){document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));var p2=document.getElementById('tab-'+id);if(p2)p2.classList.add('active');var b2=document.querySelector('.tab-btn[data-tab="'+id+'"]');if(b2){b2.classList.add('active','visited');}updateProgress();var intro=document.getElementById('introSection');if(intro){if(id==='warmup')intro.classList.remove('collapsed');else intro.classList.add('collapsed');}if(id==='assignment')gatherAnswers();try{document.getElementById('pageTop').scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}document.documentElement.scrollTop=0;document.body.scrollTop=0;}
 function expandIntro(){document.getElementById('introSection').classList.remove('collapsed');}
 function updateProgress(){var t=document.querySelectorAll('.tab-btn').length;var v=document.querySelectorAll('.tab-btn.visited').length;var p=Math.round((v/t)*100);document.getElementById('progressFill').style.width=p+'%';document.getElementById('progressPct').textContent=p+'%';}
 (function(){var a=document.querySelector('.tab-btn.active');if(a)a.classList.add('visited');updateProgress();})();
@@ -1145,7 +1333,20 @@ function copyToClipboard(){gatherAnswers();var t=document.getElementById('gather
 function fbC(t){var ta=document.createElement('textarea');ta.value=t;ta.style.cssText='position:fixed;opacity:0;';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);showCopied();}
 function showCopied(){var m=document.getElementById('gatheredCopied');if(m){m.classList.add('show');setTimeout(function(){m.classList.remove('show');},2500);}}
 function downloadPDF(){gatherAnswers();var t=document.getElementById('gatheredOutput').value;var win=window.open('','_blank');if(win){win.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><style>body{font-family:Georgia,serif;max-width:700px;margin:40px auto;padding:0 20px;line-height:1.7;}pre{white-space:pre-wrap;font-size:14px;}@media print{body{margin:20px;}}</style></head><body><pre>'+t.replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</pre></body></html>');win.document.close();setTimeout(function(){win.print();},400);}}
-(function(){var btn=document.getElementById('backToTop');if(!btn)return;btn.addEventListener('click',function(){document.documentElement.scrollTop=0;document.body.scrollTop=0;});window.addEventListener('scroll',function(){btn.classList.toggle('show',window.scrollY>400);});})();function gatherAnswers(){var o='LESSON 14.4 \u2014 CARRY ON, MR. BOWDITCH\n';o+='\u2550'.repeat(44)+'\n\n';var sw=document.getElementById('journal-vocab');if(sw){o+='WORD STUDY SWYK (Vocabulary Choice Board)\n'+'\u2500'.repeat(36)+'\n\n';o+=sw.getAttribute('data-label')+'\n'+(sw.value.trim()||'(no answer)')+'\n\n';}o+='CHAPTER THINKING\n'+'\u2500'.repeat(36)+'\n';['journal-q1','journal-q2','journal-q3'].forEach(function(id){var el=document.getElementById(id);if(!el)return;o+='\n'+el.getAttribute('data-label')+'\n'+(el.value.trim()||'(no answer)')+'\n';});o+='\nWRITING CONNECTION\n'+'\u2500'.repeat(36)+'\n';var w=document.getElementById('journal-writing');if(w){o+='\n'+w.getAttribute('data-label')+'\n'+(w.value.trim()||'(no answer)')+'\n';}var g=document.getElementById('gatheredOutput');if(g)g.value=o;}
+(function(){var btn=document.getElementById('backToTop');if(!btn)return;btn.addEventListener('click',function(){document.documentElement.scrollTop=0;document.body.scrollTop=0;});window.addEventListener('scroll',function(){btn.classList.toggle('show',window.scrollY>400);});})();/* ───── GATHER ALL ANSWERS ───── */
+function gatherAnswers(){
+  var lines=[],g=document.getElementById('gatheredOutput');
+  lines.push("LESSON 14.4: CARRY ON, MR. BOWDITCH, Chapter 24",'════════════════════════════════════════','');
+  lines.push("SHOW WHAT YOU KNOW: VOCABULARY",'────────────────────────────────');
+  ["journal-vocab"].forEach(function(id){var el=document.getElementById(id);if(!el)return;lines.push(el.getAttribute('data-label'),el.value.trim()||'(no answer)','');});
+  lines.push("CHAPTER THINKING",'────────────────────────────────');
+  ["journal-q1", "journal-q2", "journal-q3"].forEach(function(id){var el=document.getElementById(id);if(!el)return;lines.push(el.getAttribute('data-label'),el.value.trim()||'(no answer)','');});
+  lines.push("WRITER’S WORKSHOP",'────────────────────────────────');
+  ["journal-writing"].forEach(function(id){var el=document.getElementById(id);if(!el)return;lines.push(el.getAttribute('data-label'),el.value.trim()||'(no answer)','');});
+  if(g)g.value=lines.join('\n');
+}
+
+
 /* ───── INTERACTIVE SAVE/RESTORE ───── */
 (function(){
   var k = typeof _lessonKey !== 'undefined' ? _lessonKey : (document.title||'lesson').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
@@ -1561,7 +1762,7 @@ function downloadPDF(){gatherAnswers();var t=document.getElementById('gatheredOu
         grid.querySelectorAll('[data-match].matched').forEach(function(it){
           var mk = it.getAttribute('data-match');
           if(!pairs[mk]) pairs[mk] = [];
-          pairs[mk].push(it.textContent.trim());
+          pairs[mk][it.classList.contains('is-word') ? 'unshift' : 'push'](it.textContent.replace('🔊', '').trim());
         });
         var keys = Object.keys(pairs);
         if(keys.length){
@@ -1846,4 +2047,9 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<!-- ═════════ OAO G5 SPARKLE LAYER (additive) ═════════ -->
+<link rel="stylesheet" href="g5-sparkle.css">
+<script src="g5-sparkle.js" defer></script>
+<!-- ═════════ END OAO G5 SPARKLE ═════════ -->
+<script type="application/json" id="oao-standards">{"page": "lesson-14-4-cmb-ch24.html", "lesson": "14.4", "week": 14, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.4", "ELA.5.C.1.5", "ELA.5.C.2.1", "ELA.5.C.3.1", "ELA.5.C.4.1", "ELA.5.C.5.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.R.3.2", "ELA.5.V.1.2", "ELA.K12.EE.3.1", "ELA.K12.EE.5.1"], "lesson_tags": {"FL": ["ELA.5.R.3.2", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.K12.EE.3.1", "ELA.5.C.2.1", "ELA.5.C.5.1", "ELA.K12.EE.5.1"], "TX": ["110.7(b)(7)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(6)(F)", "110.7(b)(1)(C)", "110.7(b)(13)(H)", "110.7(b)(13)(G)"], "AR": ["5.RC.3.RF", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.RC.5.RF", "5.CC.3.P", "5.CC.5.P", "5.CC.4.P"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.A.a", "5.SL.4.A", "5.SL.4.A.a", "5.W.3.A.i"], "AL": ["23b", "39", "40", "12e", "1", "30", "8", "9d", "31", "38b"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.RL.KID.1", "5.SL.PKI.4", "5.SL.PKI.5", "5.W.PDW.4"], "PR": "pending"}, "blocks": [{"id": "14.4-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "14.4-02", "title": "What Good Readers Do", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "14.4-03", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "14.4-04", "title": "🌱 Morphology: Word Families", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "14.4-05", "title": "🔤 Vocabulary", "FL": ["ELA.5.V.1.2"], "TX": ["110.7(b)(3)(C)"], "AR": ["5.V.7"], "MO": ["5.R.1.B.a"], "AL": ["12e"], "TN": ["5.FL.VA.7a.ii"], "PR": "pending"}, {"id": "14.4-06", "title": "✏️ Grammar: Be the Editor", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "14.4-07", "title": "🔠 Spelling: Big Review", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "14.4-08", "title": "📖 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "14.4-09", "title": "Part A: Chapter Thinking", "FL": ["ELA.5.R.3.2", "ELA.K12.EE.3.1"], "TX": ["110.7(b)(7)(D)", "110.7(b)(6)(F)"], "AR": ["5.RC.3.RF", "5.RC.5.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["23b", "30"], "TN": ["5.RL.KID.2", "5.RL.KID.1"], "PR": "pending"}, {"id": "14.4-10", "title": "Part C: Writer’s Workshop", "FL": ["ELA.5.C.2.1", "ELA.5.C.5.1", "ELA.K12.EE.5.1"], "TX": ["110.7(b)(1)(C)", "110.7(b)(13)(H)", "110.7(b)(13)(G)"], "AR": ["5.CC.3.P", "5.CC.5.P", "5.CC.4.P", "5.W.8.P"], "MO": ["5.SL.4.A", "5.SL.4.A.a", "5.W.3.A.i"], "AL": ["8", "9d", "31", "38b"], "TN": ["5.SL.PKI.4", "5.SL.PKI.5", "5.W.PDW.4"], "PR": "pending"}]}</script>
 </body></html>

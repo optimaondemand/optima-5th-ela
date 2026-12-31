@@ -1,0 +1,421 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "It’s the last lesson of the week. You’ll read part of a poem by someone who misses the sea. Kit might know that feeling. Think about what she left behind when she got on that ship. What would you miss most?"
+  },
+  "words": {
+   "text": "Which one sounds more surprised? There is a mouse on my pillow. Or this: A mouse! On my pillow! The second one isn’t a complete sentence, and that’s why it jumps out at you. Writers do that on purpose sometimes. In Grammar today, you’ll decide when it works."
+  },
+  "reading": {
+   "text": "Read Chapter 4. Kit wants her new family to like her, so she opens her trunks. Watch what each person does with a present. Not everyone says thank you. Then think back over the week, and finish with the Virtue Watch."
+  },
+  "assignment": {
+   "text": "The last question asks about the whole week, so look back at an earlier chapter. Then you’ll write about what surprised Kit most. Pick one surprise, and tell why it matters to her. When you’re done, the Check-In is all that’s left."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Looking back shows you how much Kit has learned in one week."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll write about things that belong to people in this story."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the questions.",
+    "Say your answer out loud."
+   ],
+   "why": "The poem helps you think about what Kit misses."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Use the pieces to find the meaning.",
+    "Match all four words.",
+    "Explain one word out loud."
+   ],
+   "why": "When you can explain it, you know it."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Clothes start a fight in this chapter, so the cloth words matter."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the two examples.",
+    "Tap the best answer.",
+    "Explain it out loud."
+   ],
+   "why": "Good writers know the rule and know when to break it."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Tap the kind of each bold syllable.",
+    "Type the first syllable.",
+    "Tap Check My Work."
+   ],
+   "why": "You can read a very long word one syllable at a time."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 4.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 4 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "Question 3 brings the whole week together."
+  },
+  {
+   "match": "Writer’s Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write about Kit’s surprise in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A surprise shows you what a character expected."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "expects",
+   "in": "What Good Readers Do",
+   "meaning": "thinks something should happen"
+  }
+ ],
+ "virtue": {
+  "name": "compassion",
+  "kind": "best",
+  "title": "Compassion this week",
+  "intro": "You’ve watched for compassion in four chapters. Here are three moments from Chapter 4. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Rachel stops her own work to take corn bread to a sick widow."
+   },
+   {
+    "t": "Kit finds a soft blue shawl in her trunk and puts it on Mercy’s shoulders."
+   },
+   {
+    "t": "Kit asks if she was wrong to come. Mercy tells her she did exactly right."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "title": "Haul the Dolphin",
+  "sub": "This week’s word game · the last 6 pulls",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Wethersfield is just ahead. Today’s words can be any of the six kinds.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Look at the gold syllable.",
+    "Tap what kind of syllable it is.",
+    "Tap Next pull."
+   ],
+   "why": "This is the whole week’s spelling in one game."
+  },
+  "doneLine": "If you’ve done all four days, the Dolphin is at Wethersfield.",
+  "items": [
+   {
+    "w": "turtle",
+    "parts": [
+     "tur",
+     "tle"
+    ],
+    "hot": 1,
+    "opts": [
+     "R-controlled",
+     "Consonant-le",
+     "Open"
+    ],
+    "a": 1,
+    "yes": "A t, then le, at the end of the word.",
+    "no": {
+     "0": "The r is in the other part. Look at the gold part.",
+     "2": "You can’t hear the e. Look at all three letters."
+    }
+   },
+   {
+    "w": "beneath",
+    "parts": [
+     "be",
+     "neath"
+    ],
+    "hot": 1,
+    "opts": [
+     "Vowel team",
+     "Closed",
+     "Silent e"
+    ],
+    "a": 0,
+    "yes": "The e and a work together to say long e.",
+    "no": {
+     "1": "It ends in th, but look at the two vowels side by side.",
+     "2": "It doesn’t end in e. Which two vowels are together?"
+    }
+   },
+   {
+    "w": "compete",
+    "parts": [
+     "com",
+     "pete"
+    ],
+    "hot": 1,
+    "opts": [
+     "Closed",
+     "Vowel team",
+     "Silent e"
+    ],
+    "a": 2,
+    "yes": "The last e is quiet, and the first e says its name.",
+    "no": {
+     "0": "Listen to the first e. It says its name. What makes it do that?",
+     "1": "The two e’s aren’t side by side."
+    }
+   },
+   {
+    "w": "garden",
+    "parts": [
+     "gar",
+     "den"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "R-controlled",
+     "Closed"
+    ],
+    "a": 1,
+    "yes": "The r comes after the a and changes its sound.",
+    "no": {
+     "0": "Gar ends in r. Is r a vowel?",
+     "2": "It does end in a consonant. But that a isn’t short. Which letter changes it?"
+    }
+   },
+   {
+    "w": "zero",
+    "parts": [
+     "ze",
+     "ro"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed",
+     "R-controlled"
+    ],
+    "a": 0,
+    "yes": "Ze ends in e, and the e says its name.",
+    "no": {
+     "1": "Nothing comes after the e in ze.",
+     "2": "The r is in the next syllable. Look at the gold part."
+    }
+   },
+   {
+    "w": "insect",
+    "parts": [
+     "in",
+     "sect"
+    ],
+    "hot": 0,
+    "opts": [
+     "Vowel team",
+     "Open",
+     "Closed"
+    ],
+    "a": 2,
+    "yes": "In ends in n, and the i is short.",
+    "no": {
+     "0": "A team needs two vowels. In has one.",
+     "1": "What letter does in end with?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/de-hooch-linen-cupboard.jpg",
+  "title": "Interior with Women beside a Linen Cupboard (part of the painting)",
+  "alt": "A painting of two women in long skirts putting folded white cloth into a tall wooden cupboard.",
+  "look": "Pieter de Hooch painted this home in the Netherlands in 1663. Good cloth cost a lot and took a long time to make, so people folded it and kept it safe. Think about that when Kit opens her trunks.",
+  "lookBtn": "Tap to learn about this cupboard",
+  "creator": "Pieter de Hooch",
+  "date": "1663",
+  "license": "CC0 (Rijksmuseum, via Wikimedia Commons); cropped",
+  "url": "https://commons.wikimedia.org/wiki/File:Binnenhuis_met_vrouwen_bij_een_linnenkast,_SK-C-1191.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes about the first day at a new school",
+   "doc": "A lot of things surprised me at my new school.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is about my first day at my new school."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "A lot of things? I can’t picture a lot of things. Which one surprised you most?",
+     "find": "A lot of things"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Lunch. It was at 10:30 in the morning! What surprised me most was that lunch was at 10:30.",
+     "find": "A lot of things surprised me at my new school.",
+     "text": "What surprised me most at my new school was that lunch was at 10:30."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s early! Why did that matter to you?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "It mattered because I wasn’t hungry, and then I was starving by math.",
+     "find": "was at 10:30.",
+     "text": " It mattered because I wasn’t hungry yet, and I was starving by math."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And it made me feel like I didn’t know the rules there.",
+     "find": "starving by math.",
+     "text": " It made me feel like everyone knew the rules except me."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "So it wasn’t really about lunch. You felt new. That’s the part that matters.",
+     "find": "everyone knew the rules except me"
+    }
+   ],
+   "end": "Now it’s your turn. Pick one surprise from Kit’s first day.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will you look for Kit’s surprise?",
+    "opts": [
+     {
+      "t": "The part with the trunks",
+      "reply": "Good. What did she think would happen when she gave her cousins presents?"
+     },
+     {
+      "t": "The part with the work",
+      "reply": "Smart. Who did the work in the house where she grew up?"
+     },
+     {
+      "t": "The end of the chapter",
+      "reply": "Oh, that part’s sad. What does she hear on the stairs?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Flip through Chapter 4. Stop when Kit looks shocked, hurt or confused."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-1-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-1-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-1-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-1-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-1-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-1-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-1-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-1-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-1-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-1-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-1-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-1-4-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-1-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Cinderella was surprised when her coach turned back into a pumpkin. Which sentence tells why it matters?",
+    "opts": [
+     {
+      "t": "The pumpkin was orange and round.",
+      "ok": false,
+      "why": "That tells what a pumpkin looks like. What did it change for Cinderella?"
+     },
+     {
+      "t": "It mattered because now she had to walk home in the dark.",
+      "ok": true,
+      "why": "It tells what the surprise did to her."
+     },
+     {
+      "t": "She was very surprised.",
+      "ok": false,
+      "why": "We know that already. Look for the word because."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "What surprised Kit most",
+   "items": [
+    "I named one thing that surprised Kit.",
+    "I used a detail from Chapter 4.",
+    "I told why it matters to her."
+   ],
+   "next": "Next week, you’ll go to Meeting with Kit and write as her again.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "1.3",
+    "title": "My first impression, revised"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-1-4-ww-goal.mp3"
+ }
+}

@@ -6,7 +6,7 @@
  "chapters": "Chapter 25",
  "title": "A Quiet, Strong Voice",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. Even on the hardest day, Isaac finds strong words."
  },
  "journal": {
-  "kicker": "Mason’s two quotes",
+  "kicker": "Mr. Johnson’s two quotes",
   "h": "Two voices, quiet and strong",
   "body": [
    "Chapter 25 is one of the hardest chapters in the book. So today I want you to notice two voices. Both are quiet. Both are strong.",
@@ -36,7 +36,7 @@
    ">When the sun sets on this day, we want everyone to be safe.|Isaac, Chapter 25",
    "Isaac can hardly believe he said it. Today’s expedition: build his most important word in giant letters."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Councilman</b>: a man who serves on the Choctaw Council. Mister Tibbi is a councilman, and he speaks for his people."
  },
  "mission": {
@@ -320,13 +320,13 @@
  },
  "playtestPara": "When the sun sets, Isaac wants everyone to be safe. He tells his families to let the soldiers have their blankets and say nothing, because staying safe matters most.",
  "scripts": {
-  "brief": "[gently] Welcome to your Story Expedition. I’m Mason. Chapter 25 is one of the hardest chapters in the book. But listen to the voices in it. Mister Tibbi speaks in a quiet but strong voice, and so does Isaac. [warmly] Today you’ll build Isaac’s most important word in giant letters. Then tell me what he wants for everyone.",
+  "brief": "[gently] Welcome to your Story Expedition. I’m Mr. Johnson. Chapter 25 is one of the hardest chapters in the book. But listen to the voices in it. Mister Tibbi speaks in a quiet but strong voice, and so does Isaac. [warmly] Today you’ll build Isaac’s most important word in giant letters. Then tell me what he wants for everyone.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Today you’re a word detective. Each riddle starts with one clue. Show more clues if you need them, then pick the word that is spelled right. Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You built a word that matters, and you explained it. Another river stone for your field notes. [softly] Well done."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."

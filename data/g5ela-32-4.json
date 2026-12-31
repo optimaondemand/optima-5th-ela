@@ -98,13 +98,15 @@
    "why": "Looking back is how you see how far you came."
   },
   {
-   "match": "Letter Packet",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read the three steps.",
-    "Write your envelope in the first box.",
-    "Paste your final letter in the second box."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Finish your letter, and add your envelope at the bottom of the box.",
+    "Tap the three check lines."
    ],
-   "why": "A real letter gets a real envelope."
+   "why": "Today, you send it. Somebody you’ve never met is going to be glad that you did."
   }
  ],
  "glossary": [
@@ -252,5 +254,161 @@
   "date": "about 1663",
   "license": "Public domain (Rijksmuseum, Amsterdam, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Brieflezende_vrouw_Rijksmuseum_SK-C-251.jpeg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex lets it go",
+   "doc": "Start with Oz. Bring a friend to Wonderland.\n\nYour friend,\nAlex\n\nEnvelope\nTo: somebody\nSeal: A\nStamp:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read it out loud two times. It took two minutes and ten seconds."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s perfect. Did you change anything?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Just a comma. I think it’s done. I’m on the envelope."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Who’s going to open it?",
+     "find": "somebody"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "A future fifth grader. I hope it’s a kid who thinks books are boring.",
+     "find": "somebody",
+     "text": "a future 5th grader who thinks that old books are boring"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "They’ll smile before they even open it. What goes on your stamp?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The yellow brick road! Because that’s where I stopped being bored.",
+     "find": "Stamp:",
+     "text": " the yellow brick road, because that’s where I stopped being bored"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s ready, Alex. You did all of it. You planned, and you wrote, and you fixed it, and you did that for a whole year."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "You helped."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I asked questions. You’re the one who answered them."
+    }
+   ],
+   "end": "Now it’s your turn, one last time. I’ve loved reading with you this year.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you want them to feel when they open it?",
+    "opts": [
+     {
+      "t": "Excited",
+      "reply": "Good. Check your first two sentences. That’s where it starts."
+     },
+     {
+      "t": "Like they’re not alone",
+      "reply": "Good. Make sure that your honest sentence is still in there."
+     },
+     {
+      "t": "Curious",
+      "reply": "Good. Did you leave something for them to find out?"
+     },
+     {
+      "t": "I don’t know",
+      "reply": "What did you want to feel, on your first day?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-32-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-32-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-32-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-32-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-32-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-32-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-32-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-32-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-32-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-32-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-32-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-32-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-32-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-32-4-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-32-4-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-32-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one says who it’s for?",
+    "opts": [
+     {
+      "t": "To: whom it may concern",
+      "ok": false,
+      "why": "Does it concern me? I can’t tell. Who are you writing to?"
+     },
+     {
+      "t": "To: a future 5th grader who reads under the covers",
+      "ok": true,
+      "why": "That’s me! I’d open it right on the front steps."
+     },
+     {
+      "t": "To:",
+      "ok": false,
+      "why": "This one could get lost. Who should open it?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished letter",
+   "items": [
+    "My letter is ready for somebody to open.",
+    "My envelope has all three parts.",
+    "I know my last two steps in Canvas."
+   ],
+   "next": "You did it! You read five novels, and you wrote stories, essays and a letter of your own. I can’t wait to see what you write next.",
+   "min": 180
+  },
+  "carry": [
+   {
+    "lid": "32.3",
+    "title": "My letter: second draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-32-4-ww-goal.mp3"
  }
 }

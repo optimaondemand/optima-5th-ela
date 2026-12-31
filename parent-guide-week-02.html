@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 2 Parent Guide · 5th Grade ELA · Optima Academy Online</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#0E1C42; --ink:#3A4A6B; --muted:#5E6C8C; --line:#E2E8F4;
+  --sky:#55C8E8; --sky-bg:#EAF8FD; --gold:#C7922C; --gold-bg:#FFF3DC;
+  --green:#34B76F; --green-bg:#E3F8ED; --plum:#8B6FC0; --plum-bg:#F1ECFA;
+  --paper:#FAFBFF; --cream:#FFF8F0;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:"Nunito",sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:880px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:"Lora",Georgia,serif;color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+
+/* header */
+.hero{background:var(--navy);color:#fff;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr;}
+.hero-text{padding:28px 28px 26px;}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#BFD0EE;margin-bottom:14px;}
+.brand img{width:38px;height:38px;border-radius:50%;background:#fff;}
+.hero h1{color:#fff;font-size:34px;line-height:1.2;margin-bottom:6px;}
+.hero .sub{font-size:19px;color:#DCE6F7;margin-bottom:16px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 13px;font-size:16px;font-weight:700;color:#fff;}
+.hero-art{background:#F5E6C8 center/cover no-repeat;min-height:240px;}
+
+/* cards */
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.card-head .ico{font-size:26px;line-height:1;}
+.card-head h2{font-size:24px;}
+.card-head .tag{margin-left:auto;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.glance .box{border-radius:12px;padding:14px 16px;}
+.box-label{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;}
+.b-sky{background:var(--sky-bg);} .b-sky .box-label{color:#1F8CB0;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:#9A6C14;}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#1F8452;}
+.b-plum{background:var(--plum-bg);} .b-plum .box-label{color:#6A4FA3;}
+.quote{font-family:"Lora",Georgia,serif;font-style:italic;font-size:20px;color:var(--navy);border-left:4px solid var(--gold);padding:4px 0 4px 16px;margin:16px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-size:15px;color:var(--muted);margin-top:4px;}
+
+/* day table */
+.days{width:100%;border-collapse:collapse;}
+.days th{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:2px solid var(--line);}
+.days td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+.days tr:last-child td{border-bottom:none;}
+.day-n{font-family:"Lora",Georgia,serif;font-weight:700;font-size:20px;color:var(--navy);white-space:nowrap;}
+.day-n span{display:block;font-family:"Nunito",sans-serif;font-size:15px;font-weight:700;color:var(--muted);}
+.ch{font-weight:800;color:var(--navy);}
+.small{font-size:16px;color:var(--muted);}
+.pill{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:2px 10px;margin:4px 4px 0 0;}
+.p-poem{background:var(--plum-bg);color:#6A4FA3;}
+.p-guide{background:var(--cream);color:#9A6C14;border:1px solid #F5E6C8;}
+.extra-row td{background:var(--paper);}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.word{border:1px solid var(--line);border-radius:12px;padding:12px 16px;}
+.word b{font-family:"Lora",Georgia,serif;font-size:21px;color:var(--navy);display:block;}
+.word span{font-size:17px;}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;}
+.skills .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.eg{display:block;margin-top:6px;font-weight:700;color:var(--navy);}
+
+/* poem */
+.poem-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;}
+.poem{font-family:"Lora",Georgia,serif;font-size:22px;line-height:1.9;color:var(--navy);background:var(--plum-bg);border-radius:12px;padding:16px 22px;}
+.poem small{display:block;font-family:"Nunito",sans-serif;font-size:15px;color:var(--muted);line-height:1.4;margin-top:6px;}
+
+/* ask */
+.ask{list-style:none;margin:0;padding:0;counter-reset:q;}
+.ask li{counter-increment:q;position:relative;padding:12px 0 12px 50px;border-bottom:1px dashed var(--line);}
+.ask li:last-child{border-bottom:none;}
+.ask li::before{content:counter(q);position:absolute;left:0;top:11px;width:34px;height:34px;border-radius:50%;background:var(--gold-bg);color:#9A6C14;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.ask .q{font-weight:800;color:var(--navy);display:block;}
+.ask .listen{font-size:16px;color:var(--muted);}
+
+/* checklist */
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 34px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--green);font-weight:900;font-size:19px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+
+.next{background:var(--navy);color:#DCE6F7;border:none;}
+.next h2{color:#fff;}
+.next strong{color:#fff;}
+.foot{text-align:center;font-size:15px;color:var(--muted);margin-top:26px;}
+
+.print-btn{display:inline-block;margin-top:16px;background:var(--gold);color:#fff;border:none;border-radius:999px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;}
+  .hero-art{min-height:180px;order:-1;}
+  .glance,.words,.skills,.poem-wrap,.two{grid-template-columns:1fr;}
+  .days thead{display:none;}
+  .days tr{display:block;border-bottom:1px solid var(--line);padding:8px 0;}
+  .days td{display:block;border:none;padding:4px 0;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card{break-inside:avoid;margin-top:12px;padding:14px 16px;}
+  .hero,.next{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+
+/* lesson mechanics */
+.howto{background:var(--cream);border:1px solid #F5E6C8;border-radius:16px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:21px;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+@media (max-width:760px){.howto ul{grid-template-columns:1fr;}}
+@media print{.howto{break-inside:avoid;}}
+.b-rose{background:#FDEEEE;border-radius:12px;padding:14px 16px;} .b-rose .box-label{color:#A8434A;}
+
+.p-museum{background:var(--sky-bg);color:#1F6F8C;}
+.p-extra{background:var(--green-bg);color:#1F8452;}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.extras .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.essay{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px;}
+.essay span{font-size:15px;font-weight:800;border-radius:999px;padding:4px 12px;background:var(--paper);border:1px solid var(--line);color:var(--muted);}
+.essay span.now{background:var(--gold-bg);border-color:#F5E6C8;color:#9A6C14;}
+.essay span.done{background:var(--green-bg);border-color:#CDEFDB;color:#1F8452;}
+@media (max-width:720px){.extras{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-text">
+      <div class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 5th Grade ELA</div>
+      <h1>Week 2: Fitting In</h1>
+      <div class="sub"><em>The Witch of Blackbird Pond</em> by Elizabeth George Speare, Chapters 5–8</div>
+      <div class="chips"><span class="chip">4 lessons</span><span class="chip">1 fluency recording</span><span class="chip">Ch. 5–8</span><span class="chip">Check-In at week’s end</span></div>
+      <button class="print-btn" onclick="window.print()">🖨️ Print this guide</button>
+    </div>
+    <div class="hero-art" style="background-image:url('assets/art/witch/heade-newburyport-meadows.jpg');background-position:center 60%;" role="img" aria-label="A painting of wide green meadows with haystacks under a gray sky"></div>
+  </header>
+
+  <section class="howto">
+    <h2>🧭 How the Lesson Pages Work</h2>
+    <ul>
+      <li><span>🗂️</span><strong>Four tabs, in order:</strong> Warm-Up → Word Study → Reading → Assignment. A button at the bottom of each tab moves to the next.</li>
+      <li><span>👣</span><strong>One step at a time.</strong> Each tab shows one activity at a time, and a Next button moves through it.</li>
+      <li><span>📝</span><strong>Five answers to type each day:</strong> one in Word Study, three about the chapter and one piece of writing. The games and journal lines are practice.</li>
+      <li><span>💾</span><strong>Answers save as your student types</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses them.</li>
+      <li><span>📓</span><strong>Copy and paste to turn it in.</strong> Tap Copy my work at the bottom of the Assignment tab, then paste it into the assignment in Canvas and submit. A lesson isn’t turned in until that’s done.</li>
+      <li><span>🎙️</span><strong>Fluency is a separate page</strong> in the Canvas module. Keep the book nearby, because the passage is in the book.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🧭</span><h2>This Week at a Glance</h2></div>
+    <p>Kit wears silk to her first Sunday service, and everyone stares. The minister comes to dinner and argues with Uncle Matthew about the king. A quiet young man named William begins to visit on Saturday nights, and Kit finds out that he’s thinking about marriage. Then one day in June, on her way to pull weeds, she sees the Great Meadows. For the first time, she feels at home.</p>
+    <div class="box b-rose" style="margin-bottom:12px;"><div class="box-label">💛 A heads-up for families</div>In Chapter 5, Kit sees enslaved people sitting at the back of the Meeting House. In Chapters 7 and 8, she compares her chores to the work enslaved people were forced to do in Barbados, and she doesn’t think about how unfair that was to them. The lessons point this out before students read. Chapter 7 is about courting: in 1687, a sixteen-year-old could be planning a marriage. In Chapter 8, Mercy tells Kit about two little boys the family lost, and people say that an old woman named Hannah is a witch.</div>
+    <div class="glance">
+      <div class="box b-sky"><div class="box-label">Reading skill</div><strong>What a character is like.</strong> Your student looks at what people choose to do and how they talk, and uses that as proof.</div>
+      <div class="box b-green"><div class="box-label">Big idea</div><strong>Feelings can change, and then change again.</strong> Kit’s feelings about Connecticut and about William keep moving.</div>
+    </div>
+    <p class="quote">“the Meadows claimed her and made her their own”<small>About Kit, Chapter 8</small></p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">📅</span><h2>Day by Day</h2></div>
+    <table class="days">
+      <thead><tr><th>Lesson</th><th>Reading</th><th>Big question</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="day-n">2.1<span>Day 1</span></td>
+          <td><span class="ch">Chapter 5</span><br>Kit sits through her first service and meets William Ashby.<br><span class="pill p-museum">A print of Puritans walking to church</span></td>
+          <td>What do your clothes say about you before you say anything?</td>
+        </tr>
+        <tr>
+          <td class="day-n">2.2<span>Day 2</span></td>
+          <td><span class="ch">Chapter 6</span><br>The family cooks for four days. Then the guests argue about the charter.<br><span class="pill p-poem">Poetry Corner</span><span class="pill p-museum">Heda’s table with pewter plates</span></td>
+          <td>What do you find out about people when they disagree?</td>
+        </tr>
+        <tr>
+          <td class="day-n">2.3<span>Day 3</span></td>
+          <td><span class="ch">Chapter 7</span><br>William visits and hardly talks. Then he surprises everyone.<br><span class="pill p-museum">Edmonds’s painting of a shy visit</span></td>
+          <td>Can you feel two ways about the same person?</td>
+        </tr>
+        <tr>
+          <td class="day-n">2.4<span>Day 4</span></td>
+          <td><span class="ch">Chapter 8</span><br>Kit weeds onions, sees the Great Meadows and gets a job teaching with Mercy.<br><span class="pill p-poem">Poetry Corner</span><span class="pill p-museum">Heade’s wide green meadows</span></td>
+          <td>What does it take to feel at home somewhere?</td>
+        </tr>
+        <tr class="extra-row"><td class="day-n">🎙️<span>Fluency</span></td><td colspan="2">Your student finds the moment Kit first sees the Great Meadows (Chapter 8) and practices it. Then your student <strong>records it and turns it in in Canvas.</strong></td></tr>
+        <tr class="extra-row"><td class="day-n">📋<span>Check-In</span></td><td colspan="2">13 questions for 14 points: joining sentences, prefixes that mean not, the schwa sound, two reading questions and two short writing questions.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🔤</span><h2>Words to Know</h2><span class="tag">Use them at home!</span></div>
+    <div class="words">
+      <div class="word"><b>frippery</b><span>fancy clothes nobody needs</span></div>
+      <div class="word"><b>allegiance</b><span>loyalty to a ruler or a country</span></div>
+      <div class="word"><b>conspicuous</b><span>easy to notice</span></div>
+      <div class="word"><b>charter</b><span>a paper that gives people rights</span></div>
+      <div class="word"><b>contempt</b><span>the feeling that someone isn’t worth your respect</span></div>
+    </div>
+    <div class="skills">
+      <div class="box b-sky"><div class="box-label">Word parts</div><strong>in-, im-, il-</strong> and <strong>ir-</strong> all mean not. The first letter of the base word tells you which one to use.<span class="eg">impatient · illegal · irregular</span></div>
+      <div class="box b-gold"><div class="box-label">Spelling</div>The <strong>schwa</strong> is the lazy uh sound in a soft beat. Any vowel can make it.<span class="eg">sod<b>a</b> · tak<b>e</b>n · less<b>o</b>n</span></div>
+      <div class="box b-green"><div class="box-label">Grammar</div><strong>Joining sentences</strong> makes writing smoother. Two people can share an action, or one person can do two things.<span class="eg">Tom and Ella swept. · Tom swept and sang.</span></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">✨</span><h2>On the Page This Week</h2></div>
+    <div class="extras">
+      <div class="box b-plum"><div class="box-label">🧅 Weed the Onion Rows</div>The word game. Each letter your student gets right pulls one weed from Uncle Matthew’s onion field. There’s one row for each day.</div>
+      <div class="box b-gold"><div class="box-label">🏮 Virtue Watch: respect</div>After reading, your student looks for people who treat others as if they matter, even when they disagree.</div>
+      <div class="box b-sky"><div class="box-label">🎧 Mr. Johnson</div>Mr. Johnson is the guide. He has something short to say on each tab, and “Read the words instead” shows his words.</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">✍️</span><h2>Your Student’s Writing: Prove What Someone Is Like</h2><span class="tag">Writer’s Workshop</span></div>
+    <div class="essay"><span class="now">Day 1 · Be Kit</span><span class="now">Day 2 · Trait paragraph</span><span class="now">Day 3 · Revise</span><span class="now">Day 4 · Two hopes</span></div>
+    <p>On <strong>Day 1</strong>, your student writes as Kit, stuck on a hard bench at church. On <strong>Day 2</strong>, they choose a character, name one trait and prove it. On <strong>Day 3</strong>, that paragraph is already in the box, and they make the proof stronger. On <strong>Day 4</strong>, they decide which matters more to Kit, the Meadows or her new job.</p>
+    <p>Writing from an earlier lesson only shows up on the same computer and browser. If it’s missing, your student can open it in Canvas.</p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">💬</span><h2>Ask at Home</h2><span class="tag">Better than “How was school?”</span></div>
+    <ol class="ask">
+      <li><span class="q">Why did Kit’s dress make Uncle Matthew so angry?</span><span class="listen">Listen for: He thinks silk and feathers show off. His church cares about being plain.</span></li>
+      <li><span class="q">Why did Kit get angry at the minister’s prayer?</span><span class="listen">Listen for: He called Mercy weak. Kit knows how much Mercy does for everyone.</span></li>
+      <li><span class="q">What does it mean when William talks about building a house?</span><span class="listen">Listen for: He’s hoping to marry Kit. Judith has to explain it to her.</span></li>
+      <li><span class="q">What did Kit think of when she saw the Meadows?</span><span class="listen">Listen for: Fields of sugar cane, the ocean and home.</span></li>
+      <li><span class="q">Read me your trait paragraph. What’s your proof?</span><span class="listen">Listen for: Something only that person would do or say.</span></li>
+    </ol>
+  </section>
+
+  <div class="two">
+  <section class="card">
+    <div class="card-head"><span class="ico">📬</span><h2>What Gets Turned In</h2></div>
+      <ul class="check">
+        <li><strong>Each lesson:</strong> five typed answers, copied and pasted into Canvas</li>
+        <li><strong>Fluency:</strong> one recording</li>
+        <li><strong>Check-In:</strong> at the end of the week</li>
+      </ul>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🏡</span><h2>Try at Home</h2><span class="tag">5 minutes</span></div>
+      <ul class="check">
+        <li><strong>Find your place.</strong> Take a walk and pick a spot that makes you feel calm. Tell why.</li>
+        <li><strong>Find the uh.</strong> Say <em>banana</em> slowly. Which beats say uh?</li>
+        <li><strong>One word each.</strong> Name one trait for everyone in the family. Give proof!</li>
+      </ul>
+  </section>
+
+  </div>
+
+  <section class="card next">
+    <div class="card-head"><span class="ico">🔭</span><h2>Coming Up in Week 3</h2></div>
+    <p><strong>Chapters 9–13.</strong> Kit tries out a new way of teaching, and it doesn’t go well. She meets the woman who lives by the pond, and she starts to keep some secrets.</p>
+  </section>
+
+  <p class="foot"><a href="parent-guide-witch-unit.html" style="color:#1F6FA8;font-weight:700;">See the whole Witch of Blackbird Pond unit →</a><br><br>Optima Academy Online · 5th Grade ELA · Week 2 Family Guide<br>Questions? Reach out to your student’s teacher anytime.</p>
+</div>
+</body>
+</html>

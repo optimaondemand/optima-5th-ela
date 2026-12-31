@@ -88,13 +88,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read today's step.",
-    "Copy one paragraph from your adventure draft into the box.",
-    "List three spots to change: voice, dialogue, description."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Put one paragraph in the box, and list three spots to change.",
+    "Tap the three check lines."
    ],
-   "why": "Voice, dialogue and description are what make an adventure sound like nobody else's."
+   "why": "It’s easier to make a story stronger when you work on one small part."
   }
  ],
  "glossary": [
@@ -329,5 +331,156 @@
   "date": "1850s",
   "license": "Public domain (via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Charles_Christian_Nahl,_Bergbau_mit_dem_Langen_Tom.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex picks one drawer",
+   "doc": "My paragraph: Maya went to the kitchen. “I am sorry about the crackers,” she said. “I am very angry,” said the cook. Something was cooking. He gave her a pot.\n\n1. Voice: it’s bad\n2. Dialogue:\n3. Description:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I picked the part where Maya says she’s sorry to the cook. It was more fun in my head."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s how you know it’s the right one. What’s bad about it?",
+     "find": "it’s bad"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It doesn’t sound like Maya. She acts first. She wouldn’t just go to the kitchen.",
+     "find": "it’s bad",
+     "text": "“Maya went to the kitchen” could be anybody."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. You said which words. Now, listen to the cook. Would he say this?",
+     "find": "“I am very angry,”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "No! He’d be too angry to say it.",
+     "find": "2. Dialogue:",
+     "text": " The cook shouldn’t say that he’s angry. He should sound angry."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can’t wait to hear him. One more. What’s cooking?",
+     "find": "Something was cooking."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I don’t know. I should decide.",
+     "find": "3. Description:",
+     "text": " What’s on the stove? What does it smell like?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You didn’t fix a thing, and I can already see how much better it’ll be."
+    }
+   ],
+   "end": "Now it’s your turn. Choose one paragraph, and look closely.",
+   "ask": {
+    "who": "writer",
+    "q": "Which paragraph will you choose?",
+    "opts": [
+     {
+      "t": "The one where people talk",
+      "reply": "Good. Cover up the names. Can you tell who’s talking?"
+     },
+     {
+      "t": "The scariest part",
+      "reply": "Good. Is there a short sentence in there? Is there a sound?"
+     },
+     {
+      "t": "The one I like the least",
+      "reply": "Good choice. It has the most room to grow."
+     },
+     {
+      "t": "They’re all fine",
+      "reply": "Then pick the one that matters most. That’s where readers will be looking."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-29-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-29-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-29-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-29-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-29-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-29-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-29-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-29-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-29-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-29-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-29-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-29-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-29-1-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-29-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which note tells him what to work on?",
+    "opts": [
+     {
+      "t": "This part is boring.",
+      "ok": false,
+      "why": "Poor Leo! Which words? What should he do about it?"
+     },
+     {
+      "t": "The guard says “I am sad,” and a guard wouldn’t say that.",
+      "ok": true,
+      "why": "It points at the exact words, and it says why."
+     },
+     {
+      "t": "Great job!",
+      "ok": false,
+      "why": "That’s nice to hear, and it doesn’t tell him where to look. What could be stronger?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My revision plan",
+   "items": [
+    "I chose one paragraph.",
+    "I found three spots, and I named the exact words.",
+    "I said why each one needs work."
+   ],
+   "next": "Next time, you’ll fix the talking first.",
+   "min": 45
+  },
+  "carry": [
+   {
+    "lid": "26.4",
+    "title": "My finished scene"
+   },
+   {
+    "lid": "27.4",
+    "title": "My finished middle"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-29-1-ww-goal.mp3"
  }
 }

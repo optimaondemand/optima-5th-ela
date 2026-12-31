@@ -97,13 +97,15 @@
    "use": "You will use it in question 3."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Add one comic moment to your scene.",
-    "Put your whole scene in the box.",
-    "Copy your work and paste it into Canvas."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Add one funny moment, and finish your scene in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Voice, dialogue and reaction make a reader feel they are inside the scene."
+   "why": "Today, you finish your first scene and turn it in."
   }
  ],
  "glossary": [
@@ -232,5 +234,154 @@
   "date": "about 1850",
   "license": "Public domain (Beinecke Rare Book & Manuscript Library, Yale University, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:The_independent_gold_hunter_on_his_way_to_California.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex finds the funny part",
+   "doc": "“No, sir,” said Maya. Her teeth were knocking together. “But that’s still water.”\nDr. Fenn slipped on a banana and fell in the water and everybody laughed.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It needs something funny, so I put in a banana."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Bananas are good. Is this one part of the story?",
+     "find": "Dr. Fenn slipped on a banana"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Not really. I don’t know why there’d be a banana."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What’s already in that room that’s a little bit silly?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Well, she’s been hiding there for two days. She’s been eating all the crackers."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So what does Dr. Fenn see when he moves the flashlight?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Boxes. All these empty boxes.",
+     "find": "Dr. Fenn slipped on a banana and fell in the water and everybody laughed.",
+     "text": "Dr. Fenn moved the flashlight. Eleven empty cracker boxes floated by."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And he doesn’t laugh. He just says something.",
+     "text": "\n“We’ve been blaming the cook,” he said."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I laughed so hard! And now I like him, too. That’s a good way to end a scene."
+    }
+   ],
+   "end": "Now it’s your turn. Look for the funny thing that’s already there.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s already a little bit funny in your scene?",
+    "opts": [
+     {
+      "t": "Somebody’s too serious",
+      "reply": "Good. Let them stay serious. That’s how Praiseworthy does it."
+     },
+     {
+      "t": "Two things that don’t go together",
+      "reply": "Good. Put them right next to each other, and don’t explain it."
+     },
+     {
+      "t": "Something silly in a bad moment",
+      "reply": "Good. Keep the danger. It makes the funny part funnier."
+     },
+     {
+      "t": "Nothing’s funny",
+      "reply": "What does your hero have in a pocket right now? It could be the wrong thing."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-26-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-26-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-26-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-26-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-26-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-26-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-26-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-26-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-26-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-26-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-26-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-26-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-26-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-26-4-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-26-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one makes you smile?",
+    "opts": [
+     {
+      "t": "Then a clown came by, and it was really funny.",
+      "ok": false,
+      "why": "Where did the clown come from? What’s already there?"
+     },
+     {
+      "t": "Ha ha ha, laughed Leo.",
+      "ok": false,
+      "why": "He’s laughing, and I don’t know why. What did he see?"
+     },
+     {
+      "t": "“There’s a new bridge,” said the guard. “It’s right over there.”",
+      "ok": true,
+      "why": "He’s so calm about it. Poor Leo!"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished scene",
+   "items": [
+    "I added one funny moment that belongs in my story.",
+    "My notes are gone from the top.",
+    "I read the whole scene out loud."
+   ],
+   "next": "Next week, you’ll make things much harder for your hero.",
+   "min": 100
+  },
+  "carry": [
+   {
+    "lid": "26.3",
+    "title": "My scene: second draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-26-4-ww-goal.mp3"
  }
 }

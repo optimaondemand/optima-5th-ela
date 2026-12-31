@@ -1,0 +1,403 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Now Kit has a secret, and that makes me nervous for her. As you read, count how many people know about it. You’ll need that number later. First, fix a sentence with some talking in it, and read about a cabin."
+  },
+  "words": {
+   "text": "Listen for the bump. The baby laughed and claps. Did you hear it? Laughed is in the past, and claps is right now. The baby can’t be in both places. So pick one. The baby laughed and clapped. When you check your own writing, look at every action."
+  },
+  "reading": {
+   "text": "Read Chapter 10. Aunt Rachel is frightened, and she has some real reasons. Then somebody surprising shows up at Hannah’s door, and we find out who’s been bringing her presents. Save the Virtue Watch at the end of this tab for last."
+  },
+  "assignment": {
+   "text": "I hope you kept count of who knows the secret, because the third question asks. After that, you’ll write something of your own, and your job is to make me worry. Alex has a story about a broken lamp for you."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Once you know how a secret works in a story, you can use one in yours."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll write talking in your own scenes soon."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "The poem is about a tiny house, a lot like Hannah’s."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the root.",
+    "Tap the word that fits."
+   ],
+   "why": "The part in front tells you what kind of looking it is."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all four words."
+   ],
+   "why": "These words are about how people talk to each other."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rule.",
+    "Tap the action that doesn’t match.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You’ll use this in your own scene today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the three rules.",
+    "Tap the right spelling."
+   ],
+   "why": "The end of the base word tells you what to do."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 10.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 10 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re gathering evidence that trouble is coming."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your scene in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Now you get to do to a reader what Speare does to you."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "tension",
+   "meaning": "the feeling that something is about to go wrong"
+  }
+ ],
+ "virtue": {
+  "name": "courage",
+  "kind": "log",
+  "title": "The bravest moment",
+  "intro": "Here are three moments from Chapter 10. Tap the one that shows the most courage.",
+  "options": [
+   {
+    "t": "Aunt Rachel wants Kit to promise she won’t go back. Kit tells her honestly that she can’t."
+   },
+   {
+    "t": "Kit tells Judith exactly where she’s going, and invites her to come along."
+   },
+   {
+    "t": "Nat says he was only eight when he ran away, and that he cried in the meadow."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It shows courage because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "thatch",
+  "icon": "🏠",
+  "unit": [
+   "bundle",
+   "bundles"
+  ],
+  "allDone": "That’s all of today’s thatch.",
+  "aria": "A small house with a bare roof. Each right answer adds a bundle of thatch.",
+  "title": "Thatch the Roof",
+  "sub": "This week’s word game · 6 bundles today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "You’ve started at the bottom of the roof, the way real thatchers do. The rain runs off each row onto the one below it.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letter.",
+    "Tap the right spelling.",
+    "Tap Next bundle."
+   ],
+   "why": "You’re using the -ive rule with new words."
+  },
+  "ask": "Add -ive. Which spelling is right?",
+  "doneLine": "Half of the roof is dry when both days are done.",
+  "items": [
+   {
+    "show": "expense + ive",
+    "full": "expensive",
+    "opts": [
+     "expenseive",
+     "expensive",
+     "expencive"
+    ],
+    "a": 1,
+    "yes": "Drop the silent e. Then add -ive.",
+    "no": {
+     "0": "It still has its silent e.",
+     "2": "Look at the base word. Is there a c in it?"
+    }
+   },
+   {
+    "show": "select + ive",
+    "full": "selective",
+    "opts": [
+     "selective",
+     "sellective",
+     "selectve"
+    ],
+    "a": 0,
+    "yes": "Select ends in t. Just add -ive.",
+    "no": {
+     "1": "Count the l’s in select.",
+     "2": "The suffix has an i in it."
+    }
+   },
+   {
+    "show": "cooperate + ive",
+    "full": "cooperative",
+    "opts": [
+     "cooperateive",
+     "cooperitive",
+     "cooperative"
+    ],
+    "a": 2,
+    "yes": "Drop the silent e. Then add -ive.",
+    "no": {
+     "0": "Take the silent e off first.",
+     "1": "Look at the middle. Cooperate has an a there."
+    }
+   },
+   {
+    "show": "attract + ive",
+    "full": "attractive",
+    "opts": [
+     "atractive",
+     "attractive",
+     "attracktive"
+    ],
+    "a": 1,
+    "yes": "Attract ends in t. Just add -ive.",
+    "no": {
+     "0": "Look at the base word. How many t’s are at the start?",
+     "2": "There’s no k in attract."
+    }
+   },
+   {
+    "show": "adopt + ive",
+    "full": "adoptive",
+    "opts": [
+     "adoptive",
+     "adoptative",
+     "adoptiv"
+    ],
+    "a": 0,
+    "yes": "Adopt ends in t. Just add -ive.",
+    "no": {
+     "1": "That one grew an extra syllable.",
+     "2": "It needs one more letter at the end."
+    }
+   },
+   {
+    "show": "decorate + ive",
+    "full": "decorative",
+    "opts": [
+     "decorateive",
+     "decoritive",
+     "decorative"
+    ],
+    "a": 2,
+    "yes": "Drop the silent e. Then add -ive.",
+    "no": {
+     "0": "Take the silent e off first.",
+     "1": "Look at the middle. Decorate has an a there."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/maes-old-woman-spinning.jpg",
+  "title": "Old Woman Spinning",
+  "alt": "A dark painting of an old woman in a black hood sitting at a wooden spinning wheel, beside a table with a red cloth.",
+  "look": "Nicolaes Maes painted this in the Netherlands in the 1650s. Hannah spins, too. People in town bring her their flax, and she turns it into thread. Her eyes are getting weak, so she tells if it’s smooth by feeling it with her fingers.",
+  "lookBtn": "Tap to learn about her wheel",
+  "creator": "Nicolaes Maes",
+  "date": "about 1650–1660",
+  "license": "CC0 (Rijksmuseum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:De_spinster,_SK-A-246.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex breaks a lamp",
+   "doc": "I broke the lamp. Then my mom came home and she was mad.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is a true story. I was playing ball in the house. I want it to be tense, but it isn’t."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You told me the ending in the first line. What happened between the lamp and your mom?",
+     "find": "Then my mom came home"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I heard the garage door. That was the worst sound ever.",
+     "find": "Then my mom came home and she was mad.",
+     "text": "The garage door started to rumble."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "My stomach just dropped. What did you do?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I pushed the pieces under the couch. One piece wouldn’t fit.",
+     "find": "started to rumble.",
+     "text": " I pushed the pieces under the couch, but one wouldn’t fit."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And then I heard her keys.",
+     "find": "one wouldn’t fit.",
+     "text": " Then I heard her keys."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Stop right there. Don’t tell me what happens. I want to know so badly, and that’s tension.",
+     "find": "Then I heard her keys."
+    }
+   ],
+   "end": "Now it’s your turn. Make something get closer, and don’t let us see it too soon.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your scene be about?",
+    "opts": [
+     {
+      "t": "Hiding something",
+      "reply": "Good. Who might find it? Have them walk toward it."
+     },
+     {
+      "t": "Being somewhere I shouldn’t",
+      "reply": "Kit knows about that. What sound would scare you there?"
+     },
+     {
+      "t": "Waiting for bad news",
+      "reply": "Slow it way down. What do you look at while you wait?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Think of a time your heart beat fast. Start ten seconds before that."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-3-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-3-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-3-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-3-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-3-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-3-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-3-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-3-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-3-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-3-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-3-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-3-2-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-3-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Goldilocks is asleep in the bears’ house. Which sentence makes you worry the most?",
+    "opts": [
+     {
+      "t": "Goldilocks was having a nice nap.",
+      "ok": false,
+      "why": "That’s a calm moment. What could change it?"
+     },
+     {
+      "t": "The bears came home and found her and she ran away.",
+      "ok": false,
+      "why": "It tells everything at once. There’s no time to worry."
+     },
+     {
+      "t": "Downstairs, a door creaked open.",
+      "ok": true,
+      "why": "You know who it is, and she doesn’t."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A tense scene",
+   "items": [
+    "Something gets closer, step by step.",
+    "I used a sound or a small detail.",
+    "I stopped before the end."
+   ],
+   "next": "Next time, you’ll slow your scene down and make it even tenser.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "3.1",
+    "title": "Was Kit right?"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-3-2-ww-goal.mp3"
+ }
+}

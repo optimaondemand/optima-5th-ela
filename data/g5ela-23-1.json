@@ -83,12 +83,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Look back at your writing from weeks 18 to 22.",
-    "Choose your strongest piece.",
-    "In the box, plan what to keep, what to cut, and how to begin and end."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fill in your plan in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Publishing means choosing your best work and making it ready for a reader.",
-   "use": "Tomorrow you will draft it."
+   "why": "Publishing means choosing your best work and getting it ready for other people to read."
   },
   {
    "match": "Virtue Watch",
@@ -219,5 +220,183 @@
     "why": "He wants to get even. Getting even is not the same as making things right."
    }
   ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex picks one",
+   "doc": "I’ll publish: all of them\nI’ll keep:\nI’ll cut:\nMy opening:\nMy closing:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I like them all. Can’t I just do all of them?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You could, but nobody would finish it. Which one do people ask you about?",
+     "find": "all of them"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Biscuit! My sister asks me every day what happened with the truck.",
+     "find": "all of them",
+     "text": "the story about Biscuit"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I’ve been wondering, too. What do you have to keep?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The thunder and the paw print.",
+     "find": "I’ll keep:",
+     "text": " the thunder and the paw print"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I’ll cut the first sentence. The gate can start it.",
+     "find": "I’ll cut:",
+     "text": " anything that happens before the gate"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So where does it start?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The squeak. You don’t know why it’s open.",
+     "find": "My opening:",
+     "text": " the gate, squeaking"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And this time, will you tell us how it ends?",
+     "find": "My closing:"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Yes. I know exactly who was in that truck.",
+     "find": "My closing:",
+     "text": " what was in the truck"
+    }
+   ],
+   "end": "Now it’s your turn. Read your pieces, and see which one you can’t stop looking at.",
+   "ask": {
+    "who": "writer",
+    "q": "Which piece keeps pulling you back?",
+    "opts": [
+     {
+      "t": "One of my stories",
+      "reply": "Good. What does it still need? A beginning, an ending, or something in the middle?"
+     },
+     {
+      "t": "My theme paragraph or my analysis",
+      "reply": "Good. Is there more proof in the newest chapters?"
+     },
+     {
+      "t": "Two of them",
+      "reply": "Good. You can put them together. What do they have in common?"
+     },
+     {
+      "t": "None of them",
+      "reply": "Which one would you be sad to lose? It’s that one."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-23-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-23-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-23-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-23-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-23-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-23-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which plan would you want?",
+    "opts": [
+     {
+      "t": "Start with the spilled paint. Cut the bus ride. End when Dad laughs.",
+      "ok": true,
+      "why": "You know where you’ll begin, what you’ll skip, and where you’re going."
+     },
+     {
+      "t": "Make it really good.",
+      "ok": false,
+      "why": "I hope so! What will you do first?"
+     },
+     {
+      "t": "Fix the spelling.",
+      "ok": false,
+      "why": "That comes last. What will you keep, and what will you cut?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My publishing plan",
+   "items": [
+    "I read all my pieces before I chose.",
+    "I know what I’ll keep and what I’ll cut.",
+    "I know how it will open and close."
+   ],
+   "next": "Next time, you’ll write it.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "18.4",
+    "title": "My finished moment"
+   },
+   {
+    "lid": "19.4",
+    "title": "My finished scene"
+   },
+   {
+    "lid": "20.4",
+    "title": "My finished theme paragraph"
+   },
+   {
+    "lid": "21.4",
+    "title": "My story, with stronger pictures"
+   },
+   {
+    "lid": "22.4",
+    "title": "My finished analysis"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-23-1-ww-goal.mp3"
  }
 }

@@ -1,0 +1,397 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Have you ever waited all day for news? You can’t eat, and you can’t sit still. That’s all of Boston in this chapter. Johnny keeps looking for clues, and he’s good at it now. Fix the sentence first. It has some sneaky words in it."
+  },
+  "words": {
+   "text": "I was tired. I stayed up. I was hungry. I ate. That sounds like a robot. Try it this way. Although I was tired, I stayed up. Because I was hungry, I ate. Two connecting words turned a robot into a person. Read your own sentences and listen for the robot."
+  },
+  "reading": {
+   "text": "Read Chapter 11. It’s a long day, and there’s a funny part with a feather bed right in the middle of it. Listen for a tune called Yankee Doodle. The British are making fun of the farmers with it. Remember that for next time."
+  },
+  "assignment": {
+   "text": "The first question is about proof, and you’ve gotten good at that. Then it’s back to your essay. Today you’ll be fair to the other side. It might feel like you’re helping them win. You aren’t. You’re showing that you’ve thought it through."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "When nobody knows the truth, you have to look at the evidence."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Three words in here sound just like other words."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the sentence.",
+    "Type the missing word.",
+    "Tap Check My Work."
+   ],
+   "why": "You know these words well enough to use them now."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words tell how people feel when a war begins."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the list of words.",
+    "Tap the best way to join them.",
+    "Write two of your own in your journal."
+   ],
+   "why": "You’ll check for these in your essay today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the rule.",
+    "Look at the three new ones.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Every one of these is a real word, so you have to look closely."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 11.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 11 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at Chapter 4."
+   ],
+   "why": "Looking back shows you how much someone has changed."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A reader trusts a writer who’s fair."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "rumors",
+   "meaning": "stories people pass along without knowing if they’re true"
+  }
+ ],
+ "virtue": {
+  "name": "sacrifice",
+  "kind": "meter",
+  "title": "How much of a sacrifice?",
+  "intro": "",
+  "moment": "The Lytes are leaving for London. Isannah wants to go with them and wear silk. Cilla asks her one time to stay. Then she stops asking. She lets her little sister choose, and she goes upstairs to help her pack.",
+  "ask": "How much of a sacrifice does Cilla make here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as she can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I’d go nearly to the top. She raised that little girl. She carried her, fed her and did her hair. She could have screamed, or she could have made her feel guilty. She folds her dresses instead. The book says that Cilla lost her a long time ago. I think it still hurts."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ride",
+  "icon": "🐎",
+  "unit": [
+   "house",
+   "houses"
+  ],
+  "allDone": "That’s all of today’s houses.",
+  "aria": "A dark countryside at night with rows of farmhouses along a road and a rider on a horse. Each right answer lights the windows of one house.",
+  "title": "Wake Up the Road",
+  "sub": "This week’s word game · 6 houses today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "You’re past the halfway point, and the lights are on behind you. Keep riding.",
+  "how": {
+   "do": [
+    "Read the whole sentence.",
+    "Think about what the missing word means.",
+    "Tap the right word.",
+    "Tap Next house."
+   ],
+   "why": "You’re choosing between words that sound the same."
+  },
+  "ask": "Which word fits?",
+  "doneLine": "There are only six dark houses left.",
+  "items": [
+   {
+    "show": "We had cake for _.",
+    "full": "We had cake for dessert.",
+    "opts": [
+     "desert",
+     "dessert"
+    ],
+    "a": 1,
+    "yes": "Dessert has two s’s, because you always want two helpings.",
+    "no": {
+     "0": "A desert is dry and sandy. Would you like cake or sand?"
+    }
+   },
+   {
+    "show": "I was so _.",
+    "full": "I was so bored.",
+    "opts": [
+     "bored",
+     "board"
+    ],
+    "a": 0,
+    "yes": "Bored means that you had nothing fun to do. A board is a piece of wood.",
+    "no": {
+     "1": "Are you a piece of wood?"
+    }
+   },
+   {
+    "show": "_ at the door?",
+    "full": "Who’s at the door?",
+    "opts": [
+     "Whose",
+     "Who’s"
+    ],
+    "a": 1,
+    "yes": "Who’s is short for who is.",
+    "no": {
+     "0": "Say it the long way. Who is at the door? Does that work?"
+    }
+   },
+   {
+    "show": "The _ landed.",
+    "full": "The plane landed.",
+    "opts": [
+     "plane",
+     "plain"
+    ],
+    "a": 0,
+    "yes": "A plane flies. Plain means simple, or it’s a flat place.",
+    "no": {
+     "1": "Does it have wings, or is it simple?"
+    }
+   },
+   {
+    "show": "_ are you going?",
+    "full": "Where are you going?",
+    "opts": [
+     "Wear",
+     "Where"
+    ],
+    "a": 1,
+    "yes": "Where asks about a place. It has here in it.",
+    "no": {
+     "0": "Is it about clothes, or is it about a place?"
+    }
+   },
+   {
+    "show": "Please _ your name.",
+    "full": "Please write your name.",
+    "opts": [
+     "write",
+     "right"
+    ],
+    "a": 0,
+    "yes": "You write with a pencil. Right means correct, or it’s the other side from left.",
+    "no": {
+     "1": "Which one do you do with a pencil?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/willard-yankee-doodle.jpg",
+  "title": "Yankee Doodle 1776",
+  "alt": "A print of an old man and a boy playing drums and a man with a bandaged head playing a fife. They march through smoke with a flag behind them.",
+  "look": "Archibald Willard made this picture in 1876, for America’s 100th birthday. “Yankee Doodle” started out as a joke that British soldiers told about the farmers. The farmers took the song and made it their own. How old is each person here? How are they hurt? Why do you think they’re still playing?",
+  "lookBtn": "Tap to learn about this song",
+  "creator": "Archibald M. Willard",
+  "date": "1876",
+  "license": "Public domain (Library of Congress, via Wikimedia Commons); brightened",
+  "url": "https://commons.wikimedia.org/wiki/File:Yankee_doodle_1776_-_A.M._Willard._LCCN2004673466.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex is fair to the other side",
+   "doc": "However, he keeps his promise. He does it because he gave his word to Johnny’s mother. This shows that he keeps his word even when its hard. Mr. Lapham is always good to Johnny.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I think it’s pretty good! What else is there?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Do you remember the moment that didn’t fit your claim?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "He wasn’t watching the boys. And he didn’t go to court to help Johnny."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "So is this sentence fair?",
+     "find": "Mr. Lapham is always good to Johnny."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No. Always is too big. I’ll say what he did wrong.",
+     "find": "Mr. Lapham is always good to Johnny.",
+     "text": "It’s true that Mr. Lapham makes mistakes. He doesn’t help Johnny at the trial."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "But then I have to answer it.",
+     "find": "at the trial.",
+     "text": " But by then he’s old and tired, and he has already taught Johnny what matters."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s brave. Now find a word that sounds right and looks wrong.",
+     "find": "even when its hard."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Its. It is hard. It needs an apostrophe!",
+     "find": "even when its hard.",
+     "text": "even when it’s hard."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You fixed something big and something small. That’s a good day’s work.",
+     "find": "It’s true that"
+    }
+   ],
+   "end": "Now it’s your turn. Your essay is waiting in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you work on first?",
+    "opts": [
+     {
+      "t": "The other side",
+      "reply": "Good. Start with It’s true that. Then answer it with but."
+     },
+     {
+      "t": "Words that sound the same",
+      "reply": "Good. Check every their, there, its, it’s, your, to and too."
+     },
+     {
+      "t": "My sentences",
+      "reply": "Good. If three in a row start with Johnny, change one of them."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read only the first sentence of each paragraph. Do they make sense in a row? If they do, look at the other side next."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-8-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-8-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-8-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-8-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-8-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-8-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-8-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-8-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-8-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-8-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-8-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-8-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-8-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-8-3-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-8-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The claim is that summer is the best season. Which one is fair to the other side?",
+    "opts": [
+     {
+      "t": "It’s true that summer is hot, but that’s why we have pools.",
+      "ok": true,
+      "why": "It admits a problem, and then it answers it."
+     },
+     {
+      "t": "Anyone who likes winter is wrong.",
+      "ok": false,
+      "why": "That doesn’t answer anything. What do people like about winter?"
+     },
+     {
+      "t": "Summer has no problems at all.",
+      "ok": false,
+      "why": "What about mosquitoes? Your reader will think of one, so you should, too."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My whole essay, revised",
+   "items": [
+    "I named the best point on the other side, and I answered it.",
+    "I checked their, there, they’re, its, it’s, to and too.",
+    "I made my changes right in the box."
+   ],
+   "next": "Next time, you’ll write the ending, and you’ll be done.",
+   "min": 130
+  },
+  "carry": [
+   {
+    "lid": "8.2",
+    "title": "My whole essay, first draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-8-3-ww-goal.mp3"
+ }
+}

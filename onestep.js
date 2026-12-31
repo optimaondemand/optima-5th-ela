@@ -306,6 +306,8 @@
     document.querySelectorAll('.tab-panel .callout').forEach(function (c) {
       if (!/Try these first|Think it through|Work through these|answer these/i.test(c.textContent)) return;
       var lis = c.querySelectorAll('li'); for (var i = 1; i < lis.length; i++) lis[i].classList.add('os-off');
+      /* only one question shows, so it gets no number (reviewer, Dec 25 2026) */
+      if (lis[0]) { lis[0].style.listStyle = 'none'; lis[0].parentNode.style.marginLeft = '0'; lis[0].parentNode.style.paddingLeft = '0'; }
     });
   }
   function boot() {

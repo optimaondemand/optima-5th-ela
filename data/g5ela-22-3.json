@@ -103,13 +103,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Read your draft from Day 2.",
-    "Check every he, she and they.",
-    "Improve one transition and cut extra words.",
-    "Show one sentence before and after."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fix your paragraph right in the box, and show one change at the bottom.",
+    "Tap the three check lines."
    ],
-   "why": "Revising means making the paragraph clearer, not starting over.",
-   "use": "Next lesson you will write the final version."
+   "why": "You know what you meant. This is how you make sure that everyone else does, too."
   },
   {
    "match": "Virtue Watch",
@@ -263,8 +263,163 @@
   "intro": "Think about one moment from Chapter 22.",
   "moment": "Naomi lies in a secret space at the bottom of a trunk, under a blanket in the dark. The air is stuffy, and she can hear the wagon rattle, but she stays still and waits.",
   "ask": "How much perseverance did Naomi show? Slide to show.",
+  "scale": ["None", "A little", "Some", "A lot", "A great deal"],
   "line": "Tell why in one sentence.",
   "placeholder": "She showed this much because…",
-  "take": "Mason's take: a lot. She was scared, and she stayed. Sometimes perseverance means holding still and waiting."
+  "take": "Mr. Johnson's take: a lot. She was scared, and she stayed. Sometimes perseverance means holding still and waiting."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex asks who “he” is",
+   "doc": "Andersen shows that people will pretend when they’re afraid of looking foolish. The old minister can’t see any cloth. He says that it’s beautiful. He’s afraid that everyone will think he’s a fool. However, a little child says that the emperor isn’t wearing anything. Because the child isn’t worried about looking foolish, he can say what’s true. In the end, everybody saw the same exact thing, but only one person said it.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read it to my mom. She asked me two questions. That’s not bad."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s great. What was the first one?"
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "She thought this was the emperor.",
+     "find": "he can say what’s true"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "The emperor was the last man you named. How could you make it clear?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll just say the child again.",
+     "find": "Because the child isn’t worried about looking foolish, he can say what’s true.",
+     "text": "Because he isn’t worried about looking foolish, the child can say what’s true."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That works. Now, do these two belong together?",
+     "find": "The old minister can’t see any cloth. He says that it’s beautiful."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I can put in a transition, too.",
+     "find": "The old minister can’t see any cloth. He says that it’s beautiful.",
+     "text": "For example, the old minister can’t see any cloth, but he says that it’s beautiful."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Now look for a word that isn’t doing any work.",
+     "find": "the same exact thing"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Same and exact mean the same thing.",
+     "find": "the same exact thing",
+     "text": "the same thing"
+    }
+   ],
+   "end": "Now it’s your turn. Look for one kind of problem at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you think you’ll find?",
+    "opts": [
+     {
+      "t": "A mixed-up he, she or they",
+      "reply": "Good. Point to it, and then point to the person. If your finger has two choices, use the name."
+     },
+     {
+      "t": "A jump between two sentences",
+      "reply": "Good. Read just those two out loud. What word do you want to say in between?"
+     },
+     {
+      "t": "Extra words",
+      "reply": "Good. Cross one out, and read it again. If nothing’s missing, leave it out."
+     },
+     {
+      "t": "It’s perfect",
+      "reply": "Then read it to someone who hasn’t read the book, and count their questions."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-22-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-22-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-22-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-22-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-22-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-22-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells us who won?",
+    "opts": [
+     {
+      "t": "Ana told Rosa that she won.",
+      "ok": false,
+      "why": "Which one of them won? You can’t tell."
+     },
+     {
+      "t": "Ana won, and she ran to tell Rosa.",
+      "ok": true,
+      "why": "There’s only one she, and we know who it is."
+     },
+     {
+      "t": "She told her that she won.",
+      "ok": false,
+      "why": "Now there are two mystery girls. Who are they?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My analysis: second draft",
+   "items": [
+    "Every he, she, it and they is clear.",
+    "I fixed one transition and cut some extra words.",
+    "I showed my best change, before and after."
+   ],
+   "next": "Next time, you’ll finish it.",
+   "min": 70
+  },
+  "carry": [
+   {
+    "lid": "22.2",
+    "title": "My analysis: first draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-22-3-ww-goal.mp3"
  }
 }

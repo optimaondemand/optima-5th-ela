@@ -21,6 +21,24 @@ def F(*c): return ['ELA.K12.' + x if x.startswith('EE') else 'ELA.5.' + x for x 
 
 #            WGRD + reading blocks        thinking / response blocks         writing blocks
 WEEKS = {
+  1: dict(read=F('R.1.1'),          think=F('R.1.1'),                    write=F('C.1.2')),   # Semester 1 refresh (Dec 26 2026)
+  2: dict(read=F('R.1.3'),          think=F('R.1.3'),                    write=F('C.1.2')),
+  3: dict(read=F('R.1.1'),          think=F('R.1.1', 'EE.1.1'),          write=F('C.1.2', 'C.1.3')),
+  4: dict(read=F('R.1.3'),          think=F('R.1.3', 'EE.1.1'),          write=F('C.1.4', 'C.1.5')),
+  5: dict(read=F('R.1.2'),          think=F('R.1.2', 'R.3.2', 'EE.1.1'), write=F('C.1.4')),   # weeks 5-8: Dec 28 2026
+  6: dict(read=F('R.1.1'),          think=F('R.1.1', 'EE.1.1'),          write=F('C.1.3')),
+  7: dict(read=F('R.1.3'),          think=F('R.1.3', 'EE.1.1'),          write=F('C.1.3')),
+  8: dict(read=F('R.2.4'),          think=F('R.2.4', 'EE.1.1'),          write=F('C.1.3', 'C.1.5')),
+  9: dict(read=F('R.2.3'),          think=F('R.2.3'),                    write=F('C.1.4', 'C.4.1')),   # weeks 9-11: Dec 29 2026
+ 10: dict(read=F('R.2.1'),          think=F('R.2.1'),                    write=F('C.1.4', 'C.4.1')),
+ 11: dict(read=F('R.2.2'),          think=F('R.2.2', 'R.1.2', 'EE.1.1'), write=F('C.1.4', 'C.4.1')),
+ 12: dict(read=F('V.1.1', 'V.1.3'), think=F('V.1.1', 'V.1.3'),         write=F('C.1.4', 'C.1.5')),   # weeks 12-14: Dec 29 2026. The reading skill is technical vocabulary; the bar's R.1.4 is for the poems
+ 13: dict(read=F('R.2.3'),          think=F('R.2.3', 'EE.3.1'),          write=F('C.1.5', 'C.5.2')),
+ 14: dict(read=F('R.3.2'),          think=F('R.3.2', 'EE.3.1'),          write=F('C.1.4', 'C.1.5', 'C.4.1', 'EE.5.1'),
+          day4=dict(write=F('C.2.1', 'C.5.1', 'EE.5.1'))),   # Day 4 is the talk
+ 15: dict(read=F('C.1.2'),          think=F('C.1.2', 'EE.5.1'),          write=F('C.1.2', 'C.1.5', 'EE.5.1')),   # weeks 15-17: Dec 29 2026. Writer's Bridge: reading as a writer; EE.5.1 is the rules of a form
+ 16: dict(read=F('R.2.1', 'R.2.2', 'R.2.3'), think=F('R.2.1', 'R.2.2', 'R.2.3', 'EE.1.1'), write=F('C.1.4', 'C.4.1', 'EE.1.1'),
+          day4=dict(read=F('R.3.3'), think=F('R.3.3', 'EE.1.1'))),   # Day 4 compares a primary and a secondary source
  17: dict(read=F('C.1.2'),          think=F('C.1.2'),                    write=F('C.1.2', 'C.1.5')),   # Writer's Bridge: mentor-text story week, no novel
  18: dict(read=F('R.1.3'),          think=F('R.1.3'),                    write=F('C.1.2')),
  19: dict(read=F('R.1.3'),          think=F('R.1.3', 'EE.1.1'),          write=F('C.1.2')),
@@ -36,9 +54,9 @@ WEEKS = {
  29: dict(read=F('R.1.3'),          think=F('R.1.3', 'R.3.1'),           write=F('C.1.2', 'C.1.5', 'EE.6.1')),
  30: dict(read=F('R.1.2'),          think=F('R.1.2', 'R.3.2'),           write=F('C.1.2', 'C.1.5')),
  31: dict(read=F('R.3.3', 'R.2.4'), think=F('R.3.3', 'R.2.4', 'EE.1.1'), write=F('C.1.3', 'C.1.5')),
- 32: dict(read=F('EE.1.1'),         think=F('EE.1.1', 'C.1.5'),          write=F('C.1.5')),   # bar has no R code; synthesis = cite evidence across texts
+ 32: dict(read=F('EE.1.1'),         think=F('EE.1.1', 'C.1.5'),          write=F('C.1.5'), day4=dict(write=F('C.1.5', 'C.2.1', 'C.5.1'))),   # bar has no R code; synthesis = cite evidence across texts
 }
-CHECKIN_Q = {(19, 5): F('V.1.3'), (20, 5): F('V.1.3'), (21, 5): F('V.1.3'), (22, 5): F('V.1.3'), (23, 5): F('V.1.3'), (24, 5): F('V.1.3'), (25, 5): F('V.1.3'), (26, 5): F('V.1.3'), (27, 5): F('V.1.3'), (27, 13): F('R.1.4'), (28, 6): F('V.1.3'), (28, 13): F('R.1.4'), (29, 6): F('V.1.3'), (29, 13): F('R.1.4'), (30, 6): F('V.1.3'), (30, 13): F('R.1.4'), (31, 12): F('R.1.4'), (32, 10): F('EE.1.1'), (32, 11): F('EE.1.1'), (32, 12): F('EE.1.1'), (32, 13): F('R.1.4')}   # Q5 is a context-clue item each week
+CHECKIN_Q = {(1, 5): F('V.1.3'), (2, 5): F('V.1.3'), (3, 5): F('V.1.3'), (4, 5): F('V.1.3'), (5, 5): F('V.1.3'), (6, 5): F('V.1.3'), (7, 5): F('V.1.3'), (8, 5): F('V.1.3'), (9, 5): F('V.1.3'), (10, 5): F('V.1.3'), (11, 5): F('V.1.3'), (15, 5): F('V.1.3'), (16, 5): F('V.1.2'), (17, 5): F('V.1.2'), (12, 5): F('V.1.3'), (13, 5): F('V.1.3'), (14, 5): F('V.1.2'), (19, 5): F('V.1.3'), (20, 5): F('V.1.3'), (21, 5): F('V.1.3'), (22, 5): F('V.1.3'), (23, 5): F('V.1.3'), (24, 5): F('V.1.3'), (25, 5): F('V.1.3'), (26, 5): F('V.1.3'), (27, 5): F('V.1.3'), (27, 13): F('R.1.4'), (28, 6): F('V.1.3'), (28, 13): F('R.1.4'), (29, 6): F('V.1.3'), (29, 13): F('R.1.4'), (30, 6): F('V.1.3'), (30, 13): F('R.1.4'), (31, 12): F('R.1.4'), (32, 10): F('EE.1.1'), (32, 11): F('EE.1.1'), (32, 12): F('EE.1.1'), (32, 13): F('R.1.4')}   # Q5 is a context-clue item each week
 
 def rule(t, tab, W, bar):
     t = t.lower()
@@ -92,15 +110,16 @@ def expand(fl):
     return out
 
 STRIP = [(re.compile(r' data-std="[^"]*" data-std-id="[^"]*"'), ''),
-         (re.compile(r'<script type="application/json" id="oao-standards">.*?</script>\n', re.S), '')]
+         (re.compile(r'<script type="application/json" id="oao-standards">.*?</script>\r?\n', re.S), '')]
 
 def tag_page(path, lid, week, W):
+    if lid.endswith('.4') and 'day4' in W: W = dict(W, **W['day4'])
     s = open(path, encoding='utf8', newline='').read()
     for rx, rep in STRIP: s = rx.sub(rep, s)
     bm = re.search(r'class="standards-codes">(.*?)</div>', s, re.S)
     bar = set(re.findall(r'ELA\.[\w]+\.[A-Z]+\.\d\.\d', bm.group(1))) if bm else set()
     tabs = [(m.start(), m.group(1)) for m in re.finditer(r'<div class="tab-panel[^"]*" id="tab-(\w+)"', s)]
-    is_checkin, is_fluency = 'checkin' in path, bool(re.search(r'lesson-\d+-fluency\.html$', path))   # 32.2 is lesson-32-2-fluency-draft
+    is_checkin, is_fluency = 'checkin' in path or 'check-in' in path, bool(re.search(r'lesson-\d+-fluency\.html$', path))   # 32.2 is lesson-32-2-fluency-draft
     pat = (re.compile(r'<div class="section-icon (\w+)">|<div class="question"') if is_checkin else
            re.compile(r'<div class="activity(?: bl-[\w-]+)?"|<div class="(intro-card) theme-question"'))
     blocks, out, pos, n, section, qn, untagged = [], [], 0, 0, None, 0, []
@@ -158,13 +177,13 @@ def tag_page(path, lid, week, W):
 
 for week in [int(a) for a in sys.argv[1:]]:
     W = WEEKS[week]
-    pages = [p for p in sorted(glob.glob(f'lesson-{week}-[1-4]-*.html')) if p.endswith('.html')] + [f'lesson-{week}-fluency.html', f'lesson-{week}-checkin.html']
+    pages = [p for p in sorted(glob.glob(f'lesson-{week}-[1-4]-*.html')) if p.endswith('.html')] + [f'lesson-{week}-fluency.html', f'lesson-{week}-checkin.html', f'lesson-{week}-check-in.html']
     manifest = dict(week=week, grade=5, status='DRAFT - for review', pages=[])
     weekfl = set(); barall = set()
     for p in pages:
         if not os.path.exists(p): continue
         m = re.match(r'lesson-(\d+-\w+)', p)
-        lid = m.group(1).replace('-', '.') if m else f'{week}.checkin'
+        lid = m.group(1).replace('-', '.') if m and 'check-in' not in p else f'{week}.checkin'
         pg, un = tag_page(p, lid, week, W)
         manifest['pages'].append(pg)
         weekfl |= set(pg['lesson_tags']['FL']); barall |= set(pg['standards_bar'])

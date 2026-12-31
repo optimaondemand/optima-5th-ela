@@ -2241,12 +2241,13 @@ body {
   {
    "match": "Workshop",
    "do": [
-    "Read your draft from Day 2.",
-    "Check it against the list, one pass at a time.",
-    "Star your three best sentences and rewrite one."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check your piece four times, and star your three best sentences in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Revising means making the piece clearer, not starting over.",
-   "use": "Next lesson you will write the final version."
+   "why": "It’s easier to find mistakes when you only look for one kind."
   },
   {
    "match": "Virtue Watch",
@@ -2383,9 +2384,165 @@ body {
   "intro": "Think about one moment from Chapter 26.",
   "moment": "Leader demands Ruth's little girl. Ruth does not argue. She carries Nita's body, wrapped in a blanket, lays it by the fire, and says, “Here is my daughter.”",
   "ask": "How much justice did Ruth show? Slide to show.",
+  "scale": ["None", "A little", "Some", "A lot", "A great deal"],
   "line": "Tell why in one sentence.",
   "placeholder": "She showed this much because…",
-  "take": "Mason's take: a lot. She told the truth calmly, and the soldiers had to see what had happened."
+  "take": "Mr. Johnson's take: a lot. She told the truth calmly, and the soldiers had to see what had happened."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex only does socks",
+   "doc": "It pointed at the road, and I heard a truck. The truck stopped right beside me. The window came down. Biscuit was in the front seat with a towel on his head.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "First I looked at my verbs. Stopped is kind of plain."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What kind of truck was it? How would it stop in all that water?",
+     "find": "The truck stopped right beside me."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It would splash!",
+     "find": "The truck stopped right beside me.",
+     "text": "It splashed to a stop right beside me."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s a much better verb. Now go back to the top, and look at your sentences."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "These two are short, and they go together. I can use when.",
+     "find": "The window came down. Biscuit was in the front seat with a towel on his head.",
+     "text": "When the window came down, there was Biscuit in the front seat, with a towel on his head."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You combined them, and you got a transition, too. Now pronouns. What’s this one?",
+     "find": "It pointed at the road"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The paw print. I’ll say so.",
+     "find": "It pointed at the road",
+     "text": "The print pointed at the road"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Which sentence is your favorite?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The one with the towel. I’m giving it a star.",
+     "find": "When the window came down",
+     "text": "* When the window came down"
+    }
+   ],
+   "end": "Now it’s your turn. Do one thing at a time, from the top.",
+   "ask": {
+    "who": "writer",
+    "q": "Which check will you do first?",
+    "opts": [
+     {
+      "t": "Strong verbs",
+      "reply": "Good. Look for was, went, got and said. Change the ones that matter most."
+     },
+     {
+      "t": "Sentences that sound alike",
+      "reply": "Good. Find two short ones that belong together, and join them."
+     },
+     {
+      "t": "Clear pronouns",
+      "reply": "Good. Stop at every he, she, it and they, and ask who."
+     },
+     {
+      "t": "Transitions",
+      "reply": "Good. Look at the first word of each sentence. Could one of them tell us when or why?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-23-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-23-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-23-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-23-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-23-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-23-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one works best?",
+    "opts": [
+     {
+      "t": "The lights went out my brother screamed.",
+      "ok": false,
+      "why": "They’re stuck together. What word could go between them?"
+     },
+     {
+      "t": "The lights, my brother, out, screamed.",
+      "ok": false,
+      "why": "The pieces got mixed up. What happened first?"
+     },
+     {
+      "t": "When the lights went out, my brother screamed.",
+      "ok": true,
+      "why": "When tells us how the two things go together, and there’s a comma where they meet."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My best piece: second draft",
+   "items": [
+    "I read it four times, for one thing each time.",
+    "I put a star by my three best sentences.",
+    "I rewrote one sentence."
+   ],
+   "next": "Next time, you’ll publish it.",
+   "min": 90
+  },
+  "carry": [
+   {
+    "lid": "23.2",
+    "title": "My best piece: first draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-23-3-ww-goal.mp3"
  }
 }</script>
 </head>
@@ -2991,15 +3148,13 @@ body {
     <div class="rwm-header">&#128214; Read Like a Writer &mdash; Read &bull; Notice &bull; Try</div>
     <div class="rwm-sentence">&ldquo;Instead, she carried Nita&rsquo;s body, wrapped in the blanket, and laid it by the fire.&rdquo;</div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
-      <div class="rwm-step-text">Leader has demanded that the family produce the girl who escaped. Instead of arguing, Nita&rsquo;s mother does this. What does the sentence tell you about her, without telling you anything about how she felt?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" placeholder="This sentence makes me..." oninput="autoSave(this,'dot-rwm-reader');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">Leader has demanded that the family produce the girl who escaped. Instead of arguing, Nita&rsquo;s mother does this. What does the sentence tell you about her, without telling you anything about how she felt?</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
-      <div class="rwm-step-text">The word <em>Instead</em> does the summarizing &mdash; it stands in for a whole argument Tingle never writes out. Then two verbs, <em>carried</em> and <em>laid</em>, with the blanket folded in between as a phrase rather than a sentence of its own. Nothing about grief is stated anywhere. A summary earns its power by choosing the one action that says everything.</div>
-      <textarea class="journal-box" id="journal-rwm-writer" placeholder="The author used..." oninput="autoSave(this,'dot-rwm-writer');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">The word <em>Instead</em> does the summarizing &mdash; it stands in for a whole argument Tingle never writes out. Then two verbs, <em>carried</em> and <em>laid</em>, with the blanket folded in between as a phrase rather than a sentence of its own. Nothing about grief is stated anywhere. A summary earns its power by choosing the one action that says everything.</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Write one sentence about Chapter 26 that begins with <em>Instead</em> and reports a single action, with no explaining and no feelings named. A lighter scaffold this time.</div>
       <div class="rwm-frame">Instead, ___ and ___.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" placeholder="My sentence..." oninput="autoSave(this,'dot-rwm-mimic');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div></div>
   </div>
   <div class="tab-next-wrap">
     <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to &#128236; Assignment &rarr;</button>
@@ -3030,21 +3185,31 @@ body {
     </div>
   </div>
 
-  <div class="activity bl-gold" data-std="ELA.5.C.1.5" data-std-id="23.3-11" id="writers-workshop">
-    <div class="activity-head" style="background:linear-gradient(135deg,#FFFCF0,#FBF5E6);border-bottom-color:#E5D5B0;">
-      <div class="activity-num" style="background:#8B3A20;">&#9997;&#65039;</div>
-      <div><div class="activity-title">Writer&rsquo;s Workshop: Week 23 &middot; REVISE</div>
-      <div class="activity-sub">Publish Narrative/Literary Analysis Piece</div></div>
-    </div>
+  <div class="activity bl-sage" data-std="ELA.5.C.1.5" data-std-id="23.3-11" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">Your best piece, ready for readers</div></div></div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px;">
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Plan</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Draft with Support</span>
-        <span style="background:#8B3A20;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">&#9733; Revise</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Submit</span>
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>check four things, and find your three best sentences</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">When I clean my room, I pick up everything at once, and I end up reading an old comic on the floor. So now I only do socks. Then I only do books. It’s faster! Do that with your writing. Look at the verbs. Then go back to the top, and look at one more thing.</p></div>
+        <p class="g5w-arc-k">Your best piece</p><ol class="g5w-arc"><li class="done">Choose and plan</li><li class="done">Write it</li><li class="now">Four checks</li><li>Publish it</li></ol>
       </div>
-      <div class="textbox-prompt">Today is the <strong>Revise</strong> stage. Read your draft from Day 2 and check it against this list, one pass for each: (1) strong verbs, (2) sentence variety, with at least one combined sentence, (3) clear pronouns, (4) at least one transition word. Mark your three best sentences with a star. Rewrite one sentence that needs it.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writer's Workshop: Publish Piece — Revise" placeholder="Three best sentences: 1. ... 2. ... 3. ... One to rewrite and revision: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g5w-h">Alex only does socks</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which one is combined well?</h3>
+      <p class="g5w-ww-say">The old sentences were: The lights went out. My brother screamed.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: check and fix</h3>
+      <p class="g5w-ww-say">Your piece is already in the box.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Go through it four times: <strong>1.</strong> strong verbs. <strong>2.</strong> at least one combined sentence. <strong>3.</strong> clear pronouns. <strong>4.</strong> at least one transition word. Fix things right in the box. Then put a star (*) in front of your three best sentences, and rewrite one sentence that isn’t as good.</p>
+        <div class="textbox-prompt" style="color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">Look at your three stars. What do those sentences do that the others don’t?</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My best piece: second draft" rows="8" placeholder="If your draft didn’t show up, paste it here. Then check it four times." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3069,7 +3234,6 @@ body {
       <div class="turn-in-checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 chapter questions with evidence from the book.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Word Study Grammar response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Read Like a Writer answers on the Reading tab.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied or downloaded my work and submitted it to Canvas.</div></div>
       </div>
@@ -3119,7 +3283,6 @@ function gatherAnswers() {
   var sections = [
     { title: '📖 CH. 26 — CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: 'GRAMMAR SWYK', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -3499,11 +3662,11 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
-    result.textContent = '🤔 Not quite &mdash; try again!';
+    result.textContent = '🤔 Not quite — try again!';
     result.className = 'spotter-result show miss';
     setTimeout(function() {
       word.classList.remove('wrong-reveal');
@@ -3614,7 +3777,6 @@ function downloadJournal() {
   var sections = [
     { title: '📖 CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: '🔤 WORD STUDY CONNECTION (GRAMMAR)', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -4472,6 +4634,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-23-3-hbg-ch26.html", "lesson": "23.3", "week": 23, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.2", "ELA.5.R.1.4", "ELA.5.R.3.2", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.3.1"], "lesson_tags": {"FL": ["ELA.5.R.3.2", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.R.1.2", "ELA.K12.EE.3.1", "ELA.5.C.1.5"], "TX": ["110.7(b)(7)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(8)(A)", "110.7(b)(6)(F)", "110.7(b)(11)(C)"], "AR": ["5.RC.3.RF", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.9.RL", "5.RC.5.RF", "5.W.7.P"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.1.A.a", "5.W.1.C"], "AL": ["23b", "39", "40", "12e", "1", "R2", "23", "30", "R4"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RL.KID.1", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "23.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.3-02", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "23.3-03", "title": "🌱 Morphology: Roots voc/voke + dict", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "23.3-04", "title": "🔤 Vocabulary: Use It", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "23.3-05", "title": "✏️ Grammar: Editing for Clarity & Sentence Combining", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "23.3-06", "title": "🔠 Spelling: Cumulative Word Analysis in Your Draft", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "23.3-07", "title": "✅ Virtue Watch: JUSTICE", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.3-08", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.3-09", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.3-10", "title": "📖 Chapter Thinking: Ch. 26", "FL": ["ELA.5.R.3.2", "ELA.5.R.1.2", "ELA.K12.EE.3.1"], "TX": ["110.7(b)(7)(D)", "110.7(b)(8)(A)", "110.7(b)(6)(F)"], "AR": ["5.RC.3.RF", "5.RC.9.RL", "5.RC.5.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["23b", "23", "30"], "TN": ["5.RL.KID.2", "5.RL.KID.1"], "PR": "pending"}, {"id": "23.3-11", "title": "Writer’s Workshop: Week 23 · REVISE", "FL": ["ELA.5.C.1.5"], "TX": ["110.7(b)(11)(C)"], "AR": ["5.W.7.P"], "MO": ["5.W.1.C"], "AL": ["R4"], "TN": ["5.W.PDW.5"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-23-3-hbg-ch26.html", "lesson": "23.3", "week": 23, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.2", "ELA.5.R.1.4", "ELA.5.R.3.2", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.3.1"], "lesson_tags": {"FL": ["ELA.5.R.3.2", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.R.1.2", "ELA.K12.EE.3.1", "ELA.5.C.1.5"], "TX": ["110.7(b)(7)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(8)(A)", "110.7(b)(6)(F)", "110.7(b)(11)(C)"], "AR": ["5.RC.3.RF", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.9.RL", "5.RC.5.RF", "5.W.7.P"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.1.A.a", "5.W.1.C"], "AL": ["23b", "39", "40", "12e", "1", "R2", "23", "30", "R4"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RL.KID.1", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "23.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.3-02", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "23.3-03", "title": "🌱 Morphology: Roots voc/voke + dict", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "23.3-04", "title": "🔤 Vocabulary: Use It", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "23.3-05", "title": "✏️ Grammar: Editing for Clarity & Sentence Combining", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "23.3-06", "title": "🔠 Spelling: Cumulative Word Analysis in Your Draft", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "23.3-07", "title": "✅ Virtue Watch: JUSTICE", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.3-08", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.3-09", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.3-10", "title": "📖 Chapter Thinking: Ch. 26", "FL": ["ELA.5.R.3.2", "ELA.5.R.1.2", "ELA.K12.EE.3.1"], "TX": ["110.7(b)(7)(D)", "110.7(b)(8)(A)", "110.7(b)(6)(F)"], "AR": ["5.RC.3.RF", "5.RC.9.RL", "5.RC.5.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["23b", "23", "30"], "TN": ["5.RL.KID.2", "5.RL.KID.1"], "PR": "pending"}, {"id": "23.3-11", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.5"], "TX": ["110.7(b)(11)(C)"], "AR": ["5.W.7.P"], "MO": ["5.W.1.C"], "AL": ["R4"], "TN": ["5.W.PDW.5"], "PR": "pending"}]}</script>
 </body>
 </html>

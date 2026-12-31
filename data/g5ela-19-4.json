@@ -45,7 +45,7 @@
    "match": "Vocabulary",
    "do": [
     "Read each word and its meaning.",
-    "Write one sentence for each word.",
+    "In your reading journal, write one sentence for each word.",
     "Make each sentence show the meaning."
    ],
    "why": "Using a word in your own sentence is the best proof you know it."
@@ -90,11 +90,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Write your final scene, 5 to 7 sentences.",
-    "End while the tension is still high.",
-    "Add one sentence about what Isaac taught you."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Finish your scene in the box, and add one sentence about Isaac.",
+    "Tap the three check lines."
    ],
-   "why": "Today you finish your scene and turn it in."
+   "why": "Today, you finish your scene and turn it in."
   },
   {
    "match": "Virtue Watch",
@@ -228,5 +230,161 @@
   ],
   "line": "Finish the sentence: This shows the most perseverance because…",
   "placeholder": "This shows the most perseverance because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex stops in time",
+   "doc": "When I saw the open gate, it was already getting dark. I called Biscuit’s name all the way down the street, but all I heard was thunder. Biscuit hates thunder. At home, he hides under the table, and there are no tables out here. Then I saw a paw print in the mud, and it was filling up with rain. It pointed at the road, and I heard a truck. Don’t worry, he’s okay now!",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I put in one more line, so nobody’s sad."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s kind of you. But what happens to all that worry you built?",
+     "find": "Don’t worry, he’s okay now!"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "It just disappears. All right, I’ll take it out.",
+     "find": " Don’t worry, he’s okay now!"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now read it out loud. Is there a place where you slow down?"
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "Here. The part about the tables is kind of long.",
+     "find": "At home, he hides under the table, and there are no tables out here."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What’s the one thing that we need to know?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "That there’s no place for him to hide.",
+     "find": "At home, he hides under the table, and there are no tables out here.",
+     "text": "Out here, he had nowhere to hide."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s faster now, and so is my heart. Leave it there."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Can I at least tell you what happened to the truck?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Yes, please! Tell me. Don’t tell them."
+    }
+   ],
+   "end": "Now it’s your turn. Stop at the worst second.",
+   "ask": {
+    "who": "writer",
+    "q": "How will your scene stop?",
+    "opts": [
+     {
+      "t": "With a sound",
+      "reply": "Good. Don’t tell us what made it."
+     },
+     {
+      "t": "With somebody about to move",
+      "reply": "Good. Stop before they do."
+     },
+     {
+      "t": "With a question",
+      "reply": "Good. Make it one that your person can’t answer yet."
+     },
+     {
+      "t": "I already told the ending",
+      "reply": "That’s okay. Cover up your last sentence. Does the scene work without it?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-19-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-19-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-19-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-19-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-19-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-19-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-19-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-19-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-19-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-19-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-19-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-19-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-19-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-19-4-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-19-4-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-19-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which last line leaves you worried?",
+    "opts": [
+     {
+      "t": "Luckily, it was only the janitor, and she was nice.",
+      "ok": false,
+      "why": "I’m happy for you, but I’m not worried. Where could you have stopped?"
+     },
+     {
+      "t": "It was a big brown desk.",
+      "ok": false,
+      "why": "That tells us about the desk. Who’s coming?"
+     },
+     {
+      "t": "The footsteps stopped right beside the desk.",
+      "ok": true,
+      "why": "We don’t know who it is, and we don’t know if they’ll look down."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished scene",
+   "items": [
+    "My scene stops before the trouble is solved.",
+    "One sentence has a first part with a comma after it.",
+    "I wrote one sentence about what Isaac taught me."
+   ],
+   "next": "Next week, you’ll write about a big idea in this book, and you’ll prove it.",
+   "min": 70
+  },
+  "carry": [
+   {
+    "lid": "19.3",
+    "title": "My tense scene so far"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-19-4-ww-goal.mp3"
  }
 }

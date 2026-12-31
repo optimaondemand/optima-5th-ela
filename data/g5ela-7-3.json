@@ -1,0 +1,389 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "The Tea Party was exciting, and now it’s time to pay for it. I like this chapter because nobody is all good or all bad. One soldier does something awful, and another one is kind five minutes later. That happens in real life, too."
+  },
+  "words": {
+   "text": "When Mom met the principal, she smiled. She who? You can fix that in about two seconds. Mom smiled when she met the principal. I just moved one name to the front, and now she has to be Mom. You don’t always need more words. Sometimes you need a new order."
+  },
+  "reading": {
+   "text": "Read Chapter 7. The yellow note tells you about a few rough spots, so read that before you begin. Then enjoy the part with the bedsheet. I laughed out loud. When you’re finished, you’ll decide how much self-control one officer has."
+  },
+  "assignment": {
+   "text": "Your paragraph has a reason, some proof and an explanation. Today you’ll clean it up, so anyone could read it. Go on a hunt for the word he. You’ll be surprised by how many there are. Alex found a sentence with three problems in it."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You can disagree with a side and still see the person."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Because and when often start an introduction."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the sentence.",
+    "Type the missing word.",
+    "Tap Check My Work."
+   ],
+   "why": "You know these words well enough to use them now."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words are about who’s in charge, and who isn’t."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the two rules.",
+    "Tap the best way to fix it.",
+    "Write two of your own in your journal."
+   ],
+   "why": "You’ll do this to your own paragraph today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the trick.",
+    "Look at what happens to the silent e.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "It’s the same soft c and g that you saw last week."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 7.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 7 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re practicing being fair to both sides."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "If your reader gets lost, they’ll stop believing you."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perspective",
+   "meaning": "the way one person sees things"
+  }
+ ],
+ "virtue": {
+  "name": "self-control",
+  "kind": "meter",
+  "title": "How much self-control?",
+  "intro": "",
+  "moment": "Lieutenant Stranger is riding Goblin when a bedsheet flaps in the wind. He lands in a mud puddle in his white breeches. He figures out that Johnny did it on purpose. Then he orders two beers, one for each of them, and drinks to the horse.",
+  "ask": "How much self-control does Lieutenant Stranger show here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as he can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I’d say a lot. He’s an officer, and he could have had Johnny punished. He laughs at himself, and he even offers to teach Johnny how to jump. I didn’t go all the way up, because he was trying to take somebody else’s horse a few minutes before. By the way, kids drank weak beer back then. We don’t do that now."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "tea",
+  "icon": "📦",
+  "unit": [
+   "chest",
+   "chests"
+  ],
+  "allDone": "That’s all of today’s chests.",
+  "aria": "A wooden ship at a dock at night with chests of tea stacked on its deck. Each right answer sends one chest into the harbor.",
+  "title": "Salt-Water Tea",
+  "sub": "This week’s word game · 6 chests today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Twelve chests are gone if you’ve played both days. Two words today end in a silent e, and one of them keeps it.",
+  "how": {
+   "do": [
+    "Read the start of the word.",
+    "Ask if it’s a whole word.",
+    "Tap the right spelling.",
+    "Tap Next chest."
+   ],
+   "why": "You’re using the whole-word trick with new words."
+  },
+  "ask": "Which ending does it take?",
+  "doneLine": "There are only six chests left on the deck.",
+  "items": [
+   {
+    "show": "love → ?",
+    "full": "lovable",
+    "opts": [
+     "lovable",
+     "lovible"
+    ],
+    "a": 0,
+    "yes": "Love is a word, so it takes -able. The silent e drops.",
+    "no": {
+     "1": "Is love a whole word? Then which ending does it take?"
+    }
+   },
+   {
+    "show": "trace → ?",
+    "full": "traceable",
+    "opts": [
+     "tracable",
+     "traceable"
+    ],
+    "a": 1,
+    "yes": "The e stays after a c to keep the sound soft.",
+    "no": {
+     "0": "Think of noticeable. What did the e do there?"
+    }
+   },
+   {
+    "show": "dispose → ?",
+    "full": "disposable",
+    "opts": [
+     "disposible",
+     "disposable"
+    ],
+    "a": 1,
+    "yes": "Dispose is a word, so it takes -able. The silent e drops.",
+    "no": {
+     "0": "The whole word is dispose. Which ending goes with a whole word?"
+    }
+   },
+   {
+    "show": "compat_",
+    "full": "compatible",
+    "opts": [
+     "compatible",
+     "compatable"
+    ],
+    "a": 0,
+    "yes": "It means able to get along. Compat isn’t a word, so it takes -ible.",
+    "no": {
+     "1": "Is compat a word all by itself?"
+    }
+   },
+   {
+    "show": "neglig_",
+    "full": "negligible",
+    "opts": [
+     "negligable",
+     "negligible"
+    ],
+    "a": 1,
+    "yes": "It means too small to matter. Neglig isn’t a word, so it takes -ible.",
+    "no": {
+     "0": "Is neglig a word all by itself?"
+    }
+   },
+   {
+    "show": "service → ?",
+    "full": "serviceable",
+    "opts": [
+     "serviceable",
+     "servicable"
+    ],
+    "a": 0,
+    "yes": "The e stays after a c to keep the sound soft.",
+    "no": {
+     "1": "Which letter comes right before the silent e?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/stubbs-pumpkin-stable-lad.jpg",
+  "title": "Pumpkin with a Stable-Lad",
+  "alt": "A painting of a tall reddish-brown horse standing under trees by a lake while a small boy in a red coat holds out some food.",
+  "look": "George Stubbs painted this in England in 1774, the same year as this chapter. The horse’s name is Pumpkin, and he was a famous racehorse. Stubbs studied horses so carefully that you can see the muscles under the skin. Look at the boy’s face. He isn’t bossing the horse. Who does that remind you of?",
+  "lookBtn": "Tap to learn about this horse",
+  "creator": "George Stubbs",
+  "date": "1774",
+  "license": "Public domain (Yale Center for British Art, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:George_Stubbs_-_Pumpkin_with_a_Stable-lad_-_Google_Art_Project.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex hunts for he",
+   "doc": "One reason Mr. Lapham is a good master is that he tries to teach Johnny more than silver. In Chapter 1, he has Johnny read Bible verses about pride. Then he asks Johnny to stand up and explain what they mean. This shows that he wants him to think about it. He could have used that time to sell more silver.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "You said to look for he. There are so many of them!"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Let’s check this one. Who’s he, and who’s him?",
+     "find": "he wants him to think about it."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Oh. That’s confusing. And it is what?",
+     "find": "he wants him to think about it.",
+     "text": "Mr. Lapham wants Johnny to think about the words."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You fixed three of them at once. Now read it to me."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It goes from Then he asks, right to This shows. It’s kind of bumpy."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Try adding a few words that connect them.",
+     "find": "This shows that"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "By making him explain it, he shows that he cares.",
+     "find": "This shows that Mr. Lapham wants",
+     "text": "By asking Johnny to explain, Mr. Lapham shows that he wants"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s smoother now. A reader who’s never opened the book could follow you.",
+     "find": "By asking Johnny to explain,"
+    }
+   ],
+   "end": "Now it’s your turn. Your paragraph is in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you check first?",
+    "opts": [
+     {
+      "t": "Every he and him",
+      "reply": "Good. Put your finger on each one. If you have to think about who it is, use a name."
+     },
+     {
+      "t": "The bumpy spots",
+      "reply": "Good. Read it out loud. Where do you trip? Add a few words there."
+     },
+     {
+      "t": "The proof",
+      "reply": "Good. Is it exact? Did you name the chapter?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Ask somebody to read it who doesn’t know the book. Watch for the spot where they look confused."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-7-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-7-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-7-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-7-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-7-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-7-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-7-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-7-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-7-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-7-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-7-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-7-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-7-3-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-7-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Three people wrote about two sisters. Which sentence is clear?",
+    "opts": [
+     {
+      "t": "Ana helped Mia because Mia had a broken arm.",
+      "ok": true,
+      "why": "There’s only one person it could be."
+     },
+     {
+      "t": "Ana helped Mia because she had a broken arm.",
+      "ok": false,
+      "why": "Whose arm is broken? It could be either one."
+     },
+     {
+      "t": "She helped her because of her arm.",
+      "ok": false,
+      "why": "Now we don’t know anything at all!"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 1, revised",
+   "items": [
+    "A reader could tell who every he or him is.",
+    "I smoothed out one bumpy spot.",
+    "I made my changes right in the box."
+   ],
+   "next": "Next time, you’ll write a second paragraph with your other reason.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "7.2",
+    "title": "Body paragraph 1, explained"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-7-3-ww-goal.mp3"
+ }
+}

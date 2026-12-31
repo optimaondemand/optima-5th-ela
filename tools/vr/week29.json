@@ -6,7 +6,7 @@
  "chapters": "Chapter 14",
  "title": "Stubb the Burro",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. It comes from the saying in the book’s title: By the Great Horn Spoon!"
  },
  "journal": {
-  "kicker": "Mason’s two quotes",
+  "kicker": "Mr. Johnson’s two quotes",
   "h": "A burro with opinions",
   "body": [
    "Chapter 14 is about getting ready to leave for the mountains. Jack has to learn to ride a burro named Stubb, and Stubb has his own ideas. Two lines made me laugh out loud:",
@@ -36,7 +36,7 @@
    ">The burro flagged his ears and seemed satisfied that he had been shown the proper respect.|Chapter 14",
    "Today’s expedition: pack up Stubb for the trip into the mountains."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Burro</b>: a small donkey. The man who sold Stubb says he is a proud animal. Sometimes he thinks he is a mule."
  },
  "mission": {
@@ -285,13 +285,13 @@
  },
  "playtestPara": "Praiseworthy plans to beat the Mountain Ox by reading The Gentleman’s Book of Boxing. This shows that Praiseworthy is smart and prepared.",
  "scripts": {
-  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 14, the partners get ready to head into the mountains. [amused] Jack has to learn to ride a proud little burro named Stubb, who sometimes thinks he is a mule. Today you’ll pack Stubb up for the trip. Then tell me about Praiseworthy’s plan to win a fight he never asked for.",
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. In Chapter 14, the partners get ready to head into the mountains. [amused] Jack has to learn to ride a proud little burro named Stubb, who sometimes thinks he is a mule. Today you’ll pack Stubb up for the trip. Then tell me about Praiseworthy’s plan to win a fight he never asked for.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. A boy and a burro spend Chapter 14 figuring each other out. Sort each moment. Is it Jack, or is it Stubb? Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You packed Stubb for the mountains and explained Praiseworthy’s clever plan. Another horn spoon for your field notes."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."

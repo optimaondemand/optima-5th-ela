@@ -91,13 +91,15 @@
    "why": "A real voice from the time shows what one real person saw, which a novel cannot."
   },
   {
-   "match": "Comparison Project",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read the five-paragraph plan.",
-    "Write paragraph 1 and paragraph 2 in the box.",
-    "Use your claim and categories from Day 1."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your first two paragraphs in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Starting with the opening and one category gets the hardest part done."
+   "why": "When both books are in the same paragraph, readers can see the difference for themselves."
   }
  ],
  "glossary": [
@@ -274,5 +276,151 @@
   "date": "engraved 1770 (the landing of 1768)",
   "license": "Public domain (Boston Public Library via DPLA and Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Town_of_Boston_in_New_England_and_British_ships_of_war_landing_their_troops,_1768_-_DPLA_-_4ed4e8f50042094f750ac013412bb26d.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex keeps them side by side",
+   "doc": "This essay is about two stories.\n\nThe boy tricks the whole village. He yells “Wolf!” and laughs. He does it again. The lion catches a mouse.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’ve got my first two paragraphs. The first one’s kind of short."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It is. Why would somebody want to read it? Give us something to wonder about.",
+     "find": "This essay is about two stories."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Like, who would come if you called for help?",
+     "find": "This essay is about two stories.",
+     "text": "If you called for help, who would come? In “The Boy Who Cried Wolf” and “The Lion and the Mouse,” the answer depends on what you did before you needed it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’m thinking about who’d come for me! Now, this is all about the boy. How long do I have to wait for the lion?",
+     "find": "The boy tricks the whole village. He yells “Wolf!” and laughs. He does it again."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I should put them in the same sentence.",
+     "find": "The boy tricks the whole village. He yells “Wolf!” and laughs. He does it again. The lion catches a mouse.",
+     "text": "The two stories start with a choice. The boy tricks the whole village for fun, while the lion lets a tiny mouse go free."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "They’re side by side. What does that difference show us?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He wastes everybody’s help. The lion doesn’t even think the mouse can help him.",
+     "text": " The boy thinks only about his joke. In contrast, the lion is kind, even though he doesn’t expect to get anything back."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You told me why it matters. That’s the sentence that most people forget.",
+     "find": "even though he doesn’t expect to get anything back"
+    }
+   ],
+   "end": "Now it’s your turn. Keep both books in the same paragraph.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you open your essay?",
+    "opts": [
+     {
+      "t": "With a question",
+      "reply": "Good. Ask one that isn’t easy to answer."
+     },
+     {
+      "t": "With a moment from one of the books",
+      "reply": "Good. Keep it short, and then bring in the other book."
+     },
+     {
+      "t": "With something true about people",
+      "reply": "Good. Then show how both books prove it."
+     },
+     {
+      "t": "With “This essay is about”",
+      "reply": "You can skip that part. Say your second sentence first."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-31-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-31-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-31-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-31-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-31-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-31-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-31-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-31-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-31-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-31-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-31-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-31-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-31-2-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-31-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence would you use?",
+    "opts": [
+     {
+      "t": "The pig is in one story. The tortoise is in another story.",
+      "ok": false,
+      "why": "We know. What do they both do when nobody’s watching?"
+     },
+     {
+      "t": "The pig keeps building while his brothers play, and the tortoise keeps walking while the hare sleeps.",
+      "ok": true,
+      "why": "It’s one idea, with both stories in it. I never had to wait."
+     },
+     {
+      "t": "The pig builds with bricks, which are heavy, and he works for a long time.",
+      "ok": false,
+      "why": "I like this pig. Where’s the tortoise?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My comparison: paragraphs 1 and 2",
+   "items": [
+    "My opening has both titles and my claim.",
+    "Both books are in paragraph 2.",
+    "I told what the difference shows."
+   ],
+   "next": "Next time, you’ll finish the essay and check it.",
+   "min": 90
+  },
+  "carry": [
+   {
+    "lid": "31.1",
+    "title": "My comparison plan"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-31-2-ww-goal.mp3"
  }
 }

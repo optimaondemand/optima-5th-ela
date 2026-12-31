@@ -2,7 +2,7 @@
 """Write data/g5ela-19-{1..4,fluency}.json (week 19, How I Became a Ghost Ch. 8-11), Nov 21 2026.
 Every book line checked against planning docs/hbg_ocr.txt. Bethany's choices: hook "one bag",
 calm tone, trip points Ch. 8 (Jonah: the blankets are safe) and Ch. 11 (Nita's gift), Footprints Forward,
-winter paintings. Listen texts are Mason scripts (recorded later; no voicing this month)."""
+winter paintings. Listen texts are Mr. Johnson scripts (recorded later; no voicing this month)."""
 import json
 A = 'assets/art/hbg/'
 GAME_LOOK = ("Isaac's family walks for days on a snowy road. In this game, each footprint in the snow holds a word. "
@@ -170,7 +170,7 @@ D[3] = {
  "virtue": {"name": "perseverance", "kind": "meter", "title": "The perseverance meter", "intro": "Think about one moment from Chapter 10.",
    "moment": "Isaac's feet are bleeding and burning. His father tells him to keep his eyes on where he is going. From that moment on, Isaac refuses to look behind him.",
    "ask": "How much perseverance did Isaac show? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He showed this much because…",
-   "take": "Mason's take: a lot. The pain did not stop, but Isaac kept walking. He says, “I was stronger than the pain.”"},
+   "take": "Mr. Johnson's take: a lot. The pain did not stop, but Isaac kept walking. He says, “I was stronger than the pain.”"},
 }
 D[4] = {
  "listen": {

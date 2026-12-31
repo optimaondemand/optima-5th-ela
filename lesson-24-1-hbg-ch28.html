@@ -2284,12 +2284,13 @@ body {
   {
    "match": "Workshop",
    "do": [
-    "Read the two real sources in the blue box.",
-    "Choose one line to use.",
-    "In the box, write your claim, a detail from the novel, the source line, and your reasoning."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your claim, two pieces of evidence and your reasoning in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A source comparison shows what a story and a real record each tell you.",
-   "use": "Tomorrow you will draft it."
+   "why": "A story and a real record can each tell you something that the other one can’t."
   },
   {
    "match": "Virtue Watch",
@@ -2422,6 +2423,160 @@ body {
     "why": "Pointing a weapon at two children who just saved a life is not brave."
    }
   ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex sets two things side by side",
+   "doc": "Claim: The tea party was cool.\nNovel:\nReal source:\nReasoning:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m using Johnny Tremain and a real newspaper, the Boston Gazette."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good pair! This is your opinion, though. What do they both show?",
+     "find": "The tea party was cool."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "They dumped all the tea. But they were really careful about it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Careful? That’s a surprise. Say it."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "They were careful about everything except the tea.",
+     "find": "The tea party was cool.",
+     "text": "Both show that the men were careful about everything except the tea."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "In the novel, Johnny brushes the whole deck when they’re done.",
+     "find": "Novel:",
+     "text": " In Chapter VI, Johnny and the other boys brush the deck until it’s clean."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now you need the same kind of thing from the real newspaper."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Here. It’s right in the paper.",
+     "find": "Real source:",
+     "text": " The Boston Gazette said that it was done “without the least damage done to the ships or any other property.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those are the exact words, so you used quotation marks. What does it all mean?",
+     "find": "“without the least damage done to the ships or any other property.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "They wanted people to know that they weren’t robbers.",
+     "find": "Reasoning:",
+     "text": " They wanted everyone to see that it was a protest, not a robbery."
+    }
+   ],
+   "end": "Now it’s your turn. Find one thing in the book and one real line that belong together.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will you start?",
+    "opts": [
+     {
+      "t": "With a line from a real source",
+      "reply": "Good. What does it make you think of in the book?"
+     },
+     {
+      "t": "With a scene from the book",
+      "reply": "Good. Which source talks about the same thing? Look for the same feeling, or the same event."
+     },
+     {
+      "t": "With my claim",
+      "reply": "Good. Now see if both of them agree with you."
+     },
+     {
+      "t": "I don’t know",
+      "reply": "Read Source B out loud. Who in this book could have said it?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-24-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-24-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-24-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-24-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-24-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-24-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which claim needs both of them?",
+    "opts": [
+     {
+      "t": "The story has a lighthouse in it.",
+      "ok": false,
+      "why": "It does. What does the logbook add?"
+     },
+     {
+      "t": "Both show that the job was lonely, and that she was proud of it.",
+      "ok": true,
+      "why": "You’d have to open the story and the logbook to prove it."
+     },
+     {
+      "t": "The logbook is very old.",
+      "ok": false,
+      "why": "That’s about one of them. What do they show together?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My source plan",
+   "items": [
+    "My claim is about both of them.",
+    "I have one detail from the novel and one line from a real source.",
+    "My reasoning tells how they prove my claim."
+   ],
+   "next": "Next time, you’ll write the paragraph.",
+   "min": 35
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-24-1-ww-goal.mp3"
  }
 }</script>
 </head>
@@ -3061,12 +3216,13 @@ body {
 <p>These are long words, but they are made of ordinary parts.</p>
 </div>
 
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><p><strong>Look at the words below, then work through these before you read on:</strong></p>
+<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><div style="flex:1;"><p><strong>Look at the words below, then work through these before you read on:</strong></p>
+<p class="look-words" style="margin:10px 0;font-family:Georgia,serif;font-size:19px;line-height:1.9;color:#0E1C42;">authority &nbsp;&middot;&nbsp; declaration &nbsp;&middot;&nbsp; displacement<br>government &nbsp;&middot;&nbsp; negotiation &nbsp;&middot;&nbsp; relocation<br>settlement &nbsp;&middot;&nbsp; sovereignty &nbsp;&middot;&nbsp; liberty</p>
 <ul style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
 <li>Where would you break each one?</li>
 <li>Which piece is hardest to spell?</li>
 <li>Which piece have you seen in another word?</li>
-</ul></div>
+</ul></div></div>
 <button class="dol-check-btn" onclick="document.getElementById('spellNotice').classList.toggle('show')">&#x1F5C2;&#xFE0F; Now name the pattern</button>
 <div class="dol-answer" id="spellNotice">
 <p>Writing about this history means spelling words you rarely use: <em>sovereignty</em>, <em>negotiation</em>, <em>displacement</em>, <em>testimony</em>. Every one of them is long, and every one of them is built from parts you already know. This week you decode rather than memorize.</p>
@@ -3157,14 +3313,12 @@ body {
     <div class="rwm-header">&#128214; Read Like a Writer &mdash; Read &bull; Notice &bull; Try</div>
     <div class="rwm-sentence">&ldquo;I was a general in the United States Army.&rdquo; <span style="font-size:13px;color:#5A6B8C;">(Chapter 28)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
-      <div class="rwm-step-text">What does this sentence make you see or feel?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" placeholder="This sentence makes me..." oninput="autoSave(this,'dot-rwm-reader');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">What does this sentence make you see or feel?</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
-      <div class="rwm-step-text">This is a line you can check, and here is a model of a source comparison. <strong>Claim:</strong> The novel&rsquo;s Pushmataha is based on a real man. <strong>Evidence:</strong> In the novel, he says this sentence. The National Park Service&rsquo;s history of the real Pushmataha says he was given the rank of brigadier general. <strong>Reasoning:</strong> The story and the record agree, so this part of the scene is true to history. The meeting itself is made up: the real Pushmataha died in 1824, before this story begins, so in the novel he comes as a ghost.</div>
-      <textarea class="journal-box" id="journal-rwm-writer" placeholder="This connects to..." oninput="autoSave(this,'dot-rwm-writer');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">This is a line you can check, and here is a model of a source comparison. <strong>Claim:</strong> The novel&rsquo;s Pushmataha is based on a real man. <strong>Evidence:</strong> In the novel, he says this sentence. The National Park Service&rsquo;s history of the real Pushmataha says he was given the rank of brigadier general. <strong>Reasoning:</strong> The story and the record agree, so this part of the scene is true to history. The meeting itself is made up: the real Pushmataha died in 1824, before this story begins, so in the novel he comes as a ghost.</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Find one more thing in Chapter 28 that a historian could check against a real source. Write it as a question that starts with <em>Did</em> or <em>Was</em>.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" placeholder="My sentence..." oninput="autoSave(this,'dot-rwm-mimic');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div></div>
   </div>
   <div class="tab-next-wrap">
     <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to &#128236; Assignment &rarr;</button>
@@ -3195,22 +3349,37 @@ body {
     </div>
   </div>
 
-  <div class="activity bl-gold" data-std="ELA.5.C.1.3" data-std-id="24.1-11" id="writers-workshop">
-    <div class="activity-head" style="background:linear-gradient(135deg,#FFFCF0,#FBF5E6);border-bottom-color:#E5D5B0;">
-      <div class="activity-num" style="background:#8B3A20;">&#9997;&#65039;</div>
-      <div><div class="activity-title">Writer&rsquo;s Workshop: Week 24 &middot; PLAN</div>
-      <div class="activity-sub">Source Comparison with Claim, Evidence &amp; Reasoning</div></div>
-    </div>
+  <div class="activity bl-sage" data-std="ELA.5.C.1.3" data-std-id="24.1-11" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">The novel beside a real source</div></div></div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px;">
-        <span style="background:#8B3A20;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">&#9733; Plan</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Draft with Support</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Revise</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Submit</span>
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>put the novel beside something real, and plan what they show together</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">My grandpa tells a story about a snowstorm. He says that the snow was over the door. Then I found the newspaper from that week, and it said 31 inches. Grandpa told me how it felt. The newspaper told me how deep it was. I needed both of them to understand that storm.</p></div>
+        <p class="g5w-arc-k">A source comparison</p><ol class="g5w-arc"><li class="now">Claim and sources</li><li>Write it</li><li>Four checks</li><li>Finish it</li></ol>
       </div>
-      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:10px 0;"><div class="key-concept-label" style="color:#3D5285;">&#128220; Your two real sources</div><p>You will study these closely on Day 3. For now, choose one line to use.</p><p><strong>Source A, the Treaty of Dancing Rabbit Creek (1830):</strong> &ldquo;&hellip;they agree to move beyond the Mississippi River &hellip; shall depart during the falls of 1831 and 1832; the residue to follow during the succeeding fall of 1833&hellip;&rdquo;</p><p><strong>Source B, a letter by Choctaw chief George W. Harkins (1831):</strong> &ldquo;We go forth sorrowful, knowing that wrong has been done.&rdquo; &ldquo;&hellip;my people are dear to me, with them I must go.&rdquo;</p></div>
-      <div class="textbox-prompt">Today is the <strong>Plan</strong> stage for your source comparison paragraph. You will compare what Tim Tingle&rsquo;s novel says about the Trail of Tears with what a real source from the time says. In the box below, write your claim + one detail from the novel + one detail from a historical source + your reasoning.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writer's Workshop: Source Comparison — Plan" placeholder="Claim: Both sources show... Novel detail: In Ch. ___, Isaac... Historical detail: According to [source]... Reasoning: This shows that..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g5w-h">Alex sets two things side by side</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which claim uses both?</h3>
+      <p class="g5w-ww-say">You have a story about a lighthouse keeper, and you have her real logbook.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your two real sources</h3>
+      <p class="g5w-ww-say">You’ll study these closely on Day 3. For now, choose one line to use.</p>
+      <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:10px 0;"><p style="color:#0E1C42;font-size:17px;line-height:1.6;"><strong>Source A, the Treaty of Dancing Rabbit Creek (1830):</strong> &ldquo;&hellip;they agree to move beyond the Mississippi River &hellip; shall depart during the falls of 1831 and 1832; the residue to follow during the succeeding fall of 1833&hellip;&rdquo;</p><p style="color:#0E1C42;font-size:17px;line-height:1.6;"><strong>Source B, a letter by Choctaw chief George W. Harkins (1831):</strong> &ldquo;We go forth sorrowful, knowing that wrong has been done.&rdquo; &ldquo;&hellip;my people are dear to me, with them I must go.&rdquo;</p></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: make your plan</h3>
+      <p class="g5w-ww-say">Fill in all four lines.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>What do the novel and a real source show us about the Trail of Tears? Write your <strong>claim</strong>, <strong>one detail from the novel</strong>, <strong>one line from a real source</strong>, and your <strong>reasoning</strong>.</p>
+        <div class="textbox-prompt" style="color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">Reasoning tells how your two pieces of evidence prove your claim. Write down which source you used, and the chapter number.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My source plan" rows="8" placeholder="Claim: Both show that
+Novel (chapter):
+Real source (A or B):
+Reasoning:" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3235,8 +3404,7 @@ body {
       <div class="turn-in-checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 chapter questions with evidence from the book.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Word Study Grammar response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Read Like a Writer answers on the Reading tab.</div></div>
-        <div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied or downloaded my work and submitted it to Canvas.</div></div>
       </div>
     </div>
@@ -3285,7 +3453,6 @@ function gatherAnswers() {
   var sections = [
     { title: '📖 CH. 28 — CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: 'GRAMMAR SWYK', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -3651,11 +3818,11 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
-    result.textContent = '🤔 Not quite &mdash; try again!';
+    result.textContent = '🤔 Not quite — try again!';
     result.className = 'spotter-result show miss';
     setTimeout(function() {
       word.classList.remove('wrong-reveal');
@@ -3766,7 +3933,6 @@ function downloadJournal() {
   var sections = [
     { title: '📖 CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: '🔤 WORD STUDY CONNECTION (GRAMMAR)', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -4624,6 +4790,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-24-1-hbg-ch28.html", "lesson": "24.1", "week": 24, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.R.2.4", "ELA.5.R.3.3", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.3.3", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.R.2.4", "ELA.K12.EE.1.1", "ELA.5.C.1.3"], "TX": ["110.7(b)(13)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(9)(E)", "110.7(b)(7)(C)", "110.7(b)(12)(C)"], "AR": ["5.RC.18.RI", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.14.RI", "5.RC.2.RF", "5.W.1.S"], "MO": ["5.R.3.B.b", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.R.1.A.a", "5.W.2.A"], "AL": ["26c", "39", "40", "12e", "1", "R2", "26d", "23b", "36"], "TN": ["5.RI.CS.6", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RI.IKI.8", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.1"], "PR": "pending"}, "blocks": [{"id": "24.1-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.1-02", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.1-03", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "24.1-04", "title": "🌱 Morphology: The Vocabulary of History", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "24.1-05", "title": "🔤 Vocabulary", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "24.1-06", "title": "✏️ Grammar: Formal Style & Source-Based Transitions", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "24.1-07", "title": "🔠 Spelling: Domain Vocabulary & Long-Word Decoding", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "24.1-08", "title": "✅ Virtue Watch: COURAGE", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.1-09", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.1-10", "title": "📖 Chapter Thinking: Ch. 28", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)", "110.7(b)(7)(C)"], "AR": ["5.RC.18.RI", "5.RC.14.RI", "5.RC.2.RF"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.R.1.A.a"], "AL": ["26c", "26d", "23b"], "TN": ["5.RI.CS.6", "5.RI.IKI.8", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "24.1-11", "title": "Writer’s Workshop: Week 24 · PLAN", "FL": ["ELA.5.C.1.3"], "TX": ["110.7(b)(12)(C)"], "AR": ["5.W.1.S"], "MO": ["5.W.2.A"], "AL": ["36"], "TN": ["5.W.TTP.1"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-24-1-hbg-ch28.html", "lesson": "24.1", "week": 24, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.R.2.4", "ELA.5.R.3.3", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.3.3", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.R.2.4", "ELA.K12.EE.1.1", "ELA.5.C.1.3"], "TX": ["110.7(b)(13)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(9)(E)", "110.7(b)(7)(C)", "110.7(b)(12)(C)"], "AR": ["5.RC.18.RI", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.14.RI", "5.RC.2.RF", "5.W.1.S"], "MO": ["5.R.3.B.b", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.R.1.A.a", "5.W.2.A"], "AL": ["26c", "39", "40", "12e", "1", "R2", "26d", "23b", "36"], "TN": ["5.RI.CS.6", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RI.IKI.8", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.1"], "PR": "pending"}, "blocks": [{"id": "24.1-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.1-02", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.1-03", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "24.1-04", "title": "🌱 Morphology: The Vocabulary of History", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "24.1-05", "title": "🔤 Vocabulary", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "24.1-06", "title": "✏️ Grammar: Formal Style & Source-Based Transitions", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "24.1-07", "title": "🔠 Spelling: Domain Vocabulary & Long-Word Decoding", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "24.1-08", "title": "✅ Virtue Watch: COURAGE", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.1-09", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.1-10", "title": "📖 Chapter Thinking: Ch. 28", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)", "110.7(b)(7)(C)"], "AR": ["5.RC.18.RI", "5.RC.14.RI", "5.RC.2.RF"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.R.1.A.a"], "AL": ["26c", "26d", "23b"], "TN": ["5.RI.CS.6", "5.RI.IKI.8", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "24.1-11", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.3"], "TX": ["110.7(b)(12)(C)"], "AR": ["5.W.1.S"], "MO": ["5.W.2.A"], "AL": ["36"], "TN": ["5.W.TTP.1"], "PR": "pending"}]}</script>
 </body>
 </html>

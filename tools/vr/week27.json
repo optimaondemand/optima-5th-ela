@@ -6,7 +6,7 @@
  "chapters": "Chapter 8",
  "title": "A Barbershop on the Porch",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,14 +28,14 @@
   "line": "Only Story Expedition travelers earn this one. In Chapter 8, a very hairy miner says the saying in the book’s title."
  },
  "journal": {
-  "kicker": "A postcard from Mason",
+  "kicker": "A postcard from Mr. Johnson",
   "h": "Greetings from San Francisco!",
   "body": [
    "Dear expedition team, Jack and Praiseworthy have just landed in the fastest growing city in the world. They have $38 and no way to pay for the trip to the mines.",
    "Prices here are wild. Water costs a dollar a bucket, and some laundries send shirts all the way to China to be washed.",
    "Praiseworthy does not panic. He picks up a pair of shears. Today’s expedition: build his barbershop on the hotel porch."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Shears</b>: big, heavy scissors. Praiseworthy uses them to start a one man barbershop."
  },
  "mission": {
@@ -190,13 +190,13 @@
  },
  "playtestPara": "Quartz Jackson wants every lock of hair saved because gold dust is hiding in his whiskers. This helps Jack and Praiseworthy because the gold dust in the pan gives them money for the trip.",
  "scripts": {
-  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 8, Jack and Praiseworthy land in San Francisco with thirty eight dollars and a big money problem. [amused] So Praiseworthy, the very proper butler, opens a barbershop on a hotel porch. Today you’ll build it. Then tell me how one very hairy customer changes everything.",
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. In Chapter 8, Jack and Praiseworthy land in San Francisco with thirty eight dollars and a big money problem. [amused] So Praiseworthy, the very proper butler, opens a barbershop on a hotel porch. Today you’ll build it. Then tell me how one very hairy customer changes everything.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. I got so excited about Chapter 8 that I made a spelling mistake in every note. Find the word that is spelled wrong and tap it. Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You built the barbershop and explained how a haircut turned into gold. Another horn spoon for your field notes."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."

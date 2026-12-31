@@ -8,7 +8,7 @@ a video of 30 seconds or less with a 2 sentence explanation (Canvas: File Upload
                          step 5 earns the novel's chapter token (HBG: a river stone)
   Field Notes Day        an on-page game, plan 2 sentences (not turned in), record in Canvas (Media);
                          earns a field notes stamp
-Guide: Mason (G5 ELA narrator, voice 1Mx54eW85zYpnx1WfIdU, eleven_v4). Audio is deferred: the players stay
+Guide: Mr. Johnson (G5 ELA narrator, voice 1Mx54eW85zYpnx1WfIdU, eleven_v4). Audio is deferred: the players stay
 hidden until assets/audio/guide/mason/g5ela-<W>-vr-{brief,alt,saved}.mp3 exist. Never voice Isaac or a Choctaw character.
 Copied from the G4 ELA kit (optima-4th-ela/tools/vr) on 9 Nov 2026.
 

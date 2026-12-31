@@ -6,7 +6,7 @@
  "chapters": "Chapter 21",
  "title": "Waiting for the Cloud",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. In Chapter 21, the river is where the plan begins."
  },
  "journal": {
-  "kicker": "A postcard from Mason",
+  "kicker": "A postcard from Mr. Johnson",
   "h": "Dear expedition team,",
   "body": [
    "Chapter 21 is a rescue, and it only works because everyone helps. Isaac and Joseph hide behind a tree and wait for a cloud to cover the moon. Nita runs to wake the Choctaw Council.",
@@ -36,7 +36,7 @@
    ">What happened next could never be planned.|Isaac, Chapter 21",
    "I will give you a hint: he has four legs and he loves to swim. Today’s expedition: build the plan in three stops."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Quarter moon</b>: a moon that looks like half a circle. In Chapter 21 it shines so brightly that Isaac and Joseph must wait for a cloud."
  },
  "mission": {
@@ -206,13 +206,13 @@
  },
  "playtestPara": "One helper in Chapter 21 is Jumper, who dives in the river with a loud splash. Another helper is Nita, who runs to wake the Choctaw Council.",
  "scripts": {
-  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. Chapter 21 is a rescue, and it only works because everyone helps. Isaac and Joseph wait for a cloud to cover the moon. Then a certain dog makes a big splash. [curious] Today you’ll build the plan in three stops. Then tell me about two of the helpers.",
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. Chapter 21 is a rescue, and it only works because everyone helps. Isaac and Joseph wait for a cloud to cover the moon. Then a certain dog makes a big splash. [curious] Today you’ll build the plan in three stops. Then tell me about two of the helpers.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. I wrote notes on Chapter 21 in a hurry, and each note has one wrong word. Read the whole note, find the word that does not match the book, and tap it. Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You built the whole rescue plan and named the helpers who made it work. Another river stone for your field notes."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."

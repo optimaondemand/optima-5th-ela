@@ -97,13 +97,15 @@
    "use": "You will use it in the reading questions."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step.",
-    "Turn your plan notes into full sentences.",
-    "Use the frames if you get stuck."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Turn your notes into sentences in the box, and add one hard choice.",
+    "Tap the three check lines."
    ],
-   "why": "A good plan makes the draft next week much easier."
+   "why": "You find out who somebody really is when they have to choose."
   }
  ],
  "glossary": [
@@ -209,5 +211,150 @@
   ],
   "line": "Tap the most loyal moment. Then tell why in one sentence.",
   "placeholder": "This is the most loyal because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes it hard for Maya",
+   "doc": "Hero: Maya, 12. She acts first and thinks later.\nProblem/Goal: She has to prove that her mother was right about a blue ice arch.\nHard choice: She has to choose if she wants to be cold or not.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I already have my notes. This part’s new, and I don’t think it’s very good."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I know which one I’d pick. What if both of her choices were bad?",
+     "find": "if she wants to be cold or not"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "What if there’s a leak? She’s hiding downstairs, and water’s coming in, and nobody else knows."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Oh no. So what are her two choices?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She can tell them, and then she’s caught. Or she can stay hidden, and the ship’s in danger.",
+     "find": "She has to choose if she wants to be cold or not.",
+     "text": "Water is leaking into the ship, and only Maya knows. If she tells the crew, she’ll be caught. If she doesn’t, everyone’s in danger."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Either way, she loses something. What will this show us about her?",
+     "find": "If she tells the crew, she’ll be caught."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "That she’d never let people get hurt. Even if it ruins everything.",
+     "find": "everyone’s in danger.",
+     "text": " This shows that she cares about people more than her plan."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You said that she acts first and thinks later. This time, that might save the ship."
+    }
+   ],
+   "end": "Now it’s your turn. Make both choices cost something.",
+   "ask": {
+    "who": "writer",
+    "q": "What could your hero have to choose between?",
+    "opts": [
+     {
+      "t": "Being safe and helping somebody",
+      "reply": "Good. Who needs the help? Does your hero even like them?"
+     },
+     {
+      "t": "Telling the truth and keeping a secret",
+      "reply": "Good. Who gets hurt by the truth? Who gets hurt by the secret?"
+     },
+     {
+      "t": "Winning and doing the right thing",
+      "reply": "Good. In Chapter 1, Jack goes to the coal bunkers because his partner’s there. What would your hero give up?"
+     },
+     {
+      "t": "I can’t think of one",
+      "reply": "What does your hero want the most? Now think of a good reason to give it up."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-25-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-25-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-25-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-25-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-25-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-25-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-25-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-25-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-25-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-25-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-25-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-25-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-25-2-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-25-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which choice would be hard for him?",
+    "opts": [
+     {
+      "t": "He can take the medicine, or he can take a nap.",
+      "ok": false,
+      "why": "I like naps, but I know what he should do. What would make it harder?"
+     },
+     {
+      "t": "He can wear the red hat or the blue one.",
+      "ok": false,
+      "why": "He’ll be fine either way. What could he lose?"
+     },
+     {
+      "t": "He can keep going, or he can stop and help a man who’s hurt.",
+      "ok": true,
+      "why": "Somebody needs him either way. I don’t know what I’d do."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My adventure plan, with a hard choice",
+   "items": [
+    "My plan is in full sentences.",
+    "My hero has a hard choice, and both sides cost something.",
+    "I told what the choice shows about my hero."
+   ],
+   "next": "Next time, you’ll add something that isn’t what it seems.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "25.1",
+    "title": "My adventure plan: first notes"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-25-2-ww-goal.mp3"
  }
 }

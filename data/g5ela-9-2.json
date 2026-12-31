@@ -1,0 +1,401 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Have you ever wanted something so much that you’d spend every penny you have on it? Watch Nat today. He’s got one coin, and he’s about to meet a very big man. There’s also a poem about books that I like a lot. It’s only eight lines."
+  },
+  "words": {
+   "text": "My brother the chess champion lost to a third grader. Is that one person, or is my brother talking to a champion? Two commas will fix it. My brother, the chess champion, lost to a third grader. Now you know it’s all about him. Poor guy."
+  },
+  "reading": {
+   "text": "Read Chapter 2. You’ll hear a drum, and then you’ll be on a crowded wharf. When Tom Perry starts to talk, slow down and enjoy it. He’s one of my favorite people in this book. After that, look for the most responsible moment."
+  },
+  "assignment": {
+   "text": "The second question asks why Latham wrote that scene. She had to choose, just like you do when you write. Then you’ll argue with yourself in Writer’s Workshop. Alex found a fact that could ruin his claim, and he used it anyway. Smart kid."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A scene is a choice. The author could have told it in one line."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "There are two appositives in the first one."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "Nat’s life is full of ships, and it’s full of books, too."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the roots.",
+    "Look at the prefix.",
+    "Tap the meaning."
+   ],
+   "why": "The prefix tells you which way to carry it."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You can’t follow the deal if you don’t know these words."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rule.",
+    "Tap the one that’s right.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "One missing comma can mix up your reader."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Say the word and its relative.",
+    "Listen for the loud vowel.",
+    "Sort the eight words."
+   ],
+   "why": "You don’t have to guess if you know a relative."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 2.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 2 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "One of these may help your claim."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your claim and the other side in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "If you’ve already thought of the argument, nobody can surprise you with it."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "claim",
+   "meaning": "an answer or opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "responsibility",
+  "kind": "log",
+  "title": "The most responsible moment",
+  "intro": "Here are three moments from Chapter 2. Tap the one that shows the most responsibility.",
+  "options": [
+   {
+    "t": "A sailor begs Father to be a captain again. Father says no, and he goes back to the trade that will feed his family."
+   },
+   {
+    "t": "Granny sends Nat along with Father, so that Father will be sure to come home."
+   },
+   {
+    "t": "Nat waits on the sea chest, right where Father told him to stay."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It shows responsibility because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "stars",
+  "icon": "⭐",
+  "unit": [
+   "star",
+   "stars"
+  ],
+  "allDone": "That’s all of today’s stars.",
+  "aria": "A dark sky over a wharf. Each right answer lights one star. When all 24 are lit, you can see the Big Dipper and the North Star.",
+  "title": "Light the Sky",
+  "sub": "This week’s word game · 6 stars today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six stars are shining if you played last time. Here are six more words. Say each one out loud before you tap.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Listen for the loudest beat.",
+    "Tap the one that sounds right.",
+    "Tap Next star."
+   ],
+   "why": "You’re training your ear with new words from the sea and the sky."
+  },
+  "ask": "Which one has the loud beat in the right place?",
+  "doneLine": "Half of the sky is lit when both days are done.",
+  "items": [
+   {
+    "show": "galleon",
+    "full": "GALleon",
+    "opts": [
+     "GAL-leon",
+     "gal-LEON"
+    ],
+    "a": 0,
+    "yes": "A galleon is a big old sailing ship. The first beat is loud.",
+    "no": {
+     "1": "Say it both ways. Which one sounds like a real word?"
+    }
+   },
+   {
+    "show": "typhoon",
+    "full": "tyPHOON",
+    "opts": [
+     "TY-phoon",
+     "ty-PHOON"
+    ],
+    "a": 1,
+    "yes": "A typhoon is a huge storm. The second beat is loud.",
+    "no": {
+     "0": "It rhymes with balloon. Which beat is loud in balloon?"
+    }
+   },
+   {
+    "show": "binoculars",
+    "full": "biNOCulars",
+    "opts": [
+     "BI-noc-u-lars",
+     "bi-NOC-u-lars",
+     "bi-noc-U-lars"
+    ],
+    "a": 1,
+    "yes": "The second beat is loud: bi-NOC-u-lars.",
+    "no": {
+     "0": "Say, I need binoculars. Clap when your voice gets loud.",
+     "2": "Say, I need binoculars. Clap when your voice gets loud."
+    }
+   },
+   {
+    "show": "tropical",
+    "full": "TROPical",
+    "opts": [
+     "TROP-i-cal",
+     "trop-I-cal",
+     "trop-i-CAL"
+    ],
+    "a": 0,
+    "yes": "The first beat is loud, just like in topical.",
+    "no": {
+     "1": "Say, It’s a tropical island. Which beat is the loudest?",
+     "2": "Say, It’s a tropical island. Which beat is the loudest?"
+    }
+   },
+   {
+    "show": "embark",
+    "full": "emBARK",
+    "opts": [
+     "EM-bark",
+     "em-BARK"
+    ],
+    "a": 1,
+    "yes": "To embark means to get on a ship. The second beat is loud.",
+    "no": {
+     "0": "There’s a small word at the end. Say it like a dog would."
+    }
+   },
+   {
+    "show": "lighthouse",
+    "full": "LIGHThouse",
+    "opts": [
+     "LIGHT-house",
+     "light-HOUSE"
+    ],
+    "a": 0,
+    "yes": "It’s made of two words, and the first one is louder.",
+    "no": {
+     "1": "Think of other words like this, such as treehouse. Which part is louder?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/ropes-launching-ship-fame.jpg",
+  "title": "Launching of the Ship Fame",
+  "alt": "A painting of a curved harbor under a pink and gray sky. A big wooden ship with flags slides into the water. Crowds of people stand along the shore to watch.",
+  "look": "This is Salem Harbor, where Nat grew up. George Ropes painted it in 1802, when Nat was 29. A new ship is sliding into the water for the first time, and the whole town has come to see. Look at the bottom of the painting. What are people carrying and rolling along the shore?",
+  "lookBtn": "Tap to learn about this harbor",
+  "creator": "George Ropes Jr.",
+  "date": "1802",
+  "license": "Public domain (Peabody Essex Museum; photo by Daderot, via Wikimedia Commons); cropped",
+  "url": "https://commons.wikimedia.org/wiki/File:Launching_of_the_Ship_Fame,_by_George_Ropes_Jr.,_Salem_Harbor_in_Salem_MA,_1802,_oil_on_canvas_-_Peabody_Essex_Museum_-_DSC07202.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex argues with himself",
+   "doc": "What made Benjamin Franklin a great scientist was that he asked questions and listened to people that others ignored.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I found out something. There’s a warm current in the ocean called the Gulf Stream. Franklin made a map of it!"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Did he find it all by himself?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "No. His cousin did. His cousin was a ship captain named Timothy Folger. He already knew where it was."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So somebody could use that against you. What would they say?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "They’d say it wasn’t really his idea.",
+     "find": "that others ignored.",
+     "text": " Someone might say that Franklin didn’t discover the Gulf Stream, because a sailor told him about it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a good argument. Do you have an answer?",
+     "find": "a sailor told him about it."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Yes! He asked. The men who ran the mail ships were told, too, and they didn’t listen.",
+     "find": "told him about it.",
+     "text": " But the sailors had told other people, and those people didn’t listen. Franklin did."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You used their argument to make yours stronger. Well done.",
+     "find": "Franklin did."
+    }
+   ],
+   "end": "Now it’s your turn. Your claim from last time is above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What might someone say about your claim?",
+    "opts": [
+     {
+      "t": "He was just lucky",
+      "reply": "Good one. Was he lucky? Look at what happens to his good-luck spell."
+     },
+     {
+      "t": "Anyone could do that",
+      "reply": "Good one. Could they? Did they?"
+     },
+     {
+      "t": "Someone else helped him",
+      "reply": "Good one. That’s true for most people. What did Nat do with the help?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your claim in a grumpy voice, and say, “Oh yeah? Prove it.” What would you say back?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-9-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-9-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-9-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-9-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-9-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-9-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-9-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-9-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-9-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-9-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-9-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-9-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-9-2-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-9-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Claim: A library is the best place in town. Someone says, “But it’s closed on Sundays.” What’s the best answer?",
+    "opts": [
+     {
+      "t": "No, it isn’t!",
+      "ok": false,
+      "why": "It might really be closed. Can you be fair and still win?"
+     },
+     {
+      "t": "I like the park better.",
+      "ok": false,
+      "why": "Now you’ve given up on your own claim."
+     },
+     {
+      "t": "That’s true, but you can keep the books at home all week.",
+      "ok": true,
+      "why": "It’s fair, and it gives a reason to keep the claim."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My claim and the other side",
+   "items": [
+    "I wrote my claim again.",
+    "I gave the other side a real argument.",
+    "I answered it with something from the book."
+   ],
+   "next": "Next time, you’ll decide what kinds of proof to look for.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "9.1",
+    "title": "My first claim"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-9-2-ww-goal.mp3"
+ }
+}

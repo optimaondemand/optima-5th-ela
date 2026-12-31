@@ -1,0 +1,174 @@
+{
+ "id": "g5-ela-wk15-checkin",
+ "title": "Week 15 Check-In · The Writer’s Bridge",
+ "chapters": "Week 15 · Study the Writer",
+ "description": "This week you read Johnny Tremain like a writer. You worked on small details, dialogue, forms, the roots scrib and script, and long history words. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a page from a journal",
+  "text": "October 3, 1773\nMother woke me before the bells. The floor was so cold that I hopped all the way to the fire. It smelled of smoke and yesterday’s fish.\n“You have your shoes on the wrong feet, Patience,” said Father. He was right.\nI carried the bread to the wharf for Uncle Asa. It burned my fingers through the cloth. A gull walked behind me the whole way, as if I’d invited him.\n“Is he yours?” asked a sailor.\n“Not yet,” I said.\nI gave him my crust. I am writing this by the last inch of the candle, and Mother is calling me to bed. She doesn’t know about the gull.",
+  "cite": "Written for this Check-In"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence has no mistakes?",
+   "options": [
+    "“The tide is coming in,” said Amos.",
+    "“The tide is coming in.” Said Amos.",
+    "“The tide is coming in”, said Amos.",
+    "The tide is coming in, said Amos."
+   ],
+   "answer": 0,
+   "from": "15.1–15.4 Grammar",
+   "status": "changed (one clear skill)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Two people are talking, and all of the marks are missing. Write the conversation the right way.",
+   "excerpt": "did you lock the door asked grandma i thought you did i said",
+   "key": "“Did you lock the door?” asked Grandma. (new line) “I thought you did,” I said. (quotation marks; question mark inside; comma before the tag; capital letters; a new line for the new speaker)",
+   "from": "15.2–15.4 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write one line for a person who doesn’t want to go to bed. Put the tag in the middle.",
+   "key": "One line of dialogue with the tag in the middle, with a comma on each side of it. Ex.: “I’m not tired,” said Leo, “so I’ll just read one more page.”",
+   "from": "15.2 Grammar; Read Like a Writer",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What’s a postscript? Take the word apart, and tell how the two parts help you.",
+   "key": "It’s a note that’s added after the end of a letter. Post means after, and script means write.",
+   "from": "15.3–15.4 Morphology",
+   "status": "changed (a word from the lessons)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does feeble mean?",
+   "excerpt": "After a week in bed, his legs were so feeble that he had to hold on to the wall.",
+   "options": [
+    "long",
+    "weak",
+    "noisy",
+    "warm"
+   ],
+   "answer": 1,
+   "from": "15.1 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word pleading in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses pleading to mean begging, with a clue. Ex.: “Please, please, just five more minutes,” said Ana in a pleading voice.",
+   "from": "15.2 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Count the Beats",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Break each word into beats. Put a dash between them.",
+   "key": "ap-pren-tice, rev-o-lu-tion, mes-sen-ger",
+   "from": "15.1–15.4 Spelling",
+   "status": "changed",
+   "excerpt": "apprentice     revolution     messenger"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Someone wrote candelight. How would you explain the right spelling to them?",
+   "key": "It’s candlelight. It’s two words put together, candle and light, so you keep every letter of both.",
+   "from": "15.4 Spelling",
+   "status": "changed"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "government",
+   "from": "15.2–15.4 Spelling and word game",
+   "status": "changed",
+   "excerpt": "merchant     goverment     warehouse"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Find one detail that you could smell and one that you could feel with your hands or feet.",
+   "key": "Smell: smoke, or yesterday’s fish. Touch: the cold floor, or the hot bread that burned her fingers.",
+   "from": "15.1 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "Who Is It For?",
+   "type": "essay_question",
+   "points": 2,
+   "text": "What form is this piece of writing? Give two clues that tell you. Then name one thing in it that you’d never find in a newspaper.",
+   "key": "2 pts: it’s a journal or diary, with two clues (the date at the top, the word I, a secret, talking about her own day), and one private detail (the gull, her shoes, her mother not knowing). 1 pt: the right form with one clue, or no private detail.",
+   "from": "15.3 Reading",
+   "status": "changed (matches this week’s reading skill)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model never says that the girl is stubborn. It lets you hear it. Write a line of talking that shows that someone is nervous. Don’t use the word nervous.",
+   "key": "One line of dialogue, punctuated correctly, that lets the reader hear that the person is nervous.",
+   "from": "15.2 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "“I heard you the first time,” said Ruth, “and the answer’s still no.”"
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Begin a Letter",
+   "type": "essay_question",
+   "points": 1,
+   "text": "It’s 1849, and someone your age has just reached California. Write the first 2 sentences of a letter home. Use at least one of the five senses.",
+   "key": "2 sentences that sound like a letter to someone (Dear, you, or something the reader would want to know), with at least one sensory detail.",
+   "from": "15.4 Writer’s Workshop",
+   "status": "changed (a new topic, so students can’t reuse their letter)"
+  }
+ ]
+}

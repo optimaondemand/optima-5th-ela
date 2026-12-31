@@ -1,0 +1,419 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Today Kit is on a ship that won’t move. There’s no wind, and she’s stuck with people who don’t like her. Fix a sentence first. Then read a short poem about the tide, and think about what never changes, even for Kit."
+  },
+  "words": {
+   "text": "Some vowels don’t get to work alone. In the word barn, the r grabs the a and changes its sound. In the word bone, the quiet e at the end makes the o say its name. So when you sort syllables today, find the vowel. Then look at the letter that comes after it."
+  },
+  "reading": {
+   "text": "Read Chapter 2. Kit and Nat have an argument about slavery, and some of it is hard to read. Take your time with that part. Notice what Nat is ashamed of, and what he’s proud of. When you finish, do the Virtue Watch."
+  },
+  "assignment": {
+   "text": "Two of today’s questions ask you to compare people. Find a detail for each person before you write. Then, in Writer’s Workshop, you’ll tell what you think of Kit’s new world, and prove it. Alex has an old photo to show you first."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "On this trip, Kit learns the rules of her new world one talk at a time."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Names and opening phrases come up in almost every answer you write."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "The poem is about a traveler and the sea, and so is this book."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read each word out loud.",
+    "Tap the piece that does the job."
+   ],
+   "why": "Yesterday you named the pieces. Today you say what each one does."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all four words."
+   ],
+   "why": "All four are in Chapter 2."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rule.",
+    "Tap what each one is.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "When you can spot a run-on, you can fix your own."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look over the six kinds.",
+    "Say each word.",
+    "Tap the kind of syllable."
+   ],
+   "why": "Knowing all six kinds helps you read long words you’ve never seen."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 2.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 2 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "Today’s questions ask what a person’s words tell you about them."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your first impression in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "You’ll make this same paragraph stronger next time."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "evidence",
+   "meaning": "proof; details from the book that show you’re right"
+  }
+ ],
+ "virtue": {
+  "name": "compassion",
+  "kind": "log",
+  "title": "The kindest moment",
+  "intro": "Here are three small moments from Chapter 2. Tap the one that shows the most compassion.",
+  "options": [
+   {
+    "t": "Prudence isn’t given much to eat. Her father secretly slips her some extra food."
+   },
+   {
+    "t": "Kit sees Prudence standing alone and moves closer. They watch a crane fly together."
+   },
+   {
+    "t": "Kit talks about her grandfather. John says gently that it must have been hard to lose him."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It shows compassion because..."
+ },
+ "game": {
+  "type": "haul",
+  "title": "Haul the Dolphin",
+  "sub": "This week’s word game · 6 pulls today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "The crew is still pulling the ship up the river. Today’s words use the three kinds of syllables you just practiced.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Look at the gold syllable.",
+    "Tap what kind of syllable it is.",
+    "Tap Next pull."
+   ],
+   "why": "New words show whether you really know the kinds."
+  },
+  "doneLine": "You’re halfway up the river when all twelve pulls are done.",
+  "items": [
+   {
+    "w": "corner",
+    "parts": [
+     "cor",
+     "ner"
+    ],
+    "hot": 0,
+    "opts": [
+     "R-controlled",
+     "Silent e",
+     "Vowel team"
+    ],
+    "a": 0,
+    "yes": "The r comes after the o and changes its sound.",
+    "no": {
+     "1": "There’s no e at the end of cor. What letter comes after the o?",
+     "2": "Cor has only one vowel. A team needs two."
+    }
+   },
+   {
+    "w": "escape",
+    "parts": [
+     "es",
+     "cape"
+    ],
+    "hot": 1,
+    "opts": [
+     "R-controlled",
+     "Silent e",
+     "Vowel team"
+    ],
+    "a": 1,
+    "yes": "The e is quiet, and the a says its name.",
+    "no": {
+     "0": "There’s no r in cape. Listen to the a.",
+     "2": "The a and e aren’t side by side. There’s a p between them."
+    }
+   },
+   {
+    "w": "sailor",
+    "parts": [
+     "sail",
+     "or"
+    ],
+    "hot": 0,
+    "opts": [
+     "R-controlled",
+     "Silent e",
+     "Vowel team"
+    ],
+    "a": 2,
+    "yes": "The a and i work together to say long a.",
+    "no": {
+     "0": "The r is in the other syllable. Look only at sail.",
+     "1": "Sail doesn’t end in e. Which two letters make the long a?"
+    }
+   },
+   {
+    "w": "turnip",
+    "parts": [
+     "tur",
+     "nip"
+    ],
+    "hot": 0,
+    "opts": [
+     "R-controlled",
+     "Silent e",
+     "Vowel team"
+    ],
+    "a": 0,
+    "yes": "The r comes after the u and changes its sound.",
+    "no": {
+     "1": "There’s no quiet e in tur. What’s right after the u?",
+     "2": "Tur has one vowel. What’s changing how it sounds?"
+    }
+   },
+   {
+    "w": "mistake",
+    "parts": [
+     "mis",
+     "take"
+    ],
+    "hot": 1,
+    "opts": [
+     "R-controlled",
+     "Silent e",
+     "Vowel team"
+    ],
+    "a": 1,
+    "yes": "The quiet e makes the a say its name.",
+    "no": {
+     "0": "There’s no r in take. What does the last letter do?",
+     "2": "A k comes between the a and the e, so they aren’t a team."
+    }
+   },
+   {
+    "w": "raincoat",
+    "parts": [
+     "rain",
+     "coat"
+    ],
+    "hot": 1,
+    "opts": [
+     "R-controlled",
+     "Silent e",
+     "Vowel team"
+    ],
+    "a": 2,
+    "yes": "The o and a work together to say long o.",
+    "no": {
+     "0": "There’s no r in coat. Which two vowels are side by side?",
+     "1": "Coat ends in t. Look at the two letters in the middle."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/cole-oxbow.jpg",
+  "title": "The Oxbow (The Connecticut River near Northampton)",
+  "alt": "A painting of a wide river curving through yellow fields, seen from a dark green hill with a broken tree.",
+  "look": "This is the same river Kit sails on. Thomas Cole painted it in 1836, about 150 years after the story. This spot is in Massachusetts, farther up the river than Kit goes. Notice how much the river bends.",
+  "lookBtn": "Tap to learn about this river",
+  "creator": "Thomas Cole",
+  "date": "1836",
+  "license": "Public domain (The Metropolitan Museum of Art, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Oxbow_(The_Connecticut_River_near_Northampton_1836).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex looks at an old photo",
+   "doc": "My great-grandma’s school was weird.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My grandpa gave me a photo of his mom’s old school. This is what I wrote about it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Weird could mean anything. What did you think the second you saw it?",
+     "find": "weird"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "That it looked cold. My first impression of my great-grandma’s school is that it was cold.",
+     "find": "My great-grandma’s school was weird.",
+     "text": "My first impression of my great-grandma’s school is that it was cold."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now I know what you think. What do you see in the photo that makes you say cold?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "In the photo, every kid is wearing a coat inside, and there’s one little stove.",
+     "find": "it was cold.",
+     "text": " In the photo, every kid is wearing a coat inside, and there’s one little stove."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And here’s what it shows. Back then, just staying warm at school was hard.",
+     "find": "one little stove.",
+     "text": " This shows that back then, just staying warm at school was hard."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That last sentence tells me about a whole time, not just one photo. That’s what I was hoping for.",
+     "find": "This shows that back then"
+    }
+   ],
+   "end": "Now it’s your turn. What do you think of the world Kit is sailing into?",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find your first impression?",
+    "opts": [
+     {
+      "t": "I’ll think of one word",
+      "reply": "Good. Strict, lonely, slow, scary. Pick the word that fits, and then prove it."
+     },
+     {
+      "t": "I’ll think about the people",
+      "reply": "Smart. How do they treat Kit? How do they treat Prudence?"
+     },
+     {
+      "t": "I’ll think about the ship",
+      "reply": "Okay. What’s it like to be stuck there for nine days?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this out loud: If I had to live there, the hardest part would be."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-1-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-1-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-1-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-1-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-1-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-1-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-1-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-1-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-1-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-1-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-1-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-1-2-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-1-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "My first impression of the three bears’ house is that it’s tidy. Which detail proves it?",
+    "opts": [
+     {
+      "t": "The house is in the woods.",
+      "ok": false,
+      "why": "That tells where the house is. It doesn’t show that it’s tidy."
+     },
+     {
+      "t": "I would like to live there.",
+      "ok": false,
+      "why": "That’s how you feel about it. Proof has to come from the story."
+     },
+     {
+      "t": "The bowls are lined up from biggest to smallest.",
+      "ok": true,
+      "why": "You can see how neat it is, so your reader believes you."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My first impression",
+   "items": [
+    "I told my first impression.",
+    "I used a detail and named the chapter.",
+    "I told what it shows about life in 1687."
+   ],
+   "next": "Next time, you’ll make this paragraph stronger.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "1.1",
+    "title": "Kit sees Connecticut"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-1-2-ww-goal.mp3"
+ }
+}

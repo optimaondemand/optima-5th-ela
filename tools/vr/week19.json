@@ -6,7 +6,7 @@
  "chapters": "Chapter 9",
  "title": "Two Families, One Camp",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. Isaac used a sharp stone to make Nita’s blanket shoes."
  },
  "journal": {
-  "kicker": "Mason’s packing list",
+  "kicker": "Mr. Johnson’s packing list",
   "h": "What does Isaac’s camp have?",
   "body": [
    "Here is what Isaac’s camp has by the end of Chapter 9:",
@@ -40,7 +40,7 @@
    ">By now we were like one big family.|Isaac, Chapter 9",
    "Today’s expedition: build the camp where two families became one."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Pashofa</b>: Choctaw corn soup, soft corn in milk. <b>Yakoke</b> means thank you."
  },
  "mission": {
@@ -182,13 +182,13 @@
  },
  "playtestPara": "Isaac keeps his promise to Nita when he cuts his blanket into warm shoes for her feet. In Chapter 9, the families share pashofa, which shows they are becoming one family.",
  "scripts": {
-  "brief": "[warmly] Welcome back to your Story Expedition. I’m Mason. In Chapter 9, Isaac makes a promise to a little girl named Nita. He says he will take care of her. [thoughtfully] Today you’ll build the camp where his family and Nita’s family become one. Then tell me how Isaac keeps that promise.",
+  "brief": "[warmly] Welcome back to your Story Expedition. I’m Mr. Johnson. In Chapter 9, Isaac makes a promise to a little girl named Nita. He says he will take care of her. [thoughtfully] Today you’ll build the camp where his family and Nita’s family become one. Then tell me how Isaac keeps that promise.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Chapter 9 moves fast: new blankets, a new little sister, a storm of ice, and a warm supper. Put the events in order, and use the weather as your clue. Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You built a camp for one big family, and you explained how Isaac keeps his promise. Another river stone for your field notes. [softly] Nice work."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."

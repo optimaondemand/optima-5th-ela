@@ -85,7 +85,7 @@
   /* one audio at a time; stop the page's own read-aloud first */
   var nowPlaying = null;
   function play(url, btn) {
-    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+    g5wHush();
     document.querySelectorAll('.g5-film video').forEach(function (o) { try { o.pause(); } catch (e) {} });
     if (nowPlaying) { nowPlaying.pause(); if (nowPlaying._btn) nowPlaying._btn.classList.remove('g5-playing'); if (nowPlaying._btn === btn) { nowPlaying = null; return; } }
     var a = new Audio(url); a._btn = btn; nowPlaying = a;
@@ -121,7 +121,7 @@
     });
     v.addEventListener('error', bad); se.addEventListener('error', bad);
     v.addEventListener('play', function () {
-      try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+      g5wHush();
       if (nowPlaying) { try { nowPlaying.pause(); if (nowPlaying._btn) nowPlaying._btn.classList.remove('g5-playing'); } catch (e) {} nowPlaying = null; }
       document.querySelectorAll('.g5-film video').forEach(function (o) { if (o !== v) o.pause(); });
     });
@@ -159,7 +159,7 @@
     r.innerHTML = '<span class="g5-rib-ico" aria-hidden="true">📖</span><span class="g5-rib-t">My book</span><span class="g5-rib-dots">' + dots + '</span>';
   }
 
-  /* ── 3. Listen cards: Mason, the G5 ELA guide (portrait assets/companions/mason-v2.jpg) ── */
+  /* ── 3. Listen cards: Mr. Johnson, the G5 ELA guide (portrait assets/companions/mason-v2.jpg) ── */
   function buildListen() {
     if (!D.listen) return;
     ['page', 'warmup', 'words', 'reading', 'assignment'].forEach(function (tab) {
@@ -167,16 +167,16 @@
       var slot = c.clip || ('listen-' + tab);
       var play_ = h('button', { 'class': 'g5-listen-play', type: 'button', hidden: 'hidden', 'aria-label': 'Play' }, ['▶ Listen']);
       var words_ = h('details', { 'class': 'g5-listen-words' }, [h('summary', { text: 'Read the words instead' }), h('p', { text: c.text })]);
-      var main_ = h('div', { 'class': 'g5-listen-main' }, [h('div', { 'class': 'g5-listen-t', text: 'Mason' }), play_, words_]);
+      var main_ = h('div', { 'class': 'g5-listen-main' }, [h('div', { 'class': 'g5-listen-t', text: 'Mr. Johnson' }), play_, words_]);
       var card = h('div', { 'class': 'g5-listen', 'data-tab': tab }, [
         h('img', { 'class': 'g5-listen-av', src: 'assets/companions/mason-v2.jpg', alt: '' }), main_
       ]);
       play_.addEventListener('click', function () { play(audioUrl(slot), play_); });
       var filmOn = false, audioOk = false;
       fileExists(audioUrl(slot), function (ok) { audioOk = ok; if (ok) { if (!filmOn) play_.hidden = false; words_.querySelector('summary').textContent = 'Read the words'; } else if (!filmOn) { words_.open = true; } });
-      /* Mason's film: the same name under assets/video/ (…/g5ela-21-1-listen-words.mp4 beside the .mp3).
+      /* Mr. Johnson's film: the same name under assets/video/ (…/g5ela-21-1-listen-words.mp4 beside the .mp3).
          It carries the voice, so it replaces the Listen button. Hidden until it loads; if it fails, the audio stays. */
-      var film = filmControl(videoUrl(slot), 'Mason: ' + tab);
+      var film = filmControl(videoUrl(slot), 'Mr. Johnson: ' + tab);
       if (film) {
         main_.insertBefore(film.fig, words_);
         film.ready(function () { filmOn = true; play_.hidden = true; words_.open = false; words_.querySelector('summary').textContent = 'Read the words'; card.classList.add('g5-has-film'); });
@@ -2387,8 +2387,8 @@
      Matched on the activity title; the emoji in front of the title goes (the icon replaces it).
      A missing file leaves the original circle exactly as it was. */
   var ICONS = [[/Good Readers/i, 'lens'], [/Daily Oral/i, 'dol'], [/Morpholog/i, 'morphology'], [/Vocabular/i, 'vocabulary'],
-    [/Chapter Thinking/i, 'chapter'], [/Chapter Introduction|^\W*Reading/i, 'reading'], [/Poetry|By Heart/i, 'poetry'],
-    [/Spelling/i, 'spelling'], [/Virtue/i, 'virtue'], [/Writer/i, 'writing'], [/Grammar/i, 'grammar']];
+    [/(Chapter|Craft|Research|Story) Thinking/i, 'chapter'], [/Chapter Introduction|^\W*Reading/i, 'reading'], [/Poetry|By Heart/i, 'poetry'],
+    [/Spelling/i, 'spelling'], [/Virtue/i, 'virtue'], [/Writer|Writing Connection/i, 'writing'], [/Grammar/i, 'grammar']];
   function buildIcons() {
     document.querySelectorAll('.activity > .activity-head').forEach(function (hd) {
       var num = hd.querySelector('.activity-num'), t = hd.querySelector('.activity-title');
@@ -2456,7 +2456,7 @@
     function placeMarks() {
       /* one bookmark only, at the top of the Chapter Introduction box (Bethany, Nov 12 2026) */
       marks.forEach(function (m) { m.remove(); }); marks = [];
-      var ci = activityByTitle('Chapter Introduction'); if (!ci) return;
+      var ci = activityByTitle('Chapter Introduction') || activityByTitle('Today’s Passage'); if (!ci) return;   // weeks 16 and 17 print the passage on the page
       var body = ci.querySelector(':scope > .activity-body') || ci;
       var m = h('div', { 'class': 'g5-lens-mark' });
       var first = body.querySelector(':scope > .os-todo') || body.querySelector(':scope > .g5-do');
@@ -2464,7 +2464,7 @@
       marks.push(m);
     }
     /* one line at the end of Chapter Thinking */
-    var ct = activityByTitle('Chapter Thinking'), use = null, ta = null;
+    var ct = activityByTitle('Chapter Thinking') || activityByTitle('Craft Thinking') || activityByTitle('Research Thinking') || activityByTitle('Story Thinking'), use = null, ta = null;
     if (ct) {
       var body = ct.querySelector(':scope > .activity-body') || ct;
       use = h('div', { 'class': 'g5-lens-use' });
@@ -2495,7 +2495,7 @@
       });
       if (use) {
         use.querySelector('.g5-lens-use-q').innerHTML = L2
-          ? 'Your lens was <b>' + esc(L2.name) + '</b>. In 1 or 2 sentences, tell what it helped you notice in today’s chapters.'
+          ? 'Your lens was <b>' + esc(L2.name) + '</b>. In 1 or 2 sentences, tell what it helped you notice ' + (D.readnow ? 'today.' : 'in today’s chapters.')
           : 'First pick a reading lens in What Good Readers Do. Then tell what it helped you notice.';
       }
       if (typeof window.gatherAnswers === 'function') try { window.gatherAnswers(); } catch (e) {}
@@ -2520,7 +2520,7 @@
     paint();
   }
 
-  /* ── the year board: one painted path, one space per week, Mason walks it ──
+  /* ── the year board: one painted path, one space per week, Mr. Johnson walks it ──
      Replaces the page's old chapter tracker on the Reading tab. The art is
      assets/maps/year-board.jpg; BOARD.spaces are measured off it in PATH order
      (tools/g5sparkle/measure_board.py), so a repaint means re-measuring.
@@ -2623,7 +2623,7 @@
         if (el.classList.contains('activity')) {
           t = (el.querySelector('.activity-title') || el).textContent;
           host = el.querySelector('.activity-title');
-          if (/Chapter Introduction/i.test(t)) label = D.readnow && D.readnow.step ? esc(D.readnow.step) : '<b>Read ' + esc(L.chapters) + '</b> in your book';
+          if (/Chapter Introduction|Today’s Passage/i.test(t)) label = D.readnow && D.readnow.step ? esc(D.readnow.step) : '<b>Read ' + esc(L.chapters) + '</b> in your book';
           else if (/Virtue/i.test(t)) label = 'Learn the virtue: <b>' + esc(t.replace(/^\W*Virtue Watch:?\s*/i, '').trim().toLowerCase()) + '</b> (before you read)';
           else label = esc(t.replace(/^[^A-Za-z]+/, '').trim());
         } else if (el.classList.contains('g5-virtue')) {
@@ -2645,7 +2645,7 @@
   /* ── Virtue Watch, active: the page's own Virtue Watch introduces the virtue; after the
      reading, one short job at the end of the Reading tab. The kind changes across the week
      (DATA.virtue.kind): sort (Courage or not?), log (tap the bravest moment + one line),
-     meter (slide how brave, one line, then Mason's take), best (bravest of the week).
+     meter (slide how brave, one line, then Mr. Johnson's take), best (bravest of the week).
      The week's answers are kept together (oao.g5ela.virtue.wk<NN>) and go into My Work. */
   function buildVirtue() {
     var V = D.virtue; if (!V || !V.kind) return;
@@ -2730,7 +2730,7 @@
       if (mine.score) take.hidden = false;
     }
     /* after the Quick check if there is one, else after the reading activity */
-    var checks = rp.querySelectorAll(':scope > .g5-check'), at = checks.length ? checks[checks.length - 1] : activityByTitle('Chapter Introduction', rp);
+    var checks = rp.querySelectorAll(':scope > .g5-check'), at = checks.length ? checks[checks.length - 1] : activityByTitle('Chapter Introduction', rp) || activityByTitle('Today’s Passage', rp);
     if (at) afterNode(at, card); else { var nx = rp.querySelector(':scope > .tab-next-wrap'); rp.insertBefore(card, nx); }
 
     var orig = window.gatherAnswers;
@@ -2830,9 +2830,815 @@
     if (hook && !(hook.nextElementSibling && hook.nextElementSibling.classList.contains('g5-divider'))) afterNode(hook, rule(false));
     document.querySelectorAll('.activity > .activity-head').forEach(function (hd) {
       var t = (hd.querySelector('.activity-title') || hd).textContent;
-      if (/Writer.s Workshop/i.test(t)) hd.classList.add('g5-orn-quill');
+      if (/Writer.s Workshop|Writing Connection/i.test(t)) hd.classList.add('g5-orn-quill');
       else if (/Poetry/i.test(t)) hd.classList.add('g5-orn-blossom');
     });
+  }
+
+
+  /* ══ WRITER'S WORKSHOP ROUTINE (Dec 26 2026), the approved G3/G4 routine with Mr. Johnson and Alex.
+     On only when DATA has "ww":
+       ww = { who:{guide,writer}, demo:{title,doc,moves:[{who,act,say,find,text}],end,ask}, guess:[{id,q,opts:[{t,ok,why}]}],
+              check:{box,title,items,next,min}, carry:[{lid,title}], fill:true, studio:{...} }
+     carry shows the earlier writing right above the box; fill puts it IN the box (edit and revise days).
+     studio only in revise weeks. Lines use the browser's voice until clips exist (demo.clips, demo.endClip, ask.clip, ask.clips, goalClip). ══ */
+  var LID = L.week + '.' + L.day;
+  var Sparkle = {
+    get: function (k, d) { try { var s = localStorage.getItem(k); return s ? JSON.parse(s) : d; } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  };
+  function audioStopAll() {
+    g5wHush();
+    if (nowPlaying) { try { nowPlaying.pause(); if (nowPlaying._btn) nowPlaying._btn.classList.remove('g5-playing'); } catch (e) {} nowPlaying = null; }
+    document.querySelectorAll('.g5-film video').forEach(function (o) { try { o.pause(); } catch (e) {} });
+    try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {}
+  }
+  function g5wFace(who, size) {
+    var pic = who === 'guide' ? 'assets/companions/mason-v2.jpg' : (D.ww && D.ww.who && D.ww.who.writer && D.ww.who.writer.pic) || (((D.ww && D.ww.who && D.ww.who.writer && D.ww.who.writer.name) || 'Alex') === 'Alex' ? 'assets/companions/alex.jpg' : '');
+    return '<span class="g5w-face g5w-face-' + who + '" style="width:' + size + 'px;height:' + size + 'px" aria-hidden="true">' +
+      (pic ? '<img src="' + esc(pic) + '" alt="">' : esc(G5W_WHO[who].name.charAt(0))) + '</span>';
+  }
+  var G5W_WHO = { guide: { name: 'Mr. Johnson', pitch: 0.92, rate: 0.95, male: true }, writer: { name: 'Alex', pitch: 1.2, rate: 1 }, me: { name: 'You', pitch: 1, rate: 1 } };
+  var G5W_NB = 'oao.g5ela.ww.nb';
+  function g5wSay(text, who, done) {
+    var w = G5W_WHO[who] || G5W_WHO.guide;
+    if (!('speechSynthesis' in window)) { if (done) done(); return; }
+    try {
+      var q = speechSynthesis; q.cancel();
+      var u = new SpeechSynthesisUtterance(text), v = q.getVoices().filter(function (x) { return /^en(-|_)US/i.test(x.lang); });
+      var want = who === 'writer' || w.male ? /Guy|Andrew|Brian|David|Mark|Alex|Fred|(^|\W)Male/i : /Aria|Jenny|Ava|Samantha|Zira|Google US English/i;
+      var pick = v.filter(function (x) { return want.test(x.name); })[0] || v[0];
+      if (pick) u.voice = pick; u.pitch = w.pitch; u.rate = w.rate;
+      u.onend = u.onerror = function () { if (done) done(); };
+      q.speak(u);
+    } catch (e) { if (done) done(); }
+  }
+  /* a recorded Workshop line (tools/g5sparkle/attach_ww.py puts the paths in DATA). No file: the browser voice reads it.
+     g5wHush stops both kinds. */
+  var g5wAu = null;
+  function g5wHush() {
+    var a = g5wAu; g5wAu = null; if (a) { try { a.pause(); } catch (e) {} }
+    document.querySelectorAll('.g5w-hear-eg.on').forEach(function (b) { b.classList.remove('on'); });
+    try { if ('speechSynthesis' in window) speechSynthesis.cancel(); } catch (e) {}
+  }
+  function g5wPlay(src, text, who, done) {
+    g5wHush(); if (nowPlaying) { try { nowPlaying.pause(); if (nowPlaying._btn) nowPlaying._btn.classList.remove('g5-playing'); } catch (e) {} nowPlaying = null; }
+    document.querySelectorAll('.g5-film video').forEach(function (o) { try { o.pause(); } catch (e) {} });
+    if (!src) { g5wSay(text, who, done); return; }
+    var a = new Audio(clip(src)), fell = false; g5wAu = a;
+    var fall = function () { if (fell || g5wAu !== a) return; fell = true; g5wAu = null; if (text) g5wSay(text, who, done); else if (done) done(); };
+    a.onended = function () { if (g5wAu === a) { g5wAu = null; if (done) done(); } };
+    a.onerror = fall; var p = a.play(); if (p && p.catch) p.catch(fall);
+  }
+  function g5wSpeak(text, onWord, onEnd) {
+    if (!('speechSynthesis' in window)) { if (onEnd) onEnd(); return null; }
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    var vs = speechSynthesis.getVoices(), pref = [/Natural/i, /Aria/i, /Jenny/i, /Samantha/i, /Google US English/i, /Zira/i];
+    var en = vs.filter(function (v) { return /^en(-|_)US/i.test(v.lang); });
+    for (var i = 0; i < pref.length && !u.voice; i++) { var hit = en.filter(function (v) { return pref[i].test(v.name); })[0]; if (hit) u.voice = hit; }
+    if (!u.voice && en[0]) u.voice = en[0];
+    u.rate = 0.9; u.pitch = 1.05;
+    if (onWord) u.onboundary = function (e) { if (e.name === 'word' || e.name === undefined) onWord(e.charIndex); };
+    u.onend = u.onerror = function () { if (onEnd) onEnd(); };
+    speechSynthesis.speak(u);
+    return u;
+  }
+  function g5wWords(text) { var out = [], re = /\S+/g, m; while ((m = re.exec(text))) out.push({ w: m[0], i: m.index }); return out; }
+  var G5W_TIRED = {
+    big: [['enormous', 'an enormous bulletin board'], ['huge', 'a huge wave'], ['giant', 'a giant pancake'], ['gigantic', 'a gigantic dog']],
+    small: [['tiny', 'a tiny bird'], ['little', 'a little nest'], ['teeny', 'a teeny bug']],
+    good: [['great', 'a great day'], ['wonderful', 'a wonderful surprise'], ['kind', 'a kind friend'], ['tasty', 'a tasty pancake']],
+    bad: [['awful', 'an awful smell'], ['terrible', 'a terrible storm'], ['scary', 'a scary noise']],
+    said: [['shouted', '“Look!” he shouted.'], ['whispered', 'She whispered a secret.'], ['asked', '“Why?” I asked.'], ['laughed', '“Ha!” Dad laughed.'], ['cried', '“Help!” she cried.']],
+    went: [['ran', 'I ran outside.'], ['hurried', 'We hurried home.'], ['walked', 'I walked to the door.'], ['raced', 'He raced down the hall.']],
+    got: [['grabbed', 'I grabbed my coat.'], ['found', 'I found a shell.'], ['picked up', 'I picked up the bird.']],
+    happy: [['glad', 'I was glad to see her.'], ['excited', 'I was excited to go.'], ['proud', 'I felt proud.'], ['thrilled', 'She was thrilled!']],
+    sad: [['upset', 'I was upset.'], ['gloomy', 'a gloomy day'], ['heartbroken', 'He was heartbroken.']],
+    scared: [['afraid', 'I was afraid of the dark.'], ['nervous', 'My hands felt nervous.'], ['frightened', 'The cat looked frightened.']],
+    nice: [['friendly', 'a friendly neighbor'], ['kind', 'a kind nurse'], ['gentle', 'a gentle voice']],
+    fun: [['exciting', 'an exciting ride'], ['silly', 'a silly game'], ['amazing', 'an amazing trip']],
+    looked: [['stared', 'I stared at the bird.'], ['peeked', 'I peeked under the bed.'], ['noticed', 'I noticed a crack.']],
+    very: [['really', 'really fast'], ['super', 'super loud']],
+    things: [['toys', 'my toys'], ['tools', 'Dad’s tools'], ['clothes', 'my clothes']],
+    stuff: [['toys', 'my toys'], ['snacks', 'our snacks'], ['books', 'my books']]
+  };
+  var G5W_GLASS_Q = {
+    capital: 'Does this sentence start with a capital letter?',
+    endmark: 'How does this sentence end? Does it need a period, a question mark or an exclamation point?',
+    i: 'When you write about yourself, how do you write the word I?',
+    andthen: 'You used “and then” a lot. Could some of these start new sentences?',
+    repeat: 'You used this word three times or more. Could you use a different word for one of them?',
+    samestart: 'These sentences start the same way. Could you start one a different way?',
+    long: 'This sentence is very long. Is it really two sentences?'
+  };
+  var G5W_STOP = /^(the|and|then|that|this|with|they|were|have|from|when|what|there|their|very|just|into|your|said|went|was|for|but|she|her|his|him|you|are|had|not|all|our|one|two|got|out|saw)$/i;
+  function g5wGlasses(text, rules) {
+    var marks = [], on = {}; (rules || []).forEach(function (r) { on[r] = 1; });
+    var sents = [], re = /[^.!?\n]+[.!?]*["”’]?/g, m;
+    while ((m = re.exec(text))) { var s = m[0], lead = s.match(/^\s*/)[0].length; if (s.trim()) sents.push({ t: s.trim(), i: m.index + lead, end: m.index + s.replace(/\s+$/, '').length }); }
+    sents.forEach(function (s, k) {
+      var fw = s.t.match(/^["“‘(]*([A-Za-z]+)/);
+      if (on.capital && fw && /^[a-z]/.test(fw[1])) { var off = s.t.indexOf(fw[1]); marks.push({ a: s.i + off, b: s.i + off + fw[1].length, r: 'capital' }); }
+      if (on.endmark && !/[.!?]["”’]?$/.test(s.t)) { var lw = s.t.match(/(\S+)$/); if (lw) marks.push({ a: s.end - lw[1].length, b: s.end, r: 'endmark' }); }
+      if (on.long && s.t.split(/\s+/).length > 25) { var f = s.t.match(/^\S+/)[0]; marks.push({ a: s.i, b: s.i + f.length, r: 'long' }); }
+    });
+    if (on.i) { var ri = /(^|[^A-Za-z’'])(i)(?=$|[^A-Za-z’'])/g; while ((m = ri.exec(text))) marks.push({ a: m.index + m[1].length, b: m.index + m[1].length + 1, r: 'i' }); }
+    if (on.andthen) { var at = [], ra = /\band then\b/gi; while ((m = ra.exec(text))) at.push({ a: m.index, b: m.index + m[0].length, r: 'andthen' }); if (at.length >= 2) marks = marks.concat(at); }
+    if (on.repeat) {
+      var cnt = {}, rw = /[A-Za-z’']+/g, ws = [];
+      while ((m = rw.exec(text))) { var w = m[0].toLowerCase(); if (w.length < 4 || G5W_STOP.test(w)) continue; ws.push({ w: w, a: m.index, b: m.index + m[0].length }); cnt[w] = (cnt[w] || 0) + 1; }
+      ws.forEach(function (x) { if (cnt[x.w] >= 3) marks.push({ a: x.a, b: x.b, r: 'repeat', w: x.w }); });
+    }
+    if (on.samestart) {
+      for (var k = 0; k + 2 < sents.length; k++) {
+        var f0 = (sents[k].t.match(/^[A-Za-z]+/) || [''])[0].toLowerCase();
+        if (f0 && [1, 2].every(function (d) { return ((sents[k + d].t.match(/^[A-Za-z]+/) || [''])[0].toLowerCase() === f0); })) {
+          [0, 1, 2].forEach(function (d) { marks.push({ a: sents[k + d].i, b: sents[k + d].i + f0.length, r: 'samestart' }); });
+        }
+      }
+    }
+    marks.sort(function (x, y) { return x.a - y.a || y.b - x.b; });
+    var out = [], last = -1; marks.forEach(function (x) { if (x.a >= last) { out.push(x); last = x.b; } });
+    return out;
+  }
+  function g5wMarkHTML(text, marks, cls) {
+    var h = '', p = 0;
+    marks.forEach(function (x, n) { h += esc(text.slice(p, x.a)) + '<mark class="' + cls + '" data-n="' + n + '" tabindex="0" role="button">' + esc(text.slice(x.a, x.b)) + '</mark>'; p = x.b; });
+    return (h + esc(text.slice(p))).replace(/\n/g, '<br>');
+  }
+  function g5wDiff(a, b) {   /* word-level LCS: [{t, k:'same'|'del'|'add'}] */
+    var A = a.split(/(\s+)/).filter(Boolean), B = b.split(/(\s+)/).filter(Boolean), n = A.length, m = B.length;
+    if (n * m > 400000) return [{ t: a, k: 'del' }, { t: ' ', k: 'same' }, { t: b, k: 'add' }];
+    var L = []; for (var i = 0; i <= n; i++) { L.push(new Array(m + 1).fill(0)); }
+    for (i = n - 1; i >= 0; i--) for (var j = m - 1; j >= 0; j--) L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    var out = []; i = 0; j = 0;
+    while (i < n && j < m) { if (A[i] === B[j]) { out.push({ t: A[i], k: 'same' }); i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) { out.push({ t: A[i++], k: 'del' }); } else { out.push({ t: B[j++], k: 'add' }); } }
+    while (i < n) out.push({ t: A[i++], k: 'del' }); while (j < m) out.push({ t: B[j++], k: 'add' });
+    return out;
+  }
+  function g5wMountStudio(ta, cfg) {
+    if (!ta || ta._studio) return; ta._studio = 1; cfg = cfg || {};
+    var KEY = 'oao.g5ela.ww.st.' + LID + '.' + ta.id;
+    var wrap = document.createElement('div'); wrap.className = 'g5w-st';
+    var tools = [['bold', '<b>B</b>', 'Bold'], ['italic', '<i>I</i>', 'Italic'], ['underline', '<u>U</u>', 'Underline'], ['insertUnorderedList', '•&nbsp;List', 'Bulleted list'], ['undo', '↶', 'Undo'], ['redo', '↷', 'Redo']];
+    wrap.innerHTML = '<div class="g5w-st-bar" role="toolbar" aria-label="Writing tools">' +
+      tools.map(function (t) { return '<button type="button" class="g5w-st-b" data-cmd="' + t[0] + '" aria-label="' + t[2] + '" title="' + t[2] + '">' + t[1] + '</button>'; }).join('') +
+      '<button type="button" class="g5w-st-b g5w-st-size" aria-label="Make the words bigger" title="Bigger words">A<span>A</span></button>' +
+      '<span class="g5w-st-wc" aria-live="polite">0 words</span></div>' +
+      '<div class="g5w-st-ed" contenteditable="true" spellcheck="true" lang="en" role="textbox" aria-multiline="true" aria-label="' + esc(cfg.label || 'Your writing') + '" data-ph="' + esc(ta.getAttribute('placeholder') || 'Start writing here...') + '"></div>' +
+      '<div class="g5w-st-read" hidden aria-live="off"></div>' +
+      '<div class="g5w-st-row">' +
+        '<button type="button" class="g5w-st-act g5w-st-hear">🔊 Hear your writing</button>' +
+        (cfg.mic !== false && (window.SpeechRecognition || window.webkitSpeechRecognition) ? '<button type="button" class="g5w-st-act g5w-st-mic">🎤 Say it, then fix it</button>' : '') +
+        ((cfg.glasses || []).length ? '<button type="button" class="g5w-st-act g5w-st-gl">👓 Put on the editing glasses</button>' : '') +
+        (cfg.stronger ? '<button type="button" class="g5w-st-act g5w-st-sw">💪 Stronger words</button>' : '') +
+        (cfg.compare ? '<button type="button" class="g5w-st-act g5w-st-ba">↔ Before and after</button>' : '') +
+      '</div><p class="g5w-st-live" aria-live="polite"></p><div class="g5w-st-panel" hidden></div>';
+    ta.parentNode.insertBefore(wrap, ta); ta.classList.add('g5w-seed-hidden'); ta.hidden = true;
+    var ed = wrap.querySelector('.g5w-st-ed'), wc = wrap.querySelector('.g5w-st-wc'), rd = wrap.querySelector('.g5w-st-read'),
+        live = wrap.querySelector('.g5w-st-live'), panel = wrap.querySelector('.g5w-st-panel');
+    var saved = Sparkle.get(KEY, null);
+    if (saved && saved.html) ed.innerHTML = saved.html;
+    else if (cfg.startHTML) ed.innerHTML = cfg.startHTML;
+    else if (ta.value) ed.innerHTML = esc(ta.value).replace(/\n/g, '<br>');
+    function text() {
+      var c = ed.cloneNode(true);
+      c.querySelectorAll('li').forEach(function (li) { li.insertBefore(document.createTextNode('• '), li.firstChild); li.appendChild(document.createTextNode('\n')); });
+      c.querySelectorAll('br').forEach(function (b) { b.replaceWith('\n'); });
+      c.querySelectorAll('div, p').forEach(function (d) { d.insertBefore(document.createTextNode('\n'), d.firstChild); });
+      return c.textContent.replace(/\u00a0/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+    }
+    function sync() {
+      var t = text(), n = t ? t.split(/\s+/).length : 0;
+      wc.textContent = n + (n === 1 ? ' word' : ' words');
+      ed.classList.toggle('empty', !t);
+      Sparkle.set(KEY, { html: ed.innerHTML, text: t, t: Date.now() });
+      if (ta.value !== t) { ta.value = t; ta.dispatchEvent(new Event('input', { bubbles: true })); }
+      if (!panel.hidden && panel._mode) paint(panel._mode);
+    }
+    ed.addEventListener('input', sync);
+    function pull() { if (ta.value.trim() && ta.value.trim() !== text()) { ed.innerHTML = esc(ta.value).replace(/\n/g, '<br>'); sync(); } }
+    ta.addEventListener('input', pull);
+    [600, 1600].forEach(function (ms) { setTimeout(function () { if (!text()) pull(); }, ms); });
+    ed.addEventListener('paste', function (e) { e.preventDefault(); var t = (e.clipboardData || window.clipboardData).getData('text'); document.execCommand('insertText', false, t); });
+    wrap.querySelectorAll('.g5w-st-b[data-cmd]').forEach(function (b) {
+      b.addEventListener('mousedown', function (e) { e.preventDefault(); });
+      b.addEventListener('click', function () { ed.focus(); document.execCommand(b.getAttribute('data-cmd'), false, null); sync(); });
+    });
+    var sizes = ['', 'g5w-st-big', 'g5w-st-bigger'], si = 0;
+    wrap.querySelector('.g5w-st-size').addEventListener('click', function () { ed.classList.remove(sizes[si]); rd.classList.remove(sizes[si]); si = (si + 1) % 3; if (sizes[si]) { ed.classList.add(sizes[si]); rd.classList.add(sizes[si]); } });
+
+    /* Hear your writing: the browser's voice, each word lights up */
+    var hear = wrap.querySelector('.g5w-st-hear');
+    function stopHear() { if ('speechSynthesis' in window) speechSynthesis.cancel(); rd.hidden = true; ed.hidden = false; hear.textContent = '🔊 Hear your writing'; hear.classList.remove('on'); }
+    document.addEventListener('click', function (e) { if (hear.classList.contains('on') && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) stopHear(); });
+    hear.addEventListener('click', function () {
+      if (hear.classList.contains('on')) { stopHear(); return; }
+      var t = text(); if (!t) { live.textContent = 'Write something first. Then you can hear it.'; return; }
+      if (!('speechSynthesis' in window)) { live.textContent = 'This browser can’t read aloud. Try reading it to yourself in a whisper.'; return; }
+      var ws = g5wWords(t); rd.innerHTML = ''; var p = 0;
+      ws.forEach(function (x, k) { rd.appendChild(document.createTextNode(t.slice(p, x.i))); var s = document.createElement('span'); s.textContent = x.w; s.dataset.i = x.i; rd.appendChild(s); p = x.i + x.w.length; });
+      rd.innerHTML = rd.innerHTML.replace(/\n/g, '<br>');
+      var spans = rd.querySelectorAll('span');
+      ed.hidden = true; rd.hidden = false; hear.textContent = '⏹ Stop'; hear.classList.add('on');
+      g5wSpeak(t, function (ci) { spans.forEach(function (s) { var i = +s.dataset.i; s.classList.toggle('now', ci >= i && ci < i + s.textContent.length); }); }, stopHear);
+    });
+
+    /* Say it, then fix it: speech to text */
+    var micB = wrap.querySelector('.g5w-st-mic'), rec = null;
+    if (micB) micB.addEventListener('click', function () {
+      if (rec) { rec.stop(); return; }
+      var SR = window.SpeechRecognition || window.webkitSpeechRecognition; rec = new SR();
+      rec.lang = 'en-US'; rec.interimResults = true; rec.continuous = true;
+      micB.textContent = '⏹ Stop talking'; micB.classList.add('on'); live.textContent = 'I’m listening. Say your sentence.';
+      rec.onresult = function (e) {
+        var fin = '', mid = '';
+        for (var i = e.resultIndex; i < e.results.length; i++) { if (e.results[i].isFinal) fin += e.results[i][0].transcript; else mid += e.results[i][0].transcript; }
+        if (mid) live.textContent = '… ' + mid;
+        if (fin) {
+          ed.focus(); var sel = window.getSelection();
+          if (!sel.rangeCount || !ed.contains(sel.anchorNode)) { var r = document.createRange(); r.selectNodeContents(ed); r.collapse(false); sel.removeAllRanges(); sel.addRange(r); }
+          var before = text(); document.execCommand('insertText', false, (before && !/\s$/.test(before) ? ' ' : '') + fin.trim());
+          sync(); live.textContent = 'Got it. Now read it and fix anything that’s not right.';
+        }
+      };
+      rec.onerror = function (e) { live.textContent = e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'The microphone is blocked. Ask a grown-up to allow it.' : 'I didn’t catch that. Try again.'; };
+      rec.onend = function () { rec = null; micB.textContent = '🎤 Say it, then fix it'; micB.classList.remove('on'); };
+      try { rec.start(); } catch (e) { rec = null; }
+    });
+
+    /* the three panels: glasses, stronger words, before and after */
+    function paint(mode) {
+      var t = text(); panel._mode = mode;
+      if (mode === 'gl') {
+        var mk = g5wGlasses(t, cfg.glasses);
+        panel.innerHTML = '<div class="g5w-st-ph">👓 Editing glasses</div>' +
+          (!t ? '<p>Write something first.</p>' : mk.length ? '<p class="g5w-st-pk">There ' + (mk.length > 1 ? 'are' : 'is') + ' <b>' + mk.length + '</b> thing' + (mk.length > 1 ? 's' : '') + ' to check. Tap each yellow part.</p><div class="g5w-st-view">' + g5wMarkHTML(t, mk, 'g5w-gl') + '</div><p class="g5w-st-q" hidden></p>'
+            : '<p class="g5w-st-pk">✓ Nothing to check here. Read it out loud one more time to be sure.</p>') +
+          '<button type="button" class="g5w-st-close">Back to my writing</button>';
+        panel.querySelectorAll('.g5w-gl').forEach(function (g) {
+          function show() { var x = mk[+g.dataset.n], q = panel.querySelector('.g5w-st-q'); panel.querySelectorAll('.g5w-gl').forEach(function (o) { o.classList.toggle('on', o === g); }); q.hidden = false; q.innerHTML = '' + esc(G5W_GLASS_Q[x.r] || ''); }
+          g.addEventListener('click', show); g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } });
+        });
+      } else if (mode === 'sw') {
+        var tired = Object.assign({}, G5W_TIRED), add = cfg.addWords || {};
+        Object.keys(add).forEach(function (k) { tired[k] = add[k].map(function (w) { return w; }).concat(tired[k] || []); });
+        var marks = [], re = new RegExp('\\b(' + Object.keys(tired).join('|') + ')\\b', 'gi'), m;
+        while ((m = re.exec(t))) marks.push({ a: m.index, b: m.index + m[0].length, w: m[0].toLowerCase(), occ: marks.filter(function (x) { return x.w === m[0].toLowerCase(); }).length });
+        panel.innerHTML = '<div class="g5w-st-ph">💪 Stronger words</div>' +
+          (marks.length ? '<p class="g5w-st-pk">Tap a dotted word to see stronger choices. You decide which word fits.</p><div class="g5w-st-view">' + g5wMarkHTML(t, marks, 'g5w-sw') + '</div><div class="g5w-st-choose" hidden></div>'
+            : '<p class="g5w-st-pk">No tired words found. Nice word choices!</p>') + '<button type="button" class="g5w-st-close">Back to my writing</button>';
+        panel.querySelectorAll('.g5w-sw').forEach(function (s) {
+          s.addEventListener('click', function () {
+            var x = marks[+s.dataset.n], box = panel.querySelector('.g5w-st-choose'), opts = tired[x.w] || [];
+            box.hidden = false;
+            box.innerHTML = '<p>Instead of <b>' + esc(t.slice(x.a, x.b)) + '</b>, you could try:</p><div class="g5w-st-opts">' +
+              opts.map(function (o, k) { var w = Array.isArray(o) ? o : [o, '']; return '<button type="button" class="g5w-st-opt" data-k="' + k + '"><b>' + esc(w[0]) + '</b>' + (w[1] ? '<small>' + esc(w[1]) + '</small>' : '') + '</button>'; }).join('') +
+              '<button type="button" class="g5w-st-opt keep">Keep my word</button></div>';
+            box.querySelectorAll('.g5w-st-opt').forEach(function (b) {
+              b.addEventListener('click', function () {
+                if (b.classList.contains('keep')) { box.hidden = true; return; }
+                var o = opts[+b.dataset.k], nw = Array.isArray(o) ? o[0] : o, orig = t.slice(x.a, x.b);
+                if (/^[A-Z]/.test(orig)) nw = nw.charAt(0).toUpperCase() + nw.slice(1);
+                replaceNth(x.w, x.occ, nw); sync(); paint('sw'); live.textContent = 'Swapped in “' + nw + '.” Read the sentence again to check it sounds right.';
+              });
+            });
+          });
+        });
+      } else if (mode === 'ba') {
+        var old = typeof cfg.compare === 'string' ? ((Sparkle.get(cfg.compare, null) || {}).text || '') : (cfg.compare.text || '');
+        panel.innerHTML = '<div class="g5w-st-ph">↔ Before and after</div>' +
+          (!old ? '<p class="g5w-st-pk">There’s no earlier draft on this computer to compare with.</p>' :
+          '<p class="g5w-st-pk"><span class="g5w-ba-add">Green</span> words are new. <span class="g5w-ba-del">Crossed-out</span> words you took away.</p><div class="g5w-ba"><div><b>Before</b><div class="g5w-st-view">' + esc(old).replace(/\n/g, '<br>') + '</div></div><div><b>After (now)</b><div class="g5w-st-view">' +
+            g5wDiff(old, t).map(function (d) { return d.k === 'same' ? esc(d.t) : d.k === 'add' ? '<ins>' + esc(d.t) + '</ins>' : '<del>' + esc(d.t) + '</del>'; }).join('').replace(/\n/g, '<br>') + '</div></div></div>') +
+          '<button type="button" class="g5w-st-close">Back to my writing</button>';
+      }
+      var cl = panel.querySelector('.g5w-st-close'); if (cl) cl.onclick = function () { panel.hidden = true; panel._mode = null; ed.hidden = false; ed.focus(); };
+    }
+    function replaceNth(word, nth, nw) {
+      var walker = document.createTreeWalker(ed, NodeFilter.SHOW_TEXT), node, seen = 0, re = new RegExp('\\b' + word + '\\b', 'gi'), m;
+      while ((node = walker.nextNode())) { re.lastIndex = 0; while ((m = re.exec(node.nodeValue))) { if (seen === nth) { node.nodeValue = node.nodeValue.slice(0, m.index) + nw + node.nodeValue.slice(m.index + m[0].length); return; } seen++; } }
+    }
+    [['.g5w-st-gl', 'gl'], ['.g5w-st-sw', 'sw'], ['.g5w-st-ba', 'ba']].forEach(function (p) {
+      var b = wrap.querySelector(p[0]); if (b) b.addEventListener('click', function () { stopHear(); panel.hidden = false; paint(p[1]); panel.scrollIntoView({ block: 'nearest' }); });
+    });
+    sync();
+    return { text: text, ed: ed };
+  }
+  function g5wStudio() {
+    var S = D.ww.studio; if (!S) return;
+    (S.boxes || ['journal-writing']).forEach(function (id) {
+      var ta = document.getElementById(id); if (!ta) return;
+      var cfg = Object.assign({}, S);
+      if (S.compareLid) cfg.compare = 'oao.g5ela.ww.st.' + S.compareLid + '.' + id;
+      g5wMountStudio(ta, cfg);
+    });
+  }
+  function g5wDemoApply(doc, mv) {
+    var i = mv.find ? doc.indexOf(mv.find) : -1;
+    if (mv.act === 'type') return mv.find && i >= 0 ? doc.slice(0, i + mv.find.length) + mv.text + doc.slice(i + mv.find.length) : doc + mv.text;
+    if (mv.act === 'replace' && i >= 0) return doc.slice(0, i) + mv.text + doc.slice(i + mv.find.length);
+    if (mv.act === 'strike' && i >= 0) return doc.slice(0, i) + doc.slice(i + mv.find.length);
+    return doc;
+  }
+  function g5wDemo(D) {
+    var host = document.querySelector(D.host || (D.id ? '.g5w-demo-host[data-demo="' + D.id + '"]' : '.g5w-demo-host:not([data-demo])'));
+    if (!host) return;
+    var states = [D.doc], crossed = [[]];
+    D.moves.forEach(function (mv) {
+      states.push(g5wDemoApply(states[states.length - 1], mv));
+      crossed.push(crossed[crossed.length - 1].concat(mv.act === 'cross' && mv.find ? [mv.find] : []));
+    });
+    var N = D.moves.length, cur = -1, playing = false, timer = null, token = 0;
+    var box = document.createElement('div'); box.className = 'g5w-demo g5w-demo-talk';
+    box.innerHTML = '<div class="g5w-demo-grid"><div class="g5w-demo-pagewrap"><div class="g5w-demo-pagek">' + esc(D.pageLabel || (G5W_WHO.writer.name + '’s page')) + '</div><div class="g5w-demo-paper" aria-live="polite"></div></div>' +
+      '<div class="g5w-demo-chat" aria-live="polite"></div></div>' +
+      '<div class="g5w-demo-ask" hidden></div>' +
+      '<div class="g5w-demo-ctl"><button type="button" class="g5w-demo-back" aria-label="Back one part">◀ Back</button>' +
+      '<button type="button" class="g5w-demo-play">▶ Play</button><button type="button" class="g5w-demo-next" aria-label="Next part">Next ▶</button><span class="g5w-demo-step"></span></div>';
+    host.appendChild(box);
+    var paper = box.querySelector('.g5w-demo-paper'), chat = box.querySelector('.g5w-demo-chat'),
+        stepL = box.querySelector('.g5w-demo-step'), playB = box.querySelector('.g5w-demo-play'), askB = box.querySelector('.g5w-demo-ask');
+    function bubble(who, text, now) {
+      var w = G5W_WHO[who] ? who : (who === 'me' ? 'me' : 'guide');
+      var name = w === 'me' ? (((store('profile') || {}).name) || 'You') : G5W_WHO[w].name;
+      return '<div class="g5w-bub g5w-bub-' + w + (now ? ' now' : '') + '">' + (w === 'me' ? '' : g5wFace(w, 40)) + '<p><b>' + esc(name) + '</b>' + esc(text) + '</p></div>';
+    }
+    function paintChat(n) {
+      var h = '';
+      if (n < 0 && D.intro) h = '<p class="g5w-demo-hint">' + esc(D.intro) + '</p>';
+      for (var k = 0; k <= Math.min(n, N - 1); k++) h += bubble(D.moves[k].who || 'guide', D.moves[k].say || '', k === n);
+      if (n >= N) h += bubble(D.endWho || 'guide', D.end || 'Now it’s your turn.', true);
+      chat.innerHTML = h;
+      var last = chat.lastElementChild; if (last) chat.scrollTop = chat.scrollHeight;
+    }
+    function crossHTML(html, n) { (crossed[n] || []).forEach(function (c) { var e = esc(c); html = html.split(e).join('<s class="g5w-d-cross">' + e + '</s>'); }); return html; }
+    function render(doc, mv, phase, n) {
+      var ci = n === undefined ? cur + 1 : n;
+      if (!mv || !mv.find || doc.indexOf(mv.find) < 0 || phase === 'after' && mv.act !== 'highlight' && mv.act !== 'glasses') { paper.innerHTML = crossHTML(esc(doc), ci).replace(/\n/g, '<br>'); return; }
+      var i = doc.indexOf(mv.find), a = crossHTML(esc(doc.slice(0, i)), ci), f = esc(mv.find), z = crossHTML(esc(doc.slice(i + mv.find.length)), ci);
+      var cls = { highlight: 'g5w-d-hl', glasses: 'g5w-d-gl', replace: 'g5w-d-x', strike: 'g5w-d-x', type: 'g5w-d-at', cross: 'g5w-d-hl' }[mv.act] || 'g5w-d-hl';
+      var inner = (crossed[ci - 1] || []).indexOf(mv.find) >= 0 ? '<s class="g5w-d-cross">' + f + '</s>' : f;
+      paper.innerHTML = (a + '<span class="' + cls + '">' + inner + '</span>' + (mv.act === 'glasses' && mv.q ? '<span class="g5w-d-q">👓 ' + esc(mv.q) + '</span>' : '') + '<span class="g5w-d-type"></span>' + z).replace(/\n/g, '<br>');
+    }
+    function typeIn(txt, done, my) {
+      var slot = paper.querySelector('.g5w-d-type'); if (!slot) { done(); return; }
+      var k = 0; (function tick() { if (my !== token) return; slot.textContent = txt.slice(0, ++k); if (k < txt.length) timer = setTimeout(tick, 34); else done(); })();
+    }
+    function showAsk() {
+      var A = D.ask; if (!A) return;
+      var KEY = 'oao.g5ela.ww.ask.' + LID + (D.id ? '.' + D.id : ''), mine = Sparkle.get(KEY, null), who = A.who || 'writer';
+      askB.hidden = false;
+      function paint() {
+        askB.innerHTML = bubble(who, A.q, !mine) +
+          '<p class="g5w-demo-askk">Tap your answer. It’s just for you and ' + esc(G5W_WHO[who].name) + '.</p><div class="g5w-opts">' +
+          A.opts.map(function (o, k) { return '<button type="button" class="g5w-opt-btn' + (mine && mine.k === k ? ' picked' : '') + '" data-k="' + k + '">' + esc(o.t) + '</button>'; }).join('') + '</div>' +
+          (mine ? bubble('me', A.opts[mine.k].t, false) + bubble(who, A.opts[mine.k].reply, true) : '');
+        askB.querySelectorAll('.g5w-opt-btn').forEach(function (b) {
+          b.onclick = function () {
+            var k = +b.dataset.k, o = A.opts[k]; mine = { k: k, t: o.t }; Sparkle.set(KEY, mine); paint();
+            if (window.innerWidth <= 760) { var lb = askB.lastElementChild, r = lb && lb.getBoundingClientRect(); if (r && r.bottom > innerHeight - 110) scrollBy({ top: r.bottom - innerHeight + 130, behavior: 'smooth' }); }
+            g5wPlay(A.clips && A.clips[k], o.reply, who);
+          };
+        });
+      }
+      paint();
+      /* the caller speaks the question, after the demo's closing line; recorded clip only */
+      return mine || !A.clip ? null : function () { if (Sparkle.get(KEY, null)) return; g5wPlay(A.clip, '', who); };
+    }
+    function show(n, animate) {
+      token++; var my = token; clearTimeout(timer); g5wHush();
+      cur = n;
+      stepL.textContent = n < 0 || n >= N ? '' : 'Part ' + (n + 1) + ' of ' + N;
+      box.querySelector('.g5w-demo-back').disabled = n < 0; box.querySelector('.g5w-demo-next').disabled = n >= N;
+      if (n < N) askB.hidden = true;
+      paintChat(n);
+      if (n < 0) { render(states[0], null, null, 0); return; }
+      if (n >= N) {
+        render(states[N], null, null, N); var wasPlaying = playing; playing = false; playB.textContent = '↺ Again'; var sayAsk = showAsk();
+        if (animate && wasPlaying) {
+          var then = function () { if (my === token && sayAsk) sayAsk(); };
+          if (!D.end) then();
+          else g5wPlay(D.endClip, D.end, D.endWho || 'guide', then);
+        }
+        return;
+      }
+      var mv = D.moves[n];
+      var after = function () {
+        if (my !== token) return;
+        if (mv.act === 'replace' || mv.act === 'type') render(states[n + 1], mv, 'after', n + 1);
+        if (mv.act === 'cross') render(states[n + 1], mv, 'show', n + 1);
+        if (mv.act === 'strike') { var x = paper.querySelector('.g5w-d-x'); if (x) x.classList.add('gone'); setTimeout(function () { if (my === token) render(states[n + 1], null, null, n + 1); }, 500); }
+      };
+      if (!animate) { if (mv.act === 'highlight' || mv.act === 'glasses') render(states[n], mv, null, n + 1); else render(states[n + 1], mv, 'after', n + 1); return; }
+      render(states[n], mv.act === 'none' ? null : mv, null, n);
+      var spoken = false, moved = false;
+      function both() { if (spoken && moved && playing && my === token) timer = setTimeout(function () { show(cur + 1, true); }, 650); }
+      var moveDone = function () { after(); moved = true; both(); };
+      if (mv.act === 'type' || mv.act === 'replace') setTimeout(function () { typeIn(mv.text, moveDone, my); }, mv.act === 'replace' ? 900 : 300);
+      else setTimeout(moveDone, mv.act === 'none' ? 100 : 900);
+      g5wPlay(D.clips && D.clips[n], mv.say || '', mv.who, function () { spoken = true; both(); });
+    }
+    /* leaving the step stops the talk */
+    document.addEventListener('click', function (e) {
+      if (g5wAu && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) g5wHush();
+      if (playing && e.target.closest && e.target.closest('.os-next, .os-back, .tab-btn')) { playing = false; token++; clearTimeout(timer); g5wHush(); playB.textContent = '▶ Play'; }
+    });
+    playB.addEventListener('click', function () {
+      if (playing) { playing = false; token++; clearTimeout(timer); g5wHush(); playB.textContent = '▶ Play'; return; }
+      audioStopAll(); playing = true; playB.textContent = '⏸ Pause'; show(cur >= N - 1 ? 0 : cur + 1, true);
+    });
+    box.querySelector('.g5w-demo-next').addEventListener('click', function () { playing = false; playB.textContent = '▶ Play'; show(Math.min(N, cur + 1), true); });
+    box.querySelector('.g5w-demo-back').addEventListener('click', function () { playing = false; playB.textContent = '▶ Play'; show(Math.max(-1, cur - 1), false); });
+    show(-1);
+  }
+  function g5wGuess() {
+    (D.ww.guess || []).forEach(function (G) {
+      var host = document.querySelector('.g5w-guess-host[data-guess="' + G.id + '"]'); if (!host || host._g) return; host._g = 1;
+      var KEY = 'oao.g5ela.ww.guess.' + LID + '.' + G.id, mine = Sparkle.get(KEY, null);
+      var rv = G.reveal && document.querySelector(G.reveal);
+      function paint() {
+        host.innerHTML = '<div class="g5w-guess"><p class="g5w-guess-q">' + esc(G.q) + '</p><div class="g5w-opts">' +
+          G.opts.map(function (o, k) {
+            var cls = mine === null ? '' : (o.ok ? ' right' : (mine === k ? ' wrong' : ' dim'));
+            return '<button type="button" class="g5w-opt-btn g5w-guess-btn' + cls + '" data-k="' + k + '"' + (mine !== null ? ' aria-pressed="' + (mine === k) + '"' : '') + '>' + esc(o.t) + '</button>';
+          }).join('') + '</div>' +
+          (mine !== null ? '<p class="g5w-guess-why ' + (G.opts[mine].ok ? 'ok' : 'no') + '">' + (G.opts[mine].ok ? '✅ ' : '🤔 ') + esc(G.opts[mine].why) + '</p>' +
+            (G.opts[mine].ok ? '' : '<p class="g5w-guess-why ok">✅ ' + esc(G.opts.filter(function (o) { return o.ok; })[0].why) + '</p>') +
+            (G.more ? '<p class="g5w-guess-more">' + esc(G.more) + '</p>' : '') : '') + '</div>';
+        host.querySelectorAll('.g5w-guess-btn').forEach(function (b) {
+          b.onclick = function () {
+            if (mine !== null) return;
+            mine = +b.dataset.k; Sparkle.set(KEY, mine); paint();
+          };
+        });
+        if (rv) rv.classList.toggle('show', mine !== null);
+      }
+      paint();
+    });
+  }
+  function g5wNbSave(page) {
+    var L = Sparkle.get(G5W_NB, []) || [], i = L.map(function (x) { return x.lid; }).indexOf(page.lid), first = i < 0;
+    page.t = Date.now(); if (first) L.push(page); else L[i] = page;
+    Sparkle.set(G5W_NB, L); return first;
+  }
+  function g5wNbShelf(nowLid, fresh) {
+    var L = Sparkle.get(G5W_NB, []) || []; if (!L.length) return '';
+    return '<div class="g5w-nb' + (fresh ? ' fresh' : '') + '"><div class="g5w-nb-h">📒 My Writer’s Notebook' + (fresh ? ' <span class="g5w-nb-saved">Page saved!</span>' : '') + '</div><div class="g5w-nb-row">' +
+      L.map(function (p) {
+        return '<details class="g5w-nb-page' + (p.lid === nowLid ? ' now' : '') + '"><summary><span class="g5w-nb-l">Lesson ' + esc(p.lid) + '</span><b>' + esc(p.title) + '</b></summary><div class="g5w-nb-text">' + esc(p.text).replace(/\n/g, '<br>') + '</div></details>';
+      }).join('') + '<div class="g5w-nb-page next" aria-hidden="true"><span class="g5w-nb-l">Next</span><b>Your next page</b></div></div>' +
+      '<p class="g5w-nb-note">Your notebook keeps your pages on this computer.</p></div>';
+  }
+  function g5wCheck() {
+    var W = D.ww.check; if (!W) return;
+    var host = document.querySelector('.g5w-wwcheck-host'), box = document.getElementById(W.box || 'journal-writing');
+    if (!host || !box || host._w) return; host._w = 1;
+    var KEY = 'oao.g5ela.ww.wwcheck.' + LID, on = Sparkle.get(KEY, []) || [];
+    function paint() {
+      var wrote = (box.value || '').trim().length >= (W.min || 10), all = on.length >= W.items.length && wrote;
+      var fresh = false;
+      if (all && true) fresh = g5wNbSave({ lid: LID, title: W.title || 'My writing', text: box.value.trim() });
+      host.innerHTML = '<ul class="g5w-seed-checks g5w-wwc">' + W.items.map(function (t, i) {
+          var ok = on.indexOf(i) >= 0;
+          return '<li><button type="button" class="g5w-wwc-btn' + (ok ? ' ok' : '') + '" data-i="' + i + '" aria-pressed="' + ok + '"><span aria-hidden="true">' + (ok ? '✅' : '⬜') + '</span> ' + esc(t) + '</button></li>';
+        }).join('') + '</ul>' +
+        (!wrote ? '<p class="g5w-seed-notyet">Write in your box first. Then these lines will save your page.</p>' : '') +
+        (all ? '<p class="g5w-seed-next">' + esc(W.next || '') + '</p>' : '') +
+        (all ? g5wNbShelf(LID, fresh) : '');
+      host.querySelectorAll('.g5w-wwc-btn').forEach(function (b) {
+        b.onclick = function () { var i = +b.dataset.i, k = on.indexOf(i); if (k >= 0) on.splice(k, 1); else on.push(i); Sparkle.set(KEY, on); paint(); };
+      });
+    }
+    box.addEventListener('input', function () { clearTimeout(host._t); host._t = setTimeout(paint, 400); });
+    paint();
+  }
+  /* every keystroke in the writing box is mirrored by lesson number, so the next lesson can find it even if
+     the student never tapped the checklist */
+  var G5W_MIRROR = 'oao.g5ela.writing';
+  function g5wMirror() {
+    var box = document.getElementById((D.ww && D.ww.check && D.ww.check.box) || 'journal-writing'); if (!box || typeof L.day !== 'number') return;
+    function put() { if (!box.value.trim()) return; var m = Sparkle.get(G5W_MIRROR, {}) || {}; m[LID] = { text: box.value, t: Date.now() }; Sparkle.set(G5W_MIRROR, m); }
+    box.addEventListener('input', put); put();
+  }
+  function g5wEarlier(lid) {   /* the mirror first, then the notebook */
+    var m = (Sparkle.get(G5W_MIRROR, {}) || {})[lid]; if (m && m.text && m.text.trim()) return m.text.trim();
+    var p = (Sparkle.get(G5W_NB, []) || []).filter(function (x) { return String(x.lid) === String(lid); })[0];
+    return p && p.text ? p.text.trim() : '';
+  }
+  function g5wLastTime() {
+    var C = D.ww.carry || [], host = document.querySelector('.g5w-carry-host'), box = document.getElementById(D.ww.check.box || 'journal-writing');
+    if (!host || !box || !C.length) return;
+    var got = C.map(function (c) { return { lid: c.lid, title: c.title, text: g5wEarlier(c.lid) }; }).filter(function (p) { return p.text; });
+    var none = '<p class="g5w-carry-none">We couldn’t find your writing from last time on this computer. ' + (D.ww.fill ? 'Open it in Canvas and type it in the box.' : 'You can open it in Canvas.') + '</p>';
+    if (D.ww.fill) {
+      var st = Sparkle.get('oao.g5ela.ww.st.' + LID + '.' + box.id, null), had = box.value.trim() || (st && st.text && st.text.trim());
+      if (!had && got.length) {   /* only an empty box, and before the Studio is built */
+        box.value = got.map(function (x) { return x.text; }).join('\n\n');
+        box.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+      host.innerHTML = '<div class="g5w-page-carry"><div class="g5w-carry-k">✏️ Your writing from last time</div>' +
+        (got.length ? '<p class="g5w-carry-note">It’s already in the box below. Make your changes right in the box.</p>' : none) + '</div>';
+      return;
+    }
+    host.innerHTML = '<div class="g5w-page-carry"><div class="g5w-carry-k">📒 Your writing from last time</div>' + (got.length
+      ? '<div class="g5w-carry-pages">' + got.map(function (p) {
+          return '<div class="g5w-carry-page"><b>Lesson ' + esc(p.lid) + ' · ' + esc(p.title) + '</b><p>' + esc(p.text).replace(/\n/g, '<br>') + '</p></div>'; }).join('') + '</div>'
+      : none) + '</div>';
+  }
+  function buildWW() {
+    g5wMirror();
+    var W = D.ww; if (!W) return;
+    ['guide', 'writer'].forEach(function (k) { var o = (W.who || {})[k] || {}; for (var p in o) G5W_WHO[k][p] = o[p]; });
+    var goal = document.querySelector('.g5w-goal'); if (!goal) return;
+    goal.querySelectorAll('.g5w-hear-eg').forEach(function (b) {
+      b.onclick = function () {
+        if (b.classList.contains('on')) { audioStopAll(); b.classList.remove('on'); return; }
+        audioStopAll();
+        var txt = b.parentNode.querySelector('.g5w-eg-t').textContent, off = function () { b.classList.remove('on'); };
+        g5wPlay(W.goalClip, txt, 'guide', off); b.classList.add('on');
+      };
+    });
+    if (W.demo) g5wDemo(W.demo);
+    g5wGuess(); g5wLastTime(); if (W.studio) g5wStudio(); g5wCheck();
+  }
+
+  /* ══ PAGE GAMES (Dec 26 2026): match, sort, pick and fill-in. Words live in the page; every wrong tap says why. ══ */
+  function buildGames() {
+    var gk = KEY + '.gx', st = store(gk) || {};
+    function save(id, v) { st[id] = v; store(gk, st); if (typeof window.gatherAnswers === 'function') try { window.gatherAnswers(); } catch (e) {} }
+    function say(g, ok, t) { var f = g.querySelector('.gx-fb'); f.className = 'gx-fb ' + (ok ? 'ok' : 'no'); f.textContent = t; }
+    document.querySelectorAll('.gx-match').forEach(function (g) {
+      var on = null, items = [].slice.call(g.querySelectorAll('.match-item')), n = items.length / 2, done = st[g.id] || [];
+      function key(x) { return x.getAttribute('data-match'); }
+      function fin() { if (g.querySelectorAll('.matched').length >= items.length) say(g, true, '✓ ' + (g.getAttribute('data-end') || 'All matched.')); }
+      items.forEach(function (x) {
+        x.setAttribute('role', 'button'); x.tabIndex = 0;
+        if (done.indexOf(key(x)) >= 0) x.classList.add('matched');
+        x.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); x.click(); } });
+        x.addEventListener('click', function () {
+          if (x.classList.contains('matched')) return;
+          if (on === x) { x.classList.remove('selected'); on = null; return; }
+          if (!on || on.classList.contains('is-word') === x.classList.contains('is-word')) { if (on) on.classList.remove('selected'); on = x; x.classList.add('selected'); return; }
+          var w = on.classList.contains('is-word') ? on : x; on.classList.remove('selected');
+          if (key(on) === key(x)) {
+            on.classList.add('matched'); x.classList.add('matched'); if (done.indexOf(key(x)) < 0) done.push(key(x)); save(g.id, done);
+            say(g, true, '✓ Yes. That’s what ' + w.textContent.trim() + ' means.'); fin();
+          } else {
+            say(g, false, w.getAttribute('data-why')); [on, x].forEach(function (y) { y.classList.add('gx-no'); setTimeout(function () { y.classList.remove('gx-no'); }, 500); });
+          }
+          on = null;
+        });
+      });
+      fin();
+    });
+    document.querySelectorAll('.gx-sort').forEach(function (g) {
+      var on = null, chips = [].slice.call(g.querySelectorAll('.sort-bank .sort-chip')), done = st[g.id] || [];
+      function place(c) {
+        var d = g.querySelector('.sort-col-drop[data-col="' + c.getAttribute('data-group') + '"]'), k = document.createElement('span');
+        k.className = 'sort-chip correct'; k.textContent = c.textContent; d.appendChild(k); c.classList.add('placed'); c.disabled = true;
+      }
+      function fin() { if (g.querySelectorAll('.sort-chip.correct').length >= chips.length) say(g, true, '✓ ' + (g.getAttribute('data-end') || 'All sorted.')); }
+      chips.forEach(function (c) {
+        if (done.indexOf(c.textContent) >= 0) place(c);
+        c.addEventListener('click', function () { if (on) on.classList.remove('selected'); on = on === c ? null : c; if (on) on.classList.add('selected'); });
+      });
+      g.querySelectorAll('.sort-col').forEach(function (col) {
+        var b = col.querySelector('.sort-col-title');
+        col.addEventListener('click', function () {
+          if (!on) { say(g, false, 'Tap a word first. Then tap the group it belongs in.'); return; }
+          var name = col.querySelector('.sort-col-drop').getAttribute('data-col'), c = on; on = null; c.classList.remove('selected');
+          if (c.getAttribute('data-group') === name) { place(c); done.push(c.textContent); save(g.id, done); say(g, true, '✓ Yes. ' + c.textContent + ' goes with ' + b.textContent.trim() + '.'); fin(); }
+          else { say(g, false, c.getAttribute('data-why')); c.classList.add('gx-no'); setTimeout(function () { c.classList.remove('gx-no'); }, 500); }
+        });
+      });
+      fin();
+    });
+    document.querySelectorAll('.gx-pick').forEach(function (g) {
+      var bs = [].slice.call(g.querySelectorAll('.gx-opt'));
+      function win(b) { bs.forEach(function (x) { x.disabled = true; x.classList.toggle('right', x === b); }); g.classList.add('gx-done'); g.setAttribute('data-done', 'true'); say(g, true, '✓ Yes. ' + b.getAttribute('data-why')); }
+      bs.forEach(function (b) {
+        b.addEventListener('click', function () {
+          if (b.getAttribute('data-ok') === '1') { win(b); save(g.id, 1); }
+          else { b.classList.add('wrong'); say(g, false, b.getAttribute('data-why')); }
+        });
+        if (st[g.id] && b.getAttribute('data-ok') === '1') win(b);
+      });
+    });
+    document.querySelectorAll('.gx-fill').forEach(function (g) {
+      var ins = [].slice.call(g.querySelectorAll('.fillin-input')), btn = g.querySelector('.gx-check');
+      function ok(i) { return i.value.trim().toLowerCase() === i.getAttribute('data-answer').toLowerCase(); }
+      function lock(i) { i.classList.add('correct'); i.disabled = true; }
+      ins.forEach(function (i) { var v = (st[g.id] || {})[i.id]; if (v) { i.value = v; if (ok(i)) lock(i); } });
+      function fin() { if (ins.every(ok)) { say(g, true, '✓ ' + (g.getAttribute('data-end') || 'All correct.')); btn.disabled = true; return true; } }
+      btn.addEventListener('click', function () {
+        var v = {}, no = []; ins.forEach(function (i) { v[i.id] = i.value.trim(); if (ok(i)) lock(i); else if (i.value.trim()) no.push(i.getAttribute('data-why')); });
+        save(g.id, v); if (fin()) return;
+        say(g, false, no.length ? no[0] : 'Type an answer in each empty box. Then tap Check.');
+      });
+      fin();
+    });
+  }
+
+  /* Pictures for the week-long word game. Each takes the share done (0-1) and the count done (0-24). Week 1 is the river (in buildHaul). */
+  var HAUL_SCENES = {
+    press: function (p, n) {   // week 15, Writer's Bridge: 24 pieces of type spell NEWS FROM BOSTON HARBOR 1773
+      var o = '<svg viewBox="0 0 900 320" aria-hidden="true"><rect width="900" height="320" fill="#4B3626"/><path d="M0,60 H900 M0,132 H900 M0,204 H900 M0,276 H900" stroke="#3E2C1E" stroke-width="3"/><rect x="118" y="14" width="664" height="292" rx="8" fill="#2E2A28"/><rect x="134" y="30" width="632" height="260" fill="#6C6660"/><g fill="#8D867E"><circle cx="126" cy="22" r="5"/><circle cx="774" cy="22" r="5"/><circle cx="126" cy="298" r="5"/><circle cx="774" cy="298" r="5"/></g>';
+      var rows = [['NEWS', 'FROM'], ['BOSTON'], ['HARBOR'], ['1773']], i = 0, y = 40;
+      rows.forEach(function (r) {
+        var len = r.join('').length + (r.length - 1) * .6, x = 450 - len * 30 + 2;
+        r.forEach(function (w, wi) { if (wi) x += 36; w.split('').forEach(function (c) {
+          var on = i < n; i++;
+          o += '<rect x="' + x + '" y="' + y + '" width="54" height="54" rx="4" fill="' + (on ? '#E9E1CF' : '#5A544E') + '" stroke="' + (on ? '#8A7446' : '#7C756C') + '" stroke-width="2"' + (on ? '' : ' stroke-dasharray="5 4"') + '/>';
+          if (on) o += '<text x="' + (x + 27) + '" y="' + (y + 42) + '" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-weight="700" fill="#1D1A17">' + c + '</text>';
+          x += 60; }); });
+        y += 62; });
+      o += '<g transform="translate(58,232)"><circle r="40" fill="#1D1A17"/><path d="M-9,-36 q9,-20 18,0" fill="none" stroke="#8D867E" stroke-width="5"/><ellipse rx="28" ry="24" fill="#2F2B45"/></g><g transform="translate(842,226)"><rect x="-10" y="-70" width="20" height="54" rx="8" fill="#8A5A34"/><circle r="32" fill="#C9A36A"/><circle cy="4" r="27" fill="#1D1A17"/></g>';
+      return o + '</svg>'; },
+    bridge: function (p, n) {   // week 16, Writer's Bridge: 24 planks across a creek
+      var o = '<svg viewBox="0 0 900 320" aria-hidden="true"><rect width="900" height="320" fill="#D8E8EC"/><circle cx="700" cy="58" r="30" fill="#F7DD93"/><path d="M0,132 q110,-54 230,-14 t240,-10 t230,6 t200,-12 V230 H0z" fill="#A9C3A0"/><path d="M0,160 q150,-30 300,-6 t320,-4 t280,0 V240 H0z" fill="#86A97C"/><rect y="236" width="900" height="84" fill="#5E93A8"/><path d="M150,262 q60,8 120,0 t120,0 t120,0 t120,0 M210,292 q60,8 120,0 t120,0 t120,0 t120,0" stroke="#9CC4D1" stroke-width="4" fill="none"/>';
+      o += '<path d="M0,196 H112 q26,40 20,124 H0z M900,196 H788 q-26,40 -20,124 H900z" fill="#7A6A3E"/><path d="M0,196 H112 v14 H0z M900,196 H788 v14 H900z" fill="#6E8F4C"/>';
+      [[40, 0], [846, 1]].forEach(function (t) { o += '<g transform="translate(' + t[0] + ',196)"><rect x="-6" y="-58" width="12" height="60" fill="#6B4A2C"/><circle cy="-78" r="34" fill="#4F7B4A"/><circle cx="-20" cy="-58" r="22" fill="#5C8A55"/><circle cx="22" cy="-60" r="22" fill="#5C8A55"/></g>'; });
+      var Y = function (x) { return 200 + 26 * Math.sin((x - 108) / 684 * Math.PI); };
+      var rope = function (dy) { var d = ''; for (var x = 100; x <= 800; x += 20) d += (d ? ' L' : 'M') + x + ',' + (Y(Math.max(108, Math.min(792, x))) + dy); return d; };
+      o += '<path d="M100,140 V214 M800,140 V214" stroke="#5A3E26" stroke-width="13" stroke-linecap="round"/>';
+      for (var i = 0; i < 24; i++) { var x = 108 + i * 28.5; if (i < n) o += '<rect x="' + x + '" y="' + (Y(x + 14) - 7) + '" width="26" height="15" rx="2" fill="' + (i % 2 ? '#B98A54' : '#A97A46') + '" stroke="#6B4A2C" stroke-width="1.5"/>'; }
+      o += '<path d="' + rope(0) + '" fill="none" stroke="#7A5A36" stroke-width="3" opacity="' + (n ? .5 : 1) + '"/><path d="' + rope(-56) + '" fill="none" stroke="#7A5A36" stroke-width="5"/>';
+      for (var k = 1; k < 12; k++) { var kx = 108 + k * 57; o += '<path d="M' + kx + ',' + (Y(kx) - 56) + ' V' + Y(kx) + '" stroke="#7A5A36" stroke-width="2.5"/>'; }
+      if (n >= 24) o += '<g fill="#fff" stroke="#8A7446" stroke-width="1.5">' + [[300, 60], [360, 40], [430, 66]].map(function (b) { return '<path d="M' + b[0] + ',' + b[1] + ' q14,-16 24,0 q12,-16 24,0 q-12,-6 -24,6 q-12,-12 -24,-6z"/>'; }).join('') + '</g>';
+      return o + '</svg>'; },
+    shelf: function (p, n) {   // week 17, Writer's Bridge: 24 books go back on two shelves
+      var o = '<svg viewBox="0 0 900 320" aria-hidden="true"><rect width="900" height="320" fill="#3D2B1D"/><rect x="24" y="14" width="852" height="292" fill="#24180F"/><rect x="24" y="146" width="852" height="16" fill="#7A5330"/><rect x="24" y="290" width="852" height="16" fill="#7A5330"/><rect x="24" y="14" width="852" height="12" fill="#7A5330"/><path d="M24,14 V306 M876,14 V306" stroke="#7A5330" stroke-width="14"/>';
+      var C = ['#8C2F2B', '#1F4E5F', '#C7922C', '#3F6B45', '#5B3A6B', '#A65A2E', '#21406B', '#7C6A3A'], H = [104, 96, 110, 90, 102, 112, 94, 106], W = [50, 44, 56, 42, 52, 46, 54, 48];
+      for (var i = 0; i < 24; i++) {
+        var row = i < 12 ? 0 : 1, c = i % 12, b = (i * 3 + row) % 8, x = 44 + c * 58, base = row ? 290 : 146, h = H[b], w = W[b];
+        if (i < n) o += '<g><rect x="' + x + '" y="' + (base - h) + '" width="' + w + '" height="' + h + '" rx="3" fill="' + C[(i * 5 + row * 3) % 8] + '"/><path d="M' + x + ',' + (base - h + 16) + ' h' + w + ' M' + x + ',' + (base - h + 22) + ' h' + w + ' M' + x + ',' + (base - 16) + ' h' + w + '" stroke="#F2D899" stroke-width="2.5"/><rect x="' + (x + w / 2 - 9) + '" y="' + (base - h + 34) + '" width="18" height="24" rx="2" fill="#F2D899" opacity=".85"/></g>';
+        else o += '<rect x="' + x + '" y="' + (base - 92) + '" width="44" height="92" rx="3" fill="none" stroke="#5A422C" stroke-width="2" stroke-dasharray="6 5"/>';
+      }
+      o += '<g transform="translate(806,146)"><path d="M-26,0 h52 l-6,-12 h-40z" fill="#C7922C"/><rect x="-11" y="-62" width="22" height="50" fill="#F4EBD2"/><path d="M0,-90 q13,16 0,28 q-13,-12 0,-28z" fill="' + (n >= 24 ? '#FFD45E' : '#8A7A5C') + '"/></g>';
+      if (n >= 24) o += '<circle cx="806" cy="72" r="66" fill="#FFE08A" opacity=".18"/>';
+      o += '<g transform="translate(806,290)"><path d="M-24,0 q-4,-40 24,-40 q28,0 24,40z" fill="#2B2F45"/><path d="M4,-38 q8,-52 44,-70 q-8,44 -36,72" fill="#F4F0E4" stroke="#8A7446" stroke-width="2"/></g>';
+      return o + '</svg>'; },
+    chart: function (p, n) {   // week 12, Chapters 14-16: 24 marks take the Astrea from Salem to Manila
+      var P = [[94, 29], [163, 32], [231, 39], [298, 41], [270, 62], [249, 100], [236, 143], [249, 187], [257, 230], [291, 273], [351, 305], [420, 312], [480, 316], [540, 301], [600, 280], [660, 258], [711, 237], [754, 215], [791, 202], [804, 187], [810, 161], [827, 143], [844, 133], [855, 127]], L = [['Salem', 42 - 8, 28 - 14, 'middle'], ['Lisbon', P[3][0] + 14, P[3][1] - 10, 'start'], ['Cape of Good Hope', P[11][0], P[11][1] + 28, 'middle'], ['Manila', 892, P[23][1] - 34, 'end']];
+      var o = '<svg viewBox="0 -26 900 392" aria-hidden="true"><rect y="-26" width="900" height="392" fill="#F3E6C8"/><path d="M0,82 H900 M0,179 H900 M0,264 H900 M171,-26 V366 M343,-26 V366 M514,-26 V366 M686,-26 V366" stroke="#D9C79C" stroke-width="2"/><path d="M270,126 L274,79 L317,54 L386,47 L480,68 L527,136 L561,136 L514,197 L514,233 L493,265 L463,298 L420,301 L394,244 L381,179 L364,161 L309,161z M304,47 L304,25 L339,22 L326,7 L364,-11 L514,-11 L514,32 L463,47 L429,43 L403,36 L364,25 L339,47z M493,68 L497,47 L506,-11 L917,-11 L917,29 L866,43 L861,72 L814,108 L806,136 L784,143 L784,172 L763,143 L737,100 L686,126 L673,151 L651,108 L591,90 L557,75 L587,108 L536,133 L493,79z M-17,-11 L94,-11 L69,18 L43,27 L21,43 L-17,68z M-17,151 L86,143 L129,179 L193,204 L171,258 L107,305 L64,344 L-17,344z M750,161 L789,187 L793,197 L776,190z M797,204 L831,204 L831,210 L797,208z M810,176 L844,158 L849,176 L836,194 L814,190z M857,115 L866,115 L870,129 L860,129z M531,265 L557,233 L549,269z M831,258 L917,222 L917,301 L836,301z" fill="#CDB98A" stroke="#8A7446" stroke-width="2" stroke-linejoin="round"/>';
+      o += '<g transform="translate(96,112) scale(.8)" stroke="#8A7446" stroke-width="2" fill="#F3E6C8"><circle r="26"/><path d="M0,-34 L6,-6 L34,0 L6,6 L0,34 L-6,6 L-34,0 L-6,-6z" fill="#B88A2C"/></g>';
+      var d = 'M' + 42 + ',' + 28; for (var k = 0; k < n; k++) d += ' L' + P[k][0] + ',' + P[k][1];
+      o += '<path d="' + d + '" fill="none" stroke="#A63B2A" stroke-width="4" stroke-dasharray="9 6"/>';
+      for (var j = 0; j < 24; j++) o += j < n ? '<path d="M' + (P[j][0] - 5) + ',' + (P[j][1] - 5) + ' l10,10 m0,-10 l-10,10" stroke="#A63B2A" stroke-width="3.5"/>' : '<circle cx="' + P[j][0] + '" cy="' + P[j][1] + '" r="2.6" fill="#B9A677"/>';
+      L.forEach(function (t) { o += '<text x="' + t[1] + '" y="' + t[2] + '" text-anchor="' + t[3] + '" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#3B2C14" stroke="#F3E6C8" stroke-width="5" paint-order="stroke">' + t[0] + '</text>'; });
+      o += '<circle cx="' + 42 + '" cy="' + 28 + '" r="6" fill="#0E1C42"/>';
+      var s = n ? P[n - 1] : [42, 28];
+      return o + '<g transform="translate(' + s[0] + ',' + (s[1] - 8) + ')"><path d="M-18,-4 H20 l-6,11 H-12z" fill="#0E1C42"/><path d="M-6,-6 V-34 M8,-6 V-30" stroke="#0E1C42" stroke-width="3"/><path d="M-15,-31 q9,4 18,0 v20 q-9,4 -18,0z M1,-27 q7,3 14,0 v16 q-7,3 -14,0z" fill="#FFFDF6" stroke="#0E1C42" stroke-width="1.5"/></g></svg>'; },
+    ledger: function (p, n) {   // week 13, Chapters 18-20: 24 smudged numbers on a page of tables get fixed
+      var o = '<svg viewBox="0 0 900 330" aria-hidden="true"><rect width="900" height="330" fill="#6B4A30"/><rect x="24" y="14" width="852" height="302" rx="6" fill="#FBF3DF"/><text x="450" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="700" fill="#3B2C14">A TABLE OF NUMBERS FOR SAILORS</text><path d="M44,56 H856 M44,300 H856" stroke="#8A7446" stroke-width="2"/><path d="M247,56 V300 M450,56 V300 M653,56 V300" stroke="#D3C08F" stroke-width="2"/>', bad = 0;
+      for (var r = 0; r < 6; r++) for (var c = 0; c < 8; c++) {
+        var x = 95 + c * 101.5, y = 88 + r * 40, v = ((r * 7919 + c * 6151 + 31337) % 89999 + 10000), t = String(v).slice(0, 2) + '.' + String(v).slice(2), isBad = (r + c) % 2 === 0;
+        if (!isBad) { o += '<text x="' + x + '" y="' + y + '" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#7A6A4A">' + t + '</text>'; continue; }
+        if (bad++ < n) o += '<rect x="' + (x - 44) + '" y="' + (y - 23) + '" width="88" height="31" rx="6" fill="#E2F0E4"/><text x="' + x + '" y="' + y + '" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="700" fill="#17573A">' + t + '</text>';
+        else o += '<ellipse cx="' + x + '" cy="' + (y - 7) + '" rx="40" ry="14" fill="#E9C9BE"/><text x="' + x + '" y="' + y + '" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="#A63B2A">?</text>';
+      }
+      return o + '</svg>'; },
+    fog: function (p, n) {   // week 14, Chapter 24: 24 clouds of fog lift off Salem Harbor
+      var o = '<svg viewBox="0 0 900 320" aria-hidden="true"><defs><radialGradient id="g5fog"><stop offset="0" stop-color="#F4F6F8"/><stop offset=".7" stop-color="#E3E8ED" stop-opacity=".97"/><stop offset="1" stop-color="#D5DCE3" stop-opacity="0"/></radialGradient></defs><rect width="900" height="320" fill="#1B2745"/><g fill="#F4E9BE"><circle cx="120" cy="40" r="3"/><circle cx="300" cy="28" r="2.5"/><circle cx="470" cy="52" r="3"/><circle cx="640" cy="26" r="2.5"/><circle cx="560" cy="80" r="2"/></g><rect y="208" width="900" height="112" fill="#2A3B62"/><path d="M200,250 q120,8 240,0 t240,0 M160,286 q120,8 240,0 t240,0" stroke="#41568A" stroke-width="3" fill="none"/>';
+      if (n >= 24) o += '<path d="M112,96 L900,30 V150z" fill="#FFE9A6" opacity=".32"/>';
+      o += '<path d="M0,222 q60,-34 190,-6 v20 H0z" fill="#3A3F45"/><path d="M92,206 l8,-96 h24 l8,96z" fill="#F2EFE6"/><path d="M95,170 h34 l2,20 h-38z" fill="#A63B2A"/><rect x="98" y="88" width="28" height="22" fill="' + (n >= 24 ? '#FFE08A' : '#8C93A0') + '"/><path d="M94,88 l18,-16 l18,16z" fill="#2B2F36"/>';
+      o += '<path d="M640,214 q120,-30 260,-12 v24 H640z" fill="#4A4F55"/><rect x="730" y="116" width="132" height="92" fill="#F4F0E4"/><path d="M718,118 l78,-40 l78,40z" fill="#5A4636"/><rect x="782" y="66" width="28" height="14" fill="#F4F0E4"/><rect x="784" y="164" width="26" height="44" fill="#5A4636"/>';
+      [[744, 134], [830, 134], [744, 170], [830, 170], [786, 130]].forEach(function (w) { o += '<rect x="' + w[0] + '" y="' + w[1] + '" width="20" height="22" fill="#FFD979"/>'; });
+      o += '<g transform="translate(330,60)"><path d="M52,14 V170 M112,0 V170 M172,20 V170" stroke="#C9B48C" stroke-width="6"/><path d="M26,30 h54 q-7,34 0,56 h-54 q7,-26 0,-56z M82,16 h62 q-8,40 0,68 h-62 q8,-30 0,-68z M148,36 h50 q-7,30 0,50 h-50 q7,-22 0,-50z" fill="#F7EFDC"/><path d="M-10,164 H236 l-26,40 H16z" fill="#6B4A30"/><path d="M-10,164 H236 l-5,9 H-5z" fill="#C7922C"/></g>';
+      var ord = [0, 7, 16, 23, 3, 20, 12, 9, 5, 18, 1, 22, 14, 8, 6, 17, 10, 21, 2, 15, 13, 4, 19, 11];
+      for (var k = n; k < 24; k++) { var q = ord[k], c = q % 8, r = Math.floor(q / 8); o += '<ellipse cx="' + (56 + c * 113) + '" cy="' + (62 + r * 98) + '" rx="112" ry="82" fill="url(#g5fog)"/>'; }
+      return o + '</svg>'; },
+    onions: function (p, n) {   // week 2, Chapter 8: 24 onion plants, one weed each
+      var o = '<svg viewBox="0 0 900 260" aria-hidden="true"><rect width="900" height="66" fill="#CFE3EE"/><path d="M0,66 q220,-26 450,-6 t450,-4 v40 H0z" fill="#8FB58A"/><path d="M700,58 q60,-10 130,0 v12 H700z" fill="#86AFC2"/><g><rect x="770" y="34" width="40" height="22" fill="#7A6248"/><path d="M762,36 l28,-18 l28,18z" fill="#A98F5B"/></g><rect y="70" width="900" height="16" fill="#8FB58A"/><rect y="84" width="900" height="176" fill="#8A6443"/>';
+      for (var r = 0; r < 4; r++) { o += '<path d="M0,' + (118 + r * 42) + ' h900" stroke="#6E4D31" stroke-width="9" opacity=".55"/>';
+        for (var c = 0; c < 6; c++) { var k = r * 6 + c, x = 80 + c * 148, y = 118 + r * 42;
+          o += '<g transform="translate(' + x + ',' + y + ')"><ellipse cx="0" cy="-2" rx="9" ry="7" fill="#F1E3C4" stroke="#C9AE78"/><path d="M0,-6 q-2,-16 -8,-26 M0,-6 q0,-18 1,-30 M0,-6 q4,-14 10,-24" stroke="#3F8A4B" stroke-width="4" fill="none" stroke-linecap="round"/>';
+          if (k >= n) o += '<g><path d="M26,0 q-10,-14 -20,-12 M26,0 q0,-18 -6,-26 M26,0 q6,-16 16,-20 M26,0 q12,-6 22,-6" stroke="#5B6B2A" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="20" cy="-26" r="5" fill="#D9C64A"/></g>';
+          o += '</g>'; } }
+      return o + '</svg>'; },
+    thatch: function (p, n) {   // week 3, Chapter 12: 24 bundles on Hannah's roof
+      var o = '<svg viewBox="0 0 900 270" aria-hidden="true"><rect width="900" height="270" fill="#DCEAF0"/><path d="M0,176 q230,-22 450,-4 t450,-6 v104 H0z" fill="#93B47E"/><ellipse cx="760" cy="218" rx="118" ry="20" fill="#7FA6B8"/><rect x="250" y="160" width="400" height="86" fill="#A58A66"/><rect x="418" y="182" width="58" height="64" fill="#5A4129"/><rect x="300" y="182" width="50" height="34" fill="#F6DF9C" stroke="#5A4129" stroke-width="4"/><rect x="560" y="26" width="32" height="50" fill="#8C6E58"/><path d="M300,48 H600 L684,166 H216z" fill="#6B5136"/>';
+      for (var r = 0; r < 4; r++) for (var c = 0; c < 6; c++) { var k = (3 - r) * 6 + c; if (k >= n) continue;
+        var y = 48 + r * 29.5, l = 300 - r * 21, w = (300 + r * 42) / 6, x = l + c * w;
+        o += '<path d="M' + x + ',' + y + ' h' + w + ' l' + (c - 2.5) * 2 + ',34 h-' + w + 'z" fill="' + (k % 2 ? '#D8B65E' : '#C9A24A') + '" stroke="#A9843A"/><path d="M' + (x + w * .3) + ',' + (y + 4) + ' v24 M' + (x + w * .6) + ',' + (y + 4) + ' v24" stroke="#A9843A" stroke-width="2"/>'; }
+      return o + '<path d="M660,246 l40,-150 M684,250 l40,-150 M668,214 h26 M678,178 h26 M688,142 h26" stroke="#5A4129" stroke-width="6"/></svg>'; },
+    lanterns: function (p, n) {   // week 4, Chapter 16: a dark new house, 24 pumpkin lanterns
+      var o = '<svg viewBox="0 0 900 280" aria-hidden="true"><rect width="900" height="280" fill="#1B2440"/><circle cx="806" cy="50" r="24" fill="#F2E6BE"/><path d="M0,244 q300,-16 900,0 v36 H0z" fill="#121A2E"/><path d="M196,64 L450,12 L704,64z" fill="#3B2B22"/><rect x="214" y="62" width="472" height="190" fill="#5B4635"/>';
+      for (var i = 0; i < 9; i++) o += '<path d="M214,' + (82 + i * 19) + ' h472" stroke="#4A3829" stroke-width="2"/>';
+      for (var r = 0; r < 4; r++) for (var c = 0; c < 6; c++) { var k = r * 6 + c, x = 234 + c * 75, y = 70 + r * 45, on = k < n;
+        o += '<rect x="' + x + '" y="' + y + '" width="54" height="38" fill="' + (on ? '#FFD979' : '#1A1712') + '" stroke="#2C2018" stroke-width="3"/>';
+        if (on) o += '<g transform="translate(' + (x + 27) + ',' + (y + 23) + ')"><ellipse rx="17" ry="12" fill="#E0812B"/><path d="M-6,-12 q0,-5 4,-6" stroke="#4E6B2C" stroke-width="3" fill="none"/><path d="M-9,-3 l4,-4 l3,5z M9,-3 l-4,-4 l-3,5z M-8,4 q8,6 16,0 q-8,2 -16,0z" fill="#FFF3B8"/></g>'; }
+      return o + '</svg>'; },
+    ice: function (p, n) {   // week 5, Chapter 21: 24 pieces of river ice melt, and the ketch comes in
+      var o = '<svg viewBox="0 0 900 280" aria-hidden="true"><rect width="900" height="280" fill="#CFE4EF"/><path d="M0,62 q200,-34 420,-12 t480,-14 v40 H0z" fill="' + (p > .5 ? '#9DBB84' : '#DDE6EA') + '"/><rect y="66" width="900" height="214" fill="#5E93AE"/><path d="M0,104 q225,10 450,0 t450,0 M0,164 q225,10 450,0 t450,0 M0,226 q225,10 450,0 t450,0" stroke="#7FB0C6" stroke-width="3" fill="none"/>';
+      for (var r = 0; r < 4; r++) for (var c = 0; c < 6; c++) { var k = r * 6 + c; if (k < n) continue; var x = 78 + c * 128 + (r % 2) * 40, y = 96 + r * 47;
+        o += '<g transform="translate(' + x + ',' + y + ')"><path d="M-50,-8 l24,-14 l44,2 l30,14 l-12,18 l-52,6z" fill="#F4FAFD" stroke="#A9C7D6" stroke-width="3" stroke-linejoin="round"/><path d="M-36,12 l50,2 l22,-4" stroke="#C6DCE6" stroke-width="5" fill="none"/></g>'; }
+      if (n >= 24) o += '<g transform="translate(450,190)"><path d="M-120,0 H124 l-26,42 H-88z" fill="#6B4A30"/><path d="M-120,0 H124 l-4,8 H-116z" fill="#C7922C"/><path d="M-24,0 V-150 M66,0 V-112" stroke="#4E3621" stroke-width="7"/><path d="M-32,-140 q-62,60 -70,124 h70z M-14,-140 q56,60 60,124 h-60z M74,-104 q40,44 44,88 h-44z" fill="#FBF6E8" stroke="#C9BFA4" stroke-width="2"/></g>';
+      return o + '</svg>'; },
+    spoons: function (p, n) {   // week 6, Mr. Lapham's shop: 24 dull spoons, polished one by one
+      var o = '<svg viewBox="0 0 900 300" aria-hidden="true"><rect width="900" height="300" fill="#6B4A30"/><path d="M0,60 h900 M0,130 h900 M0,205 h900 M0,275 h900" stroke="#5A3D27" stroke-width="3"/>';
+      for (var r = 0; r < 2; r++) o += '<rect x="24" y="' + (14 + r * 144) + '" width="852" height="16" rx="6" fill="#A87A4E" stroke="#3E2A1A" stroke-width="2"/>';
+      for (var k = 0; k < 24; k++) { var c = k % 12, w = Math.floor(k / 12), x = 62 + c * 70.5, y = 30 + w * 144, on = k < n, a = on ? '#EEF2F6' : '#4B463F', b = on ? '#A9B4C0' : '#2F2B26';
+        o += '<g transform="translate(' + x + ',' + y + ')"><path d="M-5,0 h10 l-2,58 h-6z" fill="' + a + '" stroke="' + b + '" stroke-width="2"/><ellipse cx="0" cy="80" rx="17" ry="25" fill="' + a + '" stroke="' + b + '" stroke-width="3"/>' + (on ? '<ellipse cx="-5" cy="73" rx="4" ry="10" fill="#fff"/><path d="M14,52 l3,7 l7,3 l-7,3 l-3,7 l-3,-7 l-7,-3 l7,-3z" fill="#FFF3B8"/>' : '') + '</g>'; }
+      return o + '</svg>'; },
+    tea: function (p, n) {   // week 7, Chapter 6: 24 chests of tea go over the side
+      var o = '<svg viewBox="0 0 900 300" aria-hidden="true"><rect width="900" height="300" fill="#1B2745"/><circle cx="96" cy="46" r="22" fill="#F2E6BE"/><path d="M0,150 h210 v-34 h22 v-16 h26 v16 h34 v34z" fill="#111A30"/><path d="M430,150 V14 M640,150 V26" stroke="#3E2C1C" stroke-width="10"/><path d="M340,44 h180 M356,84 h148 M560,56 h160" stroke="#3E2C1C" stroke-width="7"/><path d="M345,46 q85,18 170,0 v12 q-85,14 -170,0z M565,58 q75,16 150,0 v11 q-75,13 -150,0z" fill="#CFC4A4"/><path d="M250,136 H846 l-44,78 H306z" fill="#5E3F27"/><path d="M250,136 H846 l-7,12 H258z" fill="#8A6239"/><rect y="206" width="900" height="94" fill="#2C4A68"/><path d="M0,232 q225,12 450,0 t450,0 M0,266 q225,12 450,0 t450,0" stroke="#4A6C8C" stroke-width="3" fill="none"/>';
+      function chest(x, y, t) { return '<g transform="translate(' + x + ',' + y + ') rotate(' + t + ')"><rect x="-19" y="-13" width="38" height="26" rx="2" fill="#C99A5B" stroke="#5B3C1E" stroke-width="2"/><path d="M-19,-4 h38 M-8,-13 v26 M8,-13 v26" stroke="#5B3C1E" stroke-width="1.6"/></g>'; }
+      for (var k = 0; k < 24; k++) {
+        if (k < n) o += chest(40 + Math.round((k * .618 % 1) * 820), 234 + (k * 29) % 52, (k * 47) % 60 - 30);
+        else { var i = k; o += chest(326 + (i % 12) * 41, 122 - Math.floor(i / 12) * 27, 0); } }
+      return o + '</svg>'; },
+    stars: function (p, n) {   // week 9, Chapter 4: 24 stars over the wharf; the last eight are the Big Dipper and the North Star
+      var S = [[70, 40], [150, 86], [212, 34], [60, 130], [132, 168], [236, 118], [610, 58], [690, 30], [770, 74], [846, 36], [640, 128], [734, 142], [826, 128], [560, 172], [872, 176], [668, 186],
+        [318, 132], [352, 122], [384, 128], [412, 138], [404, 170], [446, 178], [460, 148], [528, 24]];
+      var o = '<svg viewBox="0 0 900 300" aria-hidden="true"><rect width="900" height="300" fill="#141C38"/><rect y="196" width="900" height="104" fill="#1C2A4E"/><path d="M0,212 q225,8 450,0 t450,0 M0,236 q225,8 450,0 t450,0" stroke="#2E4070" stroke-width="3" fill="none"/>';
+      if (n >= 24) o += '<path d="M318,132 L352,122 L384,128 L412,138 L404,170 L446,178 L460,148 L412,138" stroke="#8FA6DA" stroke-width="2" fill="none"/><path d="M460,148 L528,24" stroke="#8FA6DA" stroke-width="2" stroke-dasharray="4 8"/><text x="544" y="30" font-size="17" fill="#E9EEFB" font-family="Georgia,serif">North Star</text><text x="300" y="112" font-size="17" fill="#E9EEFB" font-family="Georgia,serif">Big Dipper</text>';
+      for (var k = 0; k < 24; k++) { var q = S[k], r = k === 23 ? 13 : k > 15 ? 10 : 8;
+        o += k < n ? '<path transform="translate(' + q[0] + ',' + q[1] + ')" d="M0,-' + r + ' L' + r * .26 + ',-' + r * .26 + ' L' + r + ',0 L' + r * .26 + ',' + r * .26 + ' L0,' + r + ' L-' + r * .26 + ',' + r * .26 + ' L-' + r + ',0 L-' + r * .26 + ',-' + r * .26 + 'z" fill="#FFF3B8"/>' : '<circle cx="' + q[0] + '" cy="' + q[1] + '" r="3.4" fill="#4A5A8C"/>'; }
+      return o + '<path d="M0,262 H610 v12 H0z" fill="#5A432E"/><path d="M60,274 v26 M190,274 v26 M320,274 v26 M450,274 v26 M580,274 v26" stroke="#46331F" stroke-width="12"/><g fill="#0B1022"><path d="M470,262 q-4,-34 8,-44 q14,10 14,44z"/><circle cx="480" cy="211" r="9"/><path d="M504,262 q0,-20 6,-28 q10,6 10,28z"/><circle cx="511" cy="228" r="7"/></g></svg>'; },
+    oars: function (p, n) {   // week 10, Chapter 6: no wind, so a rowboat pulls the ship to the harbor
+      var x = 90 + p * 350, o = '<svg viewBox="0 0 900 280" aria-hidden="true"><rect width="900" height="280" fill="#F1E3C6"/><circle cx="330" cy="96" r="34" fill="#FBF1D2"/><path d="M640,142 q90,-34 260,-26 v40 H640z" fill="#9AA78A"/><rect y="146" width="900" height="134" fill="#B9C3BE"/><path d="M60,176 h180 M420,196 h150 M120,238 h220 M600,250 h170" stroke="#DCE2DC" stroke-width="4" stroke-linecap="round"/>';
+      o += '<g><path d="M748,170 H900 v14 H748z" fill="#7A5B3E"/><path d="M764,184 v34 M812,184 v34 M860,184 v34" stroke="#5E452E" stroke-width="9"/><rect x="786" y="116" width="52" height="54" fill="#C9B48C"/><path d="M780,118 l32,-26 l32,26z" fill="#6B4A36"/><rect x="848" y="126" width="46" height="44" fill="#A9543F"/><path d="M842,128 l29,-22 l29,22z" fill="#54402F"/><rect x="804" y="132" width="14" height="16" fill="' + (n >= 24 ? '#FFE08A' : '#5E6B70') + '"/></g>';
+      o += '<g transform="translate(' + x + ',0)"><path d="M40,60 V168 M96,46 V168 M150,66 V168" stroke="#4E3621" stroke-width="6"/><path d="M18,70 h46 q-6,34 0,58 h-46 q6,-28 0,-58z M68,58 h56 q-7,42 0,72 h-56 q7,-34 0,-72z M128,76 h44 q-6,30 0,54 h-44 q6,-26 0,-54z" fill="#F7EFDC" stroke="#C9B994" stroke-width="2"/><path d="M-6,162 H204 l-22,40 H18z" fill="#6B4A30"/><path d="M-6,162 H204 l-4,8 H-2z" fill="#C7922C"/><path d="M204,164 l34,-14" stroke="#4E3621" stroke-width="5"/><path d="M200,176 q40,22 74,10" stroke="#8A6D4B" stroke-width="3" fill="none"/>';
+      return o + '<g><path d="M272,180 h76 l-12,18 h-54z" fill="#7B4F31"/><circle cx="294" cy="168" r="7" fill="#3B2C22"/><circle cx="322" cy="168" r="7" fill="#3B2C22"/><path d="M288,175 h12 v8 h-12z M316,175 h12 v8 h-12z" fill="#33507A"/><path d="M296,180 l' + (n % 2 ? '-20,24' : '14,26') + ' M324,180 l' + (n % 2 ? '-20,24' : '14,26') + '" stroke="#E4D6B4" stroke-width="4" stroke-linecap="round"/></g></g></svg>'; },
+    cargo: function (p, n) {   // week 11, Chapter 12: 24 boxes go from the wharf onto the Henry
+      function box(x, y) { return '<g transform="translate(' + x + ',' + y + ')"><rect width="36" height="26" fill="#C99A5B" stroke="#5B3C1E" stroke-width="2"/><path d="M0,8 h36 M10,0 v26 M26,0 v26" stroke="#5B3C1E" stroke-width="1.5"/></g>'; }
+      var o = '<svg viewBox="0 0 900 300" aria-hidden="true"><rect width="900" height="300" fill="#D7E1EA"/><path d="M0,120 q160,-26 330,-8 v40 H0z" fill="#EEF3F7"/><rect y="196" width="900" height="104" fill="#6F8FA6"/><path d="M360,232 q135,8 270,0 t270,0 M360,268 q135,8 270,0 t270,0" stroke="#93AFC3" stroke-width="3" fill="none"/><rect x="18" y="78" width="104" height="94" fill="#9A5B45"/><path d="M8,82 L70,40 L132,82z" fill="#F7FAFC" stroke="#8C99A6"/><rect x="54" y="122" width="32" height="50" fill="#4E3525"/>';
+      o += '<path d="M470,34 V196 M610,20 V196 M740,38 V196" stroke="#4E3621" stroke-width="8"/><path d="M420,58 h100 M430,98 h80 M552,46 h116 M562,90 h96 M694,62 h92 M702,100 h76" stroke="#4E3621" stroke-width="6"/><path d="M424,60 q46,14 92,0 v9 q-46,13 -92,0z M556,48 q54,15 108,0 v9 q-54,14 -108,0z M698,64 q42,13 84,0 v9 q-42,12 -84,0z" fill="#F5EEDC"/><path d="M392,176 H846 l-34,76 H440z" fill="#5E3F27"/><path d="M392,176 H846 l-6,13 H398z" fill="#C7922C"/><text x="620" y="226" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#F3E3BE">HENRY</text>';
+      for (var k = 0; k < n; k++) o += box(436 + (k % 9) * 40, 150 - Math.floor(k / 9) * 26);
+      o += '<path d="M0,172 H362 v16 H0z" fill="#8A6A4A"/><path d="M0,168 H362 v7 H0z" fill="#F7FAFC"/><path d="M40,188 v60 M150,188 v60 M260,188 v60 M346,188 v60" stroke="#5E452E" stroke-width="12"/><path d="M352,172 l58,2" stroke="#8A6A4A" stroke-width="8"/>';
+      for (var j = 0; j < 24 - n; j++) o += box(142 + (j % 5) * 40, 142 - Math.floor(j / 5) * 26);
+      return o + '</svg>'; },
+    ride: function (p, n) {   // week 8, Chapter 11: 24 farmhouses along the road to Lexington wake up
+      var o = '<svg viewBox="0 0 900 300" aria-hidden="true"><rect width="900" height="300" fill="#18213D"/><circle cx="450" cy="30" r="18" fill="#F2E6BE"/><path d="M0,92 q180,-40 380,-12 t520,-22 V300 H0z" fill="#223152"/><path d="M0,120 C260,96 640,120 900,104 M0,190 C260,166 640,190 900,174 M0,264 C260,240 640,264 900,248" stroke="#8B7A58" stroke-width="10" fill="none" opacity=".75"/>';
+      function pt(k) { var r = Math.floor(k / 8), c = r % 2 ? 7 - k % 8 : k % 8; return [66 + c * 110, 106 + r * 72 - (c > 1 && c < 5 ? 2 : 0)]; }
+      for (var k = 0; k < 24; k++) { var q = pt(k), on = k < n;
+        o += '<g transform="translate(' + q[0] + ',' + q[1] + ')"><rect x="-24" y="-34" width="48" height="30" fill="' + (on ? '#7A5B3E' : '#2B2A33') + '"/><path d="M-30,-34 L0,-56 L30,-34z" fill="' + (on ? '#4E3725' : '#1D1D27') + '"/><rect x="-16" y="-26" width="12" height="13" fill="' + (on ? '#FFD979' : '#12141F') + '"/><rect x="4" y="-26" width="12" height="13" fill="' + (on ? '#FFD979' : '#12141F') + '"/></g>'; }
+      var h = pt(Math.min(23, Math.max(0, n - 1))), flip = Math.floor(Math.max(0, n - 1) / 8) % 2;
+      return o + '<g transform="translate(' + (h[0] + (flip ? -34 : 34)) + ',' + (h[1] + 6) + ') scale(' + (flip ? -1 : 1) + ',1)"><path d="M-22,-8 q8,-10 24,-8 l10,-10 l8,2 l-2,7 l-6,2 l-4,10 l6,12 l-4,1 l-8,-11 h-10 l-10,11 l-4,-2 l5,-10z" fill="#F3EBDA"/><path d="M-6,-16 l2,-13 l8,0 l3,9z" fill="#B4532A"/><circle cx="1" cy="-33" r="5" fill="#E9C9A6"/><path d="M-6,-36 h14 l-5,-6 h-5z" fill="#0F1424"/></g></svg>'; }
+  };
+  /* ══ WORD GAME: Haul the Dolphin (week 1). game = {type:'haul', title, sub, after, look, how, doneLine, total, items:[{w, parts:[..], hot:i, opts:[..], a:i, yes, no:{type:why}}]}
+     Other weeks: scene:'onions'|'thatch'|'lanterns'|'ice'|'spoons'|'tea'|'ride'|'stars'|'oars'|'cargo'|'chart'|'ledger'|'fog', icon, aria, unit:[one, many], ask, allDone, and items with show (word with _ for the gap) and full (the finished word) in place of parts.
+     In Chapter 2 the crew rows an anchor ahead and pulls the becalmed ship to it. Each right answer is one pull; the week's pulls add up. */
+  function buildHaul() {
+    var G = D.game; if (!G || G.type !== 'haul') return;
+    var wk = 'haul.wk' + L.week, st = store(wk) || {}, mine = st[L.day] || { done: [] }, N = G.items.length, idx = 0;
+    while (idx < N && mine.done.indexOf(idx) >= 0) idx++;
+    var wrap = h('div', { 'class': 'activity g5-game g5-haul' });
+    wrap.innerHTML = '<div class="activity-head"><div class="activity-num g5-game-num" aria-hidden="true">' + esc(G.icon || '⛵') + '</div><div><div class="activity-title">' + esc(G.title) + '</div><div class="activity-sub">' + esc(G.sub) + '</div></div></div>';
+    var body = h('div', { 'class': 'activity-body' }); wrap.appendChild(body);
+    var look = h('details', { 'class': 'g5-look' }, [h('summary', { text: '👀 What am I looking at?' }), h('p', { text: G.look })]); if (!mine.done.length) look.open = true;
+    body.appendChild(look); if (G.how) body.appendChild(howLine(G.how));
+    var scene = h('div', { 'class': 'g5-haul-scene', role: 'img', 'aria-label': G.aria || 'A sailing ship on a calm river between Saybrook and Wethersfield. Each right answer pulls it upriver.' });
+    var q = h('div', { 'class': 'g5-stone-step', 'aria-live': 'polite' }), word = h('div', { 'class': 'g5-haul-word' }), ctrl = h('div', { 'class': 'g5-stone-ctrl' }), fb = h('p', { 'class': 'g5-stone-fb', 'aria-live': 'polite' }), tally = h('p', { 'class': 'g5-stone-tally' });
+    [scene, q, word, ctrl, fb, tally].forEach(function (n) { body.appendChild(n); });
+    function pulls() { var t = 0; Object.keys(st).forEach(function (k) { t += (st[k].done || []).length; }); return t; }
+    var U = G.unit || ['pull', 'pulls'];
+    function draw() {
+      if (HAUL_SCENES[G.scene]) {
+        scene.innerHTML = HAUL_SCENES[G.scene](Math.min(1, pulls() / 24), pulls());
+        tally.textContent = 'Today: ' + mine.done.length + ' of ' + N + ' ' + U[1] + '. This week: ' + pulls() + ' of ' + (G.total || 24) + '.'; return;
+      }
+      var T = G.total || 24, p = Math.min(1, pulls() / T), x = 120 + p * 610, pines = '';
+      for (var i = 0; i < 26; i++) { var px = i * 37 - 6, ph = 34 + (i * 53 % 26); pines += '<path d="M' + px + ',78 l11,-' + ph + ' l11,' + ph + 'z" fill="' + (i % 3 ? '#3F5B45' : '#33503C') + '"/>'; }
+      scene.innerHTML = '<svg viewBox="0 0 900 220" aria-hidden="true"><defs><linearGradient id="g5hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FB9BC"/><stop offset="1" stop-color="#5F8288"/></linearGradient></defs>' +
+        '<rect width="900" height="80" fill="#EADFC4"/>' + pines + '<rect y="76" width="900" height="144" fill="url(#g5hw)"/>' +
+        '<path d="M0,120 q60,-8 120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0 t120,0" stroke="rgba(255,255,255,.3)" stroke-width="2" fill="none"/>' +
+        '<g font-family="Libre Baskerville,Georgia,serif" font-size="17" fill="#2B2118"><rect x="10" y="186" width="98" height="26" rx="13" fill="#FFF8E9"/><text x="59" y="204" text-anchor="middle">Saybrook</text><rect x="764" y="186" width="126" height="26" rx="13" fill="#FFF8E9"/><text x="827" y="204" text-anchor="middle">Wethersfield</text></g>' +
+        '<g fill="#7A6248"><rect x="820" y="54" width="34" height="26"/><path d="M814,56 l23,-18 l23,18z" fill="#4D3B2A"/></g>' +
+        (p < 1 ? '<path d="M' + (x + 62) + ',150 L' + (x + 118) + ',158" stroke="#4D3B2A" stroke-width="3"/><path d="M' + (x + 112) + ',154 q16,14 34,0 z" fill="#6B4A2B"/><circle cx="' + (x + 124) + '" cy="146" r="5" fill="#2B2118"/><circle cx="' + (x + 136) + '" cy="146" r="5" fill="#2B2118"/>' : '') +
+        '<g class="g5-haul-ship" transform="translate(' + x + ',0)"><path d="M-58,140 L62,140 L46,168 L-46,168z" fill="#5A3A22"/><path d="M-58,140 L62,140 L60,146 L-55,146z" fill="#C7922C"/><rect x="-24" y="52" width="4" height="90" fill="#3D2A1A"/><rect x="18" y="44" width="4" height="98" fill="#3D2A1A"/>' +
+        '<path d="M-46,64 h48 q-5,26 0,54 h-48 q-6,-28 0,-54z" fill="#F4EBD7" stroke="#BCA984"/><path d="M-2,56 h46 q-6,30 0,62 h-46 q-5,-32 0,-62z" fill="#FBF5E6" stroke="#BCA984"/><path d="M62,140 l22,-14" stroke="#3D2A1A" stroke-width="4"/></g></svg>';
+      tally.textContent = 'Today: ' + mine.done.length + ' of ' + N + ' pulls. This week: ' + pulls() + ' of ' + T + '.';
+    }
+    function save() { st[L.day] = mine; store(wk, st); }
+    function show() {
+      draw(); fb.textContent = ''; ctrl.innerHTML = ''; word.innerHTML = '';
+      if (idx >= N) {
+        q.innerHTML = '<b>' + esc(G.allDone || 'That’s all of today’s pulls.') + '</b> ' + esc(G.doneLine);
+        var again = h('button', { type: 'button', 'class': 'g5-btn g5-btn-ghost' }, ['↺ Play again']); again.addEventListener('click', function () { mine.done = []; idx = 0; save(); show(); }); ctrl.appendChild(again); return;
+      }
+      var S = G.items[idx];
+      q.innerHTML = '<span class="g5-stepn">' + esc(U[0].charAt(0).toUpperCase() + U[0].slice(1)) + ' ' + (idx + 1) + ' of ' + N + '</span> ' + esc(S.ask || G.ask || 'Say the word. Look at the gold syllable. What kind is it?');
+      if (S.show) S.show.split('_').forEach(function (t, i) { if (i) word.appendChild(h('span', { 'class': 'hot', text: ' ? ' })); if (t) word.appendChild(h('span', { text: t })); });
+      (S.parts || []).forEach(function (t, i) { if (i) word.appendChild(h('i', { text: '·' })); word.appendChild(h('span', { 'class': i === S.hot ? 'hot' : '', text: t })); });
+      S.opts.forEach(function (o, i) {
+        var b = h('button', { type: 'button', 'class': 'g5-btn g5-btn-choice' }, [o]);
+        b.addEventListener('click', function () {
+          if (i !== S.a) { fb.textContent = S.no[i] || S.no[String(i)]; b.classList.add('g5-shake'); setTimeout(function () { b.classList.remove('g5-shake'); }, 450); return; }
+          if (mine.done.indexOf(idx) < 0) mine.done.push(idx); save(); draw(); fb.textContent = '✓ ' + S.yes; if (S.full) { word.innerHTML = ''; word.appendChild(h('span', { text: S.full })); }
+          var nx = h('button', { type: 'button', 'class': 'g5-btn' }, [idx + 1 < N ? 'Next ' + U[0] + ' →' : 'Finish →']);
+          nx.addEventListener('click', function () { idx++; while (idx < N && mine.done.indexOf(idx) >= 0) idx++; show(); setTimeout(function () { var f = ctrl.querySelector('button'); if (f) f.focus({ preventScroll: true }); }, 30); });
+          ctrl.innerHTML = ''; ctrl.appendChild(nx);
+        });
+        ctrl.appendChild(b);
+      });
+    }
+    show();
+    var ref = activityByTitle(G.after || 'Spelling', panel('words'));
+    if (ref) afterNode(ref, wrap); else panel('words').insertBefore(wrap, nextWrap('words'));
   }
 
   /* ── boot, in page order ──────────────────────────────────── */
@@ -2850,6 +3656,8 @@
     guard('wordsay', buildWordSay);
     guard('hints', buildHints);
     guard('miss', buildMiss);
+    guard('games', buildGames);
+    guard('haul', buildHaul);
     guard('stones', buildStones);
     guard('footprints', buildFootprints);
     guard('fire', buildFire);
@@ -2869,6 +3677,7 @@
     guard('checks', buildChecks);
     guard('virtue', buildVirtue);
     guard('readnow', buildReadNow);
+    guard('ww', buildWW);
     guard('book', buildBook);
     guard('ornaments', buildOrnaments);
     guard('ribbon', buildRibbon);

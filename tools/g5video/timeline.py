@@ -64,7 +64,7 @@ for key, spec in V.items():
     WT = None
     try:
         from trim import align, words as _w
-        al = align(f, text); ws = list(re.finditer(r"[A-Za-z0-9']+", text.replace('-', ' ')))
+        tx = text.replace('’', "'"); al = align(f, tx); ws = list(re.finditer(r"[A-Za-z0-9']+", tx.replace('-', ' ')))   # curly apostrophes (G5 week 1)
         if [a[0] for a in al] == [_w(m.group(0))[0] for m in ws]:
             WT = [(m.start(), a[1]) for m, a in zip(ws, al)]
     except SystemExit as e: print('  (no forced alignment:', e, ')')
@@ -91,12 +91,12 @@ for key, spec in V.items():
         hl = [{'t': t_of(a), 'sel': s} for a, s in sc.get('hl', [])]
         scenes.append({'t': t0, 'items': items, 'hl': hl, 'layout': sc.get('layout', ''), 'dots': t_of(sc['dots']) if sc.get('dots') else None})
     caps = []
-    for m in re.finditer(r'[^.?!:]+[.?!:]?', text):
+    for m in re.finditer(r'(?:\bMr\.|\bMrs\.|[^.?!:])+[.?!:]?[”"]?', text):
         s = m.group(0).strip()
         if s: caps.append({'t': t_of(s[:25], m.start() + (len(m.group(0)) - len(m.group(0).lstrip()))) if m.start() else 0.0, 'text': s})
     # MERGE_SHORT: a caption of 3 letters or fewer (the S. of P.S.) joins the one before it
     for i in range(len(caps)-1, 0, -1):
-        if len(caps[i]['text']) <= 3: caps[i-1]['text'] += caps[i]['text']; caps.pop(i)
+        if len(caps[i]['text']) <= 3: caps[i-1]['text'] += (' ' if len(caps[i]['text']) == 3 else '') + caps[i]['text']; caps.pop(i)
     out[key] = {'title': spec['title'], 'sub': spec['sub'], 'dur': round(dur, 2), 'scenes': scenes, 'caps': caps, 'sil': sil}
     print(key, round(dur,1), 'aligned' if WT and not OV else 'pauses', [s['t'] for s in scenes])
 json.dump(out, open('timeline.json', 'w'), ensure_ascii=False)

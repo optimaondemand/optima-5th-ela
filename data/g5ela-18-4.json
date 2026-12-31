@@ -47,7 +47,7 @@
    "match": "Vocabulary",
    "do": [
     "Read each word and its meaning.",
-    "Write one sentence for each word.",
+    "In your reading journal, write one sentence for each word.",
     "Make each sentence show the meaning."
    ],
    "why": "Using a word in your own sentence is the best proof you know it."
@@ -91,11 +91,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Write a clean final version, 5 to 7 sentences.",
-    "Include an opening, an inside detail, and a closing line.",
-    "Add one sentence about what Isaac taught you."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Finish your moment in the box, and add one sentence about Isaac.",
+    "Tap the three check lines."
    ],
-   "why": "Today you finish your moment and turn it in."
+   "why": "Today, you finish your moment and turn it in."
   },
   {
    "match": "Virtue Watch",
@@ -262,5 +264,144 @@
   ],
   "line": "Finish the sentence: This was the bravest moment because…",
   "placeholder": "This was the bravest moment because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex finds the last line",
+   "doc": "I was at the top of the high dive. I had counted twelve steps on the way up. The board was hot and rough under my feet, like sandpaper. There was a line behind me, so I couldn’t go back down. I thought, if I count to three, I’ll jump. I counted to three four times.",
+   "moves": [
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Are you going to leave me up here?",
+     "find": "I counted to three four times."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "No, I jumped! I’ll add that.",
+     "find": "I counted to three four times.",
+     "text": " Then I jumped, and that was my day at the pool."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You could put that on the end of anything. What did you do right after you hit the water?",
+     "find": "and that was my day at the pool."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I swam to the side, and I got back in line.",
+     "find": "Then I jumped, and that was my day at the pool.",
+     "text": "Then I jumped, and when I came up, I got right back in line."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You got back in line! You never told me that you were proud, and I know it anyway."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I have to write one sentence about Isaac, too. I’ve got mine. Do you want to hear it?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Not yet! Everybody learns something different from him. Let them find their own first."
+    }
+   ],
+   "end": "Now it’s your turn. Finish it, and then tell us what Isaac taught you.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s your last line about?",
+    "opts": [
+     {
+      "t": "What I did next",
+      "reply": "Good. Pick the smallest thing. It often says the most."
+     },
+     {
+      "t": "Something I can still see or hear",
+      "reply": "Good. End on that. Don’t explain it."
+     },
+     {
+      "t": "What I learned",
+      "reply": "That can work. Say it the way that you’d say it to a friend, not the way a poster would."
+     },
+     {
+      "t": "I don’t have one",
+      "reply": "Read your last two sentences. Is one of them already the ending?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-18-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-18-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-18-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-18-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-18-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-18-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-18-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-18-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-18-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-18-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-18-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-18-4-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-18-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you end with?",
+    "opts": [
+     {
+      "t": "And that is how I learned to ride a bike.",
+      "ok": false,
+      "why": "We were there, so we know. What happened next?"
+     },
+     {
+      "t": "I rode past our house three times, just in case somebody was looking.",
+      "ok": true,
+      "why": "You’re so proud, and you never had to say it."
+     },
+     {
+      "t": "Bikes have been around for a long time.",
+      "ok": false,
+      "why": "They have! But we were with you. Where did you go?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished moment",
+   "items": [
+    "My first line puts you somewhere exact.",
+    "I have an inside detail and a strong last line.",
+    "I wrote one sentence about what Isaac taught me."
+   ],
+   "next": "Next week, you’ll write a scene where the trouble keeps getting worse.",
+   "min": 70
+  },
+  "carry": [
+   {
+    "lid": "18.3",
+    "title": "My moment so far"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-18-4-ww-goal.mp3"
  }
 }

@@ -1,0 +1,406 @@
+{
+ "readnow": {
+  "text": "Read “Did They Want to Go?” It’s on this page.",
+  "step": "Read “Did They Want to Go?”"
+ },
+ "listen": {
+  "warmup": {
+   "text": "Somebody once told me that goldfish can’t remember anything. I believed it for years! It isn’t true. I never asked how they knew. So today, when someone makes a claim, you’re going to ask. Fix one sentence, and pick your lens."
+  },
+  "words": {
+   "text": "I’ve got two train cars. It was raining. The picnic was canceled. They’re just sitting there on the track. So I hook them together. Because it was raining, the picnic was canceled. Now it’s a train, and it’s going somewhere. The hook is the word because."
+  },
+  "reading": {
+   "text": "It’s only one paragraph, so read it twice. The first time, find the claim. The second time, be a detective, and look at the proof. A young chief is in this one. He had the integrity to say what was true, out loud, in the newspaper."
+  },
+  "assignment": {
+   "text": "You can do this. You’ve written arguments before. Say what you believe, and show me why. Then answer the question that I’m always asking. So what? Alex forgets that part. When you explain how your proof works, I can’t argue with you."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You don’t have to believe something just because it’s in print."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "One word has an apostrophe that it doesn’t need."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the two new parts.",
+    "Put the meanings together.",
+    "Tap what the word means.",
+    "Answer the question out loud."
+   ],
+   "why": "You use these words all the time."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each sentence.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These are the words that you need to argue well."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both short sentences.",
+    "Tap the best way to join them.",
+    "Try the last one out loud."
+   ],
+   "why": "When you join two ideas, you show how they fit."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read how re- works.",
+    "Look at the example.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "If you can explain it, you’ll remember it."
+  },
+  {
+   "match": "Today’s Passage",
+   "do": [
+    "Read the introduction.",
+    "Read the paragraph two times.",
+    "Answer the Pause & Think questions out loud.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Research Thinking",
+   "do": [
+    "Read the paragraph first.",
+    "Answer each question in 2 or more sentences.",
+    "Look at how the paragraph is built."
+   ],
+   "why": "You’re going to build one of these yourself."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your claim, your evidence and your reasoning.",
+    "Tap the three check lines."
+   ],
+   "why": "When you can prove it, people listen."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "voluntary",
+   "meaning": "done because you choose to"
+  },
+  {
+   "word": "reasoning",
+   "meaning": "the part that explains how your proof works"
+  }
+ ],
+ "virtue": {
+  "name": "integrity",
+  "kind": "meter",
+  "title": "How much integrity did it take?",
+  "moment": "George W. Harkins was about 21 years old. His people were leaving their home, and he was leading hundreds of them. Some Americans were saying that the Choctaw wanted to go. He could have kept quiet. He wrote a letter and signed his own name to it, and newspapers printed it.",
+  "ask": "How much integrity did it take? Slide the marker.",
+  "scale": ["None", "A little", "Some", "A lot", "A great deal"],
+  "line": "Tell why you put it there.",
+  "placeholder": "I put it there because...",
+  "take": "I’d put it all the way at the top. He knew that it wouldn’t bring his home back. He told the truth anyway, so that nobody could say later that they didn’t know. We’re still reading it today."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "bridge",
+  "icon": "🪵",
+  "unit": [
+   "plank",
+   "planks"
+  ],
+  "allDone": "That’s all of today’s planks.",
+  "aria": "A rope bridge over a wide creek. Each right answer lays one plank. It takes 24 to get all the way across.",
+  "title": "Build the Bridge",
+  "sub": "This week’s word game · 6 more planks",
+  "after": "Spelling",
+  "total": 24,
+  "look": "You’re halfway across. You can see both sides from here. Keep going!",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next plank."
+   ],
+   "why": "You’ll see re- in every book you read from now on."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and lay some more.",
+  "items": [
+   {
+    "show": "Can you _ the chairs in a circle?",
+    "full": "rearrange",
+    "opts": [
+     "rearrange",
+     "rerange"
+    ],
+    "a": 0,
+    "yes": "re + arrange. Keep the whole word.",
+    "no": {
+     "1": "It’s re + arrange. Did you keep the first letter of arrange?"
+    }
+   },
+   {
+    "show": "Our cousins had a big family _.",
+    "full": "reunion",
+    "opts": [
+     "reunion",
+     "runion"
+    ],
+    "a": 0,
+    "yes": "re + union. A union is when things come together.",
+    "no": {
+     "1": "Say it slowly: re, un, ion. Is the e still there?"
+    }
+   },
+   {
+    "show": "I need to _ my tablet.",
+    "full": "recharge",
+    "opts": [
+     "recharj",
+     "recharge"
+    ],
+    "a": 1,
+    "yes": "re + charge.",
+    "no": {
+     "0": "Start with the word charge. How does it end?"
+    }
+   },
+   {
+    "show": "They had to _ to a new town.",
+    "full": "relocate",
+    "opts": [
+     "relocate",
+     "rellocate"
+    ],
+    "a": 0,
+    "yes": "re + locate. To locate is to put something in a place.",
+    "no": {
+     "1": "It’s re + locate. How many l’s are at the front of locate?"
+    }
+   },
+   {
+    "show": "Did he _ his mind?",
+    "full": "change",
+    "opts": [
+     "chanj",
+     "change"
+    ],
+    "a": 1,
+    "yes": "The j sound at the end is spelled ge.",
+    "no": {
+     "0": "It ends the same way as orange."
+    }
+   },
+   {
+    "show": "_ this if you agree.",
+    "full": "Repeat",
+    "opts": [
+     "Repeat",
+     "Repete"
+    ],
+    "a": 0,
+    "yes": "The long e is spelled ea, like eat.",
+    "no": {
+     "1": "It has eat inside it."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/romer-choctaw-belle.jpg",
+  "title": "Choctaw Belle",
+  "alt": "A portrait of a young Choctaw woman with long dark hair and silver earrings. She has a pale blanket wrapped around her, and she looks back over her shoulder at you. She isn’t smiling.",
+  "look": "Phillip Romer painted this in 1850. That’s twenty years after the treaty. The title only says Choctaw Belle. It doesn’t tell us her name, and somebody should have written it down. Look at her eyes. What do you think she’d want to tell you? What would you ask her?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Phillip Romer",
+  "date": "1850",
+  "license": "Public domain (Washington and Lee University, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:ChoctawBelle.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex connects the dots",
+   "doc": "The Erie Canal changed New York. Before the canal, it cost about $100 to ship a ton of goods from Buffalo to New York City.",
+   "moves": [
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "There’s your claim. Is it big enough to argue about?",
+     "find": "The Erie Canal changed New York."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Not really. How about this?",
+     "find": "The Erie Canal changed New York.",
+     "text": "The Erie Canal made it possible for ordinary families to buy and sell things from far away."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now I want to see if you can prove it."
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "I’ve got this. It cost $100 a ton.",
+     "find": "it cost about $100 to ship a ton of goods"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And after the canal?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "It was about $10!",
+     "text": " After it opened, it cost about $10."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s a great fact. So what? How does it prove your claim?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Isn’t it obvious?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It is to you. Tell me what a farmer would do with that."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Okay. If it’s that cheap, a farmer can sell wheat in the city and still make money.",
+     "text": " When shipping costs that little, a small farmer can sell wheat to a city hundreds of miles away and still have money left over."
+    }
+   ],
+   "end": "Now it’s your turn. Don’t skip the last step.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part is the hardest for you?",
+    "opts": [
+     {
+      "t": "The claim",
+      "reply": "Finish this out loud: If you only hear one side, ___."
+     },
+     {
+      "t": "The evidence",
+      "reply": "Look back at 16.2. What did you learn from one side that the other side didn’t say?"
+     },
+     {
+      "t": "The reasoning",
+      "reply": "Pretend that I said, So what? Write down what you’d answer."
+     },
+     {
+      "t": "All of it",
+      "reply": "Then do one sentence at a time. What do you believe about listening to both sides?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-16-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-16-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-16-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-16-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-16-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-16-3-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-16-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence connects the evidence to the claim?",
+    "opts": [
+     {
+      "t": "If ten kids ride every day and have nowhere to put their bikes, there’s a real need for one.",
+      "ok": true,
+      "why": "It shows how the ten bikes prove the claim."
+     },
+     {
+      "t": "Bikes are fun.",
+      "ok": false,
+      "why": "True! But does it tell us why the school needs a rack?"
+     },
+     {
+      "t": "Some of the bikes are blue.",
+      "ok": false,
+      "why": "That’s another fact. Does it help the claim?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My claim",
+   "items": [
+    "My claim says what I believe.",
+    "My evidence comes from this week’s reading.",
+    "I explained how my evidence proves my claim."
+   ],
+   "next": "Next time, you’ll read a letter from someone who was there.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "16.1",
+    "title": "My summary"
+   },
+   {
+    "lid": "16.2",
+    "title": "One day, two sides"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-16-3-ww-goal.mp3"
+ }
+}

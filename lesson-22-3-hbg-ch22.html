@@ -2263,13 +2263,13 @@ body {
   {
    "match": "Workshop",
    "do": [
-    "Read your draft from Day 2.",
-    "Check every he, she and they.",
-    "Improve one transition and cut extra words.",
-    "Show one sentence before and after."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fix your paragraph right in the box, and show one change at the bottom.",
+    "Tap the three check lines."
    ],
-   "why": "Revising means making the paragraph clearer, not starting over.",
-   "use": "Next lesson you will write the final version."
+   "why": "You know what you meant. This is how you make sure that everyone else does, too."
   },
   {
    "match": "Virtue Watch",
@@ -2423,9 +2423,164 @@ body {
   "intro": "Think about one moment from Chapter 22.",
   "moment": "Naomi lies in a secret space at the bottom of a trunk, under a blanket in the dark. The air is stuffy, and she can hear the wagon rattle, but she stays still and waits.",
   "ask": "How much perseverance did Naomi show? Slide to show.",
+  "scale": ["None", "A little", "Some", "A lot", "A great deal"],
   "line": "Tell why in one sentence.",
   "placeholder": "She showed this much because…",
-  "take": "Mason's take: a lot. She was scared, and she stayed. Sometimes perseverance means holding still and waiting."
+  "take": "Mr. Johnson's take: a lot. She was scared, and she stayed. Sometimes perseverance means holding still and waiting."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex asks who “he” is",
+   "doc": "Andersen shows that people will pretend when they’re afraid of looking foolish. The old minister can’t see any cloth. He says that it’s beautiful. He’s afraid that everyone will think he’s a fool. However, a little child says that the emperor isn’t wearing anything. Because the child isn’t worried about looking foolish, he can say what’s true. In the end, everybody saw the same exact thing, but only one person said it.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read it to my mom. She asked me two questions. That’s not bad."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s great. What was the first one?"
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "She thought this was the emperor.",
+     "find": "he can say what’s true"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "The emperor was the last man you named. How could you make it clear?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll just say the child again.",
+     "find": "Because the child isn’t worried about looking foolish, he can say what’s true.",
+     "text": "Because he isn’t worried about looking foolish, the child can say what’s true."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That works. Now, do these two belong together?",
+     "find": "The old minister can’t see any cloth. He says that it’s beautiful."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I can put in a transition, too.",
+     "find": "The old minister can’t see any cloth. He says that it’s beautiful.",
+     "text": "For example, the old minister can’t see any cloth, but he says that it’s beautiful."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Now look for a word that isn’t doing any work.",
+     "find": "the same exact thing"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Same and exact mean the same thing.",
+     "find": "the same exact thing",
+     "text": "the same thing"
+    }
+   ],
+   "end": "Now it’s your turn. Look for one kind of problem at a time.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you think you’ll find?",
+    "opts": [
+     {
+      "t": "A mixed-up he, she or they",
+      "reply": "Good. Point to it, and then point to the person. If your finger has two choices, use the name."
+     },
+     {
+      "t": "A jump between two sentences",
+      "reply": "Good. Read just those two out loud. What word do you want to say in between?"
+     },
+     {
+      "t": "Extra words",
+      "reply": "Good. Cross one out, and read it again. If nothing’s missing, leave it out."
+     },
+     {
+      "t": "It’s perfect",
+      "reply": "Then read it to someone who hasn’t read the book, and count their questions."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-22-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-22-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-22-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-22-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-22-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-22-3-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-22-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence tells us who won?",
+    "opts": [
+     {
+      "t": "Ana told Rosa that she won.",
+      "ok": false,
+      "why": "Which one of them won? You can’t tell."
+     },
+     {
+      "t": "Ana won, and she ran to tell Rosa.",
+      "ok": true,
+      "why": "There’s only one she, and we know who it is."
+     },
+     {
+      "t": "She told her that she won.",
+      "ok": false,
+      "why": "Now there are two mystery girls. Who are they?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My analysis: second draft",
+   "items": [
+    "Every he, she, it and they is clear.",
+    "I fixed one transition and cut some extra words.",
+    "I showed my best change, before and after."
+   ],
+   "next": "Next time, you’ll finish it.",
+   "min": 70
+  },
+  "carry": [
+   {
+    "lid": "22.2",
+    "title": "My analysis: first draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-22-3-ww-goal.mp3"
  }
 }</script>
 </head>
@@ -3029,15 +3184,13 @@ body {
     <div class="rwm-header">&#128214; Read Like a Writer &mdash; Read &bull; Notice &bull; Try</div>
     <div class="rwm-sentence">&ldquo;In a sudden flash, like a thunderbolt that shook her very being, Naomi realized where she was.&rdquo;</div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
-      <div class="rwm-step-text">Naomi has been hidden in a stranger&rsquo;s wagon, being treated kindly. This is the moment she works out whose wagon it is. Why a thunderbolt, for a realization that happens in silence?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" placeholder="This sentence makes me..." oninput="autoSave(this,'dot-rwm-reader');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">Naomi has been hidden in a stranger&rsquo;s wagon, being treated kindly. This is the moment she works out whose wagon it is. Why a thunderbolt, for a realization that happens in silence?</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
-      <div class="rwm-step-text">Tingle spends the whole middle of the sentence on a simile &mdash; <em>like a thunderbolt that shook her very being</em> &mdash; before he will tell you what she realized. The figurative language arrives first and the fact arrives last, so you feel the shock before you know its cause. That is what imagery is for: it does not decorate the meaning, it delivers it.</div>
-      <textarea class="journal-box" id="journal-rwm-writer" placeholder="The author used..." oninput="autoSave(this,'dot-rwm-writer');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">Tingle spends the whole middle of the sentence on a simile &mdash; <em>like a thunderbolt that shook her very being</em> &mdash; before he will tell you what she realized. The figurative language arrives first and the fact arrives last, so you feel the shock before you know its cause. That is what imagery is for: it does not decorate the meaning, it delivers it.</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Write one sentence about Chapter 22 that puts a simile in the middle, between an opening phrase and the fact at the end. Delay the fact and let the comparison land first.</div>
       <div class="rwm-frame">In a ___, like ___, ___ realized ___.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" placeholder="My sentence..." oninput="autoSave(this,'dot-rwm-mimic');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div></div>
   </div>
   <div class="tab-next-wrap">
     <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to &#128236; Assignment &rarr;</button>
@@ -3046,7 +3199,7 @@ body {
 
 <!-- Optima Spatial 3D room: g5-ela-q3-w22-safe-place (Lesson 22.3 &#183; Build a Safe Place) -->
 <div class="optima-3d-intro" style="max-width:1200px;margin:28px auto 10px;font-size:17px;line-height:1.5">
-<p style="margin:0 0 8px">&#127968; <strong>3D room: Build a Safe Place.</strong> Build your own safe place in a rivercane clearing, and find out what really makes a place safe. Mason, the expedition leader, tells you what to do out loud, so turn your sound on.</p>
+<p style="margin:0 0 8px">&#127968; <strong>3D room: Build a Safe Place.</strong> Build your own safe place in a rivercane clearing, and find out what really makes a place safe. Mr. Johnson, the expedition leader, tells you what to do out loud, so turn your sound on.</p>
 <p style="margin:0"><strong>When you finish, take a screenshot: click the &#9776; Menu button at the top right of the room, then click Save a screenshot. Turn in your picture.</strong></p>
 </div>
 <div class="optima-3d" style="max-width:1200px;margin:0 auto 28px;border-radius:14px;overflow:hidden;background:#0e1b41;font-family:system-ui,sans-serif">
@@ -3057,6 +3210,14 @@ body {
 <a href="https://optimaondemand.github.io/optima-spatial/app/?world=g5-ela-q3-w22-safe-place&amp;lesson=22.3#k=pilot-1bffa4e8d433" target="_blank" rel="noopener" style="color:#52c8ea;font-size:14px">or open it in a new tab</a>
 </div>
 </div>
+<script>/* The 3D room shows only when its files are published; an unpublished room gave students an error. */
+(function () {
+  var parts = document.querySelectorAll('.optima-3d-intro, .optima-3d');
+  function show(v) { for (var i = 0; i < parts.length; i++) parts[i].style.display = v; }
+  show('none');
+  fetch('https://optima-curriculum-development.github.io/optima-spatial/worlds/g5-ela-q3-w22-safe-place/assets.json').then(function (r) { if (r.ok) show(''); }).catch(function () {});
+})();
+</script>
 
 </div><!-- /tab-reading -->
 
@@ -3083,21 +3244,33 @@ body {
     </div>
   </div>
 
-  <div class="activity bl-gold" data-std="ELA.5.C.1.3" data-std-id="22.3-11" id="writers-workshop">
-    <div class="activity-head" style="background:linear-gradient(135deg,#FFFCF0,#FBF5E6);border-bottom-color:#E5D5B0;">
-      <div class="activity-num" style="background:#8B3A20;">&#9997;&#65039;</div>
-      <div><div class="activity-title">Writer&rsquo;s Workshop: Week 22 &middot; REVISE</div>
-      <div class="activity-sub">Draft Literary Analysis</div></div>
-    </div>
+  <div class="activity bl-sage" data-std="ELA.5.C.1.3" data-std-id="22.3-11" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">A paragraph that makes a claim about this book</div></div></div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px;">
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Plan</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Draft with Support</span>
-        <span style="background:#8B3A20;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">&#9733; Revise</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Submit</span>
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>check three small things that confuse readers</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">My mom left me a note: Feed the fish and the cat, and don’t let him in the tank. I stood there for a while. Don’t let whom in the tank? I’m sure she knew what she meant. When you write he or it, look back, and make sure there’s only one him.</p></div>
+        <p class="g5w-arc-k">A literary analysis</p><ol class="g5w-arc"><li class="done">Claim and evidence</li><li class="done">Write it</li><li class="now">Make it clear</li><li>Finish it</li></ol>
       </div>
-      <div class="textbox-prompt">Today is the <strong>Revise</strong> stage. Read your draft from Day 2 and check it: (1) check every pronoun for clarity, (2) add or improve one transition, (3) cut any redundant words. Show the before and after of your most important edit.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writer's Workshop: Draft Literary Analysis — Revise" placeholder="Before: &quot;...&quot; After: &quot;...&quot; What I changed and why: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g5w-h">Alex asks who “he” is</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which one is clear?</h3>
+      <p class="g5w-ww-say">Ana and Rosa had a race. Ana won.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: check and fix</h3>
+      <p class="g5w-ww-say">Your paragraph is already in the box.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Read it three times. <strong>1.</strong> Is every he, she, it and they clear? <strong>2.</strong> Can you add or fix one transition? <strong>3.</strong> Which words can you cut? Fix it all right in the box. Then, at the bottom, show your most important change, before and after.</p>
+        <div class="textbox-prompt" style="color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">A pronoun is a word like he, she, it or they. It should point to only one person or thing.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My analysis: second draft" rows="8" placeholder="If your draft didn’t show up, paste it here. At the bottom, write:
+Before:
+After:" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3122,7 +3295,6 @@ body {
       <div class="turn-in-checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 chapter questions with evidence from the book.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Word Study Grammar response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Read Like a Writer answers on the Reading tab.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied or downloaded my work and submitted it to Canvas.</div></div>
       </div>
@@ -3172,7 +3344,6 @@ function gatherAnswers() {
   var sections = [
     { title: '📖 CH. 22 — CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: 'GRAMMAR SWYK', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -3552,11 +3723,11 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
-    result.textContent = '🤔 Not quite &mdash; try again!';
+    result.textContent = '🤔 Not quite — try again!';
     result.className = 'spotter-result show miss';
     setTimeout(function() {
       word.classList.remove('wrong-reveal');
@@ -3667,7 +3838,6 @@ function downloadJournal() {
   var sections = [
     { title: '📖 CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: '🔤 WORD STUDY CONNECTION (GRAMMAR)', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -4525,6 +4695,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-22-3-hbg-ch22.html", "lesson": "22.3", "week": 22, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.R.3.1", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.3.1", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.K12.EE.1.1", "ELA.5.C.1.3"], "TX": ["110.7(b)(10)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(7)(C)", "110.7(b)(12)(C)"], "AR": ["5.V.6", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.2.RF", "5.W.1.S"], "MO": ["5.R.2.C.c", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.1.A.a", "5.W.2.A"], "AL": ["12a", "39", "40", "12e", "1", "R2", "23b", "36"], "TN": ["5.RL.CS.4", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.1"], "PR": "pending"}, "blocks": [{"id": "22.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.1"], "TX": ["110.7(b)(10)(D)"], "AR": ["5.V.6"], "MO": ["5.R.2.C.c"], "AL": ["12a"], "TN": ["5.RL.CS.4"], "PR": "pending"}, {"id": "22.3-02", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "22.3-03", "title": "🌱 Morphology: Roots luc/lum + photo", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "22.3-04", "title": "🔤 Vocabulary: Use It", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "22.3-05", "title": "✏️ Grammar: Pronoun Clarity & Antecedents", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "22.3-06", "title": "🔠 Spelling: Greek & Latin Roots in Literary Words", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "22.3-07", "title": "✅ Virtue Watch: PERSEVERANCE", "FL": ["ELA.5.R.3.1"], "TX": ["110.7(b)(10)(D)"], "AR": ["5.V.6"], "MO": ["5.R.2.C.c"], "AL": ["12a"], "TN": ["5.RL.CS.4"], "PR": "pending"}, {"id": "22.3-08", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.1"], "TX": ["110.7(b)(10)(D)"], "AR": ["5.V.6"], "MO": ["5.R.2.C.c"], "AL": ["12a"], "TN": ["5.RL.CS.4"], "PR": "pending"}, {"id": "22.3-09", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.3.1"], "TX": ["110.7(b)(10)(D)"], "AR": ["5.V.6"], "MO": ["5.R.2.C.c"], "AL": ["12a"], "TN": ["5.RL.CS.4"], "PR": "pending"}, {"id": "22.3-10", "title": "📖 Chapter Thinking: Ch. 22", "FL": ["ELA.5.R.3.1", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(10)(D)", "110.7(b)(7)(C)"], "AR": ["5.V.6", "5.RC.2.RF"], "MO": ["5.R.2.C.c", "5.R.1.A.a"], "AL": ["12a", "23b"], "TN": ["5.RL.CS.4", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "22.3-11", "title": "Writer’s Workshop: Week 22 · REVISE", "FL": ["ELA.5.C.1.3"], "TX": ["110.7(b)(12)(C)"], "AR": ["5.W.1.S"], "MO": ["5.W.2.A"], "AL": ["36"], "TN": ["5.W.TTP.1"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-22-3-hbg-ch22.html", "lesson": "22.3", "week": 22, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.R.3.1", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.3.1", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.K12.EE.1.1", "ELA.5.C.1.3"], "TX": ["110.7(b)(10)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(7)(C)", "110.7(b)(12)(C)"], "AR": ["5.V.6", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.2.RF", "5.W.1.S"], "MO": ["5.R.2.C.c", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.1.A.a", "5.W.2.A"], "AL": ["12a", "39", "40", "12e", "1", "R2", "23b", "36"], "TN": ["5.RL.CS.4", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.1"], "PR": "pending"}, "blocks": [{"id": "22.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.1"], "TX": ["110.7(b)(10)(D)"], "AR": ["5.V.6"], "MO": ["5.R.2.C.c"], "AL": ["12a"], "TN": ["5.RL.CS.4"], "PR": "pending"}, {"id": "22.3-02", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "22.3-03", "title": "🌱 Morphology: Roots luc/lum + photo", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "22.3-04", "title": "🔤 Vocabulary: Use It", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "22.3-05", "title": "✏️ Grammar: Pronoun Clarity & Antecedents", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "22.3-06", "title": "🔠 Spelling: Greek & Latin Roots in Literary Words", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "22.3-07", "title": "✅ Virtue Watch: PERSEVERANCE", "FL": ["ELA.5.R.3.1"], "TX": ["110.7(b)(10)(D)"], "AR": ["5.V.6"], "MO": ["5.R.2.C.c"], "AL": ["12a"], "TN": ["5.RL.CS.4"], "PR": "pending"}, {"id": "22.3-08", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.1"], "TX": ["110.7(b)(10)(D)"], "AR": ["5.V.6"], "MO": ["5.R.2.C.c"], "AL": ["12a"], "TN": ["5.RL.CS.4"], "PR": "pending"}, {"id": "22.3-09", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.3.1"], "TX": ["110.7(b)(10)(D)"], "AR": ["5.V.6"], "MO": ["5.R.2.C.c"], "AL": ["12a"], "TN": ["5.RL.CS.4"], "PR": "pending"}, {"id": "22.3-10", "title": "📖 Chapter Thinking: Ch. 22", "FL": ["ELA.5.R.3.1", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(10)(D)", "110.7(b)(7)(C)"], "AR": ["5.V.6", "5.RC.2.RF"], "MO": ["5.R.2.C.c", "5.R.1.A.a"], "AL": ["12a", "23b"], "TN": ["5.RL.CS.4", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "22.3-11", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.3"], "TX": ["110.7(b)(12)(C)"], "AR": ["5.W.1.S"], "MO": ["5.W.2.A"], "AL": ["36"], "TN": ["5.W.TTP.1"], "PR": "pending"}]}</script>
 </body>
 </html>

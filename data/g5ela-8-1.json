@@ -1,0 +1,434 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "This is the last week of the book, and I won’t lie to you. It gets hard. It also has some of the best writing in it. People start giving things up now, and each of them has to decide how much. Fix a sentence, and then choose your lens."
+  },
+  "words": {
+   "text": "I love soup. I ate a sandwich. Those two don’t seem to go together. Now watch. I love soup, but I ate a sandwich. One little word tells you that a turn is coming. Your reader can’t see around the corner, so give them a sign before you get there."
+  },
+  "reading": {
+   "text": "Read Chapter 9. Please don’t skip the yellow note today. There’s a young soldier named Pumpkin, and you’re going to like him. This week’s virtue is sacrifice. It means that you give up something you love, so you can help somebody."
+  },
+  "assignment": {
+   "text": "You’ve written the middle of your essay, and today you’ll write the beginning. It’s easier than you’d think, because you already know what you’re going to say. Your old pages are above the box. Alex starts with a really boring sentence."
+  }
+ },
+ "hook": {
+  "q": "You believe in something. How much would you give up for it?",
+  "options": [
+   {
+    "t": "Some of my free time",
+    "reply": "That’s a real gift. Time is the one thing you can’t get back."
+   },
+   {
+    "t": "Something I own and love",
+    "reply": "Aunt Jenifer has a cupboard full of pewter. Watch what she does."
+   },
+   {
+    "t": "It depends on what it is",
+    "reply": "That’s a fair answer. Everybody in this chapter has to work it out."
+   }
+  ],
+  "reveal": {
+   "line": "Women were taking their beautiful pewter from dresser shelves",
+   "cite": "the narrator, Chapter 9",
+   "then": "Find out what they needed all that metal for."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You can follow an idea through a book, just like a character."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "But and so are two of the most useful words you know."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the three words.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Dict shows up whenever people are talking."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You’ll need these to understand the danger they’re in."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the three sentences.",
+    "Tap Now check your thinking.",
+    "Tap the word that makes sense."
+   ],
+   "why": "Your essay needs signs, so your reader can follow you."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the sentence out loud.",
+    "Tap Now name the pattern.",
+    "Sort the eight lines."
+   ],
+   "why": "A spell checker won’t catch these. You have to."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 9.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 9 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "You’re tracing what the cause costs people."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your introduction in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "It’s easier to write the start when the middle is done."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "cause",
+   "meaning": "an idea that people work for together"
+  },
+  {
+   "word": "pewter",
+   "meaning": "a soft gray metal used for plates and cups"
+  }
+ ],
+ "virtue": {
+  "name": "sacrifice",
+  "kind": "sort",
+  "title": "Sacrifice or not?",
+  "intro": "Sacrifice means that you give up something that matters to you, so you can help a person or an idea. Read each moment from Chapter 9. Then tap your answer.",
+  "items": [
+   {
+    "t": "Aunt Jenifer gives Rab the pewter that’s been in her family for a hundred years. It gets melted into bullets.",
+    "ok": true,
+    "why": "She loves it, and she’ll never get it back. She doesn’t even cry."
+   },
+   {
+    "t": "Paul Revere rides sixty miles through ice and wind, right after his wife has a new baby.",
+    "ok": true,
+    "why": "He leaves a warm house and his family, because someone has to carry the warning."
+   },
+   {
+    "t": "Dove eats the boys’ food and brags about the army.",
+    "ok": false,
+    "why": "He isn’t giving up a thing. He’s taking."
+   },
+   {
+    "t": "Johnny gives Pumpkin one of the smocks that his mother sewed for him.",
+    "ok": true,
+    "why": "He’s only just figured out how much love she put into it. He gives it away anyway."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ride",
+  "icon": "🐎",
+  "unit": [
+   "house",
+   "houses"
+  ],
+  "allDone": "That’s all of today’s houses.",
+  "aria": "A dark countryside at night with rows of farmhouses along a road and a rider on a horse. Each right answer lights the windows of one house.",
+  "title": "Wake Up the Road",
+  "sub": "This week’s word game · 6 houses today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "On the night of April 18, 1775, riders went from house to house to warn people that the soldiers were coming. Every sentence you finish right wakes up one house. It takes all four days to get to the end of the road.",
+  "how": {
+   "do": [
+    "Read the whole sentence.",
+    "Think about what the missing word means.",
+    "Tap the right word.",
+    "Tap Next house."
+   ],
+   "why": "You’re choosing between words that sound the same."
+  },
+  "ask": "Which word fits?",
+  "doneLine": "Come back next lesson and ride some more.",
+  "items": [
+   {
+    "show": "I don’t know _ to go.",
+    "full": "I don’t know whether to go.",
+    "opts": [
+     "weather",
+     "whether"
+    ],
+    "a": 1,
+    "yes": "Whether means if. Weather is rain and snow.",
+    "no": {
+     "0": "Is this about rain and snow, or is it about making a choice?"
+    }
+   },
+   {
+    "show": "Did you _ that noise?",
+    "full": "Did you hear that noise?",
+    "opts": [
+     "hear",
+     "here"
+    ],
+    "a": 0,
+    "yes": "You hear with your ear, and the word ear is inside it.",
+    "no": {
+     "1": "One of these has a body part in it."
+    }
+   },
+   {
+    "show": "The bus _ us.",
+    "full": "The bus passed us.",
+    "opts": [
+     "past",
+     "passed"
+    ],
+    "a": 1,
+    "yes": "Passed is an action. The bus did it.",
+    "no": {
+     "0": "Is it something the bus did, or is it a time long ago?"
+    }
+   },
+   {
+    "show": "She ran _ the door.",
+    "full": "She ran through the door.",
+    "opts": [
+     "through",
+     "threw"
+    ],
+    "a": 0,
+    "yes": "Through means in one side and out the other. Threw is what you did with a ball.",
+    "no": {
+     "1": "Did she toss the door?"
+    }
+   },
+   {
+    "show": "Please don’t _ my pen.",
+    "full": "Please don’t break my pen.",
+    "opts": [
+     "break",
+     "brake"
+    ],
+    "a": 0,
+    "yes": "Break means crack or ruin. A brake stops a car.",
+    "no": {
+     "1": "Are you worried about a cracked pen or a car that won’t stop?"
+    }
+   },
+   {
+    "show": "I ate a _ of pie.",
+    "full": "I ate a piece of pie.",
+    "opts": [
+     "peace",
+     "piece"
+    ],
+    "a": 1,
+    "yes": "There’s a pie in piece.",
+    "no": {
+     "0": "One of these has a dessert in it."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/morier-grenadiers.jpg",
+  "title": "Grenadiers, 1751",
+  "alt": "A painting of three British soldiers in long red coats, white leg coverings and very tall pointed hats. One leans on a wall, and one points across a field.",
+  "look": "David Morier painted these British soldiers in 1751, for the royal family. By Johnny’s time, their tall hats were made of black bearskin. The hats made them look bigger. If you saw a thousand of them marching down your street, how would you feel?",
+  "lookBtn": "Tap to learn about these soldiers",
+  "creator": "David Morier",
+  "date": "1751",
+  "license": "Public domain (Royal Collection, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:David_Morier_(1705^-70)_-_Grenadiers,_25th_and_26th_Regiments_of_Foot_and_27th_Inniskilling_Regiment_of_Foot,_1751_-_RCIN_405593_-_Royal_Collection.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes a beginning",
+   "doc": "In this essay I am going to tell you about Mr. Lapham.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I wrote the middle, and now I have to write the start. It feels backward."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Lots of writers do it that way. Now they know what they’re introducing. Would this make you keep reading?",
+     "find": "In this essay I am going to tell you about Mr. Lapham."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No. I could start with a question. What makes a good boss?",
+     "find": "In this essay I am going to tell you about Mr. Lapham.",
+     "text": "What makes someone a good boss? Is it making a lot of money, or is it something else?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I want to answer that. Now tell me what book we’re in."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Johnny Tremain, by Esther Forbes. And who Mr. Lapham is.",
+     "find": "or is it something else?",
+     "text": " In Johnny Tremain, by Esther Forbes, Mr. Lapham is an old silversmith with three boys to train."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. Somebody who’s never read it could follow you. What goes last?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "My claim! I’ll copy it from my old page.",
+     "find": "three boys to train.",
+     "text": " He isn’t a careful master, but he’s a good one, because he cares more about Johnny than about silver."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s the last thing they read before paragraph one. That’s the best spot for it.",
+     "find": "He isn’t a careful master, but he’s a good one,"
+    }
+   ],
+   "end": "Now it’s your turn. Your claim and your two paragraphs are above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you get your reader interested?",
+    "opts": [
+     {
+      "t": "Ask a question",
+      "reply": "Good. Ask one that makes them think, not one they can answer with yes or no."
+     },
+     {
+      "t": "Describe one moment",
+      "reply": "Good. Drop us right into the shop or the courtroom. Keep it to one or two sentences."
+     },
+     {
+      "t": "Say something surprising",
+      "reply": "Good. For example, the thing that makes you good at something can also ruin it."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with this: Have you ever been proud of something? Then keep going."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-8-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-8-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-8-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-8-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-8-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-8-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-8-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-8-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-8-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-8-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-8-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-8-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-8-1-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-8-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Three people started an essay about dogs. Which beginning is the best?",
+    "opts": [
+     {
+      "t": "My essay is about dogs.",
+      "ok": false,
+      "why": "It’s true, but it doesn’t make anybody curious."
+     },
+     {
+      "t": "Imagine that someone is wildly happy every time you come home.",
+      "ok": true,
+      "why": "You want to know who it is. Then the writer can tell you that it’s a dog."
+     },
+     {
+      "t": "Dogs are a kind of animal.",
+      "ok": false,
+      "why": "Your reader knows that. How could you surprise them?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Introduction",
+   "items": [
+    "My first sentence would make someone curious.",
+    "I named the book, the author and Johnny.",
+    "My last sentence is my claim."
+   ],
+   "next": "Next time, all of your pieces will be in one box.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "6.3",
+    "title": "My claim, tested"
+   },
+   {
+    "lid": "7.3",
+    "title": "Body paragraph 1, revised"
+   },
+   {
+    "lid": "7.4",
+    "title": "Body paragraph 2"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-8-1-ww-goal.mp3"
+ }
+}

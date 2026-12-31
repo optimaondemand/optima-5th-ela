@@ -1,0 +1,413 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Meet Lem Harvey. He’s huge, he’s angry, and he’s going to be on Nat’s ship for a very long time. I didn’t like him one bit at first. We’ll see how you feel. There’s a tiny poem about a tiny flower today, too, and I love how big it gets."
+  },
+  "words": {
+   "text": "My sister lost a tooth in the middle of a trumpet solo. Funny, right? Now move that last part to the front. In the middle of a trumpet solo, my sister lost a tooth. The tooth lands at the end, like a punch line. All it cost me was one comma."
+  },
+  "reading": {
+   "text": "Read Chapter 14. You’ll go to Mary’s house, then to sea, and then to Portugal. When Nat has first pick for his watch, think about fairness. Lem has never had many chances. After you read, look for the fairest thing that anybody did."
+  },
+  "assignment": {
+   "text": "Question three makes me smile. He can do that whole problem in his head, and he can’t say one girl’s name! Then you’ll bring your proof into Body 2. Tell us when and where. Alex has his guy leaning over a ship with a thermometer."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A word can scare you, even if nobody says the word scared."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "The first phrase tells when."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "Both of them are looking at something small."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the roots.",
+    "Look at the first part of the word.",
+    "Tap the meaning."
+   ],
+   "why": "You know one part already. The other part tells you the rest."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words take you from Lem’s bad mood to a dinner party."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the rule.",
+    "Turn the sentence around in your head.",
+    "Tap your answer.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Where you put a phrase changes how the sentence lands."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the rule.",
+    "Say the word out loud.",
+    "Tap the right spelling."
+   ],
+   "why": "You can hear the ending. You just have to remember how it’s spelled."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 14.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 14 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re looking at how words can show danger and love."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Add your proof right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "This is where you win your reader over."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "proof",
+   "meaning": "facts and details that show that something is true"
+  }
+ ],
+ "virtue": {
+  "name": "fairness",
+  "kind": "log",
+  "title": "The fairest moment",
+  "intro": "Think back over Chapter 14. Which moment was the fairest? Tap it. Then tell why.",
+  "options": [
+   {
+    "t": "Nat picks Lem first for his watch, even though everyone says that he’s trouble."
+   },
+   {
+    "t": "Mary thanks Nat. She doesn’t blame him for bringing David into her life."
+   },
+   {
+    "t": "Mr. Derby tells Captain Prince about the guns before he takes the job."
+   }
+  ],
+  "line": "Why was it fair? Finish the sentence.",
+  "placeholder": "It was fair because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "chart",
+  "icon": "🧭",
+  "unit": [
+   "mark",
+   "marks"
+  ],
+  "allDone": "That’s all of today’s marks.",
+  "aria": "An old sea chart. Each right answer adds one mark to a ship’s path from Salem, around Africa and across the Indian Ocean to Manila.",
+  "title": "Chart the Course",
+  "sub": "This week’s word game · 6 more marks",
+  "after": "Spelling",
+  "total": 24,
+  "look": "The marks you made last time are still on the chart. Today you can take the Astrea past Lisbon and Madeira, and down the side of Africa.",
+  "how": {
+   "do": [
+    "Read the first word.",
+    "Add the ending in your head.",
+    "Tap the right spelling.",
+    "Tap Next mark."
+   ],
+   "why": "Look at the end of the first word. That tells you what to do."
+  },
+  "ask": "How do you spell it with the ending?",
+  "doneLine": "Come back next lesson to sail some more.",
+  "items": [
+   {
+    "show": "coast → ?",
+    "full": "coastal",
+    "opts": [
+     "coastal",
+     "coastle"
+    ],
+    "a": 0,
+    "yes": "Coast plus al. Nothing changes.",
+    "no": {
+     "1": "The ending is -al, not -le. Which one do you see?"
+    }
+   },
+   {
+    "show": "base → ?",
+    "full": "basic",
+    "opts": [
+     "baseic",
+     "basic"
+    ],
+    "a": 1,
+    "yes": "Base ends in a silent e, so the e drops.",
+    "no": {
+     "0": "Base ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "person → ?",
+    "full": "personal",
+    "opts": [
+     "personel",
+     "personal"
+    ],
+    "a": 1,
+    "yes": "Person plus al. Nothing changes.",
+    "no": {
+     "0": "The ending is -al. Which vowel does it start with?"
+    }
+   },
+   {
+    "show": "acid → ?",
+    "full": "acidic",
+    "opts": [
+     "acidic",
+     "acidick"
+    ],
+    "a": 0,
+    "yes": "Acid plus ic. There’s no k at the end.",
+    "no": {
+     "1": "How do you spell the ick sound at the end of a describing word?"
+    }
+   },
+   {
+    "show": "tribe → ?",
+    "full": "tribal",
+    "opts": [
+     "tribeal",
+     "tribal"
+    ],
+    "a": 1,
+    "yes": "Tribe ends in a silent e, so the e drops.",
+    "no": {
+     "0": "Tribe ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "angel → ?",
+    "full": "angelic",
+    "opts": [
+     "angelic",
+     "angellic"
+    ],
+    "a": 0,
+    "yes": "Angel plus ic. Nothing doubles.",
+    "no": {
+     "1": "Look at the end of angel. How many l’s are there?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/frigate-lisbon-tagus.jpg",
+  "title": "A Frigate off the Belém Tower",
+  "alt": "A bright painting of a large sailing ship on blue-gray water. A square stone tower stands on the shore behind it, and people in small rowboats are going out to meet the ship.",
+  "look": "This is the Tagus River, where ships go in to reach Lisbon. The stone tower is called the Belém Tower. It was already more than 250 years old when the real Nathaniel sailed past it. The painting is from the 1800s, so it’s a little later than our story. The ship is British. Find the small boats. What do you think they want?",
+  "lookBtn": "Tap to learn about this place",
+  "creator": "Probably Joseph Schranz",
+  "date": "1800s",
+  "license": "Public domain (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:An_English_frigate_arriving_in_the_Tagus_off_the_Belem_Tower_-_Giuseppe_Schranz_(attrib.).png"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex brings in his proof",
+   "doc": "But listening was only half of it. Franklin also tested what people told him.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My two pieces are both about measuring the ocean."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "First, he put a thermometer in the water.",
+     "text": " He put a thermometer in the ocean."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like that. When was it, and where was he going?",
+     "find": "He put a thermometer in the ocean."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It was in the spring of 1775. He was sailing home from England.",
+     "find": "He put a thermometer in the ocean.",
+     "text": "In the spring of 1775, on his way home from England, he put a thermometer in the ocean again and again."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now I can see him leaning over the side. What did he find out?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The Gulf Stream is warmer than the water around it!",
+     "text": " He found out that the Gulf Stream is warmer than the water around it."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And the next year, he did it all over again.",
+     "text": " The next year, he sailed to France, and he measured it again."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "He already knew the answer. Why did he do it again?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Because one time could be an accident.",
+     "text": " One time could be an accident. Two times is a lot harder to argue with."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That last part is you, thinking out loud. That’s what makes it an essay.",
+     "find": "Two times is a lot harder to argue with."
+    }
+   ],
+   "end": "Now it’s your turn. Your opening is already in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part of the proof is hardest for you?",
+    "opts": [
+     {
+      "t": "Finding it in the book",
+      "reply": "Look at your plan. You wrote down the chapter, so you know where to look."
+     },
+     {
+      "t": "Using my own words",
+      "reply": "Close the book. Tell it to someone. Then write what you said."
+     },
+     {
+      "t": "Telling why it matters",
+      "reply": "Finish this sentence: This shows that he ___."
+     },
+     {
+      "t": "Putting it in order",
+      "reply": "Put the one that happened first at the top. That’s usually the easiest way to follow."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-12-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-12-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-12-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-12-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-12-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-12-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-12-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-12-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-12-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-12-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-12-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-12-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-12-2-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-12-2-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-12-2-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-12-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which piece of proof fits best?",
+    "opts": [
+     {
+      "t": "She was a very nice person.",
+      "ok": false,
+      "why": "Maybe so. Does it prove that she wasn’t too old?"
+     },
+     {
+      "t": "Painting is a popular hobby.",
+      "ok": false,
+      "why": "That’s about painting. What did she do?"
+     },
+     {
+      "t": "She started to paint seriously in her seventies, and her pictures ended up in museums.",
+      "ok": true,
+      "why": "It has her age in it, and it proves the point."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 2",
+   "items": [
+    "I have two pieces of proof.",
+    "I told when or where each one happened.",
+    "I explained what each one shows."
+   ],
+   "next": "Next time, you’ll make the sentences stick together.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "12.1",
+    "title": "Opening of Body 2"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-12-2-ww-goal.mp3"
+ }
+}

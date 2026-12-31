@@ -1,0 +1,420 @@
+{
+ "readnow": {
+  "text": "Read “One Treaty, Two Sides.” It’s on this page.",
+  "step": "Read “One Treaty, Two Sides”"
+ },
+ "listen": {
+  "warmup": {
+   "text": "Two people can stand in the same spot and see two different things. It happens at my house every day. In history, it matters a lot more. Today you’ll listen for who’s talking, and what they wanted. Fix a sentence, read the poem, and pick your lens."
+  },
+  "words": {
+   "text": "The cat sat on my keyboard. Fine. Now start somewhere else. At midnight, the cat sat on my keyboard. Ooh, now it’s a mystery. Because I forgot her dinner, the cat sat on my keyboard. Now it’s my fault! It’s the same cat. I just came in through a different door."
+  },
+  "reading": {
+   "text": "This part’s hard to read, and it’s true. Go slowly. When you get to a promise or a signature, stop and ask if everyone was free to say no. Integrity means telling all of it, even the part that makes someone look bad."
+  },
+  "assignment": {
+   "text": "For question three, think about what a signature can’t tell you. Then write about that day from both sides. Begin with something that no one could argue with. You don’t have to say who was right. Let me hear them both."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You need both facts and points of view to understand history."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "One verb was put together the wrong way."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "It’s about seeing what you love and not being able to go to it."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the sentence.",
+    "Tap what the word means.",
+    "Type mov or mot in each blank.",
+    "Tap Check My Work."
+   ],
+   "why": "The root is there, even when the word looks new."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each sentence.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You’ll need these words for today’s passage."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the three ways.",
+    "Tap how each sentence begins.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "A new beginning wakes up your reader."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read how re- works.",
+    "Type the whole word.",
+    "Tap Check My Work."
+   ],
+   "why": "You can put it in front of a lot of words."
+  },
+  {
+   "match": "Today’s Passage",
+   "do": [
+    "Read the introduction.",
+    "Read the passage two times.",
+    "Answer the Pause & Think questions out loud.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Research Thinking",
+   "do": [
+    "Read the passage first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the passage."
+   ],
+   "why": "You’re learning to hear more than one voice."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write about both sides in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A fair writer lets each side speak."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "ceded",
+   "meaning": "gave up land to someone else"
+  },
+  {
+   "word": "refused",
+   "meaning": "said no"
+  }
+ ],
+ "virtue": {
+  "name": "integrity",
+  "kind": "log",
+  "title": "The moment that needed integrity",
+  "intro": "Think back over today’s passage. In which moment did integrity matter the most? Tap it. Then tell why.",
+  "options": [
+   {
+    "t": "The people who supported the law had to decide how much of their reason to say out loud."
+   },
+   {
+    "t": "Many Choctaw people said that they didn’t want to give up their land, even with the government’s men listening."
+   },
+   {
+    "t": "Chief Batton wrote about what happened, almost 200 years later, so that people would know."
+   }
+  ],
+  "line": "Why did it matter there? Finish the sentence.",
+  "placeholder": "It mattered because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "bridge",
+  "icon": "🪵",
+  "unit": [
+   "plank",
+   "planks"
+  ],
+  "allDone": "That’s all of today’s planks.",
+  "aria": "A rope bridge over a wide creek. Each right answer lays one plank. It takes 24 to get all the way across.",
+  "title": "Build the Bridge",
+  "sub": "This week’s word game · 6 more planks",
+  "after": "Spelling",
+  "total": 24,
+  "look": "You’ve laid the first few planks. Don’t look down! Six more, and you’ll be over the water.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next plank."
+   ],
+   "why": "You’ll see re- in every book you read from now on."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and lay some more.",
+  "items": [
+   {
+    "show": "They voted to _ her as mayor.",
+    "full": "reelect",
+    "opts": [
+     "relect",
+     "reelect"
+    ],
+    "a": 1,
+    "yes": "re + elect. Keep both e’s.",
+    "no": {
+     "0": "Elect starts with an e. How many do you need?"
+    }
+   },
+   {
+    "show": "Try to _ what you saw.",
+    "full": "remember",
+    "opts": [
+     "remember",
+     "rember"
+    ],
+    "a": 0,
+    "yes": "re • mem • ber. Say all three beats.",
+    "no": {
+     "1": "Clap it. Did you keep all three beats?"
+    }
+   },
+   {
+    "show": "I’ll _ you for the ticket.",
+    "full": "repay",
+    "opts": [
+     "repay",
+     "reppay"
+    ],
+    "a": 0,
+    "yes": "re + pay.",
+    "no": {
+     "1": "It’s re + pay. How many p’s are in pay?"
+    }
+   },
+   {
+    "show": "Let’s _ the light bulb.",
+    "full": "replace",
+    "opts": [
+     "replase",
+     "replace"
+    ],
+    "a": 1,
+    "yes": "re + place.",
+    "no": {
+     "0": "Start with the word place. How does it end?"
+    }
+   },
+   {
+    "show": "She _ her steps to find the key.",
+    "full": "retraced",
+    "opts": [
+     "retraced",
+     "retrased"
+    ],
+    "a": 0,
+    "yes": "re + trace + d.",
+    "no": {
+     "1": "You trace a line with your finger. How do you spell that?"
+    }
+   },
+   {
+    "show": "Did you get a _ to your letter?",
+    "full": "reply",
+    "opts": [
+     "repli",
+     "reply"
+    ],
+    "a": 1,
+    "yes": "The long i sound at the end is spelled with a y, like fly.",
+    "no": {
+     "0": "It rhymes with fly. How does fly end?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/catlin-choctaw-portrait.jpg",
+  "title": "A Choctaw Man",
+  "alt": "A portrait of a Choctaw man who looks right at you. He wears a red and white cloth wrapped around his head, a blue coat with red swirls, and a wide red belt with diamond shapes on it.",
+  "look": "George Catlin painted this in 1834, just four years after the treaty. The man’s name was Kút-tee-o-túb-bee. Catlin wrote it down the way that it sounded to him. This is a point of view, too, because we see him the way that a visitor did. Look at his face. What do you think he’d want you to know?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "George Catlin",
+  "date": "1834",
+  "license": "Public domain (Smithsonian American Art Museum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:George_Catlin_-_K%C3%BAt-tee-o-t%C3%BAb-bee,_How_Did_He_Kill%3F,_a_Noted_Brave_-_1985.66.295_-_Smithsonian_American_Art_Museum.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex gives both sides a turn",
+   "doc": "The Erie Canal was a great idea, and everybody loved it.",
+   "moves": [
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Everybody? Did you check?",
+     "find": "everybody loved it"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Um, no. Some people made fun of it. They called it Clinton’s Ditch, after the governor."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So there are two sides. What’s the part that no one could argue with?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The date. And that it was dug.",
+     "find": "The Erie Canal was a great idea, and everybody loved it.",
+     "text": "Workers began to dig the Erie Canal on July 4, 1817."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s a fact. I can look it up. Who had the first point of view?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Governor Clinton. He thought that it would make New York rich.",
+     "text": " Governor Clinton believed that it would bring trade to the whole state."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You wrote believed. That tells me it’s his point of view.",
+     "find": "believed"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now the people who laughed at it.",
+     "text": " Many people thought that it was a waste of money. They called it Clinton’s Ditch."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. You didn’t tell me who was right. You let me hear them both."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Can I say why they were so different?",
+     "text": " The governor was thinking about the future, and they were thinking about their taxes."
+    }
+   ],
+   "end": "Now it’s your turn. Start with the fact.",
+   "ask": {
+    "who": "writer",
+    "q": "Which word could you use to show that it’s a point of view?",
+    "opts": [
+     {
+      "t": "believed",
+      "reply": "Good. The government believed that ___."
+     },
+     {
+      "t": "says",
+      "reply": "Good. Chief Batton says that ___."
+     },
+     {
+      "t": "felt",
+      "reply": "Good. It lets you name a feeling. Be sure you know that they felt it."
+     },
+     {
+      "t": "argued",
+      "reply": "Good. That’s a strong one. They argued that ___."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-16-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-16-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-16-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-16-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-16-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-16-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-16-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-16-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-16-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-16-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-16-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-16-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-16-2-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-16-2-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-16-2-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-16-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one could you look up?",
+    "opts": [
+     {
+      "t": "The other team was lucky.",
+      "ok": false,
+      "why": "How would you check luck? Who do you think said that?"
+     },
+     {
+      "t": "It was the best game of the year.",
+      "ok": false,
+      "why": "Somebody felt that way. Would the losing team agree?"
+     },
+     {
+      "t": "The game ended at four o’clock, and the score was 2 to 1.",
+      "ok": true,
+      "why": "You could check the clock and the scoreboard."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "One day, two sides",
+   "items": [
+    "I began with a fact that I could look up.",
+    "I told how each side saw it.",
+    "I used a word that shows it’s a point of view."
+   ],
+   "next": "Next time, you’ll decide what you think, and you’ll back it up.",
+   "min": 45
+  },
+  "carry": [
+   {
+    "lid": "16.1",
+    "title": "My summary"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-16-2-ww-goal.mp3"
+ }
+}

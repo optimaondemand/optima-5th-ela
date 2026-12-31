@@ -83,12 +83,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Open a story you wrote in week 18 or 19.",
-    "Pick three moments that need stronger pictures.",
-    "In the box, copy each one and note what you want to add."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write three moments and what you could add in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Imagery helps a reader see, hear and feel a moment. Today you only choose.",
-   "use": "Tomorrow you will revise the first moment."
+   "why": "Imagery is the words that help a reader see, hear and feel. Today, you only choose where it goes."
   },
   {
    "match": "Virtue Watch",
@@ -122,6 +123,8 @@
  "miss": {
   "capital": "A capital is a city where a government meets. It names a place.",
   "council": "A council is a group of leaders. It names a thing.",
+  "capitol": "A capitol is the building where lawmakers meet. It names a place.",
+  "counsel": "Counsel is advice. It names a thing.",
   "it's": "It's is two words squeezed: it is. Try saying it is in the sentence.",
   "its": "Its shows ownership, with no apostrophe: the wagon and its wheels.",
   "their": "Their shows ownership: their wagon.",
@@ -248,5 +251,162 @@
     "why": "Feeling angry is not courage yet. Courage is what a person does about it."
    }
   ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex looks for gray spots",
+   "doc": "Moment 1: It was already getting dark.\nI’ll add: more words\nMoment 2: All I heard was thunder.\nI’ll add:\nMoment 3: I heard a truck.\nI’ll add:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I picked my story about Biscuit. I found three places where I can see it, but you can’t."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "More words won’t help me see it. What did the sky look like?",
+     "find": "more words"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It was purple. And the gate was squeaking.",
+     "find": "more words",
+     "text": "a purple sky, and a gate that squeaks"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now there’s a picture and a sound. What about this one?",
+     "find": "All I heard was thunder."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "It sounded really big. Like it was up there walking around.",
+     "find": "All I heard was thunder.\nI’ll add:",
+     "text": " what the thunder sounded like"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You don’t have to know yet. Do you want to change this one, too?",
+     "find": "I heard a truck."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I kind of like that one. It’s short, and it’s scary."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then leave it alone! Find a different spot."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The rain. I never said how it felt.",
+     "find": "I heard a truck.\nI’ll add:",
+     "text": "It started to rain.\nI’ll add: how the rain felt on my face"
+    }
+   ],
+   "end": "Now it’s your turn. Look for the places where only you can see it.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s missing the most in your story?",
+    "opts": [
+     {
+      "t": "What it looked like",
+      "reply": "Good. Pick one thing, not the whole room. What color was it? How big was it?"
+     },
+     {
+      "t": "What it sounded or smelled like",
+      "reply": "Good. Most people forget those. That’s why they work."
+     },
+     {
+      "t": "How it felt",
+      "reply": "Good. Was it hot, cold, rough or wet? Where did you feel it?"
+     },
+     {
+      "t": "Nothing’s missing",
+      "reply": "Read it to somebody, and ask them to draw it. What did they have to guess?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-21-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-21-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-21-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-21-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-21-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-21-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-21-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-21-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-21-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-21-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-21-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-21-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-21-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-21-1-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-21-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which line would you work on?",
+    "opts": [
+     {
+      "t": "The soup was gray, and something in it moved.",
+      "ok": false,
+      "why": "I can see that one a little too well. Which line gives you no picture?"
+     },
+     {
+      "t": "The dinner was bad.",
+      "ok": true,
+      "why": "I believe you, and I can’t see it or smell it. What was on the plate?"
+     },
+     {
+      "t": "Grandpa put down his spoon.",
+      "ok": false,
+      "why": "That’s small and clear, and I know just what he thinks. Which line is blank?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My picture plan",
+   "items": [
+    "I chose three moments from one story.",
+    "I wrote what each one says now.",
+    "I wrote a picture, a sound or a feeling to add."
+   ],
+   "next": "Next time, you’ll fix the first one.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "18.4",
+    "title": "My finished moment"
+   },
+   {
+    "lid": "19.4",
+    "title": "My finished scene"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-21-1-ww-goal.mp3"
  }
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Batch-record G5 ELA Q4 (weeks 25-32) 'listen' guide clips (warmup, words, reading, assignment) with ElevenLabs, voice Mason.
+"""Batch-record G5 ELA Q4 (weeks 25-32) 'listen' guide clips (warmup, words, reading, assignment) with ElevenLabs, voice Mr. Johnson.
 
   python tools/record_q4.py --dry-run [--week 25]   per-lesson and per-week chars (no network, no key)
   python tools/record_q4.py --all                   record everything not yet on disk (credits per week)

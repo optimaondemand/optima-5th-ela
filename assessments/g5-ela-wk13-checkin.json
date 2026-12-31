@@ -1,0 +1,175 @@
+{
+ "id": "g5-ela-wk13-checkin",
+ "title": "Week 13 Check-In · Carry On, Mr. Bowditch",
+ "chapters": "Ch. 17–20",
+ "description": "This week you read Chapters 17–20. You worked on the author’s perspective, compound and complex sentences, roots that carry and lead, and the prefixes trans-, sub- and inter-. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 19",
+  "text": "When Nat came home, he couldn’t open the door to his old room. He stood there with his hand at his side.\nPolly came up the stairs with a lamp. She’d fixed the east bedroom for him, she said. There was a desk in it, and bookcases, and the armchair that he liked. She didn’t tell him that everything would be all right. She only said that she hoped he had something to work on, and that it was hard.\nThe rest of the town wasn’t so wise. When Nat was chosen for a famous group of scientists, people shook their heads. Who ever heard of a scientist going to sea? Scientists had beards, and they used big words. Nat only got ships there and back.\nPolly thought that was very funny. She came home every day with a new story about what people had said.",
+  "cite": "Retold from Carry On, Mr. Bowditch by Jean Lee Latham, Chapter 19"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which one is a complex sentence?",
+   "options": [
+    "The cat slept, and the dog snored.",
+    "The cat slept because she was tired.",
+    "The cat slept all day.",
+    "The cat was tired, so she slept."
+   ],
+   "answer": 1,
+   "from": "13.1 Grammar",
+   "status": "changed (one clear skill)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "This sentence needs a comma. Write it the right way.",
+   "excerpt": "When the music started everybody danced.",
+   "key": "When the music started, everybody danced.",
+   "from": "13.1–13.3 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Join these two sentences in two different ways. Use so in one. Use because in the other.",
+   "excerpt": "The path was icy. We walked slowly.",
+   "key": "The path was icy, so we walked slowly. We walked slowly because the path was icy. (or: Because the path was icy, we walked slowly.)",
+   "from": "13.2–13.3 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does the root fer mean? Use the meaning to explain the word transfer.",
+   "key": "Fer means carry. To transfer is to carry something across to a new place (trans means across).",
+   "from": "13.1–13.4 Morphology",
+   "status": "changed (one clear task)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does deserted mean?",
+   "excerpt": "By midnight, the park was deserted. The only thing moving was a paper bag.",
+   "options": [
+    "crowded",
+    "empty",
+    "noisy",
+    "sandy"
+   ],
+   "answer": 1,
+   "from": "13.3 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word console in a sentence. It should mean to help someone feel better. Put in a clue.",
+   "key": "Uses console as a verb that means comfort, with a clue. Ex.: I tried to console my sister when her goldfish died.",
+   "from": "13.2 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Add the Prefix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Add trans-, sub- or inter- to make a word for each clue.\n1. ___national (between countries)\n2. ___marine (a ship that goes under the sea)\n3. ___atlantic (across the ocean)",
+   "key": "international, submarine, transatlantic",
+   "from": "13.1–13.4 Spelling and word game",
+   "status": "changed"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Why does interrupt have two r’s in a row? Explain it in your own words.",
+   "key": "Inter ends in r, and rupt starts with r. You keep both of them.",
+   "from": "13.3 Spelling",
+   "status": "changed"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "intersection",
+   "from": "13.4 Spelling",
+   "status": "changed",
+   "excerpt": "transform     subway     intersecktion"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does Polly do for Nat when he comes home? Use one detail from the passage.",
+   "key": "She fixes up the east bedroom for him, with a desk, bookcases or his armchair.",
+   "from": "13.3 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "The Author’s Perspective",
+   "type": "essay_question",
+   "points": 2,
+   "text": "Polly and the people of the town see Nat in different ways. Whose side is the author on? How can you tell? Use the passage for proof.",
+   "key": "2 pts: says that the author is on Polly’s side (or Nat’s), and gives a detail (the town isn’t “so wise,” the scientists with beards sound silly, Polly thinks that it’s funny). 1 pt: a side with no proof.",
+   "from": "13.1–13.4 Reading; What Good Readers Do",
+   "status": "changed (matches this week’s reading skill)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model puts someone small in a big moment. Write a sentence of your own that works the same way.",
+   "key": "One sentence with a small person or animal who’s watching or doing something while something big happens.",
+   "from": "13.2–13.3 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "Pickle, the smallest puppy, sat down in the middle of the parade and scratched his ear."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Fix the Drum",
+   "type": "essay_question",
+   "points": 1,
+   "text": "These sentences all sound the same. Rewrite them so that they don’t. Join two of them, and start one in a different way.",
+   "excerpt": "Maya planted a seed. Maya watered it every day. Maya waited two weeks. Maya saw a green leaf.",
+   "key": "Joins at least two sentences and changes at least one opening. Ex.: Maya planted a seed, and she watered it every day. After two weeks, she saw a green leaf.",
+   "from": "13.3 Writer’s Workshop",
+   "status": "changed (a new topic, so students can’t reuse their essay)"
+  }
+ ]
+}

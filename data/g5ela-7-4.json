@@ -1,0 +1,408 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "There’s a line at the end of this chapter that I’ve never forgotten. It’s only seven words long. I won’t tell you what it is, because I want you to hear it from Mr. Otis. Before that, you’ll read the start of a very famous poem."
+  },
+  "words": {
+   "text": "Leave the key with the neighbor. If she isn’t home, put her in the mailbox. Her! I meant the key. One wrong pronoun, and I’ve got a neighbor in a mailbox. Read your notes again before you hand them to anybody. It only takes a second."
+  },
+  "reading": {
+   "text": "Read Chapter 8. There’s a yellow note, because some people get hurt in this one. It goes from a haunted house to a courtyard to an attic. Then choose the best moment of self-control from the whole week. I had trouble picking."
+  },
+  "assignment": {
+   "text": "The third question is about loyalty, so think about what each person would risk something for. After that, it’s time for body paragraph two. You’ve done this once already, so you know the steps. Give a reason, prove it and explain it."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You can tell what people love by what they’ll give up for it."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "It has talking in it, so check the marks, too."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "It’s about something that’s coming in this book."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the three words.",
+    "Tap a word, and then tap its direction.",
+    "Say the memory sentence out loud."
+   ],
+   "why": "There are only three with two e’s together, so you can learn them."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Three of these words have a tricky twin."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the note.",
+    "Tap the best answer.",
+    "Make up a funny one out loud."
+   ],
+   "why": "One little it can throw away a whole cake."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the sentence.",
+    "Type the whole word.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ve practiced this all week."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 8.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 8 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "You’re putting four chapters together."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your paragraph in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Two strong paragraphs can carry the whole essay."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perspective",
+   "meaning": "the way one person sees things"
+  },
+  {
+   "word": "musket",
+   "meaning": "a long gun that soldiers used in the 1700s"
+  }
+ ],
+ "virtue": {
+  "name": "self-control",
+  "kind": "best",
+  "title": "Self-control this week",
+  "intro": "You’ve watched for self-control in four chapters. Here are three moments from Chapter 8. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "A mob is running at the gate in the dark. The young British corporal tells his men to carry torches only, and he won’t let anybody shoot."
+   },
+   {
+    "t": "Johnny is alone with the cup that Mr. Lyte stole from him. He could put it in his pocket. He leaves it for the Lytes."
+   },
+   {
+    "t": "A colonel laughs at Rab and tells him to go and buy a popgun. Rab only grins a little, and he gets ready to try again."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "tea",
+  "icon": "📦",
+  "unit": [
+   "chest",
+   "chests"
+  ],
+  "allDone": "That’s all of today’s chests.",
+  "aria": "A wooden ship at a dock at night with chests of tea stacked on its deck. Each right answer sends one chest into the harbor.",
+  "title": "Salt-Water Tea",
+  "sub": "This week’s word game · the last 6 chests",
+  "after": "Spelling",
+  "total": 24,
+  "look": "There are six chests left. These are the last words of the week.",
+  "how": {
+   "do": [
+    "Read the start of the word.",
+    "Ask if it’s a whole word.",
+    "Tap the right spelling.",
+    "Tap Next chest."
+   ],
+   "why": "You’re using the whole-word trick with new words."
+  },
+  "ask": "Which ending does it take?",
+  "doneLine": "If you’ve done all four days, the ship is empty. Now somebody has to sweep the deck.",
+  "items": [
+   {
+    "show": "punish_",
+    "full": "punishable",
+    "opts": [
+     "punishible",
+     "punishable"
+    ],
+    "a": 1,
+    "yes": "Punish is a word, so it takes -able.",
+    "no": {
+     "0": "Read the part that’s left. Can you use it in a sentence?"
+    }
+   },
+   {
+    "show": "indel_",
+    "full": "indelible",
+    "opts": [
+     "indelible",
+     "indelable"
+    ],
+    "a": 0,
+    "yes": "Indelible ink never washes off. Indel isn’t a word, so it takes -ible.",
+    "no": {
+     "1": "Is indel a word all by itself?"
+    }
+   },
+   {
+    "show": "debate → ?",
+    "full": "debatable",
+    "opts": [
+     "debatable",
+     "debatible"
+    ],
+    "a": 0,
+    "yes": "Debate is a word, so it takes -able. The silent e drops.",
+    "no": {
+     "1": "Is debate a whole word? Then which ending does it take?"
+    }
+   },
+   {
+    "show": "peace → ?",
+    "full": "peaceable",
+    "opts": [
+     "peacable",
+     "peaceable"
+    ],
+    "a": 1,
+    "yes": "The e stays after a c to keep the sound soft.",
+    "no": {
+     "0": "Which letter comes right before the silent e?"
+    }
+   },
+   {
+    "show": "transfer_",
+    "full": "transferable",
+    "opts": [
+     "transferible",
+     "transferable"
+    ],
+    "a": 1,
+    "yes": "Transfer is a word, so it takes -able.",
+    "no": {
+     "0": "Read the part that’s left. Can you use it in a sentence?"
+    }
+   },
+   {
+    "show": "irresist_",
+    "full": "irresistible",
+    "opts": [
+     "irresistible",
+     "irresistable"
+    ],
+    "a": 0,
+    "yes": "This one breaks the trick! Resist is a word, but it takes -ible. You just have to remember it.",
+    "no": {
+     "1": "This one doesn’t follow the trick. Try the other ending."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/copley-samuel-adams.jpg",
+  "title": "Samuel Adams",
+  "alt": "A painting of a serious man in a plain red-brown suit. He grips a rolled paper in one hand and points down hard at another paper with the other.",
+  "look": "John Singleton Copley painted this around 1772, a year or two before our story. This is the real Samuel Adams. He’s pointing at the charter of Massachusetts, the paper that gave the colony its rights. Look at his plain clothes. Then look at his eyes. Would you want to argue with him?",
+  "lookBtn": "Tap to learn about this leader",
+  "creator": "John Singleton Copley",
+  "date": "about 1772",
+  "license": "Public domain (Museum of Fine Arts, Boston, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Samuel_Adams_by_John_Singleton_Copley.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes the second one",
+   "doc": "He doesn’t throw Johnny out. In Chapter 2, he says that Johnny can stay.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Here’s paragraph two. I did the reason first this time!"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You did. But if I start here, I don’t know who he is. And how does it connect to paragraph one?",
+     "find": "He doesn’t throw Johnny out."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Right, it needs a bridge. And a name.",
+     "find": "He doesn’t throw Johnny out.",
+     "text": "Another reason is that Mr. Lapham doesn’t throw Johnny out when he can’t work."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Now make your proof exact. Stay for how long?",
+     "find": "he says that Johnny can stay."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "As long as he wants! And he tells him to take his time.",
+     "find": "he says that Johnny can stay.",
+     "text": "he tells Johnny that he can stay as long as he wishes, even though Mrs. Lapham thinks it costs too much."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And so what?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "It costs him money to feed Johnny. So he isn’t just being nice. He’s giving something up.",
+     "find": "costs too much.",
+     "text": " Feeding a boy who can’t work costs money. This shows that he keeps his promise, even when it’s hard."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You asked yourself so what, and you answered it. That’s a whole paragraph.",
+     "find": "even when it’s hard."
+    }
+   ],
+   "end": "Now it’s your turn. Both of your pages are right above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you connect your two paragraphs?",
+    "opts": [
+     {
+      "t": "Another reason is...",
+      "reply": "Good. It’s clear, and it lets your reader keep count."
+     },
+     {
+      "t": "Also...",
+      "reply": "That works. Try putting your reason in the same sentence."
+     },
+     {
+      "t": "More importantly...",
+      "reply": "Good, if this is your stronger reason. It tells your reader to pay attention."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read the last sentence of paragraph one. Then ask, what else? Your answer is your next sentence."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-7-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-7-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-7-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-7-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-7-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-7-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-7-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-7-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-7-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-7-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-7-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-7-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-7-4-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-7-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Paragraph one says that dogs get you moving. Which sentence should start paragraph two?",
+    "opts": [
+     {
+      "t": "My dog’s name is Biscuit.",
+      "ok": false,
+      "why": "Hello, Biscuit! But is that a reason to get a dog?"
+     },
+     {
+      "t": "A dog can also help you make friends.",
+      "ok": true,
+      "why": "Also tells us that this is one more good thing about dogs."
+     },
+     {
+      "t": "Dogs get you moving.",
+      "ok": false,
+      "why": "You already said that in paragraph one. What’s your second reason?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 2",
+   "items": [
+    "My first sentence is a bridge and a reason.",
+    "I gave exact evidence and the chapter.",
+    "I explained what it shows and why it matters."
+   ],
+   "next": "The middle of your essay is done. Next week, you’ll write the beginning and the end.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "6.4",
+    "title": "My reasons and evidence"
+   },
+   {
+    "lid": "7.3",
+    "title": "Body paragraph 1, revised"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-7-4-ww-goal.mp3"
+ }
+}

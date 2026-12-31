@@ -81,12 +81,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Reread your draft with the checklist.",
-    "Add a second piece of evidence.",
-    "Explain how both pieces prove your theme."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fix your draft right in the box, and add your second piece of evidence.",
+    "Tap the three check lines."
    ],
-   "why": "Revising means making the proof stronger, not starting over.",
-   "use": "Next lesson you will write the final paragraph."
+   "why": "Revising means making the proof stronger. You don’t have to start over."
   },
   {
    "match": "Virtue Watch",
@@ -220,8 +221,153 @@
   "intro": "Think about one moment from Chapter 14.",
   "moment": "The soldiers laughed about the deaths in Joseph's town. Joseph escaped. Instead of running far away, he followed the walkers and found where the same soldiers hold Naomi.",
   "ask": "How much did Joseph act for justice? Slide to show.",
+  "scale": ["None", "A little", "Some", "A lot", "A great deal"],
   "line": "Tell why in one sentence.",
   "placeholder": "He acted this much because…",
-  "take": "Mason's take: a lot. Joseph could have stayed far away from those soldiers. He came back to help a girl they had taken. In Chapter 13 he says, “Right now, we need to find Naomi.”"
+  "take": "Mr. Johnson's take: a lot. Joseph could have stayed far away from those soldiers. He came back to help a girl they had taken. In Chapter 13 he says, “Right now, we need to find Naomi.”"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex adds the wolf",
+   "doc": "In “The Boy Who Cried Wolf,” the lesson is that people won’t believe you if you lie too often. At first, the boy yells “Wolf!” and the whole village comes. There’s no wolf, and he laughs at them. Because he tricks them, they stop trusting him.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Now I get to put in the real wolf.",
+     "text": " Later, a real wolf comes, and it’s big and gray, and it eats all the sheep."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s exciting. What does it prove?",
+     "find": "it’s big and gray, and it eats all the sheep"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "That wolves like sheep?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You’re right about that! But what was your lesson?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "That people won’t believe you. So I need the part where nobody comes.",
+     "find": " Later, a real wolf comes, and it’s big and gray, and it eats all the sheep.",
+     "text": " Later, a real wolf comes, and the boy yells again. This time, nobody moves."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "There’s your proof. Can you write one sentence that needs both parts of the story?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He’s telling the truth now, but they already learned not to listen.",
+     "text": " Although he’s finally telling the truth, they’ve already learned not to listen."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "They learned it the first time, and it matters the second time. That’s how two pieces of proof work together."
+    }
+   ],
+   "end": "Now it’s your turn. Add your proof, and ask what it proves.",
+   "ask": {
+    "who": "writer",
+    "q": "What does your second piece of evidence do?",
+    "opts": [
+     {
+      "t": "It shows the same thing again",
+      "reply": "Then tell us what’s different this time. Is it harder? Does it cost more?"
+     },
+     {
+      "t": "It shows another side",
+      "reply": "Good. Although is a good word for joining them."
+     },
+     {
+      "t": "It’s even stronger than the first one",
+      "reply": "Good. Tell us why."
+     },
+     {
+      "t": "I don’t have it yet",
+      "reply": "Open your notebook to your theme plan. You already found it."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-20-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-20-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-20-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-20-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-20-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-20-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-20-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-20-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-20-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-20-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-20-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-20-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-20-3-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-20-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which piece of evidence proves it?",
+    "opts": [
+     {
+      "t": "The old dog had one brown ear.",
+      "ok": false,
+      "why": "It’s a nice detail. What does an ear prove?"
+     },
+     {
+      "t": "The old dog ate dinner at six.",
+      "ok": false,
+      "why": "It’s something that happened. Does it show love?"
+     },
+     {
+      "t": "The old dog waited at the gate every day for a year.",
+      "ok": true,
+      "why": "A whole year is a long time to wait. That’s patient, and that’s love."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My theme paragraph so far",
+   "items": [
+    "I have two pieces of evidence.",
+    "I tell what they prove, not only what happened.",
+    "One complex sentence joins both pieces to my theme."
+   ],
+   "next": "Next time, you’ll write the last sentence and turn it in.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "20.2",
+    "title": "My theme paragraph: first draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-20-3-ww-goal.mp3"
  }
 }

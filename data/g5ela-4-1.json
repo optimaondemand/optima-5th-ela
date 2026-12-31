@@ -1,0 +1,423 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Two people look out at the same field. One of them sees gold leaves. The other sees something he’s about to lose. Fix a sentence, pick a lens, and then find out who’s who. I didn’t expect to feel sorry for him."
+  },
+  "words": {
+   "text": "Go home. Those are just two words on a page. Now put quotation marks around them. “Go home.” Suddenly, somebody’s talking. The marks go around the words a person says out loud, and nothing else. The period stays inside, too, right next to the last word."
+  },
+  "reading": {
+   "text": "Read Chapter 14. It starts out very quietly, so don’t rush the first page. Then the Dolphin comes in, and Nat has heard some news about windows. This week’s virtue is loyalty. Look for the people who show it without saying so."
+  },
+  "assignment": {
+   "text": "Your first two questions are about one small moment in a garden. Then you’ll start a paragraph that takes all four days. Today is only the plan. Alex picked somebody you wouldn’t expect. I liked her side of the story."
+  }
+ },
+ "hook": {
+  "q": "Your friend has some big news, and you hear it from somebody else. What do you do?",
+  "options": [
+   {
+    "t": "Ask them about it",
+    "reply": "That’s probably the smart way. Nat sort of does."
+   },
+   {
+    "t": "Act like I don’t care",
+    "reply": "Nat tries that first. It doesn’t work very well."
+   },
+   {
+    "t": "Make a joke about it",
+    "reply": "Nat does that, too. It isn’t a nice joke."
+   }
+  ],
+  "reveal": {
+   "line": "You might have mentioned it, Kit.",
+   "cite": "Nat, Chapter 14",
+   "then": "Find out what Nat heard, and why it bothers him so much."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You understand people better when you can see what they see."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll use these marks all week."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the three words.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These roots are in a lot of school words."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "All five words are about feelings people try to hide."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Look at the marks.",
+    "Tap Now check your thinking.",
+    "Tap the one that’s right."
+   ],
+   "why": "Readers need to know who’s talking."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the two groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "Your ear can’t always tell these two endings apart."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 14.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 14 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re comparing how two people see the same thing."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fill in your plan in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A good plan makes your next writing day much easier."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perspective",
+   "meaning": "the way one person sees things"
+  }
+ ],
+ "virtue": {
+  "name": "loyalty",
+  "kind": "sort",
+  "title": "Loyalty or not?",
+  "intro": "Loyalty means you stand by a person, or something you believe in, even when it’s hard. Read each moment from Chapter 14. Then tap your answer.",
+  "items": [
+   {
+    "t": "Nat buys a length of wool cloth for Hannah, because she might need it.",
+    "ok": true,
+    "why": "He’s been looking after her for years. He doesn’t forget her when he’s far away."
+   },
+   {
+    "t": "Kit is angry with Nat, so she decides to wait before she takes Hannah the cloth.",
+    "ok": false,
+    "why": "She’s mad at Nat, but Hannah is the one who has to wait."
+   },
+   {
+    "t": "Rachel stands in the doorway and watches the road for Matthew.",
+    "ok": true,
+    "why": "She can’t fix his trouble. She’s with him in it anyway."
+   },
+   {
+    "t": "Uncle Matthew has skipped his dinner to talk with the men about the charter. He looks sick, and he asks for a fire so they can keep meeting.",
+    "ok": true,
+    "why": "He’s worn out, and he won’t walk away from his colony."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "lanterns",
+  "icon": "🎃",
+  "unit": [
+   "window",
+   "windows"
+  ],
+  "allDone": "That’s all of today’s windows.",
+  "aria": "A big wooden house at night with dark window frames. Each right answer lights a pumpkin lantern in one of them.",
+  "title": "Light the Windows",
+  "sub": "This week’s word game · 6 windows today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "William’s new house has empty window frames, waiting for glass. Later this week, somebody plays a trick on it with pumpkins and candles. Every word you spell right lights one window. We gave this house some extra windows, so there are six for each day.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letters.",
+    "Tap the right spelling.",
+    "Tap Next window."
+   ],
+   "why": "You’re using the -tion and -sion rule with new words."
+  },
+  "ask": "Turn it into the name of a thing. Which spelling is right?",
+  "doneLine": "Come back tomorrow and light some more.",
+  "items": [
+   {
+    "show": "elect → ?",
+    "full": "election",
+    "opts": [
+     "elecsion",
+     "election"
+    ],
+    "a": 1,
+    "yes": "Elect ends in t, so it takes -tion.",
+    "no": {
+     "0": "Look at the last letter of elect. Which group is it in?"
+    }
+   },
+   {
+    "show": "confuse → ?",
+    "full": "confusion",
+    "opts": [
+     "confusion",
+     "confution"
+    ],
+    "a": 0,
+    "yes": "Confuse has an s, so it takes -sion.",
+    "no": {
+     "1": "Take off the silent e. What letter is left at the end?"
+    }
+   },
+   {
+    "show": "locate → ?",
+    "full": "location",
+    "opts": [
+     "locasion",
+     "location"
+    ],
+    "a": 1,
+    "yes": "Locate ends in te, so it takes -tion.",
+    "no": {
+     "0": "Look at the last two letters of locate."
+    }
+   },
+   {
+    "show": "erode → ?",
+    "full": "erosion",
+    "opts": [
+     "erosion",
+     "erotion"
+    ],
+    "a": 0,
+    "yes": "Erode ends in de, so it takes -sion.",
+    "no": {
+     "1": "Look at the last two letters of erode."
+    }
+   },
+   {
+    "show": "direct → ?",
+    "full": "direction",
+    "opts": [
+     "direction",
+     "direcsion"
+    ],
+    "a": 0,
+    "yes": "Direct ends in t, so it takes -tion.",
+    "no": {
+     "1": "Look at the last letter of direct. Which group is it in?"
+    }
+   },
+   {
+    "show": "impress → ?",
+    "full": "impression",
+    "opts": [
+     "imprestion",
+     "impression"
+    ],
+    "a": 1,
+    "yes": "Impress ends in ss, so it takes -sion.",
+    "no": {
+     "0": "Look at the last two letters of impress. Do they stay in the word?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/cropsey-autumn-hudson.jpg",
+  "title": "Autumn, On the Hudson River",
+  "alt": "A huge painting of a wide river valley in the fall, with red, orange and gold trees and sunlight breaking through the clouds.",
+  "look": "Jasper Cropsey painted this in 1860. It’s the Hudson River in New York, one state over from Kit. He was living in London, and people there didn’t believe that leaves could really be this red. Kit wouldn’t have believed it either.",
+  "lookBtn": "Tap to learn about these colors",
+  "creator": "Jasper Francis Cropsey",
+  "date": "1860",
+  "license": "Public domain (National Gallery of Art, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Autumn--On_the_Hudson_River-1860-Jasper_Francis_Cropsey.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex plans",
+   "doc": "Who: Jack’s mother\nWhat she sees: beans\nWhy: she is mad",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I picked Jack and the Beanstalk. I’m doing his mom, when he comes home with the beans."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Great choice. Everybody else sees magic beans. What does she see?",
+     "find": "beans"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She sees their last cow, gone. For five beans!",
+     "find": "What she sees: beans",
+     "text": "What she sees: five beans where their last cow used to be"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I understand her. Is she only mad?",
+     "find": "she is mad"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No. She’s scared. They don’t have anything to eat.",
+     "find": "she is mad",
+     "text": "she is scared because they have no food"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What does she do that proves it?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She throws the beans out the window.",
+     "find": "they have no food",
+     "text": "\nProof: she throws the beans out the window"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a plan. You haven’t written a paragraph yet, and I already see it her way.",
+     "find": "she is scared"
+    }
+   ],
+   "end": "Now it’s your turn. Pick a person and a moment, and fill in your plan.",
+   "ask": {
+    "who": "writer",
+    "q": "Whose eyes will you use?",
+    "opts": [
+     {
+      "t": "Uncle Matthew’s",
+      "reply": "Try the moment with the dirt. What does he see that Kit doesn’t?"
+     },
+     {
+      "t": "Nat’s",
+      "reply": "He’s just heard about sixteen windows. What does that order mean to him?"
+     },
+     {
+      "t": "Judith’s",
+      "reply": "She’s happy at the husking bee. What does she believe that isn’t true?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Think of a moment when two people didn’t agree. Pick the one you understand less."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-4-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-4-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-4-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-4-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-4-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-4-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-4-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-4-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-4-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-4-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-4-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-4-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-4-1-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-4-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The wolf is looking at the brick house. Which line is his perspective?",
+    "opts": [
+     {
+      "t": "The house has a red door and a chimney.",
+      "ok": false,
+      "why": "Anyone could notice that. What would only the wolf think?"
+     },
+     {
+      "t": "Three dinners, and one wall in the way.",
+      "ok": true,
+      "why": "Only the wolf would call the pigs dinner."
+     },
+     {
+      "t": "The brave pigs were safe at last.",
+      "ok": false,
+      "why": "That’s how the pigs see it. How does the wolf see it?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A perspective plan",
+   "items": [
+    "I picked one person and one moment.",
+    "I told why they see it that way.",
+    "I have proof and a chapter number."
+   ],
+   "next": "Next time, you’ll turn this plan into a paragraph.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "3.4",
+    "title": "How Speare builds tension"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-4-1-ww-goal.mp3"
+ }
+}

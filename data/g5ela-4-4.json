@@ -1,0 +1,399 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "I’ll be honest with you. This chapter is scary, and parts of it are sad. It also has some of the bravest things anyone does in this book. Fix a sentence, read a short poem about a sick child, and take your time today."
+  },
+  "words": {
+   "text": "Read this without any marks. No more snow is coming. Now listen. “No,” Sam said. “More snow is coming.” They’re the same words, and they mean the opposite. All we added was a voice and a few little marks. That’s why it matters where you put them."
+  },
+  "reading": {
+   "text": "Read Chapter 17. There’s a note in the introduction about the hard parts, so read that first. Hannah gets away, and I’m telling you now so you can breathe. When you’re done, choose the most loyal moment of the week."
+  },
+  "assignment": {
+   "text": "The third question asks how your own mind changed, so be honest. Then it’s time to finish your paragraph. It’s in the box already. Go through it three times, for three different kinds of mistakes. Alex is going to show you how."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You can see what fear does to people without being in the crowd yourself."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "They’re, their and there will trick you if you hurry."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "The poem is about a sick child at night, and so is part of this chapter."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the action.",
+    "Tap its partner.",
+    "Explain the change out loud."
+   ],
+   "why": "When you know why it changes, you can spell all of them."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all four words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These words help you picture a town full of sick people."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the two sentences.",
+    "Tap the best answer.",
+    "Explain it out loud."
+   ],
+   "why": "You’ll check your own marks when you edit today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the sentence.",
+    "Type the whole word.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ve practiced this all week."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 17.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 17 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "Question 3 is about your own perspective."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fix your paragraph right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Editing helps people pay attention to your ideas."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perspective",
+   "meaning": "the way one person sees things"
+  }
+ ],
+ "virtue": {
+  "name": "loyalty",
+  "kind": "best",
+  "title": "Loyalty this week",
+  "intro": "You’ve watched for loyalty in four chapters. Here are three moments from Chapter 17. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "A woman in the crowd blames Kit for Mercy’s sickness. Uncle Matthew roars at them to get away from his house."
+   },
+   {
+    "t": "Kit is afraid of the crowd. She runs through the dark to get to Hannah first."
+   },
+   {
+    "t": "Hannah won’t leave without her cat. Nat goes back to the burned house to find it."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "lanterns",
+  "icon": "🎃",
+  "unit": [
+   "window",
+   "windows"
+  ],
+  "allDone": "That’s all of today’s windows.",
+  "aria": "A big wooden house at night with dark window frames. Each right answer lights a pumpkin lantern in one of them.",
+  "title": "Light the Windows",
+  "sub": "This week’s word game · the last 6 windows",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six dark windows are left. These are the last words of the week.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letters.",
+    "Tap the right spelling.",
+    "Tap Next window."
+   ],
+   "why": "You’re using the -tion and -sion rule with new words."
+  },
+  "ask": "Turn it into the name of a thing. Which spelling is right?",
+  "doneLine": "If you’ve done all four days, every window is lit.",
+  "items": [
+   {
+    "show": "affect → ?",
+    "full": "affection",
+    "opts": [
+     "affecsion",
+     "affection"
+    ],
+    "a": 1,
+    "yes": "Affect ends in t, so it takes -tion.",
+    "no": {
+     "0": "Look at the last letter of affect."
+    }
+   },
+   {
+    "show": "persuade → ?",
+    "full": "persuasion",
+    "opts": [
+     "persuasion",
+     "persuation"
+    ],
+    "a": 0,
+    "yes": "Persuade ends in de, so it takes -sion.",
+    "no": {
+     "1": "Look at the last two letters of persuade."
+    }
+   },
+   {
+    "show": "generate → ?",
+    "full": "generation",
+    "opts": [
+     "generasion",
+     "generation"
+    ],
+    "a": 1,
+    "yes": "Generate ends in te, so it takes -tion.",
+    "no": {
+     "0": "Look at the last two letters of generate."
+    }
+   },
+   {
+    "show": "obsess → ?",
+    "full": "obsession",
+    "opts": [
+     "obsession",
+     "obsestion"
+    ],
+    "a": 0,
+    "yes": "Obsess ends in ss, so it takes -sion.",
+    "no": {
+     "1": "Look at the last two letters of obsess. Do they stay?"
+    }
+   },
+   {
+    "show": "comprehend → ?",
+    "full": "comprehension",
+    "opts": [
+     "comprehention",
+     "comprehension"
+    ],
+    "a": 1,
+    "yes": "Comprehend ends in d, so it takes -sion.",
+    "no": {
+     "0": "Look at the last letter of comprehend. Think of expand."
+    }
+   },
+   {
+    "show": "graduate → ?",
+    "full": "graduation",
+    "opts": [
+     "graduation",
+     "graduasion"
+    ],
+    "a": 0,
+    "yes": "Graduate ends in te, so it takes -tion.",
+    "no": {
+     "1": "Look at the last two letters of graduate."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/van-der-neer-moon-river.jpg",
+  "title": "River Landscape by Moonlight",
+  "alt": "A dark painting of a wide river at night with the moon behind clouds, small boats and trees along the bank.",
+  "look": "Aert van der Neer painted this in the Netherlands around 1650. Before electric lights, the moon was all you had at night. Look at how far you can see, and how many places there are to hide. In Chapter 17, Kit and Hannah wait by a river all night, in light like this.",
+  "lookBtn": "Tap to learn about this night",
+  "creator": "Aert van der Neer",
+  "date": "about 1650",
+  "license": "Public domain, via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Aert_van_der_Neer_-_Rivierlandschap_bij_manenschijn_(ca._1650).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex edits",
+   "doc": "when Jack comes home without the cow, his mother sees five beans and nothing else. The cupboard is empty and so is the barn. She throws the beans out the window without even looking where they land. “We’re ruined”, she says. Jack sees magic. She sees an empty table.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Mine’s all done. I even put in some talking."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s good. Now go through it three times. The first time, check only the capital letters."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Oops. The very first word.",
+     "find": "when Jack",
+     "text": "When Jack"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "The second time, check the talking."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The comma is outside the marks. It goes in.",
+     "find": "“We’re ruined”, she says.",
+     "text": "“We’re ruined,” she says."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "The third time, look for two sentences that got joined."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "This one needs a comma before and.",
+     "find": "The cupboard is empty and so is the barn.",
+     "text": "The cupboard is empty, and so is the barn."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Three trips, three mistakes. If you’d looked for everything at once, you might have missed that comma.",
+     "find": "The cupboard is empty, and"
+    }
+   ],
+   "end": "Now it’s your turn. Go through your own paragraph three times.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you check first?",
+    "opts": [
+     {
+      "t": "Capital letters",
+      "reply": "Good. Check the first word of each sentence, and every name."
+     },
+     {
+      "t": "Ends of sentences",
+      "reply": "Good. Put your finger on each period. Is the sentence before it complete?"
+     },
+     {
+      "t": "The book’s words",
+      "reply": "Smart. If you used words from the book, put quotation marks around them."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it backward, one sentence at a time. Mistakes are easier to see that way."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-4-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-4-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-4-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-4-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-4-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-4-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-4-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-4-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-4-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-4-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-4-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-4-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-4-4-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-4-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Only one of these is ready to turn in. Which one?",
+    "opts": [
+     {
+      "t": "“I’ll huff and I’ll puff”, said the wolf.",
+      "ok": false,
+      "why": "Look at the comma. Is it inside or outside?"
+     },
+     {
+      "t": "“I’ll huff and I’ll puff,” said the wolf.",
+      "ok": true,
+      "why": "The comma is inside the marks, and both apostrophes are there."
+     },
+     {
+      "t": "“ill huff and ill puff,” said the wolf.",
+      "ok": false,
+      "why": "Ill means sick. What’s missing?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A perspective paragraph, finished",
+   "items": [
+    "Every sentence starts with a capital letter and has an end mark.",
+    "I put quotation marks around words from the book.",
+    "I read it out loud one last time."
+   ],
+   "next": "You planned, drafted, revised and edited a whole paragraph. Next week is the end of the book.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "4.3",
+    "title": "A perspective paragraph, revised"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-4-4-ww-goal.mp3"
+ }
+}

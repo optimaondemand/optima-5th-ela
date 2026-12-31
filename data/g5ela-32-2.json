@@ -91,12 +91,15 @@
    "why": "A quote you can read well is a quote a new reader will remember."
   },
   {
-   "match": "Letter Packet",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read how your letter goes, from greeting to closing.",
-    "Draft your whole letter in the box."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your whole letter in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Getting it all down first gives you something to revise."
+   "why": "People listen to a letter that sounds like a real person wrote it."
   }
  ],
  "glossary": [
@@ -275,5 +278,156 @@
   "date": "about 1665",
   "license": "Public domain (National Gallery of Ireland, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Man_Writing_a_Letter_by_Gabri%C3%ABl_Metsu.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex sounds like Alex",
+   "doc": "Dear future 5th grader,\n\nThe purpose of this letter is to recommend a book. Read The Wonderful Wizard of Oz before Alice’s Adventures in Wonderland. It has friendship.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I tried to make it sound important."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It does! Would you say this to a kid on the bus?",
+     "find": "The purpose of this letter is to recommend a book."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "No way. I’d say, I used to think old books were boring."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Did you?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Yes! And then my grandpa read me one, and I stayed up too late.",
+     "find": "The purpose of this letter is to recommend a book.",
+     "text": "I used to think that old books were boring. Then my grandpa read me one about a tornado, and I stayed up way too late."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know you, and I trust you. What about this? What does a new reader get to see?",
+     "find": "It has friendship."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll use my reason, with both moments.",
+     "find": "It has friendship.",
+     "text": "Oz is strange, but you’re never alone there. Dorothy lifts the Scarecrow off his pole, and he walks with her. In Wonderland, Alice asks a cat which way to go, and it just disappears."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You didn’t give away the ending, either. How will you finish?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "With something nice. And my name.",
+     "text": "\n\nStart with Oz. Bring a friend to Wonderland.\n\nYour friend,\nAlex"
+    }
+   ],
+   "end": "Now it’s your turn. Write it the way that you’d say it.",
+   "ask": {
+    "who": "writer",
+    "q": "Who are you picturing when you write?",
+    "opts": [
+     {
+      "t": "A little brother, sister or cousin",
+      "reply": "Good. What would they ask you? Answer that."
+     },
+     {
+      "t": "Me, at the beginning of this year",
+      "reply": "Good. What did you need to hear?"
+     },
+     {
+      "t": "Somebody who hates reading",
+      "reply": "Good. Be honest with them. They’ll know if you aren’t."
+     },
+     {
+      "t": "Nobody",
+      "reply": "Pick a real kid. It’s much easier to write to one person than to everybody."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-32-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-32-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-32-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-32-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-32-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-32-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-32-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-32-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-32-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-32-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-32-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-32-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-32-2-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-32-2-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-32-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you want to get?",
+    "opts": [
+     {
+      "t": "This novel contains many important themes.",
+      "ok": false,
+      "why": "I’m sure it does. How would you say it to a friend?"
+     },
+     {
+      "t": "The book is good. You will like it.",
+      "ok": false,
+      "why": "Maybe! What happened to you when you read it?"
+     },
+     {
+      "t": "Don’t quit after chapter one. I almost did, and I’d have missed the good part.",
+      "ok": true,
+      "why": "It’s honest, it helps me, and it sounds like a person."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My letter: first draft",
+   "items": [
+    "It starts with a greeting and ends with my name.",
+    "Each reason has a moment from both books.",
+    "It sounds like me."
+   ],
+   "next": "Next time, you’ll make it even better, and you’ll add two small gifts.",
+   "min": 120
+  },
+  "carry": [
+   {
+    "lid": "32.1",
+    "title": "My letter plan"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-32-2-ww-goal.mp3"
  }
 }

@@ -1,0 +1,421 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "We’ve got a new book and a new city. It’s Boston, about eighty-five years after Kit’s story. This time it’s a boy, and he’s very good at his job. He’d be happy to tell you so himself. Fix a sentence, and then choose a lens."
+  },
+  "words": {
+   "text": "I went to a park. Which park? I didn’t say. It could be any park, so it’s lowercase. I went to Prospect Park. Now it’s one certain park, with a sign out front, and both words get a capital letter. Ask if there’s only one. If there is, it’s a name."
+  },
+  "reading": {
+   "text": "Read Chapter 1. There’s a yellow note about a boy named Jehu, so read that first. The start of this chapter is like a movie. The whole city is waking up. This week’s virtue is humility, and Johnny needs a little of it."
+  },
+  "assignment": {
+   "text": "You’ll start an essay today, and it’s a big one. It takes three weeks, and you only do one small piece at a time. For now, all you have to do is choose a side. Alex has a question about Mr. Lapham. Yours is about Johnny."
+  }
+ },
+ "hook": {
+  "q": "You’re the best in your class at something, and everyone knows it. How do you act?",
+  "options": [
+   {
+    "t": "I help the others",
+    "reply": "They’d probably like that. Johnny doesn’t think of it."
+   },
+   {
+    "t": "I keep quiet about it",
+    "reply": "Mr. Lapham would be proud of you."
+   },
+   {
+    "t": "I make sure they know",
+    "reply": "You and Johnny would get along. Or you’d fight."
+   }
+  ],
+  "reveal": {
+   "line": "He sends punishments to people who are too proud.",
+   "cite": "Johnny, Chapter 1",
+   "then": "Johnny says this himself, at breakfast. See if he believes it."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The time and place decide what a person can do."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Names are everywhere in this book."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the three words.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "A lot of things break in this book."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "All five words tell you what kind of person someone is."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Look at the pairs.",
+    "Tap Now check your thinking.",
+    "Tap the one that’s right."
+   ],
+   "why": "You’ll need this for every name in your essay."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the three groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "Words with -ous are good for describing people."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 1.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 1 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You need to know his world before you can judge him."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your claim in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Everything else in your essay will hold up this one sentence."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "apprentice",
+   "meaning": "a young person who works for a master to learn a job"
+  },
+  {
+   "word": "claim",
+   "meaning": "an opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "humility",
+  "kind": "sort",
+  "title": "Humble or not?",
+  "intro": "Humility means that you know you aren’t better than everyone else. You can learn from people, and you can say when you’re wrong. Read each moment from Chapter 1. Then tap your answer.",
+  "items": [
+   {
+    "t": "Mr. Hancock praises an old silver pitcher. Mr. Lapham made it himself, and he only looks down at his hands.",
+    "ok": true,
+    "why": "He could have bragged. It’s the best work Johnny has ever seen him do, and Johnny didn’t even know."
+   },
+   {
+    "t": "Johnny tells Mr. Hancock that the order will be ready, before his master has decided.",
+    "ok": false,
+    "why": "He’s brave, and he may be right. But it isn’t his shop."
+   },
+   {
+    "t": "Johnny calls Madge “my girl,” even though it’s her family’s house.",
+    "ok": false,
+    "why": "The book says that he does it arrogantly. He likes to sound like the boss."
+   },
+   {
+    "t": "Mr. Lapham says that he isn’t sure he still has the skill to make the basin.",
+    "ok": true,
+    "why": "He’s honest about what he can’t do anymore, even in front of an important customer."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "spoons",
+  "icon": "🥄",
+  "unit": [
+   "spoon",
+   "spoons"
+  ],
+  "allDone": "That’s all of today’s spoons.",
+  "aria": "A wooden rack in a silver shop with rows of dark, dull spoons. Each right answer polishes one until it shines.",
+  "title": "Polish the Silver",
+  "sub": "This week’s word game · 6 spoons today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Silver turns dark when it sits in the air. These 24 spoons have been hanging in Mr. Lapham’s shop for too long. Every word you spell right polishes one. By the end of Day 4, the whole rack can shine.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letter.",
+    "Tap the right spelling.",
+    "Tap Next spoon."
+   ],
+   "why": "You’re using all three -ous rules with new words."
+  },
+  "ask": "Add -ous. Which spelling is right?",
+  "doneLine": "Come back next lesson and polish some more.",
+  "items": [
+   {
+    "show": "peril → ?",
+    "full": "perilous",
+    "opts": [
+     "perilous",
+     "perilious"
+    ],
+    "a": 0,
+    "yes": "Peril means danger. It has no e or y at the end, so you just add -ous.",
+    "no": {
+     "1": "Look at the last letter of peril. Is there a y to change?"
+    }
+   },
+   {
+    "show": "grieve → ?",
+    "full": "grievous",
+    "opts": [
+     "grieveous",
+     "grievous"
+    ],
+    "a": 1,
+    "yes": "Grieve ends in a silent e. Drop it.",
+    "no": {
+     "0": "What happens to a silent e before -ous?"
+    }
+   },
+   {
+    "show": "luxury → ?",
+    "full": "luxurious",
+    "opts": [
+     "luxurious",
+     "luxuryous"
+    ],
+    "a": 0,
+    "yes": "Luxury ends in y, so the y turns into an i.",
+    "no": {
+     "1": "Look at the last letter of luxury. What does it turn into?"
+    }
+   },
+   {
+    "show": "villain → ?",
+    "full": "villainous",
+    "opts": [
+     "villainious",
+     "villainous"
+    ],
+    "a": 1,
+    "yes": "Villain ends in n, so you just add -ous.",
+    "no": {
+     "0": "Is there a y at the end of villain? Then where would an extra i come from?"
+    }
+   },
+   {
+    "show": "omnivore → ?",
+    "full": "omnivorous",
+    "opts": [
+     "omnivoreous",
+     "omnivorous"
+    ],
+    "a": 1,
+    "yes": "An omnivore eats plants and meat. Drop the silent e.",
+    "no": {
+     "0": "Look at the last letter of omnivore."
+    }
+   },
+   {
+    "show": "vigor → ?",
+    "full": "vigorous",
+    "opts": [
+     "vigorous",
+     "vigorious"
+    ],
+    "a": 0,
+    "yes": "Vigor means energy. Just add -ous.",
+    "no": {
+     "1": "Look at the last letter of vigor. Does anything need to change?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/revere-boston-1768.jpg",
+  "title": "A View of Part of the Town of Boston",
+  "alt": "A hand-colored print of Boston harbor from above. Big ships sit in the water, a very long wharf reaches out from the town, and church steeples rise behind it.",
+  "look": "Paul Revere, who’s in this book, made this print around 1770. It shows the day in 1768 when ships brought the king’s soldiers to Boston. Find the longest wharf. Then count the church steeples. Those are the bells that wake up Johnny.",
+  "lookBtn": "Tap to learn about this city",
+  "creator": "Paul Revere",
+  "date": "about 1770",
+  "license": "Public domain (Leventhal Map Center, Boston Public Library, via Wikimedia Commons); cropped",
+  "url": "https://commons.wikimedia.org/wiki/File:A_view_of_part_of_the_town_of_Boston_in_New-England_and_Brittish(sic)_ships_of_war_landing_their_troops!_1768_(13429760603).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes a claim",
+   "doc": "Mr. Lapham is a silversmith.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My question is different from yours. It’s: Is Mr. Lapham a good master? Here’s my claim."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Could anybody argue with that?",
+     "find": "Mr. Lapham is a silversmith."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "No. It’s just true. Okay, I think he’s a good master.",
+     "find": "Mr. Lapham is a silversmith.",
+     "text": "Mr. Lapham is good."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now you’ve picked a side. Good at what? Good at finishing his work on time?",
+     "find": "good."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Ha! No. He forgets everything. I mean he’s good to the boys.",
+     "find": "Mr. Lapham is good.",
+     "text": "Mr. Lapham is a good master."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That answers your question. Can you tell me why? Use because."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Because he cares about Johnny more than he cares about silver.",
+     "find": "a good master.",
+     "text": "a good master, because he cares more about Johnny than about silver."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can argue with that, and you can prove it. That’s a claim.",
+     "find": "because he cares more about Johnny than about silver."
+    }
+   ],
+   "end": "Now it’s your turn. Your question is about Johnny.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you think about Johnny’s pride so far?",
+    "opts": [
+     {
+      "t": "It’s a strength",
+      "reply": "You could be right. Look at who’s really running that shop."
+     },
+     {
+      "t": "It’s a weakness",
+      "reply": "You could be right. Look at how the other boys feel about him."
+     },
+     {
+      "t": "It’s both",
+      "reply": "That’s true of most people. For an essay, pick the one you see more of."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "You’ve only read one chapter. Pick the side that seems easier to prove. You can change your mind this week."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-6-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-6-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-6-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-6-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-6-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-6-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-6-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-6-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-6-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-6-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-6-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-6-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-6-1-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-6-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Here are three sentences about cats and dogs. Which one is a claim?",
+    "opts": [
+     {
+      "t": "A cat has four legs.",
+      "ok": false,
+      "why": "It’s a fact. Would anybody argue with you?"
+     },
+     {
+      "t": "A cat is a better pet than a dog for a small apartment.",
+      "ok": true,
+      "why": "Plenty of dog owners would argue with that. You’d have to prove it."
+     },
+     {
+      "t": "Do you like cats?",
+      "ok": false,
+      "why": "That’s a question. A claim is an answer."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My claim",
+   "items": [
+    "My claim answers the question.",
+    "Someone could argue with my claim.",
+    "I told what made me think so in Chapter 1."
+   ],
+   "next": "Next time, you’ll explain what you mean by it.",
+   "min": 25
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-6-1-ww-goal.mp3"
+ }
+}

@@ -18,7 +18,8 @@
    ],
    "answer": 1,
    "from": "18.1–18.2 Grammar (find the appositive)",
-   "status": "kept (a fourth option added)"
+   "status": "kept (a fourth option added)",
+   "label": "Identification"
   },
   {
    "n": 2,
@@ -34,7 +35,8 @@
    ],
    "answer": 1,
    "from": "18.1–18.4 Grammar (commas on both sides)",
-   "status": "changed: same sentence, now multiple choice (was a written fix)"
+   "status": "changed: same sentence, now multiple choice (was a written fix)",
+   "label": "Commas"
   },
   {
    "n": 3,
@@ -50,7 +52,8 @@
    ],
    "answer": 1,
    "from": "18.1–18.4 Grammar (precise nouns, scope week 17)",
-   "status": "new (old Q3 asked for another appositive; precise nouns are in the scope and now taught)"
+   "status": "new (old Q3 asked for another appositive; precise nouns are in the scope and now taught)",
+   "label": "Precise Nouns"
   },
   {
    "n": 4,
@@ -66,7 +69,8 @@
    ],
    "answer": 1,
    "from": "18.2–18.4 Morphology",
-   "status": "kept (a fourth option added)"
+   "status": "kept (a fourth option added)",
+   "label": "Root Identification"
   },
   {
    "n": 5,
@@ -82,7 +86,8 @@
    ],
    "answer": 0,
    "from": "18.1–18.4 Vocabulary (missionaries)",
-   "status": "new (old Q5 tested “prophecy,” a word the week never taught, in a sentence that is not from the book)"
+   "status": "new (old Q5 tested “prophecy,” a word the week never taught, in a sentence that is not from the book)",
+   "label": "Context Clues"
   },
   {
    "n": 6,
@@ -91,7 +96,9 @@
    "points": 1,
    "text": "Use the word smothering in a sentence that shows you know what it means.",
    "from": "18.4 Vocabulary (Use the Word)",
-   "status": "new (old Q6 used “removal,” not one of the week’s words)"
+   "status": "new (old Q6 used “removal,” not one of the week’s words)",
+   "label": "Use It",
+   "key": "Uses smothering for covering something so closely that it can’t breathe or burn. Ex.: Isaac threw his blanket over the flames, smothering the fire."
   },
   {
    "n": 7,
@@ -110,7 +117,8 @@
     2
    ],
    "from": "18.1–18.2 Spelling sorts",
-   "status": "new (old Q7 sorted by number of syllables; the week teaches open and closed)"
+   "status": "new (old Q7 sorted by number of syllables; the week teaches open and closed)",
+   "label": "Open Syllables"
   },
   {
    "n": 8,
@@ -126,7 +134,8 @@
    ],
    "answer": 1,
    "from": "18.3 Spelling (split a long word)",
-   "status": "new (old Q8 spelled “removal” from a definition)"
+   "status": "new (old Q8 spelled “removal” from a definition)",
+   "label": "Split It"
   },
   {
    "n": 9,
@@ -142,7 +151,8 @@
    ],
    "answer": 0,
    "from": "18.3 Spelling (frozen)",
-   "status": "new (old Q9 split Mississippi, not taught this week)"
+   "status": "new (old Q9 split Mississippi, not taught this week)",
+   "label": "Explain"
   },
   {
    "n": 10,
@@ -151,7 +161,9 @@
    "points": 1,
    "text": "When Isaac says “Their homes are in town,” what does he think his mother means by “home”? What does his mother actually mean?",
    "from": "18.1 Reading (Ch. 2) and 18.2 (Ch. 3)",
-   "status": "kept"
+   "status": "kept",
+   "label": "Two Meanings of Home",
+   "key": "Isaac thinks that “home” means their houses, which are in town. His mother means the land. In Chapter 3 she says it plainly: “This river, this dirt, this is their home.”"
   },
   {
    "n": 11,
@@ -160,7 +172,9 @@
    "points": 2,
    "text": "In Chapters 2 and 3, Isaac watches three different ways the old people say good-bye by the river. What do all three have in common? What do they tell you about how the Choctaw people feel about leaving their home? Use at least two details from the book.",
    "from": "18.1–18.2 Reading (Ch. 2–3)",
-   "status": "kept (“ceremonies” now said plainly)"
+   "status": "kept (“ceremonies” now said plainly)",
+   "label": "Use Evidence",
+   "key": "2 points: tells what the three have in common, tells how the people feel about leaving, and uses two details. In common: they say good-bye by touching the land and the river with their own bodies, even when it hurts. What it tells you: the land is part of who they are, and leaving it is like losing someone they love. Details: Mister Jonah and the old men rub their backs on the trees until they bleed (Ch. 2); the old women jump from the pier and dance on the sharp stones (Ch. 3); Old Man and Old Woman at the oldest willow, where the river bottom is sand (Ch. 3). 1 point: only one detail, or no explanation of what it shows."
   },
   {
    "n": 12,
@@ -169,7 +183,9 @@
    "points": 1,
    "text": "Isaac steps back into a memory: “When I was only six, I went fishing by myself with my new cane fishing pole.” Write one sentence with I that steps back into a memory of your own and shows how you feel about it.",
    "from": "18.2 Read Like a Writer (first-person narration that reveals memory)",
-   "status": "new (old Q12 used a sentence pattern this week’s RWM no longer teaches)"
+   "status": "new (old Q12 used a sentence pattern this week’s RWM no longer teaches)",
+   "label": "Read Like a Writer",
+   "key": "One sentence with “I” that goes back to an earlier time (When I was…, Years ago, I…) and shows a feeling about it."
   },
   {
    "n": 13,
@@ -178,7 +194,9 @@
    "points": 1,
    "text": "In 2–3 sentences, explain why Tim Tingle begins this story with Isaac already knowing he will become a ghost. What does that do for the reader?",
    "from": "18.1 Big Question; 18.4 Reading",
-   "status": "kept"
+   "status": "kept",
+   "label": "Author’s Choice",
+   "key": "Gives a reason and an effect on the reader. Ex.: We know from the start that Isaac won’t live, so every scene matters more, and we keep watching for how it will happen."
   }
  ],
  "passage": {

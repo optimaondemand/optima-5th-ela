@@ -1,0 +1,423 @@
+{
+ "readnow": {
+  "text": "Read two sources about the same journey. They’re both on this page.",
+  "step": "Read both sources"
+ },
+ "listen": {
+  "warmup": {
+   "text": "Today you’ll hear from someone who was there. He wrote his letter on a boat, with a pencil, and people still read it. There’s a poem first, about a flower that grows after a fire. Read them both slowly. Then pick your lens."
+  },
+  "words": {
+   "text": "Try this with your feet. Take five slow steps, and then stop. What do you notice when you stop? It’s quiet. That’s what a short sentence does. The long one keeps you walking. The short one makes you stand still and look around. Use it for the thing that matters."
+  },
+  "reading": {
+   "text": "There are two sources today. Read the letter out loud, if you can. He asked people to listen, and we can do that. Then find out what his people did next. When you’re done, pick the moment from this week that showed the most integrity."
+  },
+  "assignment": {
+   "text": "Think about what each one gave you. One was there. One could look back and see the whole story. You need them both. For question three, it’s fine to have a question that you can’t answer yet. The best readers always do."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Someone who was there can tell you things that nobody else can."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "There are two places and a month in this one."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "Something new can grow after a hard time."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the word parts.",
+    "Read the clue.",
+    "Tap the word.",
+    "Answer the question out loud."
+   ],
+   "why": "You can build a lot of words with one good root."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all four words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These are the words that historians use."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both ways out loud.",
+    "Tap your answer.",
+    "Answer the last question out loud."
+   ],
+   "why": "You can choose how a sentence feels."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the riddle.",
+    "Type the word.",
+    "Tap Check My Work."
+   ],
+   "why": "You know what re- means, so you can solve these."
+  },
+  {
+   "match": "Today’s Passage",
+   "do": [
+    "Read the introduction.",
+    "Read Source 1 out loud.",
+    "Read Source 2.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Research Thinking",
+   "do": [
+    "Read both sources first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, think about the whole week."
+   ],
+   "why": "You know a lot more than you did four lessons ago."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Compare the two sources in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "You’ll use sources like these when you write your story."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "cholera",
+   "meaning": "a very dangerous disease that spreads through dirty water"
+  },
+  {
+   "word": "historian",
+   "meaning": "a person who studies the past"
+  }
+ ],
+ "virtue": {
+  "name": "integrity",
+  "kind": "best",
+  "title": "Integrity this week",
+  "intro": "You’ve watched for integrity all week. Here are three moments. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Many Choctaw people said no at Dancing Rabbit Creek, even when they were threatened. (Lesson 16.2)"
+   },
+   {
+    "t": "George W. Harkins signed his name to a letter that told the truth about what was happening. (Lessons 16.3 and 16.4)"
+   },
+   {
+    "t": "Chief Batton wrote about the treaty in 2025, so that people wouldn’t forget it. (Lesson 16.2)"
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "bridge",
+  "icon": "🪵",
+  "unit": [
+   "plank",
+   "planks"
+  ],
+  "allDone": "That’s all of today’s planks.",
+  "aria": "A rope bridge over a wide creek. Each right answer lays one plank. It takes 24 to get all the way across.",
+  "title": "Build the Bridge",
+  "sub": "This week’s word game · the last 6 planks",
+  "after": "Spelling",
+  "total": 24,
+  "look": "You can almost touch the other side. There are only six planks left.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next plank."
+   ],
+   "why": "You’ll see re- in every book you read from now on."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "If you’ve done all four days, you’re across. Your own story is waiting on this side!",
+  "items": [
+   {
+    "show": "Please _ the bag so we can use it again.",
+    "full": "reuse",
+    "opts": [
+     "reuse",
+     "ruse"
+    ],
+    "a": 0,
+    "yes": "re + use. A ruse is a trick!",
+    "no": {
+     "1": "It’s re + use. Did you keep both e’s?"
+    }
+   },
+   {
+    "show": "We had to _ the game after the storm.",
+    "full": "restart",
+    "opts": [
+     "restart",
+     "reestart"
+    ],
+    "a": 0,
+    "yes": "re + start.",
+    "no": {
+     "1": "The word part has only one e."
+    }
+   },
+   {
+    "show": "The class will _ the old garden.",
+    "full": "replant",
+    "opts": [
+     "repplant",
+     "replant"
+    ],
+    "a": 1,
+    "yes": "re + plant.",
+    "no": {
+     "0": "It’s re + plant. How many p’s are at the front of plant?"
+    }
+   },
+   {
+    "show": "May I _ the museum?",
+    "full": "reenter",
+    "opts": [
+     "renter",
+     "reenter"
+    ],
+    "a": 1,
+    "yes": "re + enter. A renter is someone who pays rent.",
+    "no": {
+     "0": "Enter starts with an e. Did you keep both?"
+    }
+   },
+   {
+    "show": "_ is a big job for a small crew.",
+    "full": "Rebuilding",
+    "opts": [
+     "Rebuilding",
+     "Rebilding"
+    ],
+    "a": 0,
+    "yes": "re + build + ing.",
+    "no": {
+     "1": "There’s a silent letter in build."
+    }
+   },
+   {
+    "show": "Her _ was only three words long.",
+    "full": "response",
+    "opts": [
+     "responce",
+     "response"
+    ],
+    "a": 1,
+    "yes": "It’s spelled with an s, like respond.",
+    "no": {
+     "0": "Think of the word respond. Which letter comes after the n here?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/catlin-yellowstone.jpg",
+  "title": "The Yellow Stone at St. Louis",
+  "alt": "A painting of a white steamboat on a wide green river. It has two tall black smokestacks and a flag at each end, and the deck is full of people. The city of St. Louis is on the shore behind it.",
+  "look": "George Catlin painted this around 1832. The boat is the Yellow Stone. Harkins was on a boat called the Huron, and he wrote his letter at about the same time. Look at how many people are on the deck. Where could you sit and write? What would you hear?",
+  "lookBtn": "Tap to learn about this boat",
+  "creator": "George Catlin",
+  "date": "about 1832",
+  "license": "Public domain (Smithsonian American Art Museum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Yellow-Stone_at_St._Louis,_by_George_Catlin.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex asks each source a question",
+   "doc": "I used a newspaper from 1825 and a library book. The newspaper is primary. The book is secondary. They are both good.",
+   "moves": [
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I believe you. But good for what?",
+     "find": "They are both good."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Okay. The newspaper was there. It was printed that week."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So what did you learn from it that you couldn’t get from the book?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "How excited they were! You can hear it in the words.",
+     "find": "The newspaper is primary.",
+     "text": "The newspaper is a primary source, because it was printed the week that the canal opened. It shows how excited people were on that day."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What can’t it tell you?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "What happened later. They didn’t know yet!",
+     "find": "on that day.",
+     "text": " But the writer couldn’t know what the canal would do in the years to come."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s smart. Now what about this one?",
+     "find": "The book is secondary."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The person who wrote it looked at the whole story.",
+     "find": "The book is secondary.",
+     "text": "The book is a secondary source. Its writer could look back and see that whole cities grew up along the canal."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Then you don’t need this line anymore.",
+     "find": " They are both good."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Right. I already showed you.",
+     "find": " They are both good."
+    }
+   ],
+   "end": "Now it’s your turn. Use the two sources that you just read.",
+   "ask": {
+    "who": "writer",
+    "q": "What did you get from the letter that you didn’t get from the passage?",
+    "opts": [
+     {
+      "t": "How he felt",
+      "reply": "Good. Use a few of his own words to show it."
+     },
+     {
+      "t": "What he saw",
+      "reply": "Good. He was on the boat. Tell us that."
+     },
+     {
+      "t": "That he didn’t agree",
+      "reply": "Good. Who was he answering?"
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Read the third line again: we want rest. Could anyone else have written that?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-16-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-16-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-16-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-16-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-16-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-16-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-16-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-16-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-16-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-16-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-16-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-16-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-16-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-16-4-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-16-4-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-16-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one was made by someone who was there?",
+    "opts": [
+     {
+      "t": "a movie about the storm that came out last year",
+      "ok": false,
+      "why": "It might be great. But were the people who made it there?"
+     },
+     {
+      "t": "a photo that a shopkeeper took of the snow outside his door",
+      "ok": true,
+      "why": "He was there, and so was the camera."
+     },
+     {
+      "t": "a chapter in your science book",
+      "ok": false,
+      "why": "It can explain the storm. When was it written?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Two kinds of sources",
+   "items": [
+    "I told which source is primary and which is secondary.",
+    "I told what each one can and can’t teach me.",
+    "I used a few of Harkins’s own words."
+   ],
+   "next": "Next week, you’ll use what you know about real history to write a story of your own.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "16.3",
+    "title": "My claim"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-16-4-ww-goal.mp3"
+ }
+}

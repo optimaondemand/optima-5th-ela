@@ -96,13 +96,15 @@
    "use": "You will use it in reading question 3."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read what a complete plan includes.",
-    "Put your whole plan in the box.",
-    "Copy your work and paste it into Canvas."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Finish all six parts of your plan in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A good plan makes the draft next week much easier."
+   "why": "Today, you finish your plan and turn it in. Next week, it becomes a story."
   }
  ],
  "glossary": [
@@ -220,5 +222,162 @@
   ],
   "line": "Finish the sentence: This shows loyalty the most because…",
   "placeholder": "This shows loyalty the most because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex gives his plan to his sister",
+   "doc": "Hero: Maya, 12. She acts first and thinks later.\nProblem/Goal: She has to prove that her mother was right about a blue ice arch.\nSetting: A research ship near Antarctica.\nStakes: The station will close.\nHard choice: She has to tell the crew about a leak, even though she’ll be caught.\nNot what it seems: Dr. Fenn says the arch is fake, but he’s seen it.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My sister read it. She said, What station?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a good question. I know, because you told me. Does she?",
+     "find": "The station will close."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll tell her whose it is, and why it matters.",
+     "find": "The station will close.",
+     "text": "If Maya can’t prove it, her mother’s research station will close for good."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now it’s clear. How about this one? What makes it feel real?",
+     "find": "A research ship near Antarctica."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "It’s so cold that her breath freezes on her scarf.",
+     "find": "A research ship near Antarctica.",
+     "text": " It’s so cold that her breath freezes on her scarf."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I’m shivering. Is there anything else that she had to guess?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "She asked me what happens at the end."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What did you say?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I said I don’t know yet."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s the right answer. You’ve got six weeks to find out!"
+    }
+   ],
+   "end": "Now it’s your turn. Read it like somebody who’s never heard of your hero.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part of your plan is the thinnest?",
+    "opts": [
+     {
+      "t": "My hero",
+      "reply": "Add one thing that your hero is good at, and one thing that gets your hero in trouble."
+     },
+     {
+      "t": "My setting",
+      "reply": "Add something that you can feel, hear or smell there."
+     },
+     {
+      "t": "My stakes",
+      "reply": "Say who gets hurt, and what’s gone for good."
+     },
+     {
+      "t": "It’s all there",
+      "reply": "Give it to someone else to read, and count their questions."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-25-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-25-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-25-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-25-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-25-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-25-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-25-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-25-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-25-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-25-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-25-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-25-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-25-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-25-4-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-25-4-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-25-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which plan could you follow?",
+    "opts": [
+     {
+      "t": "If he fails, it’s bad.",
+      "ok": false,
+      "why": "I believe you. Who’s it bad for?"
+     },
+     {
+      "t": "If Leo’s late, the whole village will be sick by Friday.",
+      "ok": true,
+      "why": "I know who, I know what, and I know when. I’d start walking."
+     },
+     {
+      "t": "Leo knows what he has to do.",
+      "ok": false,
+      "why": "I’m glad that he does. I don’t! What is it?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished adventure plan",
+   "items": [
+    "All six parts are there.",
+    "Somebody else could follow my plan.",
+    "I want to find out what happens."
+   ],
+   "next": "Next week, you’ll write your first scene.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "25.3",
+    "title": "My adventure plan, with a surprise"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-25-4-ww-goal.mp3"
  }
 }

@@ -45,7 +45,7 @@
    "match": "Vocabulary",
    "do": [
     "Read each word and its meaning.",
-    "Write one sentence for each word.",
+    "In your reading journal, write one sentence for each word.",
     "Make each sentence show the meaning."
    ],
    "why": "Using a word in your own sentence is the best proof you know it."
@@ -90,11 +90,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Write the final paragraph.",
-    "Check that every pronoun is clear.",
-    "Then explain summary and analysis in the box."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Finish your paragraph in the box, and tell how a summary and an analysis are different.",
+    "Tap the three check lines."
    ],
-   "why": "Today you finish your paragraph and turn it in."
+   "why": "Today, you finish your paragraph and turn it in."
   },
   {
    "match": "Virtue Watch",
@@ -236,5 +238,151 @@
   ],
   "line": "Finish the sentence: This shows perseverance the most because…",
   "placeholder": "This shows perseverance the most because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex picks up the phone",
+   "doc": "Andersen shows that people will pretend when they’re afraid of looking foolish. For example, the old minister can’t see any cloth, but he says that it’s beautiful. He’s afraid that everyone will think he’s a fool. However, a little child says that the emperor isn’t wearing anything. Because he isn’t worried about looking foolish, the child can say what’s true. In the end, everybody saw the same thing, but only one person said it.\n\nBefore: the same exact thing\nAfter: the same thing",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "First, I’ll take out my before and after. That was for last time.",
+     "find": "\n\nBefore: the same exact thing\nAfter: the same thing"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Now pretend that I’ve never heard of this story. Who’s Andersen?",
+     "find": "Andersen shows"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "He wrote it. Oh! I never said what story it is."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You’ve known the whole time, so you didn’t notice."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll put the title and his whole name.",
+     "find": "Andersen shows",
+     "text": "In “The Emperor’s New Clothes,” Hans Christian Andersen shows"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know where I am. One more. What cloth?",
+     "find": "can’t see any cloth"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The cloth for the emperor’s new clothes. It’s supposed to be magic.",
+     "find": "can’t see any cloth",
+     "text": "can’t see any of the emperor’s magic cloth"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I’ve never read it, and I understood every word. You’re done!"
+    }
+   ],
+   "end": "Now it’s your turn. Read it like someone who just picked up the phone.",
+   "ask": {
+    "who": "writer",
+    "q": "What does your reader need to know first?",
+    "opts": [
+     {
+      "t": "The title and the author",
+      "reply": "Good. Put them in your first sentence."
+     },
+     {
+      "t": "Who somebody is",
+      "reply": "Good. A few words will do it, like Isaac’s friend, or the girl in the wagon."
+     },
+     {
+      "t": "What happened before",
+      "reply": "Good. Give them one sentence, and get back to your claim."
+     },
+     {
+      "t": "They’ve read it, so nothing",
+      "reply": "Your teacher has. Would your neighbor understand it?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-22-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-22-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-22-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-22-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-22-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-22-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-22-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-22-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-22-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-22-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-22-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-22-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-22-4-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-22-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you start with?",
+    "opts": [
+     {
+      "t": "He is brave, but he isn’t always honest.",
+      "ok": false,
+      "why": "It’s a good claim. Who is he?"
+     },
+     {
+      "t": "This is my paragraph about a story.",
+      "ok": false,
+      "why": "Which story? What will you prove about it?"
+     },
+     {
+      "t": "In “Jack and the Beanstalk,” a boy named Jack is brave, but he isn’t always honest.",
+      "ok": true,
+      "why": "We know the story, we know who he is, and we know your claim."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished analysis",
+   "items": [
+    "My first sentence has the title and the author.",
+    "Someone who never read the book could follow it.",
+    "I told how a summary and an analysis are different."
+   ],
+   "next": "Next week, you’ll choose your best piece from this whole book, and you’ll publish it.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "22.3",
+    "title": "My analysis: second draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-22-4-ww-goal.mp3"
  }
 }

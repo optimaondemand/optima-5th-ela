@@ -90,12 +90,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Start with your claim sentence.",
-    "Add two pieces of evidence, each with your explanation.",
-    "End with a closing sentence. Use one transition word."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write the whole paragraph in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Evidence only proves a claim when you explain how.",
-   "use": "Next lesson you will revise it."
+   "why": "Evidence only proves a claim when you explain how."
   },
   {
    "match": "Virtue Watch",
@@ -233,5 +234,156 @@
   ],
   "line": "Finish the sentence: This shows the most perseverance because…",
   "placeholder": "This shows the most perseverance because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex explains his proof",
+   "doc": "Andersen shows that people will pretend when they’re afraid of looking foolish. The old minister can’t see any cloth. He says that it’s beautiful. A little child says that the emperor isn’t wearing anything.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’ve got my claim and both my proofs. Am I done?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’re halfway there. Why would he say this if he can’t see it?",
+     "find": "He says that it’s beautiful."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He thinks he’ll look like a fool if he tells the truth.",
+     "find": "He says that it’s beautiful.",
+     "text": " He’s afraid that everyone will think he’s a fool."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s the part that only you can add. Now we jump from an old man to a child. How could you get us there?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "However! Because the kid does the opposite.",
+     "find": "A little child says",
+     "text": "However, a little child says"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "One word, and I know that something’s about to change. What does the child prove?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He isn’t worried, so he can just say it.",
+     "text": " Because the child isn’t worried about looking foolish, he can say what’s true."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And how will you close it?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Everybody saw it. Only one of them said it.",
+     "text": " In the end, everybody saw the same exact thing, but only one person said it."
+    }
+   ],
+   "end": "Now it’s your turn. After every proof, tell us why it matters.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part will be the hardest?",
+    "opts": [
+     {
+      "t": "Starting",
+      "reply": "Your claim is your first sentence, and you’ve already written it."
+     },
+     {
+      "t": "Explaining the proof",
+      "reply": "Put your finger on the evidence, and ask, So what? Then write down what you say."
+     },
+     {
+      "t": "Getting from one proof to the next",
+      "reply": "Ask if the second one agrees with the first one. If it does, use also or later. If it doesn’t, use however."
+     },
+     {
+      "t": "The last sentence",
+      "reply": "Tell us what you see now that you didn’t see at the start."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-22-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-22-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-22-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-22-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-22-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-22-2-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-22-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one explains it?",
+    "opts": [
+     {
+      "t": "The giant’s wife warns him, so he knows that he could be eaten, and he stays.",
+      "ok": true,
+      "why": "He knows the danger, and he does it anyway. That’s what makes it brave."
+     },
+     {
+      "t": "The house is very big.",
+      "ok": false,
+      "why": "It is! What does that tell us about Jack?"
+     },
+     {
+      "t": "Then he sees a hen that lays golden eggs.",
+      "ok": false,
+      "why": "That’s the next thing that happens. Why was going in brave?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My analysis: first draft",
+   "items": [
+    "I have a claim and two pieces of evidence.",
+    "I explained each piece of evidence.",
+    "I used a transition word and a complex sentence."
+   ],
+   "next": "Next time, you’ll check it for three small things.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "22.1",
+    "title": "My claim and evidence"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-22-2-ww-goal.mp3"
  }
 }

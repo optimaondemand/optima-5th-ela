@@ -1,0 +1,408 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "He’s going! After eleven chapters, somebody finally says up anchor, and I cheered. It isn’t what he expected, though. Big things usually aren’t. Read the end of a very old poem first. The last line would look good on the wall of Nat’s room."
+  },
+  "words": {
+   "text": "Listen. The dogs, who had muddy feet, ran inside. All of them had muddy feet. Now this. The dogs who had muddy feet ran inside. Uh oh. The clean ones stayed out! I took away two commas, and I got a very different floor. That’s a lot of power for a comma."
+  },
+  "reading": {
+   "text": "Read Chapter 12. It’s long, so take a break when the storm is over. When Nat starts to teach the men, look at how he does it. He used to snap at people. Now see what he does. Then pick the most patient moment of the week."
+  },
+  "assignment": {
+   "text": "For the last question, I want a whole sentence, not one word. Then go back to your paragraph and give it a real ending. Alex wanted to say the same thing again, and we’ve all done it. Yours can do better. I’m excited to read it."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A topic is one word. A big idea says something about it."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Somebody’s talking, and there’s an extra bit at the end."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "He’s old, and he still won’t quit."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Tap a word.",
+    "Tap what it measures or looks at.",
+    "Answer the question out loud."
+   ],
+   "why": "Nat uses a sextant in this chapter."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These words will take you out to sea."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both of them out loud.",
+    "Tap the best answer.",
+    "Listen for the commas."
+   ],
+   "why": "Two small marks can change how many sisters you have."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the sentence.",
+    "Think about where the parts meet.",
+    "Tap the right spelling."
+   ],
+   "why": "A lot of people get these wrong, and now you won’t."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 12.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 12 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "You’re putting four chapters together."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A paragraph with a good ending feels finished."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perseverance",
+   "meaning": "keeping on when something is hard"
+  },
+  {
+   "word": "claim",
+   "meaning": "an answer or opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "patience",
+  "kind": "best",
+  "title": "Patience this week",
+  "intro": "You’ve watched for patience in four chapters. Here are three moments from Chapter 12. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "A man doesn’t understand. Nat wants to shout, but he explains it again, slowly, and then again."
+   },
+   {
+    "t": "When someone finally understands, Nat writes down the words that worked, so he can use them the next time."
+   },
+   {
+    "t": "Nat spends his mealtimes answering questions from Johnny, the cabin boy."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "cargo",
+  "icon": "📦",
+  "unit": [
+   "box",
+   "boxes"
+  ],
+  "allDone": "That’s all of today’s boxes.",
+  "aria": "A sailing ship tied up at a wharf in winter. Boxes are stacked on the wharf. Each right answer moves one box onto the ship.",
+  "title": "Load the Henry",
+  "sub": "This week’s word game · the last 6 boxes",
+  "after": "Spelling",
+  "total": 24,
+  "look": "These are the last six boxes. When they’re on board, the Henry can sail.",
+  "how": {
+   "do": [
+    "Read the word.",
+    "Find the base word inside it.",
+    "Tap the one that’s cut in the right places.",
+    "Tap Next box."
+   ],
+   "why": "If you cut a word at its seams, every piece means something."
+  },
+  "ask": "Which one is cut in the right places?",
+  "doneLine": "If you’ve done all four days, everything is on board. Up anchor!",
+  "items": [
+   {
+    "show": "undeniable",
+    "full": "undeniable",
+    "opts": [
+     "un·deni·able",
+     "und·eni·able"
+    ],
+    "a": 0,
+    "yes": "The base word is deny. The y turned into an i.",
+    "no": {
+     "1": "What do you do when you say that something isn’t true? Look for it in the middle."
+    }
+   },
+   {
+    "show": "misinformation",
+    "full": "misinformation",
+    "opts": [
+     "misin·format·ion",
+     "mis·inform·ation"
+    ],
+    "a": 1,
+    "yes": "To inform is to tell someone the facts. Mis- means wrongly.",
+    "no": {
+     "0": "Format is a word. But is this word about facts, or about how a page looks?"
+    }
+   },
+   {
+    "show": "overreaction",
+    "full": "overreaction",
+    "opts": [
+     "over·react·ion",
+     "overr·eact·ion"
+    ],
+    "a": 0,
+    "yes": "The base word is react. Now you know why there are two r’s.",
+    "no": {
+     "1": "What do you do when someone surprises you? Look for it in the middle."
+    }
+   },
+   {
+    "show": "unsinkable",
+    "full": "unsinkable",
+    "opts": [
+     "uns·ink·able",
+     "un·sink·able"
+    ],
+    "a": 1,
+    "yes": "The base word is sink.",
+    "no": {
+     "0": "Ink is a word. But is this word about a pen or a ship?"
+    }
+   },
+   {
+    "show": "transportation",
+    "full": "transportation",
+    "opts": [
+     "tran·sport·ation",
+     "trans·port·ation"
+    ],
+    "a": 1,
+    "yes": "Trans- means across, and port means carry. You learned both of them in Week 9.",
+    "no": {
+     "0": "Sport is a word. But which root means carry?"
+    }
+   },
+   {
+    "show": "thoughtfulness",
+    "full": "thoughtfulness",
+    "opts": [
+     "thought·ful·ness",
+     "though·tful·ness"
+    ],
+    "a": 0,
+    "yes": "The base word is thought.",
+    "no": {
+     "1": "Though is a word. But can -tful stand by itself?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/hodges-cape-of-good-hope.jpg",
+  "title": "A View of the Cape of Good Hope",
+  "alt": "A painting of a flat-topped mountain and a pointed one under dark storm clouds. A small sailing ship leans in the wind on rough gray-green water.",
+  "look": "William Hodges painted this from the deck of a ship in 1772. It’s the bottom of Africa, where two oceans meet and the wind is fierce. The flat one is called Table Mountain. In this chapter, the Henry fights the weather here for three days. Look at how small the ship is next to that sky.",
+  "lookBtn": "Tap to learn about this place",
+  "creator": "William Hodges",
+  "date": "1772",
+  "license": "Public domain (National Maritime Museum, Greenwich, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Hodges_cape-good-hope.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex ties the knot",
+   "doc": "First, Franklin was willing to learn from people who knew more than he did. In 1768, he asked Captain Timothy Folger why the mail ships were so slow. Folger told him about the Gulf Stream, a warm current that was pushing the ships back toward England. Franklin was already famous, but he didn’t pretend to know the answer. He asked someone who did.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It needs one more sentence. How about, So Franklin was willing to learn?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You already told me that, right here. What do I know now that I didn’t know before?",
+     "find": "Franklin was willing to learn"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "That a map came out of it. Because he asked."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I can put in my second proof!",
+     "find": "He asked someone who did.",
+     "text": " Then he had Folger draw the current on a map, so that every captain could use it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s even better. Now tie it all back to your claim."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Asking a question made something real.",
+     "find": "so that every captain could use it.",
+     "text": " Because he wasn’t too proud to ask a sailor, he helped to make one of the first maps of the Gulf Stream."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a strong ending. Now look for a spot where I’d say, So what?",
+     "find": "he helped to make one of the first maps of the Gulf Stream."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read it out loud, and I didn’t find one. My mom didn’t, either."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then this paragraph is done. You’ve got a real essay going."
+    }
+   ],
+   "end": "Now it’s your turn. Your paragraph is in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your last sentence do?",
+    "opts": [
+     {
+      "t": "Tell what it led to",
+      "reply": "Good. What could Nat do later because of this?"
+     },
+     {
+      "t": "Tell why it’s unusual",
+      "reply": "Good. Would most people have done what he did?"
+     },
+     {
+      "t": "Go back to my claim",
+      "reply": "Good. Use new words, so it doesn’t sound like a copy."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this: Because he ___, he ___. That works for a lot of paragraphs."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-11-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-11-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-11-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-11-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-11-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-11-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-11-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-11-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-11-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-11-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-11-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-11-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-11-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-11-4-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-11-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "A paragraph says that a girl practiced the violin every day, even when she was sick. Which ending is the best?",
+    "opts": [
+     {
+      "t": "So she practiced a lot.",
+      "ok": false,
+      "why": "We know that already. What did it lead to?"
+     },
+     {
+      "t": "By the time she was twelve, she could play a song after hearing it once, and nobody called it luck.",
+      "ok": true,
+      "why": "It tells what all that practice turned into."
+     },
+     {
+      "t": "Violins have four strings.",
+      "ok": false,
+      "why": "That’s true. Does it finish the idea?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 1, finished",
+   "items": [
+    "My last sentence says something new.",
+    "I fixed one spot where a reader might ask, So what?",
+    "I made my changes right in the box."
+   ],
+   "next": "You have a beginning and a whole body paragraph. Next week, you’ll write the second one.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "11.3",
+    "title": "Body paragraph 1"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-11-4-ww-goal.mp3"
+ }
+}

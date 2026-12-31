@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 7 Parent Guide · 5th Grade ELA · Optima Academy Online</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#0E1C42; --ink:#3A4A6B; --muted:#5E6C8C; --line:#E2E8F4;
+  --sky:#55C8E8; --sky-bg:#EAF8FD; --gold:#C7922C; --gold-bg:#FFF3DC;
+  --green:#34B76F; --green-bg:#E3F8ED; --plum:#8B6FC0; --plum-bg:#F1ECFA;
+  --paper:#FAFBFF; --cream:#FFF8F0;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:"Nunito",sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:880px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:"Lora",Georgia,serif;color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+
+/* header */
+.hero{background:var(--navy);color:#fff;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr;}
+.hero-text{padding:28px 28px 26px;}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#BFD0EE;margin-bottom:14px;}
+.brand img{width:38px;height:38px;border-radius:50%;background:#fff;}
+.hero h1{color:#fff;font-size:34px;line-height:1.2;margin-bottom:6px;}
+.hero .sub{font-size:19px;color:#DCE6F7;margin-bottom:16px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 13px;font-size:16px;font-weight:700;color:#fff;}
+.hero-art{background:#F5E6C8 center/cover no-repeat;min-height:240px;}
+
+/* cards */
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.card-head .ico{font-size:26px;line-height:1;}
+.card-head h2{font-size:24px;}
+.card-head .tag{margin-left:auto;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.glance .box{border-radius:12px;padding:14px 16px;}
+.box-label{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;}
+.b-sky{background:var(--sky-bg);} .b-sky .box-label{color:#1F8CB0;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:#9A6C14;}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#1F8452;}
+.b-plum{background:var(--plum-bg);} .b-plum .box-label{color:#6A4FA3;}
+.quote{font-family:"Lora",Georgia,serif;font-style:italic;font-size:20px;color:var(--navy);border-left:4px solid var(--gold);padding:4px 0 4px 16px;margin:16px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-size:15px;color:var(--muted);margin-top:4px;}
+
+/* day table */
+.days{width:100%;border-collapse:collapse;}
+.days th{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:2px solid var(--line);}
+.days td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+.days tr:last-child td{border-bottom:none;}
+.day-n{font-family:"Lora",Georgia,serif;font-weight:700;font-size:20px;color:var(--navy);white-space:nowrap;}
+.day-n span{display:block;font-family:"Nunito",sans-serif;font-size:15px;font-weight:700;color:var(--muted);}
+.ch{font-weight:800;color:var(--navy);}
+.small{font-size:16px;color:var(--muted);}
+.pill{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:2px 10px;margin:4px 4px 0 0;}
+.p-poem{background:var(--plum-bg);color:#6A4FA3;}
+.p-guide{background:var(--cream);color:#9A6C14;border:1px solid #F5E6C8;}
+.extra-row td{background:var(--paper);}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.word{border:1px solid var(--line);border-radius:12px;padding:12px 16px;}
+.word b{font-family:"Lora",Georgia,serif;font-size:21px;color:var(--navy);display:block;}
+.word span{font-size:17px;}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;}
+.skills .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.eg{display:block;margin-top:6px;font-weight:700;color:var(--navy);}
+
+/* poem */
+.poem-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;}
+.poem{font-family:"Lora",Georgia,serif;font-size:22px;line-height:1.9;color:var(--navy);background:var(--plum-bg);border-radius:12px;padding:16px 22px;}
+.poem small{display:block;font-family:"Nunito",sans-serif;font-size:15px;color:var(--muted);line-height:1.4;margin-top:6px;}
+
+/* ask */
+.ask{list-style:none;margin:0;padding:0;counter-reset:q;}
+.ask li{counter-increment:q;position:relative;padding:12px 0 12px 50px;border-bottom:1px dashed var(--line);}
+.ask li:last-child{border-bottom:none;}
+.ask li::before{content:counter(q);position:absolute;left:0;top:11px;width:34px;height:34px;border-radius:50%;background:var(--gold-bg);color:#9A6C14;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.ask .q{font-weight:800;color:var(--navy);display:block;}
+.ask .listen{font-size:16px;color:var(--muted);}
+
+/* checklist */
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 34px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--green);font-weight:900;font-size:19px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+
+.next{background:var(--navy);color:#DCE6F7;border:none;}
+.next h2{color:#fff;}
+.next strong{color:#fff;}
+.foot{text-align:center;font-size:15px;color:var(--muted);margin-top:26px;}
+
+.print-btn{display:inline-block;margin-top:16px;background:var(--gold);color:#fff;border:none;border-radius:999px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;}
+  .hero-art{min-height:180px;order:-1;}
+  .glance,.words,.skills,.poem-wrap,.two{grid-template-columns:1fr;}
+  .days thead{display:none;}
+  .days tr{display:block;border-bottom:1px solid var(--line);padding:8px 0;}
+  .days td{display:block;border:none;padding:4px 0;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card{break-inside:avoid;margin-top:12px;padding:14px 16px;}
+  .hero,.next{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+
+/* lesson mechanics */
+.howto{background:var(--cream);border:1px solid #F5E6C8;border-radius:16px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:21px;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+@media (max-width:760px){.howto ul{grid-template-columns:1fr;}}
+@media print{.howto{break-inside:avoid;}}
+.b-rose{background:#FDEEEE;border-radius:12px;padding:14px 16px;} .b-rose .box-label{color:#A8434A;}
+
+.p-museum{background:var(--sky-bg);color:#1F6F8C;}
+.p-extra{background:var(--green-bg);color:#1F8452;}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.extras .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.essay{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px;}
+.essay span{font-size:15px;font-weight:800;border-radius:999px;padding:4px 12px;background:var(--paper);border:1px solid var(--line);color:var(--muted);}
+.essay span.now{background:var(--gold-bg);border-color:#F5E6C8;color:#9A6C14;}
+.essay span.done{background:var(--green-bg);border-color:#CDEFDB;color:#1F8452;}
+@media (max-width:720px){.extras{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-text">
+      <div class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 5th Grade ELA</div>
+      <h1>Week 7: Salt-Water Tea</h1>
+      <div class="sub"><em>Johnny Tremain</em> by Esther Forbes, Chapters 5–8</div>
+      <div class="chips"><span class="chip">4 lessons</span><span class="chip">1 fluency recording</span><span class="chip">Ch. 5–8</span><span class="chip">Check-In at week’s end</span></div>
+      <button class="print-btn" onclick="window.print()">🖨️ Print this guide</button>
+    </div>
+    <div class="hero-art" style="background-image:url('assets/art/tremain/currier-destruction-of-tea.jpg');background-position:center 60%;" role="img" aria-label="A colored print of men throwing tea chests off a ship while a crowd cheers"></div>
+  </header>
+
+  <section class="howto">
+    <h2>🧭 How the Lesson Pages Work</h2>
+    <ul>
+      <li><span>🗂️</span><strong>Four tabs, in order:</strong> Warm-Up → Word Study → Reading → Assignment. A button at the bottom of each tab moves to the next.</li>
+      <li><span>👣</span><strong>One step at a time.</strong> Each tab shows one activity at a time, and a Next button moves through it.</li>
+      <li><span>📝</span><strong>Five answers to type each day:</strong> one in Word Study, three about the chapter and one piece of writing. The games and journal lines are practice.</li>
+      <li><span>💾</span><strong>Answers save as your student types</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses them.</li>
+      <li><span>📓</span><strong>Copy and paste to turn it in.</strong> Tap Copy my work at the bottom of the Assignment tab, then paste it into the assignment in Canvas and submit. A lesson isn’t turned in until that’s done.</li>
+      <li><span>🎙️</span><strong>Fluency is a separate page</strong> in the Canvas module. Keep the book nearby, because the passage is in the book.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🧭</span><h2>This Week at a Glance</h2></div>
+    <p>Johnny gets a new life. He moves in with Rab, learns to ride a nervous horse named Goblin and starts carrying messages for a secret club. In December, he helps throw a fortune in tea into Boston Harbor. The king closes the harbor to punish the city, and soldiers move in. Johnny gets to know some of them, and he likes them. By the fall, everyone can see that a war is coming.</p>
+    <div class="box b-rose" style="margin-bottom:12px;"><div class="box-label">💛 A heads-up for families</div><strong>People are hurt on both sides this week.</strong> The Sons of Liberty beat up a man who disagrees with them (Chapter 6). A soldier knocks Rab out with the flat of his sword, and Johnny slaps Isannah (Chapter 7). A mob chases a family from their home, and British soldiers tar and feather a farmer (Chapter 8). The men at the Tea Party dress up as Mohawk people, and the lesson explains why that wasn’t okay. The book, written in 1943, describes its Black characters, Sukey and Lydia, in a disrespectful way, and the lessons say so. There’s also some social drinking, and Johnny is given beer, as children were in those days.</div>
+    <div class="glance">
+      <div class="box b-sky"><div class="box-label">Reading skill</div><strong>Perspective and loyalty.</strong> Your student looks at how people on different sides see the same event, and asks what each person is loyal to.</div>
+      <div class="box b-green"><div class="box-label">Big idea</div><strong>You can be against a side and still like a person on it.</strong> Johnny finds this out, and it makes everything harder.</div>
+    </div>
+    <p class="quote">“Only that a man can stand up.”<small>James Otis, Chapter 8</small></p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">📅</span><h2>Day by Day</h2></div>
+    <table class="days">
+      <thead><tr><th>Lesson</th><th>Reading</th><th>Big question</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="day-n">7.1<span>Day 1</span></td>
+          <td><span class="ch">Chapter 5</span><br>Mr. Lyte takes the cup. Johnny gets a horse, a friend and a job.<br><span class="pill p-museum">A painting of Ben Franklin’s print shop</span></td>
+          <td>How can a friend change you?</td>
+        </tr>
+        <tr>
+          <td class="day-n">7.2<span>Day 2</span></td>
+          <td><span class="ch">Chapter 6</span><br>The Boston Tea Party.<br><span class="pill p-poem">Poetry Corner</span><span class="pill p-museum">An 1846 print of the Tea Party</span></td>
+          <td>When is it right to break a rule?</td>
+        </tr>
+        <tr>
+          <td class="day-n">7.3<span>Day 3</span></td>
+          <td><span class="ch">Chapter 7</span><br>The harbor closes, the soldiers come, and a bedsheet causes some trouble.<br><span class="pill p-museum">A horse painted in 1774</span></td>
+          <td>Can you like someone on the other side?</td>
+        </tr>
+        <tr>
+          <td class="day-n">7.4<span>Day 4</span></td>
+          <td><span class="ch">Chapter 8</span><br>A midnight trip to an empty mansion, and the last meeting of the secret club.<br><span class="pill p-poem">Poetry Corner</span><span class="pill p-museum">Copley’s painting of Samuel Adams</span></td>
+          <td>What would you stand up for?</td>
+        </tr>
+        <tr class="extra-row"><td class="day-n">🎙️<span>Fluency</span></td><td colspan="2">Your student finds Johnny’s first riding lesson (Chapter 5) and practices it. Then your student <strong>records it and turns it in in Canvas.</strong></td></tr>
+        <tr class="extra-row"><td class="day-n">📋<span>Check-In</span></td><td colspan="2">13 questions for 14 points: clear pronouns, the roots cede, ceed and cess, words with -able and -ible, two reading questions and two short writing questions.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🔤</span><h2>Words to Know</h2><span class="tag">Use them at home!</span></div>
+    <div class="words">
+      <div class="word"><b>wary</b><span>careful, because there might be danger</span></div>
+      <div class="word"><b>divulge</b><span>to tell a secret</span></div>
+      <div class="word"><b>oblivious</b><span>not noticing at all</span></div>
+      <div class="word"><b>refuge</b><span>a place where you’re safe</span></div>
+      <div class="word"><b>placate</b><span>to calm someone down by being nice</span></div>
+    </div>
+    <div class="skills">
+      <div class="box b-sky"><div class="box-label">Word parts</div>The roots <strong>cede</strong>, <strong>ceed</strong> and <strong>cess</strong> all mean go.<span class="eg">proceed · recede · recess</span></div>
+      <div class="box b-gold"><div class="box-label">Spelling</div>If a whole word is left, it’s usually <strong>-able</strong>. If only a piece is left, it’s usually <strong>-ible</strong>.<span class="eg">comfort → comfortable · terr___ → terrible</span></div>
+      <div class="box b-green"><div class="box-label">Grammar</div>A <strong>pronoun</strong> has to be clear, and it has to match.<span class="eg">The players put on their helmets.</span></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">✨</span><h2>On the Page This Week</h2></div>
+    <div class="extras">
+      <div class="box b-plum"><div class="box-label">📦 Salt-Water Tea</div>The word game. Each word your student spells right sends a chest of tea into the harbor. It takes all four days to empty the ship.</div>
+      <div class="box b-gold"><div class="box-label">🏮 Virtue Watch: self-control</div>After reading, your student looks for people who stop and think, even when they’re angry or scared.</div>
+      <div class="box b-sky"><div class="box-label">🎧 Mr. Johnson</div>Mr. Johnson is the guide. He has something short to say on each tab, and “Read the words instead” shows his words.</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">✍️</span><h2>Your Student’s Writing: The Middle of the Essay</h2><span class="tag">Writer’s Workshop</span></div>
+    <div class="essay"><span class="now">Day 1 · Write paragraph 1</span><span class="now">Day 2 · Explain the proof</span><span class="now">Day 3 · Revise</span><span class="now">Day 4 · Write paragraph 2</span></div>
+    <p>Your student is in the second week of an essay about Johnny’s pride. This week, they write the two middle paragraphs. Each one has a <strong>reason</strong>, some <strong>proof</strong> from the book and an <strong>explanation</strong> of what the proof shows. The explanation is the hardest part. You can help by reading a paragraph and asking, “So what?”</p>
+    <p>Writing from an earlier lesson only shows up on the same computer and browser. If it’s missing, your student can open it in Canvas.</p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">💬</span><h2>Ask at Home</h2><span class="tag">Better than “How was school?”</span></div>
+    <ol class="ask">
+      <li><span class="q">Why were people so angry about a small tax?</span><span class="listen">Listen for: They had no vote about it. They thought that if they paid this one, there would be more.</span></li>
+      <li><span class="q">What did the men do after they threw out the tea?</span><span class="listen">Listen for: They swept the deck. They wanted to show that they were protesting, not stealing or wrecking things.</span></li>
+      <li><span class="q">Which British soldier did Johnny like? Why?</span><span class="listen">Listen for: Lieutenant Stranger, who laughed at himself and taught him to jump, or the army doctor, who was kind.</span></li>
+      <li><span class="q">Why did Johnny leave the silver cup behind?</span><span class="listen">Listen for: He didn’t want to be a Lyte anymore. He was happier without them.</span></li>
+      <li><span class="q">What’s the best proof in your essay?</span><span class="listen">Listen for: A real detail with a chapter number, and what it shows.</span></li>
+    </ol>
+  </section>
+
+  <div class="two">
+  <section class="card">
+    <div class="card-head"><span class="ico">📬</span><h2>What Gets Turned In</h2></div>
+      <ul class="check">
+        <li><strong>Each lesson:</strong> five typed answers, copied and pasted into Canvas</li>
+        <li><strong>Fluency:</strong> one recording</li>
+        <li><strong>Check-In:</strong> at the end of the week</li>
+      </ul>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🏡</span><h2>Try at Home</h2><span class="tag">5 minutes</span></div>
+      <ul class="check">
+        <li><strong>So what?</strong> At dinner, make a claim, such as “Tuesdays are the best day.” Everybody has to give a reason and a proof.</li>
+        <li><strong>Two sides.</strong> Tell about a family disagreement from the other person’s side.</li>
+        <li><strong>Count to ten.</strong> Try it once this week when you’re annoyed. Tell each other how it went.</li>
+      </ul>
+  </section>
+
+  </div>
+
+  <section class="card next">
+    <div class="card-head"><span class="ico">🔭</span><h2>Coming Up in Week 8</h2></div>
+    <p><strong>Chapters 9–12.</strong> This is the end of the book, and it’s sad. A soldier whom Johnny likes is executed in Chapter 9, and <strong>Rab dies in Chapter 12</strong>. The lessons tell students before they read. You may want to plan to read those two together.</p>
+  </section>
+
+  <p class="foot"><a href="parent-guide-tremain-unit.html" style="color:#1F6FA8;font-weight:700;">See the whole Johnny Tremain unit →</a><br><br>Optima Academy Online · 5th Grade ELA · Week 7 Family Guide<br>Questions? Reach out to your student’s teacher anytime.</p>
+</div>
+</body>
+</html>

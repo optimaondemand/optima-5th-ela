@@ -6,7 +6,7 @@
  "chapters": "Chapter 1",
  "title": "Two Stowaways",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. It comes from the saying in the book’s title: By the Great Horn Spoon!"
  },
  "journal": {
-  "kicker": "Mason’s packing list",
+  "kicker": "Mr. Johnson’s packing list",
   "h": "What do two stowaways bring?",
   "body": [
    "It is 1849. A ship called the Lady Wilma sails out of Boston harbor, bound for the gold fields of California. Below decks, two stowaways hide with only these:",
@@ -38,7 +38,7 @@
    "*A black umbrella (Praiseworthy never travels without it)",
    "Jack is twelve. Praiseworthy is a butler. Today’s expedition: build their hiding place, and the place they choose to work."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Butler</b>: the head servant in a large house. Praiseworthy is the butler for Jack’s Aunt Arabella."
  },
  "mission": {
@@ -294,13 +294,13 @@
  },
  "playtestPara": "Jack chooses the coal bunkers because he wants to stay with his partner, Praiseworthy. This choice shows that Jack is loyal.",
  "scripts": {
-  "brief": "[warmly] Welcome to a brand new book and a brand new Story Expedition. I’m Mason. It is 1849, and a ship is sailing for the gold fields of California. Hidden in two potato barrels below decks are a twelve year old boy and a very proper butler. [curious] Today you’ll build their hiding place. Then tell me about the choice Jack makes.",
+  "brief": "[warmly] Welcome to a brand new book and a brand new Story Expedition. I’m Mr. Johnson. It is 1849, and a ship is sailing for the gold fields of California. Hidden in two potato barrels below decks are a twelve year old boy and a very proper butler. [curious] Today you’ll build their hiding place. Then tell me about the choice Jack makes.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Jack and Praiseworthy are partners, but they are very different. Sort each clue. Is it about the boy, or about the butler? Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You built the hiding place and explained Jack’s big choice. Your first horn spoon for this book. [laughs] By the Great Horn Spoon, nice work!"
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."

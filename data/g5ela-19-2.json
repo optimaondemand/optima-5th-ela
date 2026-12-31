@@ -89,13 +89,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Look at your Day 1 notes.",
-    "Write 3 to 5 sentences about the conflict.",
-    "Start one sentence with a transition or a when clause, then a comma.",
-    "Do not solve the problem yet."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write 3 to 5 sentences in the box, and don’t solve the problem.",
+    "Tap the three check lines."
    ],
-   "why": "Rising action means the tension climbs. Leaving it unsolved keeps your reader reading.",
-   "use": "Next lesson you will revise this draft."
+   "why": "Rising action is the part where the trouble keeps building. If it isn’t solved, your reader keeps reading."
   },
   {
    "match": "Virtue Watch",
@@ -252,5 +252,162 @@
   ],
   "line": "Finish the sentence: It took perseverance because…",
   "placeholder": "It took perseverance because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex keeps a secret",
+   "doc": "Biscuit got out. It was getting dark. We found him behind the garage.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I followed my plan. It’s kind of short."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You found him already? I was only worried for one second.",
+     "find": "We found him behind the garage."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Oh, right. I’m not supposed to tell yet.",
+     "find": " We found him behind the garage."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now, what if these two happened at once? Try starting with when.",
+     "find": "Biscuit got out. It was getting dark."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "When I saw the open gate, comma, it was already getting dark.",
+     "find": "Biscuit got out. It was getting dark.",
+     "text": "When I saw the open gate, it was already getting dark."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "There’s your comma. Make it worse."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I kept calling him, and all I heard was thunder. He hates thunder!",
+     "text": " I called Biscuit’s name all the way down the street, but all I heard was thunder. Biscuit hates thunder. At home, he hides under the table, and there are no tables out here."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now I’m worried about him, not just the weather. Where’s your small hope?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The paw print. But it’s starting to rain.",
+     "text": " Then I saw a paw print in the mud, and it was filling up with rain."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You gave me some hope, and it’s washing away. Stop right there!"
+    }
+   ],
+   "end": "Now it’s your turn. Make it worse, and don’t tell us how it ends.",
+   "ask": {
+    "who": "writer",
+    "q": "How will the trouble get worse?",
+    "opts": [
+     {
+      "t": "Time is running out",
+      "reply": "Good. How does your person know? What do they see or hear?"
+     },
+     {
+      "t": "Something gets darker, colder or louder",
+      "reply": "Good. Change it a little at a time."
+     },
+     {
+      "t": "Somebody won’t listen",
+      "reply": "Good. What do they say? What do they miss?"
+     },
+     {
+      "t": "I keep fixing it",
+      "reply": "That happens to me, too. Find the sentence where everybody’s okay, and take it out."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-19-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-19-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-19-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-19-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-19-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-19-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-19-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-19-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-19-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-19-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-19-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-19-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-19-2-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-19-2-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-19-2-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-19-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you use?",
+    "opts": [
+     {
+      "t": "Although the ladder looked strong, it creaked under my foot.",
+      "ok": true,
+      "why": "The comma comes after the first part, and I don’t like that creak."
+     },
+     {
+      "t": "Although the ladder looked strong it creaked, under my foot.",
+      "ok": false,
+      "why": "Say it out loud. Where does the first part stop?"
+     },
+     {
+      "t": "Although the ladder looked strong, I didn’t need it.",
+      "ok": false,
+      "why": "The comma is right. What is there to worry about, though?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My tense scene: first draft",
+   "items": [
+    "The trouble gets worse.",
+    "One sentence has a first part with a comma after it.",
+    "I didn’t tell how it ends."
+   ],
+   "next": "Next time, you’ll add the scariest sentence of all.",
+   "min": 35
+  },
+  "carry": [
+   {
+    "lid": "19.1",
+    "title": "My scene plan"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-19-2-ww-goal.mp3"
  }
 }

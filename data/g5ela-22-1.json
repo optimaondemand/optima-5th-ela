@@ -83,12 +83,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Choose one topic from the list.",
-    "Write your claim in one sentence.",
-    "Find two pieces of evidence in the book and note them."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your claim and two pieces of evidence in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A literary analysis makes a claim about a book and proves it with evidence.",
-   "use": "Tomorrow you will draft the paragraph."
+   "why": "A literary analysis makes a claim about a book and proves it."
   },
   {
    "match": "Virtue Watch",
@@ -241,5 +242,157 @@
     "why": "They do nothing. Perseverance means you keep working toward what is right."
    }
   ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes a claim",
+   "doc": "Claim: The emperor is silly.\nEvidence 1: He has no clothes on.\nEvidence 2:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m writing about “The Emperor’s New Clothes.” He’s in a parade in his underwear."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He is silly. But why does the writer put him in that parade? What is he showing us?",
+     "find": "The emperor is silly."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Everybody can see it, and nobody says so. They’re all scared of looking dumb."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s your claim. You just said it."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "People will pretend when they’re afraid of looking foolish.",
+     "find": "The emperor is silly.",
+     "text": "Andersen shows that people will pretend when they’re afraid of looking foolish."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I want proof. Who pretends?",
+     "find": "people will pretend"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The old minister. He can’t see any cloth, and he says it’s beautiful.",
+     "find": "He has no clothes on.",
+     "text": "The old minister can’t see any cloth, and he says that it’s beautiful."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s good proof. Does anyone not pretend?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The little kid! He just says it.",
+     "find": "Evidence 2:",
+     "text": " A little child says that the emperor isn’t wearing anything."
+    }
+   ],
+   "end": "Now it’s your turn. Say something that somebody could argue with.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you write about?",
+    "opts": [
+     {
+      "t": "Naomi’s strength",
+      "reply": "Good. Strong how? What does she do, and what does she refuse to do?"
+     },
+     {
+      "t": "Isaac’s job as a ghost",
+      "reply": "Good. What can he do now that he couldn’t do before? What can’t he do?"
+     },
+     {
+      "t": "Justice",
+      "reply": "Good. Who gets treated unfairly? Who tries to make it right, and how?"
+     },
+     {
+      "t": "I can’t decide",
+      "reply": "Which person did you talk about the most today? Start there."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-22-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-22-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-22-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-22-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-22-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-22-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-22-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-22-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-22-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-22-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-22-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-22-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-22-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-22-1-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-22-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one could you prove?",
+    "opts": [
+     {
+      "t": "Jack climbs a beanstalk.",
+      "ok": false,
+      "why": "Everybody agrees on that. What does the story show about him?"
+     },
+     {
+      "t": "I like the part with the giant.",
+      "ok": false,
+      "why": "I do, too. But I can’t check if it’s true. What does that part show?"
+     },
+     {
+      "t": "The story shows that being brave isn’t the same as being good.",
+      "ok": true,
+      "why": "Someone could argue with that. You’d have to prove it."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My claim and evidence",
+   "items": [
+    "Someone could argue with my claim.",
+    "I have two pieces of evidence that really happen.",
+    "I wrote the chapter numbers."
+   ],
+   "next": "Next time, you’ll write the whole paragraph.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "20.4",
+    "title": "My finished theme paragraph"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-22-1-ww-goal.mp3"
  }
 }

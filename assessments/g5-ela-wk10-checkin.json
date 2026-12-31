@@ -1,0 +1,174 @@
+{
+ "id": "g5-ela-wk10-checkin",
+ "title": "Week 10 Check-In · Carry On, Mr. Bowditch",
+ "chapters": "Ch. 5–8",
+ "description": "This week you read Chapters 5–8. You worked on problems and what people do about them, past and present verbs, roots that mean write, and -er and -or. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 8",
+  "text": "Dr. Bentley sent Nat a book about the stars. Nat was so happy that he smiled all day. After supper, he ran up to his room, lit a candle and opened it.\nHe couldn’t read a word. The whole book was in Latin.\nThe next day, Nat asked a man who had gone to Harvard how long it would take to learn enough Latin to read it. Eight years, the man told him, and that was with a good teacher.\nNat didn’t have a teacher. That Saturday, Dr. Bentley gave him a grammar, a dictionary and a New Testament in Latin. Nat already knew one part of it by heart in English. He put the two side by side, and he figured out three words. By the next summer, he had started to read the book about the stars.",
+  "cite": "Retold from Carry On, Mr. Bowditch by Jean Lee Latham, Chapter 8"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence has the right verbs?",
+   "options": [
+    "Last night, we made soup and eat it all.",
+    "Last night, we make soup and ate it all.",
+    "Last night, we made soup and ate it all.",
+    "Last night, we make soup and eat it all."
+   ],
+   "answer": 2,
+   "from": "10.1–10.2 Grammar",
+   "status": "changed (one clear skill)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One verb jumps to the wrong time. Write both sentences again, and fix it.",
+   "excerpt": "Harriet Tubman escaped from slavery in 1849. She goes back many times to lead other people to freedom.",
+   "key": "Harriet Tubman escaped from slavery in 1849. She went back many times to lead other people to freedom.",
+   "from": "10.2–10.3 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write one sentence about something you did last week. Then write one sentence about something that’s still true today.",
+   "key": "The first is in the past. The second is in the present. Both are complete.",
+   "from": "10.3–10.4 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What do the roots graph and scrib mean? Use the meaning to explain the word autograph.",
+   "key": "They mean write. An autograph is your own name, written by you (auto means self).",
+   "from": "10.1–10.4 Morphology",
+   "status": "changed (one clear task)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does glimpse mean?",
+   "excerpt": "The deer was gone in a second, so I only got a glimpse of it.",
+   "options": [
+    "a photograph",
+    "a quick look",
+    "a loud sound",
+    "a long talk"
+   ],
+   "answer": 1,
+   "from": "10.3 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word translate in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses translate to mean change from one language to another, with a clue. Ex.: Mia had to translate the menu for us, because it was all in Spanish.",
+   "from": "10.4 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Build It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Add -er or -or to each word. Write the new words.",
+   "key": "explorer, educator, inspector",
+   "from": "10.1–10.4 Spelling and word game",
+   "status": "changed (one word for each rule)",
+   "excerpt": "explore     educate     inspect"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Why does swimmer have two m’s, when helper has only one p? Explain it in your own words.",
+   "key": "Swim has one short vowel and one consonant at the end, so the last letter doubles. Help already has two consonants at the end, so nothing doubles.",
+   "from": "10.2 Spelling",
+   "status": "changed"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "navigator",
+   "from": "10.1–10.4 Spelling",
+   "status": "changed",
+   "excerpt": "editor     navigater     writer"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does Nat use to teach himself Latin? Use details from the passage.",
+   "key": "A grammar, a dictionary and a New Testament in Latin (or: a part he already knew in English).",
+   "from": "10.4 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "Problem and Response",
+   "type": "essay_question",
+   "points": 2,
+   "text": "Name the problem in the passage. Tell what Nat does about it, and what it leads to.",
+   "key": "2 pts: the problem (the book is in Latin, and he can’t read it), what he does (gets the books and starts with a part he knows), and what it leads to (he can read it by the next summer). 1 pt: only two of the three.",
+   "from": "10.1–10.4 Reading; What Good Readers Do",
+   "status": "changed (matches this week’s reading skill)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model starts with a time clue and then shows what someone can do. Write your own sentence that works the same way.",
+   "key": "One sentence that starts with a time clue and shows a skill. Ex.: Before the school year was over, Ty could beat his sister at chess.",
+   "from": "10.2–10.3 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "By the end of summer, Lena could hold her breath as long as her brother."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Pick Your Proof",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The point is: Our school garden helps people. Which is better proof? Tell why.\nA. We gave 60 pounds of vegetables to a food bank.\nB. The garden is really pretty.",
+   "key": "A, because it’s a fact that someone could check, and it shows the garden helping people. B is an opinion, or it doesn’t show helping.",
+   "from": "10.2–10.4 Writer’s Workshop",
+   "status": "changed (a new topic, so students can’t reuse their essay)"
+  }
+ ]
+}

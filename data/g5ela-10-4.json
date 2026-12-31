@@ -1,0 +1,417 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Get ready for a parade. There are drums and red coats and a man on a horse that you’ll know right away. Nat yells until his voice is gone. I’m glad he gets that day. Read the old poem first, and see if you can hear his mother in it."
+  },
+  "words": {
+   "text": "Try this one. Shakespeare wrote funny plays, and we still laugh at them. Wrote is long ago, and laugh is today. That’s a change, but it isn’t a mistake, because the time really did change. The word still gives your reader a heads-up that it’s coming."
+  },
+  "reading": {
+   "text": "Read Chapter 8. The first part is loud and happy. The last page is very quiet. When you get to it, look at what Nat does with the letter in his hand. I had to put the book down. Then choose the most diligent moment of the whole week."
+  },
+  "assignment": {
+   "text": "You’ve got everything you need for a real plan now. It’s in the pages above the box. Pick the best, and leave the rest behind. Alex wrote Google for his source, and I had a talk with him about that. You’ll do better than he did."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "One problem is an event. Four in a row tell you who someone is."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "There’s a past verb and a present verb in the first one. Find out why."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "You’ve heard part of this before."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Tap a word.",
+    "Tap what’s being written.",
+    "Answer the question out loud."
+   ],
+   "why": "You can figure out all four if you know one part."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Three of these words have more than one meaning."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both of them.",
+    "Tap the best answer.",
+    "Try one of your own out loud."
+   ],
+   "why": "You’ll need to do this in your essay, so do it on purpose."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the sentence.",
+    "Think about the ending.",
+    "Tap the right spelling."
+   ],
+   "why": "It helps to know which words break the rule."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 8.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 8 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "You’re putting four chapters together."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fill in all five parts in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "If your plan is finished, you’ll never have to stare at an empty page."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "source",
+   "meaning": "the place where you found a fact"
+  },
+  {
+   "word": "claim",
+   "meaning": "an answer or opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "diligence",
+  "kind": "best",
+  "title": "Diligence this week",
+  "intro": "You’ve watched for diligence in four chapters. Here are three moments from Chapter 8. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Nat reads the whole cyclopaedia, straight through, after work."
+   },
+   {
+    "t": "Nat learns Latin on his own, with a grammar book, a dictionary and a New Testament."
+   },
+   {
+    "t": "Nat translates Newton’s book. Some nights, he only gets through two or three sentences."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "oars",
+  "icon": "🚣",
+  "unit": [
+   "pull",
+   "pulls"
+  ],
+  "allDone": "That’s all of today’s pulls.",
+  "aria": "A sailing ship on flat, still water. A rowboat in front of it is tied to it with a rope. Each right answer pulls the ship closer to the harbor.",
+  "title": "Sail by Ash Breeze",
+  "sub": "This week’s word game · the last 6 pulls",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six more pulls, and she’s home. One of these words breaks the rule, so think before you tap.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at how it ends.",
+    "Tap the right spelling.",
+    "Tap Next pull."
+   ],
+   "why": "You’re using the -er and -or rules with new words."
+  },
+  "ask": "Who does it? Which spelling is right?",
+  "doneLine": "If you’ve done all four days, the ship is safe at the wharf. You moved her without any wind.",
+  "items": [
+   {
+    "show": "survey → ?",
+    "full": "surveyor",
+    "opts": [
+     "surveyor",
+     "surveyer"
+    ],
+    "a": 0,
+    "yes": "This one breaks the rule. A surveyor measures land, and it takes -or.",
+    "no": {
+     "1": "This one breaks the rule, like sailor does."
+    }
+   },
+   {
+    "show": "manage → ?",
+    "full": "manager",
+    "opts": [
+     "managor",
+     "manager"
+    ],
+    "a": 1,
+    "yes": "Manage takes -er. The e is already there.",
+    "no": {
+     "0": "Look at the end of manage. Is it one of the special endings?"
+    }
+   },
+   {
+    "show": "investigate → ?",
+    "full": "investigator",
+    "opts": [
+     "investigater",
+     "investigator"
+    ],
+    "a": 1,
+    "yes": "Investigate ends in -ate, so it takes -or.",
+    "no": {
+     "0": "Look at the last three letters of investigate."
+    }
+   },
+   {
+    "show": "sculpt → ?",
+    "full": "sculptor",
+    "opts": [
+     "sculptor",
+     "sculpter"
+    ],
+    "a": 0,
+    "yes": "Sculpt ends in -pt. It takes -or, too.",
+    "no": {
+     "1": "This one works like the -ct words. Think of actor."
+    }
+   },
+   {
+    "show": "jog → ?",
+    "full": "jogger",
+    "opts": [
+     "jogger",
+     "joger"
+    ],
+    "a": 0,
+    "yes": "Jog takes -er, and the g doubles.",
+    "no": {
+     "1": "Think of jogging. How many g’s are in the middle?"
+    }
+   },
+   {
+    "show": "decorate → ?",
+    "full": "decorator",
+    "opts": [
+     "decorater",
+     "decorator"
+    ],
+    "a": 1,
+    "yes": "Decorate ends in -ate, so it takes -or.",
+    "no": {
+     "0": "Look at the last three letters of decorate."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/kneller-isaac-newton.jpg",
+  "title": "Isaac Newton",
+  "alt": "A painting of a man with long, wavy silver hair and a serious face. He wears a dark robe over a white shirt, and he looks off to the side.",
+  "look": "This is Isaac Newton, the man who wrote the book that Nat can’t read. Godfrey Kneller painted him in 1689, two years after Principia came out. It explains why the moon goes around the earth and why things fall. Scientists all over Europe could read Latin, so that’s what he wrote it in.",
+  "lookBtn": "Tap to learn about this scientist",
+  "creator": "Godfrey Kneller",
+  "date": "1689",
+  "license": "Public domain, via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex fills in his plan",
+   "doc": "Beginning: Benjamin Franklin learned from people who knew more than he did, and then he tested what they said.\nBody 1: he asked Captain Folger about the mail ships; he had the map printed\nBody 2: he measured the ocean in 1775; he measured it again in 1776\nEnding:\nSources: Google",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It’s almost done. I just need the ending."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Why does it still matter? Because you should check things.",
+     "find": "Ending:",
+     "text": " we should ask people who know, and then check it ourselves"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like that. It’s good advice for right now. What’s this at the bottom?",
+     "find": "Google"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "That’s where I found the map."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Google is how you got there. Whose page was it on?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The Library of Congress. Oh, that sounds a lot better.",
+     "find": "Google",
+     "text": "the Library of Congress website"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And if I want to read about Folger, where should I look?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "My library book. I have to put the title and the author.",
+     "find": "the Library of Congress website",
+     "text": "; my library book about Franklin (I’ll add the title and the author)"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Now anybody could check your facts, and you’re ready to write.",
+     "find": "I’ll add the title and the author"
+    }
+   ],
+   "end": "Now it’s your turn. Everything you need is above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part of your plan still needs the most help?",
+    "opts": [
+     {
+      "t": "The ending",
+      "reply": "That’s true for most people. Ask why somebody today should care."
+     },
+     {
+      "t": "The proof",
+      "reply": "Then go back for one more. It’s easier to do it now than in the middle of a paragraph."
+     },
+     {
+      "t": "The sources",
+      "reply": "You have at least one already. It’s our book: Carry On, Mr. Bowditch, by Jean Lee Latham."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read your plan out loud to someone. If they ask you a question, that’s the part that needs help."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-10-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-10-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-10-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-10-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-10-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-10-4-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-10-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "You wrote about volcanoes. Which one should go in your list of sources?",
+    "opts": [
+     {
+      "t": "The internet",
+      "ok": false,
+      "why": "That’s billions of pages. Which one was it?"
+     },
+     {
+      "t": "The U.S. Geological Survey website",
+      "ok": true,
+      "why": "It tells who made the page, and they study volcanoes for a living."
+     },
+     {
+      "t": "My brain",
+      "ok": false,
+      "why": "It’s a good brain! But no one else can look in there."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My whole plan",
+   "items": [
+    "All five parts are filled in.",
+    "I have two pieces of proof for each body part.",
+    "I named at least two sources."
+   ],
+   "next": "Your plan is done. Next week, you’ll turn it into real paragraphs.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "9.4",
+    "title": "My final claim"
+   },
+   {
+    "lid": "10.2",
+    "title": "Proof for Body 1"
+   },
+   {
+    "lid": "10.3",
+    "title": "Proof for Body 2"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-10-4-ww-goal.mp3"
+ }
+}

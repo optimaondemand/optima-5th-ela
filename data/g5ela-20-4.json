@@ -45,7 +45,7 @@
    "match": "Vocabulary",
    "do": [
     "Read each word and its meaning.",
-    "Write one sentence for each word.",
+    "In your reading journal, write one sentence for each word.",
     "Make each sentence show the meaning."
    ],
    "why": "Using a word in your own sentence is the best proof you know it."
@@ -90,11 +90,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Write the full paragraph, 5 to 7 sentences.",
-    "Use a topic sentence, two pieces of evidence and a closing.",
-    "Add one sentence about the hardest part."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Finish your paragraph in the box, and tell which part was hard.",
+    "Tap the three check lines."
    ],
-   "why": "Today you finish your theme paragraph and turn it in."
+   "why": "Today, you finish your theme paragraph and turn it in."
   },
   {
    "match": "Virtue Watch",
@@ -254,5 +256,156 @@
   ],
   "line": "Finish the sentence: This shows justice the most because…",
   "placeholder": "This shows justice the most because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex says it in a new way",
+   "doc": "In “The Boy Who Cried Wolf,” the lesson is that people won’t believe you if you lie too often. At first, the boy yells “Wolf!” and the whole village comes. There’s no wolf, and he laughs at them. Because he tricks them, they stop trusting him. Later, a real wolf comes, and the boy yells again. This time, nobody moves. Although he’s finally telling the truth, they’ve already learned not to listen. In conclusion, lying is bad.",
+   "moves": [
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "We knew that when we started. What do you know now?",
+     "find": "In conclusion, lying is bad."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It’s kind of sad. He tells the truth, and it’s too late."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I felt that, too. Say that."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He had their trust, and he used it up on a joke.",
+     "find": "In conclusion, lying is bad.",
+     "text": "He had their trust, and he used it all up on a joke."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s your theme, and I’ve never heard it said that way."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It’s eight sentences now. I’m only supposed to have seven."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Could one of these become part of the other?",
+     "find": "Later, a real wolf comes, and the boy yells again. This time, nobody moves."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I can use when.",
+     "find": "Later, a real wolf comes, and the boy yells again. This time, nobody moves.",
+     "text": "Later, when a real wolf comes and the boy yells again, nobody moves."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s seven, and it moves faster. Now you can turn it in."
+    }
+   ],
+   "end": "Now it’s your turn. Finish it, and tell us which part was hard.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your last sentence do?",
+    "opts": [
+     {
+      "t": "Say the theme in a new way",
+      "reply": "Good. Pretend that you’re telling a friend who never read the book."
+     },
+     {
+      "t": "Tell why it still matters",
+      "reply": "Good. Who needs to hear it today?"
+     },
+     {
+      "t": "Repeat my first sentence",
+      "reply": "Cover up the first one. Now say what this book showed you. Write that down."
+     },
+     {
+      "t": "I don’t have one yet",
+      "reply": "Read your two pieces of evidence again. How do they make you feel? Start there."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-20-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-20-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-20-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-20-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-20-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-20-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-20-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-20-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-20-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-20-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-20-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-20-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-20-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-20-4-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-20-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you use?",
+    "opts": [
+     {
+      "t": "You never know who’ll save you one day, so be kind to mice.",
+      "ok": true,
+      "why": "It’s the same lesson, and it sounds brand new."
+     },
+     {
+      "t": "In conclusion, even someone small can help.",
+      "ok": false,
+      "why": "That’s the first sentence again. What else could you say?"
+     },
+     {
+      "t": "Lions sleep for most of the day.",
+      "ok": false,
+      "why": "I didn’t know that! But does it go back to the lesson?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished theme paragraph",
+   "items": [
+    "I have a theme and two pieces of evidence.",
+    "My last sentence says the theme in a new way.",
+    "I told which part was the hardest."
+   ],
+   "next": "Next week, you’ll go back to your own stories and help people see them.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "20.3",
+    "title": "My theme paragraph so far"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-20-4-ww-goal.mp3"
  }
 }

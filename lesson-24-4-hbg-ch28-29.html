@@ -2209,7 +2209,7 @@ body {
    "match": "Vocabulary",
    "do": [
     "Read each word and its meaning.",
-    "Write one sentence for each word.",
+    "In your reading journal, write one sentence for each word.",
     "Make each sentence show the meaning."
    ],
    "why": "Using a word in your own sentence is the best proof you know it."
@@ -2263,11 +2263,13 @@ body {
   {
    "match": "Workshop",
    "do": [
-    "Write the final paragraph in the box.",
-    "Check: claim, evidence from the novel, evidence from a source, reasoning.",
-    "Add what this ghost story taught you about history."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Finish your paragraph in the box, and tell what this ghost story taught you about history.",
+    "Tap the three check lines."
    ],
-   "why": "Today you finish your comparison and turn it in."
+   "why": "Today, you finish your comparison and turn it in."
   },
   {
    "match": "Virtue Watch",
@@ -2395,6 +2397,156 @@ body {
   ],
   "line": "Finish the sentence: This shows courage the most because…",
   "placeholder": "This shows courage the most because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex moves one sentence",
+   "doc": "Johnny Tremain and the Boston Gazette both show that the men were careful about everything except the tea. According to the novel, Johnny and the other boys brushed the deck until it was clean. Similarly, the Boston Gazette reported that the tea was destroyed “without the least damage done to the ships or any other property.” Together, these sources show that the men wanted a protest, not a robbery. The novel lets readers hold the broom, and the newspaper shows that the ships were really left unharmed. The Gazette counted 342 chests of tea.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I took out my notes at the bottom. But the end sounds funny."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read me the last two sentences. Which one feels like the end?",
+     "find": "The Gazette counted 342 chests of tea."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Not this one. The one before it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So where does the tea belong?"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "With the rest of the newspaper part. I’ll take it out of here.",
+     "find": " The Gazette counted 342 chests of tea."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I’ll put it up here.",
+     "find": "“without the least damage done to the ships or any other property.”",
+     "text": " It counted 342 chests of tea."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now it ends on your best sentence. You didn’t write anything new. You just moved it.",
+     "find": "The novel lets readers hold the broom"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "And then I have to say what a ghost taught me about history."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You do. I’m not going to help with that one. It’s yours."
+    }
+   ],
+   "end": "Now it’s your turn. End on your best sentence.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s your last sentence right now?",
+    "opts": [
+     {
+      "t": "What both sources show together",
+      "reply": "Good. That’s just where it should be."
+     },
+     {
+      "t": "One more fact",
+      "reply": "Move it up, next to the others from the same source."
+     },
+     {
+      "t": "My claim again",
+      "reply": "Say it in a new way. What do you know now that you didn’t know on Day 1?"
+     },
+     {
+      "t": "I don’t have one",
+      "reply": "Start with Together. Then finish it."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-24-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-24-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-24-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-24-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-24-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-24-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you end with?",
+    "opts": [
+     {
+      "t": "In conclusion, those are my two sources.",
+      "ok": false,
+      "why": "We’ve met them already. What do they show us?"
+     },
+     {
+      "t": "Together, they show a keeper who was afraid and lit the lamp anyway.",
+      "ok": true,
+      "why": "It needs both of them, and it says something new."
+     },
+     {
+      "t": "The lighthouse had 114 steps.",
+      "ok": false,
+      "why": "That’s a good fact for the middle. What’s the big idea?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished comparison",
+   "items": [
+    "It opens with my claim and closes with what both show.",
+    "Every fact has a source, and every name is spelled right.",
+    "I told what this ghost story taught me about history."
+   ],
+   "next": "You finished everything for this book! Next, you’ll go to sea, and you’ll plan an adventure of your own.",
+   "min": 100
+  },
+  "carry": [
+   {
+    "lid": "24.3",
+    "title": "My comparison: second draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-24-4-ww-goal.mp3"
  }
 }</script>
 </head>
@@ -2850,30 +3002,23 @@ body {
 </details>
 
       <p>You have worked with these words all week. Show what you know: write your own sentence for each one. Make the sentence prove you understand the word &mdash; not just that you can spell it.</p>
+      <div class="vocab-use-all">
+      <p style="font-size:18px;margin:0 0 14px;">📓 <strong>In your reading journal,</strong> write one sentence for each word.</p>
       <div class="vocab-use-item" style="margin-bottom:14px;">
-        <div style="font-size:18px;font-weight:700;color:#8B3A20;margin-bottom:4px;">lifeless <span style="font-size:13px;font-weight:400;color:#7A88A8;">&mdash; Without life; not moving or breathing.</span></div>
-        <div class="journal-label">&#x1F4D3; Your sentence <span class="saved-dot" id="dot-vocab-lifeless"></span></div>
-        <textarea class="journal-box" id="journal-vocab-lifeless" data-label="Vocabulary: lifeless" placeholder="Write a sentence using lifeless..." oninput="autoSave(this,'dot-vocab-lifeless');gatherAnswers();" style="min-height:50px;"></textarea>
+        <div style="font-size:18px;font-weight:700;color:#8B3A20;margin-bottom:4px;">lifeless <span style="font-size:17px;font-weight:400;color:#0E1C42;">&mdash; Without life; not moving or breathing.</span></div>
       </div>
       <div class="vocab-use-item" style="margin-bottom:14px;">
-        <div style="font-size:18px;font-weight:700;color:#8B3A20;margin-bottom:4px;">survived <span style="font-size:13px;font-weight:400;color:#7A88A8;">&mdash; Stayed alive through something dangerous.</span></div>
-        <div class="journal-label">&#x1F4D3; Your sentence <span class="saved-dot" id="dot-vocab-survived"></span></div>
-        <textarea class="journal-box" id="journal-vocab-survived" data-label="Vocabulary: survived" placeholder="Write a sentence using survived..." oninput="autoSave(this,'dot-vocab-survived');gatherAnswers();" style="min-height:50px;"></textarea>
+        <div style="font-size:18px;font-weight:700;color:#8B3A20;margin-bottom:4px;">survived <span style="font-size:17px;font-weight:400;color:#0E1C42;">&mdash; Stayed alive through something dangerous.</span></div>
       </div>
       <div class="vocab-use-item" style="margin-bottom:14px;">
-        <div style="font-size:18px;font-weight:700;color:#8B3A20;margin-bottom:4px;">honor <span style="font-size:13px;font-weight:400;color:#7A88A8;">&mdash; To show great respect for someone.</span></div>
-        <div class="journal-label">&#x1F4D3; Your sentence <span class="saved-dot" id="dot-vocab-honor"></span></div>
-        <textarea class="journal-box" id="journal-vocab-honor" data-label="Vocabulary: honor" placeholder="Write a sentence using honor..." oninput="autoSave(this,'dot-vocab-honor');gatherAnswers();" style="min-height:50px;"></textarea>
+        <div style="font-size:18px;font-weight:700;color:#8B3A20;margin-bottom:4px;">honor <span style="font-size:17px;font-weight:400;color:#0E1C42;">&mdash; To show great respect for someone.</span></div>
       </div>
       <div class="vocab-use-item" style="margin-bottom:14px;">
-        <div style="font-size:18px;font-weight:700;color:#8B3A20;margin-bottom:4px;">reunited <span style="font-size:13px;font-weight:400;color:#7A88A8;">&mdash; Brought back together after being apart.</span></div>
-        <div class="journal-label">&#x1F4D3; Your sentence <span class="saved-dot" id="dot-vocab-reunited"></span></div>
-        <textarea class="journal-box" id="journal-vocab-reunited" data-label="Vocabulary: reunited" placeholder="Write a sentence using reunited..." oninput="autoSave(this,'dot-vocab-reunited');gatherAnswers();" style="min-height:50px;"></textarea>
+        <div style="font-size:18px;font-weight:700;color:#8B3A20;margin-bottom:4px;">reunited <span style="font-size:17px;font-weight:400;color:#0E1C42;">&mdash; Brought back together after being apart.</span></div>
       </div>
       <div class="vocab-use-item" style="margin-bottom:14px;">
-        <div style="font-size:18px;font-weight:700;color:#8B3A20;margin-bottom:4px;">protector <span style="font-size:13px;font-weight:400;color:#7A88A8;">&mdash; Someone who keeps another person safe from harm.</span></div>
-        <div class="journal-label">&#x1F4D3; Your sentence <span class="saved-dot" id="dot-vocab-protector"></span></div>
-        <textarea class="journal-box" id="journal-vocab-protector" data-label="Vocabulary: protector" placeholder="Write a sentence using protector..." oninput="autoSave(this,'dot-vocab-protector');gatherAnswers();" style="min-height:50px;"></textarea>
+        <div style="font-size:18px;font-weight:700;color:#8B3A20;margin-bottom:4px;">protector <span style="font-size:17px;font-weight:400;color:#0E1C42;">&mdash; Someone who keeps another person safe from harm.</span></div>
+      </div>
       </div>
     </div>
   </div>
@@ -3056,14 +3201,12 @@ body {
     <div class="rwm-header">&#128214; Read Like a Writer &mdash; Read &bull; Notice &bull; Try</div>
     <div class="rwm-sentence">&ldquo;Naomi was reunited with her mother and father, and that very evening she insisted on helping with the cooking.&rdquo; <span style="font-size:13px;color:#5A6B8C;">(Chapter 29)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
-      <div class="rwm-step-text">What does this sentence make you see or feel?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" placeholder="This sentence makes me..." oninput="autoSave(this,'dot-rwm-reader');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">What does this sentence make you see or feel?</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
-      <div class="rwm-step-text">On your own this time. Find one line in Source B, Harkins&rsquo;s letter, that goes with this sentence. Think about what both say about staying with your people.</div>
-      <textarea class="journal-box" id="journal-rwm-writer" placeholder="This connects to..." oninput="autoSave(this,'dot-rwm-writer');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">On your own this time. Find one line in Source B, Harkins&rsquo;s letter, that goes with this sentence. Think about what both say about staying with your people.</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Write three sentences: a claim, the evidence from each text, and your reasoning. Start each piece of evidence with a source transition, such as <em>In Tingle&rsquo;s novel</em> or <em>In his letter of 1831, Harkins writes</em>.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" placeholder="My sentence..." oninput="autoSave(this,'dot-rwm-mimic');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div></div>
   </div>
   <div class="tab-next-wrap">
     <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to &#128236; Assignment &rarr;</button>
@@ -3072,7 +3215,7 @@ body {
 
 <!-- Optima Spatial 3D room: g5-ela-q3-w24-curate-the-case (Lesson 24.4 &#183; Curate the Case) -->
 <div class="optima-3d-intro" style="max-width:1200px;margin:28px auto 10px;font-size:17px;line-height:1.5">
-<p style="margin:0 0 8px">&#127968; <strong>3D room: Curate the Case.</strong> Be the curator in the Choctaw Nation Capitol museum: put a story object and a real record side by side, make the case your own, and write the museum label. Mason, the expedition leader, tells you what to do out loud, so turn your sound on.</p>
+<p style="margin:0 0 8px">&#127968; <strong>3D room: Curate the Case.</strong> Be the curator in the Choctaw Nation Capitol museum: put a story object and a real record side by side, make the case your own, and write the museum label. Mr. Johnson, the expedition leader, tells you what to do out loud, so turn your sound on.</p>
 <p style="margin:0"><strong>When you finish, take a screenshot: click the &#9776; Menu button at the top right of the room, then click Save a screenshot. Turn in your picture.</strong></p>
 </div>
 <div class="optima-3d" style="max-width:1200px;margin:0 auto 28px;border-radius:14px;overflow:hidden;background:#0e1b41;font-family:system-ui,sans-serif">
@@ -3083,6 +3226,14 @@ body {
 <a href="https://optimaondemand.github.io/optima-spatial/app/?world=g5-ela-q3-w24-curate-the-case&amp;lesson=24.4#k=pilot-1bffa4e8d433" target="_blank" rel="noopener" style="color:#52c8ea;font-size:14px">or open it in a new tab</a>
 </div>
 </div>
+<script>/* The 3D room shows only when its files are published; an unpublished room gave students an error. */
+(function () {
+  var parts = document.querySelectorAll('.optima-3d-intro, .optima-3d');
+  function show(v) { for (var i = 0; i < parts.length; i++) parts[i].style.display = v; }
+  show('none');
+  fetch('https://optima-curriculum-development.github.io/optima-spatial/worlds/g5-ela-q3-w24-curate-the-case/assets.json').then(function (r) { if (r.ok) show(''); }).catch(function () {});
+})();
+</script>
 
 </div><!-- /tab-reading -->
 
@@ -3109,21 +3260,31 @@ body {
     </div>
   </div>
 
-  <div class="activity bl-gold" data-std="ELA.5.C.1.3" data-std-id="24.4-13" id="writers-workshop">
-    <div class="activity-head" style="background:linear-gradient(135deg,#FFFCF0,#FBF5E6);border-bottom-color:#E5D5B0;">
-      <div class="activity-num" style="background:#8B3A20;">&#9997;&#65039;</div>
-      <div><div class="activity-title">Writer&rsquo;s Workshop: Week 24 &middot; SUBMIT</div>
-      <div class="activity-sub">Source Comparison with Claim, Evidence &amp; Reasoning</div></div>
-    </div>
+  <div class="activity bl-sage" data-std="ELA.5.C.1.3" data-std-id="24.4-13" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">The novel beside a real source</div></div></div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px;">
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Plan</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Draft with Support</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Revise</span>
-        <span style="background:#8B3A20;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">&#9733; Submit</span>
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>finish your paragraph, and tell what this book taught you</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">I told a joke at dinner, and everybody laughed. Then I kept talking. I said, It’s funny because the duck is wearing a hat. They stopped laughing. I’d already ended it, and then I ended it again. Find the sentence that finishes your paragraph, and don’t let anything come after it.</p></div>
+        <p class="g5w-arc-k">A source comparison</p><ol class="g5w-arc"><li class="done">Claim and sources</li><li class="done">Write it</li><li class="done">Four checks</li><li class="now">Finish it</li></ol>
       </div>
-      <div class="textbox-prompt">Today is the <strong>Submit</strong> stage. Write the final, polished version of your source comparison paragraph. It should open with your claim, present two pieces of evidence (one from the novel, one from a source), explain how they connect, and close with what both sources together reveal. Then write: what did reading a ghost story teach you about history?</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writer's Workshop: Source Comparison — Submit (Final)" placeholder="Final source comparison paragraph: ... What reading this ghost story taught me about history: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g5w-h">Alex moves one sentence</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which last sentence is best?</h3>
+      <p class="g5w-ww-say">The paragraph is about a story and a real logbook.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: finish your paragraph</h3>
+      <p class="g5w-ww-say">Your paragraph is already in the box. Take out your notes at the bottom.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Make sure that it opens with your claim, gives one piece of evidence from the novel and one from a real source, explains how they connect, and closes with what they show together. Then skip a line, and answer this: What did a story told by a ghost teach you about real history?</p>
+        <div class="textbox-prompt" style="color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">Check these names: <strong>Tim Tingle</strong> · <strong>George W. Harkins</strong> · <strong>Choctaw</strong> · <strong>the Treaty of Dancing Rabbit Creek</strong>.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My finished comparison" rows="8" placeholder="If your paragraph didn’t show up, paste it here. Finish it. Then tell what this book taught you." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3148,8 +3309,7 @@ body {
       <div class="turn-in-checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 chapter questions with evidence from the book.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Word Study Grammar response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Read Like a Writer answers on the Reading tab.</div></div>
-        <div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied or downloaded my work and submitted it to Canvas.</div></div>
       </div>
     </div>
@@ -3196,10 +3356,8 @@ function expandIntro() {
 function gatherAnswers() {
   var output = '';
   var sections = [
-    { title: '🔤 USE THE WORD', ids: ['journal-vocab-lifeless','journal-vocab-survived','journal-vocab-honor','journal-vocab-reunited','journal-vocab-protector'] },
     { title: '📖 CH. 28-29 — CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: 'GRAMMAR SWYK', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -3224,7 +3382,6 @@ function gatherAnswers() {
   output += '🎮 PRACTICE ACTIVITIES\n';
   output += '────────────────────────────────\n';
   output += (window._fillinDone ? '✅' : '⬜') + ' Morphology Word Parts\n';
-  output += (document.getElementById('journal-vocab-honor') && document.getElementById('journal-vocab-honor').value.trim() ? '✅' : '⬜') + ' Use the Word\n';
   var spotDone = 0;
   for (var i = 1; i <= 4; i++) {
     var s = document.getElementById('spot' + i);
@@ -3565,11 +3722,11 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
-    result.textContent = '🤔 Not quite &mdash; try again!';
+    result.textContent = '🤔 Not quite — try again!';
     result.className = 'spotter-result show miss';
     setTimeout(function() {
       word.classList.remove('wrong-reveal');
@@ -3680,7 +3837,6 @@ function downloadJournal() {
   var sections = [
     { title: '📖 CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: '🔤 WORD STUDY CONNECTION (GRAMMAR)', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -3720,7 +3876,6 @@ function downloadJournal() {
   // Mini-game results
   html += '<div class="games"><div class="games-title">🎮 Mini-Game Results</div>';
   html += '<div class="game-line">' + (window._fillinDone ? '✅' : '⬜') + ' Morphology Word Parts</div>';
-  html += '<div class="game-line">' + (document.getElementById('journal-vocab-honor') && document.getElementById('journal-vocab-honor').value.trim() ? '✅' : '⬜') + ' Use the Word</div>';
   var spotDone = 0;
   for (var i = 1; i <= 4; i++) {
     var s = document.getElementById('spot' + i);
@@ -4538,6 +4693,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-24-4-hbg-ch28-29.html", "lesson": "24.4", "week": 24, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.R.2.4", "ELA.5.R.3.3", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.3.3", "ELA.5.C.3.1", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.R.2.4", "ELA.K12.EE.1.1", "ELA.5.C.1.3"], "TX": ["110.7(b)(13)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(9)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(9)(E)", "110.7(b)(7)(C)", "110.7(b)(12)(C)"], "AR": ["5.RC.18.RI", "5.W.8.P", "5.RC.13.RL", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.14.RI", "5.RC.2.RF", "5.W.1.S"], "MO": ["5.R.3.B.b", "5.L.1.A", "5.L.1.B", "5.R.2.B.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.R.1.A.a", "5.W.2.A"], "AL": ["26c", "39", "40", "R5", "12e", "1", "R2", "26d", "23b", "36"], "TN": ["5.RI.CS.6", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.CS.5", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RI.IKI.8", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.1"], "PR": "pending"}, "blocks": [{"id": "24.4-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.4-02", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "24.4-03", "title": "🪶 Poetry Corner", "FL": ["ELA.5.R.1.4"], "TX": ["110.7(b)(9)(B)", "110.7(b)(10)(D)"], "AR": ["5.RC.13.RL"], "MO": ["5.R.2.B.a"], "AL": ["R5"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "24.4-04", "title": "🌱 Morphology: The Vocabulary of History", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "24.4-05", "title": "🔤 Vocabulary", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "24.4-06", "title": "✏️ Grammar: Formal Style & Source-Based Transitions", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "24.4-07", "title": "🔠 Spelling: Domain Vocabulary & Long-Word Decoding", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "24.4-08", "title": "✅ Virtue Watch: COURAGE", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.4-09", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.4-10", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.4-11", "title": "📜 Reading · The Two Sources Again", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.4-12", "title": "📖 Chapter Thinking: Ch. 28-29", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)", "110.7(b)(7)(C)"], "AR": ["5.RC.18.RI", "5.RC.14.RI", "5.RC.2.RF"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.R.1.A.a"], "AL": ["26c", "26d", "23b"], "TN": ["5.RI.CS.6", "5.RI.IKI.8", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "24.4-13", "title": "Writer’s Workshop: Week 24 · SUBMIT", "FL": ["ELA.5.C.1.3"], "TX": ["110.7(b)(12)(C)"], "AR": ["5.W.1.S"], "MO": ["5.W.2.A"], "AL": ["36"], "TN": ["5.W.TTP.1"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-24-4-hbg-ch28-29.html", "lesson": "24.4", "week": 24, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.3", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.R.2.4", "ELA.5.R.3.3", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.3.3", "ELA.5.C.3.1", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.R.2.4", "ELA.K12.EE.1.1", "ELA.5.C.1.3"], "TX": ["110.7(b)(13)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(9)(B)", "110.7(b)(10)(D)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(9)(E)", "110.7(b)(7)(C)", "110.7(b)(12)(C)"], "AR": ["5.RC.18.RI", "5.W.8.P", "5.RC.13.RL", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.14.RI", "5.RC.2.RF", "5.W.1.S"], "MO": ["5.R.3.B.b", "5.L.1.A", "5.L.1.B", "5.R.2.B.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.R.1.A.a", "5.W.2.A"], "AL": ["26c", "39", "40", "R5", "12e", "1", "R2", "26d", "23b", "36"], "TN": ["5.RI.CS.6", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.CS.5", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RI.IKI.8", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.1"], "PR": "pending"}, "blocks": [{"id": "24.4-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.4-02", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "24.4-03", "title": "🪶 Poetry Corner", "FL": ["ELA.5.R.1.4"], "TX": ["110.7(b)(9)(B)", "110.7(b)(10)(D)"], "AR": ["5.RC.13.RL"], "MO": ["5.R.2.B.a"], "AL": ["R5"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "24.4-04", "title": "🌱 Morphology: The Vocabulary of History", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "24.4-05", "title": "🔤 Vocabulary", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "24.4-06", "title": "✏️ Grammar: Formal Style & Source-Based Transitions", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "24.4-07", "title": "🔠 Spelling: Domain Vocabulary & Long-Word Decoding", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "24.4-08", "title": "✅ Virtue Watch: COURAGE", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.4-09", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.4-10", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.4-11", "title": "📜 Reading · The Two Sources Again", "FL": ["ELA.5.R.3.3"], "TX": ["110.7(b)(13)(D)"], "AR": ["5.RC.18.RI"], "MO": ["5.R.3.B.b"], "AL": ["26c"], "TN": ["5.RI.CS.6"], "PR": "pending"}, {"id": "24.4-12", "title": "📖 Chapter Thinking: Ch. 28-29", "FL": ["ELA.5.R.3.3", "ELA.5.R.2.4", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(13)(D)", "110.7(b)(9)(E)", "110.7(b)(7)(C)"], "AR": ["5.RC.18.RI", "5.RC.14.RI", "5.RC.2.RF"], "MO": ["5.R.3.B.b", "5.R.3.B.d", "5.R.3.B.f", "5.R.1.A.a"], "AL": ["26c", "26d", "23b"], "TN": ["5.RI.CS.6", "5.RI.IKI.8", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "24.4-13", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.3"], "TX": ["110.7(b)(12)(C)"], "AR": ["5.W.1.S"], "MO": ["5.W.2.A"], "AL": ["36"], "TN": ["5.W.TTP.1"], "PR": "pending"}]}</script>
 </body>
 </html>

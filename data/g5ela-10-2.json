@@ -1,0 +1,409 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Do you know what I do when I’m stuck? I think about this chapter. There’s an old sailor in it named Sam, and he says something that I’ve remembered for years. Read the poem first. It talks about sailors and footprints, and it’s one of Sam’s kind."
+  },
+  "words": {
+   "text": "Listen for the jump. Last week, my sister baked a pie, and she drops it on the dog. Whoa. Are we in last week, or is a pie falling right now? She baked it, and she dropped it. The dog licked it up. Now we’re all in the same kitchen on the same day."
+  },
+  "reading": {
+   "text": "Read Chapter 6. Sam explains how sailors measure their speed, and it takes a page or two. You can go slowly there, or draw it. The part I want you to catch is what he says about oars. Then find the most diligent moment."
+  },
+  "assignment": {
+   "text": "The third question is my favorite this week. After that, you’re going to hunt for proof. Get more than you need, and then be picky. Alex likes one of his so much that he almost keeps it, even though it doesn’t prove anything."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Two people can look at the same problem and see two different things."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Make sure that both verbs are in the past."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "Longfellow is talking about people who left us something to follow."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the roots.",
+    "Look at the first part.",
+    "Tap the meaning."
+   ],
+   "why": "If you know one part, you can guess the rest."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Three of these words are about Ben Meeker."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the sentences.",
+    "Tap the fix.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "A verb that jumps can confuse your reader."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the rules.",
+    "Think of the base word.",
+    "Sort the eight words."
+   ],
+   "why": "It’s the same as adding -ed or -ing."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 6.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 6 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "This chapter could be good proof for your essay."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fill in the five lines in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "You’ll write faster if you’ve already picked your proof."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "evidence",
+   "meaning": "facts and details that prove your point"
+  },
+  {
+   "word": "source",
+   "meaning": "the place where you found a fact"
+  }
+ ],
+ "virtue": {
+  "name": "diligence",
+  "kind": "log",
+  "title": "The most diligent moment",
+  "intro": "Here are three moments from Chapter 6. Tap the one that shows the most diligence.",
+  "options": [
+   {
+    "t": "After supper, Nat studies bookkeeping. He also makes up problems for his little brothers."
+   },
+   {
+    "t": "Nat asks if he can use the whole notebook. He writes down what Sam tells him."
+   },
+   {
+    "t": "Weeks later, Ben comes back. Nat is at his desk, and he’s still writing things in his notebook."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It shows diligence because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "oars",
+  "icon": "🚣",
+  "unit": [
+   "pull",
+   "pulls"
+  ],
+  "allDone": "That’s all of today’s pulls.",
+  "aria": "A sailing ship on flat, still water. A rowboat in front of it is tied to it with a rope. Each right answer pulls the ship closer to the harbor.",
+  "title": "Sail by Ash Breeze",
+  "sub": "This week’s word game · 6 pulls today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "The ship has moved a little if you played last time. Here are six more pulls. Watch out for a word that needs a double letter.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at how it ends.",
+    "Tap the right spelling.",
+    "Tap Next pull."
+   ],
+   "why": "You’re using the -er and -or rules with new words."
+  },
+  "ask": "Who does it? Which spelling is right?",
+  "doneLine": "She’s halfway to the harbor when both days are done.",
+  "items": [
+   {
+    "show": "educate → ?",
+    "full": "educator",
+    "opts": [
+     "educator",
+     "educater"
+    ],
+    "a": 0,
+    "yes": "Educate ends in -ate, so it takes -or.",
+    "no": {
+     "1": "Look at the last three letters of educate."
+    }
+   },
+   {
+    "show": "print → ?",
+    "full": "printer",
+    "opts": [
+     "printor",
+     "printer"
+    ],
+    "a": 1,
+    "yes": "Print takes -er, like most words do.",
+    "no": {
+     "0": "Print ends in nt. Is that one of the special endings?"
+    }
+   },
+   {
+    "show": "bake → ?",
+    "full": "baker",
+    "opts": [
+     "bakor",
+     "baker"
+    ],
+    "a": 1,
+    "yes": "Bake takes -er. The e is already there.",
+    "no": {
+     "0": "Look at the end of bake. Is it one of the special endings?"
+    }
+   },
+   {
+    "show": "inspect → ?",
+    "full": "inspector",
+    "opts": [
+     "inspector",
+     "inspecter"
+    ],
+    "a": 0,
+    "yes": "Inspect ends in -ct, so it takes -or.",
+    "no": {
+     "1": "Look at the last two letters of inspect."
+    }
+   },
+   {
+    "show": "swim → ?",
+    "full": "swimmer",
+    "opts": [
+     "swimer",
+     "swimmer"
+    ],
+    "a": 1,
+    "yes": "Swim has one short vowel and one consonant at the end, so the m doubles.",
+    "no": {
+     "0": "Think of swimming. How many m’s does it have?"
+    }
+   },
+   {
+    "show": "conduct → ?",
+    "full": "conductor",
+    "opts": [
+     "conductor",
+     "conducter"
+    ],
+    "a": 0,
+    "yes": "Conduct ends in -ct, so it takes -or.",
+    "no": {
+     "1": "Look at the last two letters of conduct."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/lane-becalmed.jpg",
+  "title": "Becalmed off Halfway Rock",
+  "alt": "A painting of several sailing ships on water as flat as glass, under a pale gold sky. Their sails hang loose. Men sit in small rowboats near the ships.",
+  "look": "This is what becalmed looks like. Fitz Henry Lane painted it in 1860. There isn’t any wind, so the sails just hang there. Halfway Rock is a real place, only a few miles from Salem. Look closely at the small rowboats. What are they doing, and what would Sam Smith call it?",
+  "lookBtn": "Tap to learn about these ships",
+  "creator": "Fitz Henry Lane",
+  "date": "1860",
+  "license": "Public domain (National Gallery of Art, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Fitz_Henry_Lane,_Becalmed_off_Halfway_Rock,_1860,_NGA_76213.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex picks his proof",
+   "doc": "Body 1: He learned from people who knew more than he did.\nA. He was curious.\nB. He asked Captain Folger why the mail ships were so slow.\nC. He asked Folger to draw the current on a map, and he had it printed.\nMy best two:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’ve got three. Can I use them all?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You could. But two strong ones are better than three weak ones. Which one is the weakest?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I like A. He was really curious."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I believe you. But could I look it up? Did he do something here?",
+     "find": "He was curious."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "No. It’s just my opinion. I’ll take it out.",
+     "find": "A. He was curious.\n"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Look at this one. It has a name and a reason. When did it happen?",
+     "find": "He asked Captain Folger why the mail ships were so slow."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "In 1768. I’ll put it in.",
+     "find": "He asked Captain Folger",
+     "text": "In 1768, he asked Captain Folger"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "So B and C are my best two.",
+     "find": "My best two:",
+     "text": " B, because he asked someone who knew. C, because he used what he learned to help other people."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You even told me why. You’ll be glad when you write the paragraph.",
+     "find": "because he asked someone who knew."
+    }
+   ],
+   "end": "Now it’s your turn. Your map is above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you know which proof is the best?",
+    "opts": [
+     {
+      "t": "I could look it up",
+      "reply": "Yes. If it happened, you can give the chapter."
+     },
+     {
+      "t": "It fits my point",
+      "reply": "Yes. Read your point, and then read the proof. Do they go together?"
+     },
+     {
+      "t": "It’s surprising",
+      "reply": "That helps! A reader remembers a surprise. Make sure that it fits, too."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Cover one up. Would your paragraph still work? If it would, you don’t need that one."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-10-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-10-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-10-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-10-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-10-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-10-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-10-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-10-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-10-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-10-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-10-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-10-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-10-2-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-10-2-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-10-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The point is: My town is good at recycling. Which proof is the strongest?",
+    "opts": [
+     {
+      "t": "I think my town is great.",
+      "ok": false,
+      "why": "That’s an opinion. How could someone check it?"
+     },
+     {
+      "t": "My town has two pools.",
+      "ok": false,
+      "why": "It’s a fact. Does it have anything to do with recycling?"
+     },
+     {
+      "t": "Last year, we recycled 200 tons of paper.",
+      "ok": true,
+      "why": "It’s a fact that you could check, and it fits the point."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Proof for Body 1",
+   "items": [
+    "All three are things that happened.",
+    "I wrote a chapter or a source for each one.",
+    "I told why I picked my best two."
+   ],
+   "next": "Next time, you’ll do the same thing for Body 2.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "10.1",
+    "title": "My essay map"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-10-2-ww-goal.mp3"
+ }
+}

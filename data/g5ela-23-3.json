@@ -81,12 +81,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Read your draft from Day 2.",
-    "Check it against the list, one pass at a time.",
-    "Star your three best sentences and rewrite one."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check your piece four times, and star your three best sentences in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Revising means making the piece clearer, not starting over.",
-   "use": "Next lesson you will write the final version."
+   "why": "It’s easier to find mistakes when you only look for one kind."
   },
   {
    "match": "Virtue Watch",
@@ -223,8 +224,164 @@
   "intro": "Think about one moment from Chapter 26.",
   "moment": "Leader demands Ruth's little girl. Ruth does not argue. She carries Nita's body, wrapped in a blanket, lays it by the fire, and says, “Here is my daughter.”",
   "ask": "How much justice did Ruth show? Slide to show.",
+  "scale": ["None", "A little", "Some", "A lot", "A great deal"],
   "line": "Tell why in one sentence.",
   "placeholder": "She showed this much because…",
-  "take": "Mason's take: a lot. She told the truth calmly, and the soldiers had to see what had happened."
+  "take": "Mr. Johnson's take: a lot. She told the truth calmly, and the soldiers had to see what had happened."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex only does socks",
+   "doc": "It pointed at the road, and I heard a truck. The truck stopped right beside me. The window came down. Biscuit was in the front seat with a towel on his head.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "First I looked at my verbs. Stopped is kind of plain."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What kind of truck was it? How would it stop in all that water?",
+     "find": "The truck stopped right beside me."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It would splash!",
+     "find": "The truck stopped right beside me.",
+     "text": "It splashed to a stop right beside me."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s a much better verb. Now go back to the top, and look at your sentences."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "These two are short, and they go together. I can use when.",
+     "find": "The window came down. Biscuit was in the front seat with a towel on his head.",
+     "text": "When the window came down, there was Biscuit in the front seat, with a towel on his head."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You combined them, and you got a transition, too. Now pronouns. What’s this one?",
+     "find": "It pointed at the road"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The paw print. I’ll say so.",
+     "find": "It pointed at the road",
+     "text": "The print pointed at the road"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Which sentence is your favorite?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The one with the towel. I’m giving it a star.",
+     "find": "When the window came down",
+     "text": "* When the window came down"
+    }
+   ],
+   "end": "Now it’s your turn. Do one thing at a time, from the top.",
+   "ask": {
+    "who": "writer",
+    "q": "Which check will you do first?",
+    "opts": [
+     {
+      "t": "Strong verbs",
+      "reply": "Good. Look for was, went, got and said. Change the ones that matter most."
+     },
+     {
+      "t": "Sentences that sound alike",
+      "reply": "Good. Find two short ones that belong together, and join them."
+     },
+     {
+      "t": "Clear pronouns",
+      "reply": "Good. Stop at every he, she, it and they, and ask who."
+     },
+     {
+      "t": "Transitions",
+      "reply": "Good. Look at the first word of each sentence. Could one of them tell us when or why?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-23-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-23-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-23-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-23-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-23-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-23-3-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-23-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one works best?",
+    "opts": [
+     {
+      "t": "The lights went out my brother screamed.",
+      "ok": false,
+      "why": "They’re stuck together. What word could go between them?"
+     },
+     {
+      "t": "The lights, my brother, out, screamed.",
+      "ok": false,
+      "why": "The pieces got mixed up. What happened first?"
+     },
+     {
+      "t": "When the lights went out, my brother screamed.",
+      "ok": true,
+      "why": "When tells us how the two things go together, and there’s a comma where they meet."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My best piece: second draft",
+   "items": [
+    "I read it four times, for one thing each time.",
+    "I put a star by my three best sentences.",
+    "I rewrote one sentence."
+   ],
+   "next": "Next time, you’ll publish it.",
+   "min": 90
+  },
+  "carry": [
+   {
+    "lid": "23.2",
+    "title": "My best piece: first draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-23-3-ww-goal.mp3"
  }
 }

@@ -1,0 +1,417 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "This new book is about somebody who really lived. I didn’t know that the first time I read it, and it changed how I felt about him. Nat is only six when we meet him. Fix one sentence, pick a lens, and then come and see what he’s hiding."
+  },
+  "words": {
+   "text": "Rosa is coming over. Who’s Rosa? I forgot to tell you. Rosa, my cousin from Ohio, is coming over. I didn’t need a whole new sentence. I put a second name for her right after the first one, with a comma on each side, like a little pocket."
+  },
+  "reading": {
+   "text": "Read Chapter 1. It’s short, and it all happens in one night and one day. Nat has a coin and a secret. This week’s virtue is responsibility. He’s the smallest one in the family, and he still thinks it’s his job to fix everything."
+  },
+  "assignment": {
+   "text": "You’re going to start a research essay today. It’s the biggest thing you’ll write this year, and we’ll take six weeks. Today you only need one idea. Alex picked Benjamin Franklin. His first try was a little boring, and he knows it."
+  }
+ },
+ "hook": {
+  "q": "Your family is having a hard time. You’re only six. What do you do?",
+  "options": [
+   {
+    "t": "Ask what I can do to help",
+    "reply": "Nat asks that, too. He says, “What else can I do?”"
+   },
+   {
+    "t": "Try to cheer everyone up",
+    "reply": "That’s a real job, and it isn’t easy."
+   },
+   {
+    "t": "Make a secret plan",
+    "reply": "You and Nat think the same way."
+   }
+  ],
+  "reveal": {
+   "line": "His family needed good luck.",
+   "cite": "Chapter 1",
+   "then": "Nat is the only one who has a plan to get some. Find out what it is."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "It’s a true story, and somebody still had to decide how to tell it."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Watch the two commas."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the two rows of words.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "This book is full of ships and cargo."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words help you picture an old house and a cold day."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Look at the dark words.",
+    "Tap Now check your thinking.",
+    "Tap the appositive."
+   ],
+   "why": "You can use this to tell who somebody is in your essay."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Say the words out loud.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "Once you hear the loud beat, you know where the hard ones are."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 1.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 1 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re getting to know the person you’ll write about."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your claim in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Your claim tells you what to look for while you read."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "extraordinary",
+   "meaning": "far beyond ordinary; not like most people"
+  },
+  {
+   "word": "claim",
+   "meaning": "an answer or opinion that you can prove"
+  }
+ ],
+ "virtue": {
+  "name": "responsibility",
+  "kind": "sort",
+  "title": "Responsible or not?",
+  "intro": "Being responsible means that you take care of the things that are yours to take care of, even when it’s hard. Read each moment from Chapter 1. Then tap your answer.",
+  "items": [
+   {
+    "t": "Nat carries a shovel full of hot coals home. His arms ache, but he keeps it level all the way.",
+    "ok": true,
+    "why": "Granny gave him a job that could be dangerous, and he did it carefully."
+   },
+   {
+    "t": "Nat isn’t hungry, so he feeds his breakfast to his little brothers. He doesn’t tell Granny.",
+    "ok": false,
+    "why": "He didn’t waste it, and that’s something. But he hid it from Granny. This one is close, so you may see it the other way."
+   },
+   {
+    "t": "The fire is burning. Nat’s arms still hurt, but he asks what else he can do.",
+    "ok": true,
+    "why": "Nobody had to call him back. He looked for the next job."
+   },
+   {
+    "t": "Nat falls asleep before he can work his spell.",
+    "ok": false,
+    "why": "He’s six, and he was tired. It isn’t a bad thing. It just isn’t an example of being responsible."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "stars",
+  "icon": "⭐",
+  "unit": [
+   "star",
+   "stars"
+  ],
+  "allDone": "That’s all of today’s stars.",
+  "aria": "A dark sky over a wharf. Each right answer lights one star. When all 24 are lit, you can see the Big Dipper and the North Star.",
+  "title": "Light the Sky",
+  "sub": "This week’s word game · 6 stars today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "This is the sky over Salem. In Chapter 4, Nat and his mother will stand on the wharf and look up at it. Every loud beat you find lights one star. When all 24 are shining, look for the Big Dipper.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Listen for the loudest beat.",
+    "Tap the one that sounds right.",
+    "Tap Next star."
+   ],
+   "why": "You’re training your ear with new words from the sea and the sky."
+  },
+  "ask": "Which one has the loud beat in the right place?",
+  "doneLine": "Come back next lesson and light some more.",
+  "items": [
+   {
+    "show": "harbor",
+    "full": "HARbor",
+    "opts": [
+     "HAR-bor",
+     "har-BOR"
+    ],
+    "a": 0,
+    "yes": "You say HAR the loudest.",
+    "no": {
+     "1": "Say it both ways. Which one sounds like a real word?"
+    }
+   },
+   {
+    "show": "canoe",
+    "full": "caNOE",
+    "opts": [
+     "CA-noe",
+     "ca-NOE"
+    ],
+    "a": 1,
+    "yes": "The second beat is the loud one: ca-NOE.",
+    "no": {
+     "0": "Say, I paddled a canoe. Where does your voice go up?"
+    }
+   },
+   {
+    "show": "lagoon",
+    "full": "laGOON",
+    "opts": [
+     "la-GOON",
+     "LA-goon"
+    ],
+    "a": 0,
+    "yes": "A lagoon is a quiet pool by the sea. The second beat is loud.",
+    "no": {
+     "1": "It rhymes with balloon. Which beat is loud in balloon?"
+    }
+   },
+   {
+    "show": "anchor",
+    "full": "ANchor",
+    "opts": [
+     "an-CHOR",
+     "AN-chor"
+    ],
+    "a": 1,
+    "yes": "You say AN the loudest.",
+    "no": {
+     "0": "Say it both ways. Which one sounds like a real word?"
+    }
+   },
+   {
+    "show": "admiral",
+    "full": "ADmiral",
+    "opts": [
+     "AD-mi-ral",
+     "ad-MI-ral",
+     "ad-mi-RAL"
+    ],
+    "a": 0,
+    "yes": "An admiral is in charge of a lot of ships. The first beat is loud.",
+    "no": {
+     "1": "Say, The admiral is here. Clap when your voice gets loud.",
+     "2": "Say, The admiral is here. Clap when your voice gets loud."
+    }
+   },
+   {
+    "show": "peninsula",
+    "full": "peNINsula",
+    "opts": [
+     "PE-nin-su-la",
+     "pe-nin-SU-la",
+     "pe-NIN-su-la"
+    ],
+    "a": 2,
+    "yes": "A peninsula is land with water on three sides. Florida is one.",
+    "no": {
+     "0": "Try each one slowly. It isn’t the first beat.",
+     "1": "Try each one slowly. It isn’t the first beat."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/osgood-nathaniel-bowditch.jpg",
+  "title": "Nathaniel Bowditch",
+  "alt": "A painting of an older man with thin white hair and a kind, serious face. He sits in a red chair with his hand on some papers. A white statue of a man’s head looks down at him.",
+  "look": "Here’s the real Nat, all grown up. Charles Osgood painted him in 1835, when he was about 62. A group of sea captains in Salem paid for this painting. Why do you think they wanted a picture of a man who was good at math? Keep that question in your head while you read.",
+  "lookBtn": "Tap to learn about this man",
+  "creator": "Charles Osgood",
+  "date": "1835",
+  "license": "Public domain (Peabody Essex Museum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Nathaniel_Bowditch_(1773-1838),_American_mathematician_and_actuary.jpeg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes a claim",
+   "doc": "Benjamin Franklin was a scientist.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m writing about Benjamin Franklin. My question is, What made him a great scientist?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Is this your answer? It’s true, but nobody would argue with it.",
+     "find": "was a scientist."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Okay. How about, because he was smart?",
+     "find": "was a scientist.",
+     "text": "was a great scientist because he was smart."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "A lot of people are smart. What did he do that other people didn’t?",
+     "find": "he was smart."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "He asked questions all the time. And he listened to people that nobody else would listen to."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll say that.",
+     "find": "he was smart.",
+     "text": "he asked questions and listened to people that others ignored."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I want to know who those people were. A good claim makes me ask.",
+     "find": "people that others ignored."
+    }
+   ],
+   "end": "Now it’s your turn. Your question is about Nathaniel Bowditch.",
+   "ask": {
+    "who": "writer",
+    "q": "What have you noticed about Nat so far?",
+    "opts": [
+     {
+      "t": "He doesn’t give up",
+      "reply": "I saw that, too. What does he say to Lizza when it rains?"
+     },
+     {
+      "t": "He loves numbers",
+      "reply": "He does! He counts to keep himself awake. What does that tell you?"
+     },
+     {
+      "t": "He takes care of people",
+      "reply": "Good eye. Who’s the good-luck spell for?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "You’ve only known him for one chapter. Pick the thing that surprised you, and start there."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-9-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-9-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-9-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-9-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-9-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-9-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-9-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-9-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-9-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-9-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-9-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-9-1-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-9-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The question is, Why are sea otters important? Which one is a claim?",
+    "opts": [
+     {
+      "t": "Sea otters live in the ocean.",
+      "ok": false,
+      "why": "That’s true, but does it tell you why they’re important?"
+     },
+     {
+      "t": "Sea otters protect the kelp forest, because they eat the animals that destroy it.",
+      "ok": true,
+      "why": "It answers the question, and you’d have to look up the proof."
+     },
+     {
+      "t": "Sea otters are so cute!",
+      "ok": false,
+      "why": "They are! But how would you look that up?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My first claim",
+   "items": [
+    "My claim answers the question.",
+    "I said more than “he was smart.”",
+    "I told what I saw in Chapter 1."
+   ],
+   "next": "Next time, you’ll let someone argue with your claim.",
+   "min": 25
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-9-1-ww-goal.mp3"
+ }
+}

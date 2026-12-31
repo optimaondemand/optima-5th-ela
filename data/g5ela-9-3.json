@@ -1,0 +1,414 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "I had a teacher once who didn’t think much of me, either. So I was on Nat’s side from the first page of this one. He knows the right answer, and he still gets in trouble for it. Fix a sentence, pick a lens, and then go stand up for him."
+  },
+  "words": {
+   "text": "Mr. Cole is our coach. Mr. Cole is a twin. I hear his name two times, and I’m a little bored. Let’s squeeze it. Mr. Cole, our coach, is a twin. The second name slid in behind the first one. It’s the same news in half the time, and nobody got bored."
+  },
+  "reading": {
+   "text": "Read Chapter 3. Please start with the yellow note. The first half is about school, and the second half is about waiting. When Nat and Lizza go out on the wharf, read slowly. Then come back and think about how responsible Hab is."
+  },
+  "assignment": {
+   "text": "For the last question, reread the final page. It’s only a few lines long, and it says a lot. Then you’ll plan where to look for proof. A detective doesn’t look everywhere. She knows what she needs, so she knows which door to open first."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A good scene makes you feel a fact."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "There’s one more comma in this one, and it goes with but."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the roots.",
+    "Type the missing word.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll want these words when you write about Nat."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words belong to a school, a shop and a sale."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the two sentences.",
+    "Type the other name.",
+    "Tap Check My Work."
+   ],
+   "why": "Your essay will be smoother with fewer short sentences."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the relative.",
+    "Type the shorter word.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Relatives look alike, even when they don’t sound alike."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 3.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 3 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "The last question is about how the author wrote it."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fill in the six lines in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "If you know what kind of proof you need, you’ll notice it when you read."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "evidence",
+   "meaning": "facts and details that prove your point"
+  },
+  {
+   "word": "source",
+   "meaning": "the place where you found a fact"
+  }
+ ],
+ "virtue": {
+  "name": "responsibility",
+  "kind": "meter",
+  "title": "How much responsibility?",
+  "intro": "",
+  "moment": "Nat is in trouble for something he didn’t do. Hab is twelve. He has already left school to make barrels with Father. In the morning, he walks to school with Nat, faces Master Watson and asks him to give Nat another problem and stand right over him while he works it.",
+  "ask": "How much responsibility does Hab show here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as he can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I went all the way up on this one. Nobody told Hab to do it. He could have gone to work and let Nat handle it. And I like how he does it. He doesn’t yell. He gives the teacher a fair way to find out the truth."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "stars",
+  "icon": "⭐",
+  "unit": [
+   "star",
+   "stars"
+  ],
+  "allDone": "That’s all of today’s stars.",
+  "aria": "A dark sky over a wharf. Each right answer lights one star. When all 24 are lit, you can see the Big Dipper and the North Star.",
+  "title": "Light the Sky",
+  "sub": "This week’s word game · 6 stars today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Twelve stars are out if you’ve played both days. These words are a little longer. Clap them if it helps.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Listen for the loudest beat.",
+    "Tap the one that sounds right.",
+    "Tap Next star."
+   ],
+   "why": "You’re training your ear with new words from the sea and the sky."
+  },
+  "ask": "Which one has the loud beat in the right place?",
+  "doneLine": "There are only six dark spots left in the sky.",
+  "items": [
+   {
+    "show": "Atlantic",
+    "full": "AtLANtic",
+    "opts": [
+     "AT-lan-tic",
+     "At-LAN-tic",
+     "At-lan-TIC"
+    ],
+    "a": 1,
+    "yes": "The second beat is loud: At-LAN-tic.",
+    "no": {
+     "0": "Say, the Atlantic Ocean. Which beat is the loudest?",
+     "2": "Say, the Atlantic Ocean. Which beat is the loudest?"
+    }
+   },
+   {
+    "show": "barometer",
+    "full": "baROMeter",
+    "opts": [
+     "BAR-o-me-ter",
+     "bar-o-ME-ter",
+     "ba-ROM-e-ter"
+    ],
+    "a": 2,
+    "yes": "A barometer tells sailors when a storm is coming. The second beat is loud.",
+    "no": {
+     "0": "It sounds like thermometer. Which beat is loud in that word?",
+     "1": "It sounds like thermometer. Which beat is loud in that word?"
+    }
+   },
+   {
+    "show": "marina",
+    "full": "maRIna",
+    "opts": [
+     "ma-RI-na",
+     "MA-ri-na",
+     "ma-ri-NA"
+    ],
+    "a": 0,
+    "yes": "A marina is a place to park boats. The middle beat is loud.",
+    "no": {
+     "1": "Say, The boat is at the marina. Clap when your voice gets loud.",
+     "2": "Say, The boat is at the marina. Clap when your voice gets loud."
+    }
+   },
+   {
+    "show": "cannon",
+    "full": "CANnon",
+    "opts": [
+     "can-NON",
+     "CAN-non"
+    ],
+    "a": 1,
+    "yes": "The first beat is loud.",
+    "no": {
+     "0": "Say it both ways. Which one sounds like a real word?"
+    }
+   },
+   {
+    "show": "expedition",
+    "full": "expeDItion",
+    "opts": [
+     "EX-pe-di-tion",
+     "ex-PE-di-tion",
+     "ex-pe-DI-tion"
+    ],
+    "a": 2,
+    "yes": "The loud beat comes right before -tion. That’s true for almost every -tion word.",
+    "no": {
+     "0": "It works like navigation. Which beat comes right before -tion?",
+     "1": "It works like navigation. Which beat comes right before -tion?"
+    }
+   },
+   {
+    "show": "commander",
+    "full": "comMANder",
+    "opts": [
+     "com-MAN-der",
+     "COM-man-der",
+     "com-man-DER"
+    ],
+    "a": 0,
+    "yes": "The middle beat is loud, the same as in command.",
+    "no": {
+     "1": "Take off the -er. Which beat is loud in command?",
+     "2": "Take off the -er. Which beat is loud in command?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/homer-country-school.jpg",
+  "title": "The Country School",
+  "alt": "A painting of a plain one-room school. A young teacher in a black dress stands at a desk with a book. Children of all ages sit on long wooden benches around the walls, and some of them are barefoot.",
+  "look": "Winslow Homer painted this one-room school in 1871. That’s almost 100 years after Nat’s first day, but a lot was still the same. All the ages were in one room, and the little ones sat together on a bench. Find the smallest children. Now picture Nat climbing up there with them.",
+  "lookBtn": "Tap to learn about this school",
+  "creator": "Winslow Homer",
+  "date": "1871",
+  "license": "Public domain (Saint Louis Art Museum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Country_School_(1871).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex sorts his proof",
+   "doc": "Kind 1:\nExample:\nWhere I’ll look:\nKind 2:\nExample:\nWhere I’ll look:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My claim has two parts. He asked questions, and he listened. So I need two kinds of proof."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Those sound like the same kind to me. When you ask, you listen. What else did he do?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Huh. Well, he didn’t just believe people. He went and checked."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now that’s a second kind. Write them both down."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Kind one is times he asked people who knew.",
+     "find": "Kind 1:",
+     "text": " Times he asked people who knew more than he did"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Like his cousin, the captain.",
+     "find": "Example:",
+     "text": " He asked Captain Folger about the Gulf Stream."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And kind two is times he tested it himself.",
+     "find": "Kind 2:",
+     "text": " Times he tested things for himself"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good. Where will you look for these? You need more than one place.",
+     "find": "Where I’ll look:"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "My library book, and the Library of Congress website. They have his real map!",
+     "find": "Where I’ll look:",
+     "text": " My library book and the Library of Congress website"
+    }
+   ],
+   "end": "Now it’s your turn. Fill in your own six lines.",
+   "ask": {
+    "who": "writer",
+    "q": "Where can you find out about Nathaniel Bowditch?",
+    "opts": [
+     {
+      "t": "In our book",
+      "reply": "Yes. Write down the chapter each time, so you can find it again."
+     },
+     {
+      "t": "In the notes that say From the record",
+      "reply": "Yes! Those come from places like the National Park Service. They count as a second source."
+     },
+     {
+      "t": "On a website",
+      "reply": "You can, if a grown-up says it’s okay. Use a museum, a library or a park, not just the first one that pops up."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with our book. Then look for the little folder that says From the record on each Reading tab."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-9-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-9-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-9-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-9-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-9-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-9-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-9-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-9-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-9-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-9-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-9-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-9-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-9-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-9-3-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-9-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "You want to know when the first submarine was built. Where should you look?",
+    "opts": [
+     {
+      "t": "A museum’s website about ships",
+      "ok": true,
+      "why": "The people there study ships, and they check their facts."
+     },
+     {
+      "t": "A cartoon about a submarine",
+      "ok": false,
+      "why": "It might be fun. Did anyone check the facts?"
+     },
+     {
+      "t": "A comment under a video",
+      "ok": false,
+      "why": "You don’t know who wrote it, or how they know."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My two kinds of evidence",
+   "items": [
+    "My two kinds of evidence are different.",
+    "Each kind has an example and a chapter.",
+    "I named two different places to look."
+   ],
+   "next": "Next time, you’ll write the claim that your whole essay stands on.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "9.1",
+    "title": "My first claim"
+   },
+   {
+    "lid": "9.2",
+    "title": "My claim and the other side"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-9-3-ww-goal.mp3"
+ }
+}

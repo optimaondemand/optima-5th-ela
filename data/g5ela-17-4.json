@@ -1,0 +1,418 @@
+{
+ "readnow": {
+  "text": "Read Ms. Birchum’s whole story. It’s on this page.",
+  "step": "Read the whole story"
+ },
+ "listen": {
+  "warmup": {
+   "text": "Today, you finish. I get a funny feeling when I finish a story. I’m happy, and I miss everybody in it. You’ll read Ms. Birchum’s all the way through, and then it’s your turn. Fix one sentence, and pick your last lens."
+  },
+  "words": {
+   "text": "I sent my friend a note. After we eat my dog will do a trick. He wrote back, you’re going to eat your dog? No! I forgot one comma. After we eat, comma, my dog will do a trick. Please check your commas. My dog would really appreciate it."
+  },
+  "reading": {
+   "text": "Read the whole story in one go. Find the exact word where you could breathe again. Then think about this week. You kept going, even when you didn’t know what came next. That’s perseverance. Pick the moment that shows it best."
+  },
+  "assignment": {
+   "text": "You just need an ending and a name. Get them through the trouble, and then stop. No soup! Read it out loud from the top, and fix what trips you. Then give it to someone you love. You’re a writer. I knew it back in week one."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A good ending makes the whole story feel finished."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Somebody’s out of breath, and so are the commas."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the word parts.",
+    "Read the clue.",
+    "Tap the word.",
+    "Finish the sentence out loud."
+   ],
+   "why": "You can say what you wrote with just the right words."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all four words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These are the words for the very last steps."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the sentence.",
+    "Find the mistake.",
+    "Tap how you’d fix it."
+   ],
+   "why": "You’ll do this to your own story in a few minutes."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the four checks.",
+    "Tap the right spelling.",
+    "Check the words in your own story."
+   ],
+   "why": "Your reader should think about the story and not the spelling."
+  },
+  {
+   "match": "Today’s Passage",
+   "do": [
+    "Read the introduction.",
+    "Read the whole story two times.",
+    "Answer the Pause & Think questions out loud.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Story Thinking",
+   "do": [
+    "Read the whole story first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, think about all three weeks."
+   ],
+   "why": "You’re thinking about what stories are for."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your ending, fix your story and add a title.",
+    "Tap the three check lines."
+   ],
+   "why": "This is the one that counts."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "resolution",
+   "meaning": "the part of a story where the trouble gets worked out"
+  },
+  {
+   "word": "publish",
+   "meaning": "to share your writing with other people"
+  }
+ ],
+ "virtue": {
+  "name": "perseverance",
+  "kind": "best",
+  "title": "Perseverance this week",
+  "intro": "You’ve watched for perseverance all week. Here are three moments. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Nathaniel keeps his promise, all the way from the cold wall to the warm print shop."
+   },
+   {
+    "t": "Ms. Birchum takes apart a sentence that was fine, and she makes it better."
+   },
+   {
+    "t": "You wrote a whole story in four lessons, and you didn’t stop."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "shelf",
+  "icon": "📚",
+  "unit": [
+   "book",
+   "books"
+  ],
+  "allDone": "That’s all of today’s books.",
+  "aria": "Two empty shelves in an old library, with a candle. Each right answer puts one book back. When all 24 are in place, the candle is lit.",
+  "title": "Fill the Shelf",
+  "sub": "This week’s word game · the last 6 books",
+  "after": "Spelling",
+  "total": 24,
+  "look": "There’s only a little room left on the bottom shelf. Somebody’s going to light that candle.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next book."
+   ],
+   "why": "You’ll need words like these to tell your story."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "If you’ve done all four days, the shelves are full, and the candle’s lit. Pull up a chair!",
+  "items": [
+   {
+    "show": "She _ her hands on her apron.",
+    "full": "wiped",
+    "opts": [
+     "wipped",
+     "wiped"
+    ],
+    "a": 1,
+    "yes": "Wipe ends in a silent e. Drop it, and add -ed.",
+    "no": {
+     "0": "Wipe has a silent e. Do you double, or do you drop?"
+    }
+   },
+   {
+    "show": "He was _ to hold on.",
+    "full": "struggling",
+    "opts": [
+     "struggling",
+     "struggleing"
+    ],
+    "a": 0,
+    "yes": "Struggle ends in a silent e, so the e drops.",
+    "no": {
+     "1": "Struggle ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "The crowd _ when the ship came in.",
+    "full": "cheered",
+    "opts": [
+     "cheerred",
+     "cheered"
+    ],
+    "a": 1,
+    "yes": "Cheer has two vowels together, so you just add -ed.",
+    "no": {
+     "0": "Cheer has two e’s in the middle. Do you double after two vowels?"
+    }
+   },
+   {
+    "show": "The rain _ just in time.",
+    "full": "stopped",
+    "opts": [
+     "stopped",
+     "stoped"
+    ],
+    "a": 0,
+    "yes": "Stop is short, so the p doubles.",
+    "no": {
+     "1": "Stop has one vowel and one consonant at the end. What’s the rule?"
+    }
+   },
+   {
+    "show": "I _ for an hour.",
+    "full": "studied",
+    "opts": [
+     "studyed",
+     "studied"
+    ],
+    "a": 1,
+    "yes": "Study ends in a consonant and y, so the y changes to i.",
+    "no": {
+     "0": "What does the y turn into?"
+    }
+   },
+   {
+    "show": "We’re _ our stories today!",
+    "full": "publishing",
+    "opts": [
+     "publishing",
+     "publisshing"
+    ],
+    "a": 0,
+    "yes": "Just add -ing. And yes, you are!",
+    "no": {
+     "1": "Publish already ends in two consonants. Do you need another s?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/spitzweg-bookworm.jpg",
+  "title": "The Bookworm",
+  "alt": "A funny painting of an old man at the top of a tall library ladder. He’s got an open book in each hand, another one under his arm, and another one between his knees.",
+  "look": "Carl Spitzweg painted this in Germany around 1850. This man has forgotten where he is. He’s got a book in each hand, one under his arm and one between his knees, and he’s still reading. Somebody had to write every one of those. Which shelf would you put yours on?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Carl Spitzweg",
+  "date": "about 1850",
+  "license": "Public domain (Museum Georg Schäfer, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_%22The_Bookworm%22.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex finds the ending",
+   "doc": "Old Bess let out a long, warm breath, right in his face.\n\nThen the cannon went off and they went to Buffalo and Ned ate supper and went to bed. The end.",
+   "moves": [
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Is this the ending, or is it the soup?",
+     "find": "Ned ate supper and went to bed. The end."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "It’s the soup. I’ll take it out.",
+     "find": " and they went to Buffalo and Ned ate supper and went to bed. The end."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What did you want to find out the whole time?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "If the captain’s going to be mad. And if Ned loses his job."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then let us see that. What does the captain do?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He looks at the stone. And he doesn’t say sorry, because he wouldn’t.",
+     "find": "Then the cannon went off",
+     "text": ". Nobody on the boat looked up. Captain Pratt picked the stone out of the mud and turned it over in his fingers.\n“Walk her slow,” he said"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He’d never say sorry, but he just did. What about Ned?",
+     "find": "“Walk her slow,” he said"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He was scared to talk at the beginning. Now he isn’t.",
+     "find": "“Walk her slow,” he said",
+     "text": ".\n“Yes, sir,” said Ned. “I was going to.”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "He’s different! I can hear it. Now it needs a name."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "What about The Stone?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It’s small, and it’s the whole story. I love it. Put it at the top."
+    }
+   ],
+   "end": "Now it’s your turn. Get them through it, and then stop.",
+   "ask": {
+    "who": "writer",
+    "q": "How is your character different at the end?",
+    "opts": [
+     {
+      "t": "Braver",
+      "reply": "Good. Have them do one small thing that they couldn’t do at the beginning."
+     },
+     {
+      "t": "Sadder, but wiser",
+      "reply": "Good. Let them look at something from the first page in a new way."
+     },
+     {
+      "t": "They’re home",
+      "reply": "Good. What do they notice now that they never noticed before?"
+     },
+     {
+      "t": "I don’t think they changed",
+      "reply": "Then maybe someone else did. Who sees them in a new way?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-17-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-17-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-17-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-17-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-17-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-10.mp3",
+    "assets/audio/guide/ww/g5ela-17-4-ww-demo-11.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-17-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is the ending?",
+    "opts": [
+     {
+      "t": "Then she took off her boots and had some soup.",
+      "ok": false,
+      "why": "It’s the soup! What did we really want to know?"
+     },
+     {
+      "t": "Grandmother’s eyes opened. “You’re all wet,” she said.",
+      "ok": true,
+      "why": "We know that she’s going to be all right, and we know that she loves her. Stop there."
+     },
+     {
+      "t": "The snow was twelve inches deep.",
+      "ok": false,
+      "why": "That’s good for the middle. How do we know if Grandmother’s okay?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished story",
+   "items": [
+    "My story has an ending, and it has a title.",
+    "My character, or someone near them, has changed.",
+    "I read the whole thing out loud and fixed what I heard."
+   ],
+   "next": "You wrote a story! Next week, you’ll start a new book, and it has a very unusual narrator.",
+   "min": 160
+  },
+  "carry": [
+   {
+    "lid": "17.3",
+    "title": "My story so far"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-17-4-ww-goal.mp3"
+ }
+}

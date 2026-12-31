@@ -6,7 +6,7 @@
  "chapters": "Chapter 5",
  "title": "The Secret Shortcut",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. It comes from the saying in the book’s title: By the Great Horn Spoon!"
  },
  "journal": {
-  "kicker": "Mason’s riddle card",
+  "kicker": "Mr. Johnson’s riddle card",
   "h": "Where is the Lady Wilma?",
   "body": [
    "Everyone on board thinks they know where the ship is. Solve my riddle from Chapter 5:",
@@ -38,7 +38,7 @@
    "Turn the card over: they never went around Cape Horn at all. Captain Swain took a secret shortcut, the Strait of Magellan.",
    "Today’s expedition: build that narrow, stormy shortcut."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Tierra del Fuego</b>: Spanish for land of fire. It is the name of the islands at the very bottom of South America."
  },
  "mission": {
@@ -297,13 +297,13 @@
  },
  "playtestPara": "During the storms, Praiseworthy keeps the passengers calm by calling every scary story stuff and nonsense. He does this because the frightened passengers need someone steady, even though he believes the stories too.",
  "scripts": {
-  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 5, the passengers ride out thirty seven days of storms. Everyone thinks they are going around Cape Horn. [curious] But Captain Swain has a secret. Today you’ll build the narrow, stormy shortcut he chose. Then tell me how Praiseworthy keeps everyone calm.",
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. In Chapter 5, the passengers ride out thirty seven days of storms. Everyone thinks they are going around Cape Horn. [curious] But Captain Swain has a secret. Today you’ll build the narrow, stormy shortcut he chose. Then tell me how Praiseworthy keeps everyone calm.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 5 is missing one word or name. Some are place names, so watch for capital letters. Pick the right one, then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You sailed the secret shortcut and explained how Praiseworthy keeps everyone calm. Another horn spoon for your field notes."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from By the Great Horn Spoon! by Sid Fleischman (1963) are quoted for teaching."

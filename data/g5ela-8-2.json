@@ -1,0 +1,412 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Two lanterns in a church tower. You’ve probably heard about them. In our book, somebody has to run through the dark and tell the man to light them, and I bet you can guess who. The poem has more of that famous ride in it. Read it with a gallop."
+  },
+  "words": {
+   "text": "I packed an umbrella. Therefore, it didn’t rain. That’s silly! My umbrella isn’t that powerful. I packed an umbrella. However, it didn’t rain. That makes sense. Before you choose a connecting word, ask if one thing really made the other thing happen."
+  },
+  "reading": {
+   "text": "Read Chapter 10. Keep track of the clues, just like Johnny does. The part with the saddle is one of the cleverest scenes in the book, and Dove has no idea what he’s done. Then find the biggest sacrifice in the chapter."
+  },
+  "assignment": {
+   "text": "When you open Writer’s Workshop today, three paragraphs will be in the box. You wrote all of that! Read it from top to bottom, and look for the bumpy places. Alex learns to love the word however. Use it when you need it."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A strong idea is built out of small facts."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "However needs a period before it and a comma after it."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "It’s about the same night as this chapter."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the root.",
+    "Look at the prefix.",
+    "Tap the meaning."
+   ],
+   "why": "The prefix tells you what kind of saying it is."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Two of these are about how people act when they’re sad."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the list of words.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "The wrong connecting word can change the meaning."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the rule.",
+    "Say it the long way.",
+    "Sort the eight lines."
+   ],
+   "why": "You’ll check for these in your essay."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 10.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 10 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "You’re tracing how an idea gets stronger."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Connect your paragraphs right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Connecting words turn three paragraphs into one essay."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "cause",
+   "meaning": "an idea that people work for together"
+  },
+  {
+   "word": "regiment",
+   "meaning": "a large group of soldiers"
+  }
+ ],
+ "virtue": {
+  "name": "sacrifice",
+  "kind": "log",
+  "title": "The biggest sacrifice",
+  "intro": "Here are three moments from Chapter 10. Tap the one that shows the biggest sacrifice.",
+  "options": [
+   {
+    "t": "Rab leaves his family, his work and his best friend to go and stand with the men of Lexington."
+   },
+   {
+    "t": "Johnny wants to go with Rab. He stays behind, because he has a job to do in Boston."
+   },
+   {
+    "t": "Doctor Warren could cross the river that night and be safe. He stays in Boston to keep track of the British."
+   }
+  ],
+  "line": "Why did you choose that one? Finish the sentence.",
+  "placeholder": "It’s a sacrifice because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ride",
+  "icon": "🐎",
+  "unit": [
+   "house",
+   "houses"
+  ],
+  "allDone": "That’s all of today’s houses.",
+  "aria": "A dark countryside at night with rows of farmhouses along a road and a rider on a horse. Each right answer lights the windows of one house.",
+  "title": "Wake Up the Road",
+  "sub": "This week’s word game · 6 houses today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six houses are awake if you’ve been here before. The road is still dark up ahead. Read the whole sentence before you choose.",
+  "how": {
+   "do": [
+    "Read the whole sentence.",
+    "Think about what the missing word means.",
+    "Tap the right word.",
+    "Tap Next house."
+   ],
+   "why": "You’re choosing between words that sound the same."
+  },
+  "ask": "Which word fits?",
+  "doneLine": "Half of the road is awake when both days are done.",
+  "items": [
+   {
+    "show": "I _ the answer.",
+    "full": "I knew the answer.",
+    "opts": [
+     "knew",
+     "new"
+    ],
+    "a": 0,
+    "yes": "Knew goes with know. New is the opposite of old.",
+    "no": {
+     "1": "Which one looks like know?"
+    }
+   },
+   {
+    "show": "She _ us up the hill.",
+    "full": "She led us up the hill.",
+    "opts": [
+     "lead",
+     "led"
+    ],
+    "a": 1,
+    "yes": "Led means she went first. The metal in a pipe is lead.",
+    "no": {
+     "0": "It already happened. Lead can be a metal, and it sounds the same. Which one is the action?"
+    }
+   },
+   {
+    "show": "The _ said hello.",
+    "full": "The principal said hello.",
+    "opts": [
+     "principle",
+     "principal"
+    ],
+    "a": 1,
+    "yes": "A principal runs a school. A principle is a rule or a belief.",
+    "no": {
+     "0": "One of these ends with a friend: pal."
+    }
+   },
+   {
+    "show": "He ate the _ pizza.",
+    "full": "He ate the whole pizza.",
+    "opts": [
+     "whole",
+     "hole"
+    ],
+    "a": 0,
+    "yes": "Whole means all of it. A hole is empty.",
+    "no": {
+     "1": "Did he eat all of it, or did he eat an empty space?"
+    }
+   },
+   {
+    "show": "_ one is yours?",
+    "full": "Which one is yours?",
+    "opts": [
+     "Which",
+     "Witch"
+    ],
+    "a": 0,
+    "yes": "Which asks you to choose. A witch has a broom, or a ship named after her.",
+    "no": {
+     "1": "Is it a question, or is it a person in a pointed hat?"
+    }
+   },
+   {
+    "show": "Read it _.",
+    "full": "Read it aloud.",
+    "opts": [
+     "allowed",
+     "aloud"
+    ],
+    "a": 1,
+    "yes": "Aloud has loud in it. Allowed means you may.",
+    "no": {
+     "0": "One of these has a word about sound in it."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/doolittle-battle-of-lexington.jpg",
+  "title": "The Battle of Lexington",
+  "alt": "An old colored print of a village green. Rows of soldiers in red coats fire in a cloud of smoke, and small figures run away or lie on the ground.",
+  "look": "Amos Doolittle made this print in 1775, just months after the battle. He and a friend went to Lexington, walked around and talked to people who’d been there. The buildings are in the right places. Compare it with the Tea Party picture from last week. Which artist would you trust more?",
+  "lookBtn": "Tap to learn about this picture",
+  "creator": "Amos Doolittle, after Ralph Earl",
+  "date": "1775",
+  "license": "Public domain, via Wikimedia Commons; cropped",
+  "url": "https://commons.wikimedia.org/wiki/File:Battle_of_Lexington_Detail.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex builds bridges",
+   "doc": "He thinks that how a boy lives is more important than how many spoons he makes.\n\nAnother reason is that Mr. Lapham doesn’t throw Johnny out when he can’t work. He tells Johnny that he can stay as long as he wishes. Mrs. Lapham thinks it costs too much. He keeps his promise.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It’s all in one box now. It looks so long! But something feels jumpy."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Look at the spot where the paragraphs meet. How do they go together?",
+     "find": "Another reason is that Mr. Lapham doesn’t throw Johnny out"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The first one is about teaching. The second one is about after the accident.",
+     "find": "Another reason is that Mr. Lapham doesn’t throw Johnny out",
+     "text": "He doesn’t only care about Johnny when things are going well. Another reason is that he doesn’t throw Johnny out"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I can see how you got from one to the other. These two sentences are jumpy, too.",
+     "find": "Mrs. Lapham thinks it costs too much. He keeps his promise."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "They need a word in the middle. She thinks one thing, and he does another."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "However!",
+     "find": "Mrs. Lapham thinks it costs too much. He keeps his promise.",
+     "text": "Mrs. Lapham thinks it costs too much. However, he keeps his promise."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And you gave it a comma. Is there a place where a reader might still ask why?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Why does he keep it? Because he told Johnny’s mother he would.",
+     "find": "he keeps his promise.",
+     "text": " He does it because he gave his word to Johnny’s mother."
+    }
+   ],
+   "end": "Now it’s your turn. Your whole essay is in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "Where does your essay need a bridge?",
+    "opts": [
+     {
+      "t": "Between paragraphs 1 and 2",
+      "reply": "Good. Use the end of one to start the next."
+     },
+     {
+      "t": "Inside a paragraph",
+      "reply": "Good. Find two short sentences. Does the second one agree or disagree with the first?"
+     },
+     {
+      "t": "After my introduction",
+      "reply": "Good. Try starting paragraph one with First, or One reason."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it out loud. When you stop and think, wait, how did I get here, that’s the place."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-8-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-8-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-8-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-8-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-8-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-8-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-8-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-8-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-8-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-8-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-8-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-8-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-8-2-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-8-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "A dog costs a lot of money. ___, most owners say it’s worth it.",
+    "opts": [
+     {
+      "t": "Therefore",
+      "ok": false,
+      "why": "That would mean it’s worth it because it costs so much. Is that what the writer means?"
+     },
+     {
+      "t": "For example",
+      "ok": false,
+      "why": "Is the second sentence an example of the first one?"
+     },
+     {
+      "t": "However",
+      "ok": true,
+      "why": "You’d expect them to complain, and they don’t. However shows the turn."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My whole essay, first draft",
+   "items": [
+    "All three paragraphs are here, with a space between them.",
+    "I added at least 2 connecting words.",
+    "I answered one why."
+   ],
+   "next": "Next time, you’ll revise the whole thing.",
+   "min": 120
+  },
+  "carry": [
+   {
+    "lid": "8.1",
+    "title": "Introduction"
+   },
+   {
+    "lid": "7.3",
+    "title": "Body paragraph 1, revised"
+   },
+   {
+    "lid": "7.4",
+    "title": "Body paragraph 2"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-8-2-ww-goal.mp3"
+ }
+}

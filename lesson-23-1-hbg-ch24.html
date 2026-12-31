@@ -2262,12 +2262,13 @@ body {
   {
    "match": "Workshop",
    "do": [
-    "Look back at your writing from weeks 18 to 22.",
-    "Choose your strongest piece.",
-    "In the box, plan what to keep, what to cut, and how to begin and end."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fill in your plan in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Publishing means choosing your best work and making it ready for a reader.",
-   "use": "Tomorrow you will draft it."
+   "why": "Publishing means choosing your best work and getting it ready for other people to read."
   },
   {
    "match": "Virtue Watch",
@@ -2398,6 +2399,184 @@ body {
     "why": "He wants to get even. Getting even is not the same as making things right."
    }
   ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex picks one",
+   "doc": "I’ll publish: all of them\nI’ll keep:\nI’ll cut:\nMy opening:\nMy closing:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I like them all. Can’t I just do all of them?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You could, but nobody would finish it. Which one do people ask you about?",
+     "find": "all of them"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Biscuit! My sister asks me every day what happened with the truck.",
+     "find": "all of them",
+     "text": "the story about Biscuit"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I’ve been wondering, too. What do you have to keep?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The thunder and the paw print.",
+     "find": "I’ll keep:",
+     "text": " the thunder and the paw print"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I’ll cut the first sentence. The gate can start it.",
+     "find": "I’ll cut:",
+     "text": " anything that happens before the gate"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So where does it start?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The squeak. You don’t know why it’s open.",
+     "find": "My opening:",
+     "text": " the gate, squeaking"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "And this time, will you tell us how it ends?",
+     "find": "My closing:"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Yes. I know exactly who was in that truck.",
+     "find": "My closing:",
+     "text": " what was in the truck"
+    }
+   ],
+   "end": "Now it’s your turn. Read your pieces, and see which one you can’t stop looking at.",
+   "ask": {
+    "who": "writer",
+    "q": "Which piece keeps pulling you back?",
+    "opts": [
+     {
+      "t": "One of my stories",
+      "reply": "Good. What does it still need? A beginning, an ending, or something in the middle?"
+     },
+     {
+      "t": "My theme paragraph or my analysis",
+      "reply": "Good. Is there more proof in the newest chapters?"
+     },
+     {
+      "t": "Two of them",
+      "reply": "Good. You can put them together. What do they have in common?"
+     },
+     {
+      "t": "None of them",
+      "reply": "Which one would you be sad to lose? It’s that one."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-23-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-23-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-23-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-23-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-23-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-23-1-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-23-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which plan would you want?",
+    "opts": [
+     {
+      "t": "Start with the spilled paint. Cut the bus ride. End when Dad laughs.",
+      "ok": true,
+      "why": "You know where you’ll begin, what you’ll skip, and where you’re going."
+     },
+     {
+      "t": "Make it really good.",
+      "ok": false,
+      "why": "I hope so! What will you do first?"
+     },
+     {
+      "t": "Fix the spelling.",
+      "ok": false,
+      "why": "That comes last. What will you keep, and what will you cut?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My publishing plan",
+   "items": [
+    "I read all my pieces before I chose.",
+    "I know what I’ll keep and what I’ll cut.",
+    "I know how it will open and close."
+   ],
+   "next": "Next time, you’ll write it.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "18.4",
+    "title": "My finished moment"
+   },
+   {
+    "lid": "19.4",
+    "title": "My finished scene"
+   },
+   {
+    "lid": "20.4",
+    "title": "My finished theme paragraph"
+   },
+   {
+    "lid": "21.4",
+    "title": "My story, with stronger pictures"
+   },
+   {
+    "lid": "22.4",
+    "title": "My finished analysis"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-23-1-ww-goal.mp3"
  }
 }</script>
 </head>
@@ -3011,12 +3190,13 @@ body {
 <p>Watch what happens to the base word when the ending arrives.</p>
 </div>
 
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><p><strong>Look at the words below, then work through these before you read on:</strong></p>
+<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><div style="flex:1;"><p><strong>Look at the words below, then work through these before you read on:</strong></p>
+<p class="look-words" style="margin:10px 0;font-family:Georgia,serif;font-size:19px;line-height:1.9;color:#0E1C42;">create &rarr; creative<br>curious &rarr; curiosity<br>decide &rarr; decision<br>govern &rarr; governor</p>
 <ul style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
 <li>Which base words stayed exactly the same?</li>
 <li>Which changed &mdash; a letter dropped, doubled, or swapped?</li>
 <li>Look at the last two letters of each base. Does that predict it?</li>
-</ul></div>
+</ul></div></div>
 <button class="dol-check-btn" onclick="document.getElementById('spellNotice').classList.toggle('show')">&#x1F440; Now name the pattern</button>
 <div class="dol-answer" id="spellNotice">
 <p>You have spent a year collecting spelling patterns: the schwa, the accent shift, <em>-ive</em> and <em>-ion</em> and <em>-ity</em>, <em>-able</em> and <em>-ible</em>, the homophones, the Greek and Latin parts. This week you stop learning new ones and start using all of them &mdash; on your own draft.</p>
@@ -3107,14 +3287,12 @@ body {
     <div class="rwm-header">&#128214; Read Like a Writer &mdash; Read &bull; Notice &bull; Try</div>
     <div class="rwm-sentence">&ldquo;The soldiers had tried to put the fire out with buckets of snow, but the wagon was destroyed.&rdquo; <span style="font-size:13px;color:#5A6B8C;">(Chapter 24)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
-      <div class="rwm-step-text">What does this sentence make you see or feel?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" placeholder="This sentence makes me..." oninput="autoSave(this,'dot-rwm-reader');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">What does this sentence make you see or feel?</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
-      <div class="rwm-step-text">This sentence sums up a whole night of work in a few words. Tingle does not tell you how many buckets, who carried them, or how long they tried. He gives you the effort and the result, joined by <em>but</em>. That is <strong>summarizing</strong>: keep what matters and leave out the rest.</div>
-      <textarea class="journal-box" id="journal-rwm-writer" placeholder="This connects to..." oninput="autoSave(this,'dot-rwm-writer');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">This sentence sums up a whole night of work in a few words. Tingle does not tell you how many buckets, who carried them, or how long they tried. He gives you the effort and the result, joined by <em>but</em>. That is <strong>summarizing</strong>: keep what matters and leave out the rest.</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Write one sentence that sums up something that happened in Chapter 24. Tell what someone tried and how it turned out, joined by <em>but</em>.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" placeholder="My sentence..." oninput="autoSave(this,'dot-rwm-mimic');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div></div>
   </div>
   <div class="tab-next-wrap">
     <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to &#128236; Assignment &rarr;</button>
@@ -3145,21 +3323,35 @@ body {
     </div>
   </div>
 
-  <div class="activity bl-gold" data-std="ELA.5.C.1.5" data-std-id="23.1-11" id="writers-workshop">
-    <div class="activity-head" style="background:linear-gradient(135deg,#FFFCF0,#FBF5E6);border-bottom-color:#E5D5B0;">
-      <div class="activity-num" style="background:#8B3A20;">&#9997;&#65039;</div>
-      <div><div class="activity-title">Writer&rsquo;s Workshop: Week 23 &middot; PLAN</div>
-      <div class="activity-sub">Publish Narrative/Literary Analysis Piece</div></div>
-    </div>
+  <div class="activity bl-sage" data-std="ELA.5.C.1.5" data-std-id="23.1-11" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">Your best piece, ready for readers</div></div></div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px;">
-        <span style="background:#8B3A20;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">&#9733; Plan</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Draft with Support</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Revise</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Submit</span>
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>choose your best piece, and plan how to make it better</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">I had four drawings, and I could only hang one. I wanted to pick the neatest one. But I kept going back to look at the one with the crooked boat. So I hung up the boat. Your best piece isn’t always the one with the fewest mistakes. It’s the one that you want somebody to see.</p></div>
+        <p class="g5w-arc-k">Your best piece</p><ol class="g5w-arc"><li class="now">Choose and plan</li><li>Write it</li><li>Four checks</li><li>Publish it</li></ol>
       </div>
-      <div class="textbox-prompt">Today is the <strong>Plan</strong> stage of your final publish piece. Review all your writing from Weeks 18&ndash;22. Choose the strongest piece or combine the best parts. In the box below, write a plan &mdash; what you will include, what you will cut, and how you will open and close.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writer's Workshop: Publish Piece — Plan" placeholder="I will publish: ... I will include: ... I will cut: ... My opening: ... My closing: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g5w-h">Alex picks one</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which plan will help you?</h3>
+      <p class="g5w-ww-say">All three writers have to start tomorrow.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: make your plan</h3>
+      <p class="g5w-ww-say">Here’s what you’ve finished since week 18. Read it all before you choose.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Choose your strongest piece, or put the best parts of two together. Tell what you’ll <strong>keep</strong>, what you’ll <strong>cut</strong>, and how you’ll <strong>open</strong> and <strong>close</strong>.</p>
+        <div class="textbox-prompt" style="color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">If you choose a paragraph about the book, you can add something from Chapters 20 to 24.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My publishing plan" rows="8" placeholder="I’ll publish:
+I’ll keep:
+I’ll cut:
+My opening:
+My closing:" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3184,8 +3376,7 @@ body {
       <div class="turn-in-checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 chapter questions with evidence from the book.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Word Study Grammar response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Read Like a Writer answers on the Reading tab.</div></div>
-        <div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
+        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied or downloaded my work and submitted it to Canvas.</div></div>
       </div>
     </div>
@@ -3234,7 +3425,6 @@ function gatherAnswers() {
   var sections = [
     { title: '📖 CH. 24 — CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: 'GRAMMAR SWYK', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -3600,11 +3790,11 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
-    result.textContent = '🤔 Not quite &mdash; try again!';
+    result.textContent = '🤔 Not quite — try again!';
     result.className = 'spotter-result show miss';
     setTimeout(function() {
       word.classList.remove('wrong-reveal');
@@ -3715,7 +3905,6 @@ function downloadJournal() {
   var sections = [
     { title: '📖 CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: '🔤 WORD STUDY CONNECTION (GRAMMAR)', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -4573,6 +4762,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-23-1-hbg-ch24.html", "lesson": "23.1", "week": 23, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.2", "ELA.5.R.1.4", "ELA.5.R.3.2", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.3.1"], "lesson_tags": {"FL": ["ELA.5.R.3.2", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.R.1.2", "ELA.K12.EE.3.1", "ELA.5.C.1.5"], "TX": ["110.7(b)(7)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(8)(A)", "110.7(b)(6)(F)", "110.7(b)(11)(C)"], "AR": ["5.RC.3.RF", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.9.RL", "5.RC.5.RF", "5.W.7.P"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.1.A.a", "5.W.1.C"], "AL": ["23b", "39", "40", "12e", "1", "R2", "23", "30", "R4"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RL.KID.1", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "23.1-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.1-02", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.1-03", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "23.1-04", "title": "🌱 Morphology: Roots voc/voke + dict", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "23.1-05", "title": "🔤 Vocabulary", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "23.1-06", "title": "✏️ Grammar: Editing for Clarity & Sentence Combining", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "23.1-07", "title": "🔠 Spelling: Cumulative Word Analysis in Your Draft", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "23.1-08", "title": "✅ Virtue Watch: JUSTICE", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.1-09", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.1-10", "title": "📖 Chapter Thinking: Ch. 24", "FL": ["ELA.5.R.3.2", "ELA.5.R.1.2", "ELA.K12.EE.3.1"], "TX": ["110.7(b)(7)(D)", "110.7(b)(8)(A)", "110.7(b)(6)(F)"], "AR": ["5.RC.3.RF", "5.RC.9.RL", "5.RC.5.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["23b", "23", "30"], "TN": ["5.RL.KID.2", "5.RL.KID.1"], "PR": "pending"}, {"id": "23.1-11", "title": "Writer’s Workshop: Week 23 · PLAN", "FL": ["ELA.5.C.1.5"], "TX": ["110.7(b)(11)(C)"], "AR": ["5.W.7.P"], "MO": ["5.W.1.C"], "AL": ["R4"], "TN": ["5.W.PDW.5"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-23-1-hbg-ch24.html", "lesson": "23.1", "week": 23, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.2", "ELA.5.R.1.4", "ELA.5.R.3.2", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.3.1"], "lesson_tags": {"FL": ["ELA.5.R.3.2", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.R.1.2", "ELA.K12.EE.3.1", "ELA.5.C.1.5"], "TX": ["110.7(b)(7)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(8)(A)", "110.7(b)(6)(F)", "110.7(b)(11)(C)"], "AR": ["5.RC.3.RF", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.9.RL", "5.RC.5.RF", "5.W.7.P"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.1.A.a", "5.W.1.C"], "AL": ["23b", "39", "40", "12e", "1", "R2", "23", "30", "R4"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RL.KID.1", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "23.1-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.1-02", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.1-03", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "23.1-04", "title": "🌱 Morphology: Roots voc/voke + dict", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "23.1-05", "title": "🔤 Vocabulary", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "23.1-06", "title": "✏️ Grammar: Editing for Clarity & Sentence Combining", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "23.1-07", "title": "🔠 Spelling: Cumulative Word Analysis in Your Draft", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "23.1-08", "title": "✅ Virtue Watch: JUSTICE", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.1-09", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.3.2"], "TX": ["110.7(b)(7)(D)"], "AR": ["5.RC.3.RF"], "MO": ["5.R.2.A.b"], "AL": ["23b"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "23.1-10", "title": "📖 Chapter Thinking: Ch. 24", "FL": ["ELA.5.R.3.2", "ELA.5.R.1.2", "ELA.K12.EE.3.1"], "TX": ["110.7(b)(7)(D)", "110.7(b)(8)(A)", "110.7(b)(6)(F)"], "AR": ["5.RC.3.RF", "5.RC.9.RL", "5.RC.5.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["23b", "23", "30"], "TN": ["5.RL.KID.2", "5.RL.KID.1"], "PR": "pending"}, {"id": "23.1-11", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.5"], "TX": ["110.7(b)(11)(C)"], "AR": ["5.W.7.P"], "MO": ["5.W.1.C"], "AL": ["R4"], "TN": ["5.W.PDW.5"], "PR": "pending"}]}</script>
 </body>
 </html>

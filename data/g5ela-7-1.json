@@ -1,0 +1,425 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Johnny gets a second chance in this chapter, and it has four legs. I think you’ll like Goblin. He’s beautiful, and he’s scared of nearly everything. First, there’s a sentence to fix. Then pick a lens, and we’ll see how much a friend can change a person."
+  },
+  "words": {
+   "text": "My sister called my aunt while she was in the bathtub. Hold on. Who’s in the bathtub? I can’t tell, and now I’m worried about the phone. She could mean either one of them. When a pronoun could mean two people, use a name, and everybody stays dry."
+  },
+  "reading": {
+   "text": "Read Chapter 5. There’s a yellow note about a girl named Sukey, so start there. This week’s virtue is self-control. Johnny doesn’t have a lot of that, but he’s got a good teacher now. Watch what he does with his hand, too."
+  },
+  "assignment": {
+   "text": "You’re going to write your first real paragraph today. Your map from last week is right above the box, so you aren’t starting from nothing. Give your reason, and then give your proof. Alex forgot the reason. See how he fixes it."
+  }
+ },
+ "hook": {
+  "q": "Somebody splashes you with dirty water by accident. What do you do first?",
+  "options": [
+   {
+    "t": "Yell",
+    "reply": "Johnny would have, a few weeks ago."
+   },
+   {
+    "t": "Count to ten",
+    "reply": "It sounds easy. Try it when you’re soaking wet."
+   },
+   {
+    "t": "Laugh",
+    "reply": "You’re more like Rab than Johnny."
+   }
+  ],
+  "reveal": {
+   "line": "For the first time he learned to think before he spoke.",
+   "cite": "the narrator, Chapter 5",
+   "then": "Find out who gets splashed, and what he gets for being patient."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A new friend can change the way you see things."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Their and there are easy to mix up."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the three words.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "One root can have more than one spelling."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Some of these words look a lot like other words."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the three sentences.",
+    "Tap Now check your thinking.",
+    "Tap the best sentence."
+   ],
+   "why": "Your essay has a lot of he and him in it."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Cover the ending.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "Your ear can’t tell these two endings apart."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 5.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 5 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re watching how one person changes another."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your paragraph in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A reader needs to know your reason before your proof."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perspective",
+   "meaning": "the way one person sees things"
+  },
+  {
+   "word": "evidence",
+   "meaning": "something in the book that proves your point"
+  }
+ ],
+ "virtue": {
+  "name": "self-control",
+  "kind": "sort",
+  "title": "Self-control or not?",
+  "intro": "Self-control means that you stop and think, even when you’re angry, scared or excited. Read each moment from Chapter 5. Then tap your answer.",
+  "items": [
+   {
+    "t": "Mr. Lyte snatches the cup out of Johnny’s hand. Johnny asks for it back, and the book says that he asks politely.",
+    "ok": true,
+    "why": "He has every reason to shout. He tries good manners first."
+   },
+   {
+    "t": "A minute later, Johnny calls Mr. Lyte a gallows bird.",
+    "ok": false,
+    "why": "Mr. Lyte earned it. But it doesn’t get the cup back, and now a powerful man is even angrier."
+   },
+   {
+    "t": "Goblin runs from Johnny. Johnny stuffs his pockets with apples and waits for the horse to come to him.",
+    "ok": true,
+    "why": "He can’t win by getting mad at a scared animal. He figures out a gentler way."
+   },
+   {
+    "t": "Dishwater soaks Johnny. He counts to ten before he says anything.",
+    "ok": true,
+    "why": "He’s only just learned to do this. The girl says she’s sorry, and he gets a piece of apple pie."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "tea",
+  "icon": "📦",
+  "unit": [
+   "chest",
+   "chests"
+  ],
+  "allDone": "That’s all of today’s chests.",
+  "aria": "A wooden ship at a dock at night with chests of tea stacked on its deck. Each right answer sends one chest into the harbor.",
+  "title": "Salt-Water Tea",
+  "sub": "This week’s word game · 6 chests today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "In Chapter 6, a group of men and boys climb onto three ships at night and throw all the tea into Boston Harbor. Every word you spell right sends one chest over the side. The real ships carried more than 300. You’ve got 24.",
+  "how": {
+   "do": [
+    "Read the start of the word.",
+    "Ask if it’s a whole word.",
+    "Tap the right spelling.",
+    "Tap Next chest."
+   ],
+   "why": "You’re using the whole-word trick with new words."
+  },
+  "ask": "Which ending does it take?",
+  "doneLine": "Come back next lesson and throw some more.",
+  "items": [
+   {
+    "show": "avail_",
+    "full": "available",
+    "opts": [
+     "availible",
+     "available"
+    ],
+    "a": 1,
+    "yes": "Avail is a word, so it takes -able.",
+    "no": {
+     "0": "Avail is an old word that means be useful. So is there a whole word left?"
+    }
+   },
+   {
+    "show": "respons_",
+    "full": "responsible",
+    "opts": [
+     "responsible",
+     "responsable"
+    ],
+    "a": 0,
+    "yes": "Respons isn’t a word without its e, so it takes -ible.",
+    "no": {
+     "1": "Look at the letters that are left. Is respons a whole word?"
+    }
+   },
+   {
+    "show": "remark_",
+    "full": "remarkable",
+    "opts": [
+     "remarkable",
+     "remarkible"
+    ],
+    "a": 0,
+    "yes": "Remark is a word, so it takes -able.",
+    "no": {
+     "1": "Read the part that’s left. Can you use it in a sentence?"
+    }
+   },
+   {
+    "show": "incred_",
+    "full": "incredible",
+    "opts": [
+     "incredable",
+     "incredible"
+    ],
+    "a": 1,
+    "yes": "Incred isn’t a word, so it takes -ible.",
+    "no": {
+     "0": "Is incred a word all by itself?"
+    }
+   },
+   {
+    "show": "afford_",
+    "full": "affordable",
+    "opts": [
+     "affordible",
+     "affordable"
+    ],
+    "a": 1,
+    "yes": "Afford is a word, so it takes -able.",
+    "no": {
+     "0": "Read the part that’s left. Can you use it in a sentence?"
+    }
+   },
+   {
+    "show": "tang_",
+    "full": "tangible",
+    "opts": [
+     "tangible",
+     "tangable"
+    ],
+    "a": 0,
+    "yes": "It means that you can touch it. This piece comes from a Latin root, so it takes -ible.",
+    "no": {
+     "1": "A tang is a sharp taste, and that isn’t what this word is about. So the piece that’s left doesn’t count."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/mills-franklin-printer.jpg",
+  "title": "Franklin the Printer",
+  "alt": "A brown-and-white picture of three men in aprons in a dim print shop. One pulls hard on the long handle of a wooden press, and printed sheets hang up to dry.",
+  "look": "Charles E. Mills painted this around 1914. The man at the big handle is Ben Franklin, who worked as a printer. Rab’s shop would have looked a lot like this. Find the wet pages hanging up like laundry. Then find the man on the right, who’s putting ink on two leather balls.",
+  "lookBtn": "Tap to learn about this print shop",
+  "creator": "Charles E. Mills",
+  "date": "about 1914",
+  "license": "Public domain (Library of Congress, via Wikimedia Commons); cropped and brightened",
+  "url": "https://commons.wikimedia.org/wiki/File:Franklin_the_printer_LCCN00650079.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex starts a paragraph",
+   "doc": "In Chapter 1, he has Johnny read Bible verses about pride.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I went right to my proof. Is that okay?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like the proof. But I don’t know yet what it’s for. What’s your reason?",
+     "find": "In Chapter 1,"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He tries to teach him more than silver. I’ll put that first.",
+     "find": "In Chapter 1, he has",
+     "text": "One reason Mr. Lapham is a good master is that he tries to teach Johnny more than silver. In Chapter 1, he has"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know what I’m looking for. What happens after Johnny reads?",
+     "find": "Bible verses about pride."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He makes him explain what it means, in front of everybody!",
+     "find": "about pride.",
+     "text": " Then he asks Johnny to stand up and explain what they mean."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s a second detail from the same scene. It makes your proof stronger."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Do I need to say why it matters?"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You do, and that’s the hardest part. We’ll do it next time. This is a strong start.",
+     "find": "One reason"
+    }
+   ],
+   "end": "Now it’s your turn. Your map is right above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you start your paragraph?",
+    "opts": [
+     {
+      "t": "One reason is...",
+      "reply": "Good. It’s simple, and your reader knows right away what’s coming."
+     },
+     {
+      "t": "First of all...",
+      "reply": "That works. Just make sure the reason comes in the same sentence."
+     },
+     {
+      "t": "With my evidence",
+      "reply": "Try putting your reason in front of it. Your proof will make more sense."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at the line that says Reason 1. Add “One reason is that” in front of it. You’ve started."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-7-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-7-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-7-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-7-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-7-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-7-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-7-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-7-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-7-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-7-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-7-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-7-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-7-1-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-7-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "A paragraph has these three sentences in it. Which one goes first?",
+    "opts": [
+     {
+      "t": "My neighbor walks two miles a day with hers.",
+      "ok": false,
+      "why": "Hers? We don’t know what this is about yet. Which sentence tells us?"
+     },
+     {
+      "t": "One reason to get a dog is that you’ll exercise more.",
+      "ok": true,
+      "why": "It gives the reason. The other two sentences prove it."
+     },
+     {
+      "t": "She says that she used to sit on the couch all day.",
+      "ok": false,
+      "why": "It’s a good detail, but who is she? Which sentence gets us ready?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 1",
+   "items": [
+    "My first sentence tells my reason.",
+    "I gave evidence and the chapter.",
+    "I added one more detail from the same part."
+   ],
+   "next": "Next time, you’ll explain why your evidence matters.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "6.4",
+    "title": "My reasons and evidence"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-7-1-ww-goal.mp3"
+ }
+}

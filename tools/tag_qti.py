@@ -14,12 +14,15 @@ Re-running is safe. Builders call tag() on what they write."""
 import io, json, re, sys, zipfile
 from xml.sax.saxutils import escape
 
-STATES = ['FL', 'TX', 'AR', 'MO', 'AL', 'TN', 'PR']
+STATES = ['FL', 'TX', 'AR', 'MO', 'AL', 'TN']
 _cache = {}
 
 def page_tags(week):
     if week not in _cache:
-        s = io.open('lesson-%d-checkin.html' % week, encoding='utf8').read()
+        import os
+        f = 'lesson-%d-checkin.html' % week
+        if not os.path.exists(f): f = 'lesson-%d-check-in.html' % week     # weeks 9-14
+        s = io.open(f, encoding='utf8').read()
         m = re.search(r'<script type="application/json" id="oao-standards">(.*?)</script>', s, re.S)
         if not m: raise SystemExit('lesson-%d-checkin.html has no standards tags; run tools/std_tag.py %d first' % (week, week))
         _cache[week] = json.loads(m.group(1).replace('<\\/', '</'))['blocks']

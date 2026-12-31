@@ -6,7 +6,7 @@
  "chapters": "Chapter 29",
  "title": "The Choctaw Four",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. It is your last river stone for this book, from the river where the story began."
  },
  "journal": {
-  "kicker": "From Mason’s field journal",
+  "kicker": "From Mr. Johnson’s field journal",
   "h": "The last page of the book",
   "body": [
    "At the end of the book, Naomi is back with her family at last. That evening she will not sit still. She wants to cook, and she tells them why:",
@@ -36,7 +36,7 @@
    "A great Choctaw leader, General Pushmataha, tells four young heroes that he walks with them now: Isaac, Joseph, Naomi and Nita.",
    "Today’s expedition: build one object for each of the Choctaw Four."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>General</b>: a leader of an army. Pushmataha was a Choctaw chief and a general in the United States Army."
  },
  "mission": {
@@ -180,13 +180,13 @@
  },
  "playtestPara": "The panther stands for Joseph because he turns into a panther to protect his friends. In Chapter 21, the panther frees Naomi, which shows this.",
  "scripts": {
-  "brief": "[warmly] Welcome to your last Story Expedition for this book. I’m Mason. At the end, General Pushmataha tells four young Choctaw heroes that he walks with them now: Isaac, Joseph, Naomi and Nita. [thoughtfully] Today you’ll pick an object for each of them and build them side by side. Then tell me what one of your objects shows.",
+  "brief": "[warmly] Welcome to your last Story Expedition for this book. I’m Mr. Johnson. At the end, General Pushmataha tells four young Choctaw heroes that he walks with them now: Isaac, Joseph, Naomi and Nita. [thoughtfully] Today you’ll pick an object for each of them and build them side by side. Then tell me what one of your objects shows.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. You finished the book, so let’s look back at all of it. Put seven big moments in order, from the first chapter to the last. Then plan your 2 sentences about one of the Choctaw Four.",
   "saved": "[pleased] Video submitted! You built the Choctaw Four and explained what one of them means to the story. That is your last river stone for this book. [softly] Keep them all with your field notes."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."

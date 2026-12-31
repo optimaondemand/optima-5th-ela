@@ -112,12 +112,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Copy the first moment from your plan.",
-    "Add one detail you can see, hear, smell or feel.",
-    "Add one comparison with like or as."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write Moment 1 before and after in the box.",
+    "Tap the three check lines."
    ],
-   "why": "One strong detail can put a reader inside the moment.",
-   "use": "Next lesson you will revise the second moment."
+   "why": "One strong detail can put a reader inside the moment."
   },
   {
    "match": "Virtue Watch",
@@ -296,5 +297,161 @@
   ],
   "line": "Finish the sentence: This shows the most courage because…",
   "placeholder": "This shows the most courage because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex opens the gate",
+   "doc": "Before: When I saw the open gate, it was already getting dark.\nAfter: When I saw the open gate, it was already getting really, really dark.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I made it darker."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You did. But I still can’t see it. What’s the gate doing?",
+     "find": "really, really dark"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "The wind was pushing it. It squeaked every time."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "There’s your sound. Start with that."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The gate squeaked every time the wind pushed it.",
+     "find": "When I saw the open gate, it was already getting really, really dark.",
+     "text": "The gate squeaked every time the wind pushed it."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can hear how empty the yard is. Now, what was the sky like?",
+     "find": "The gate squeaked"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "It was purple. It was as purple as a bruise.",
+     "find": "every time the wind pushed it.",
+     "text": " The sky was as purple as a bruise."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "A bruise is purple, and it hurts. That’s why it belongs in this story.",
+     "find": "as purple as a bruise"
+    }
+   ],
+   "end": "Now it’s your turn. Keep your old sentence, and write the new one under it.",
+   "ask": {
+    "who": "writer",
+    "q": "Which sense will you use first?",
+    "opts": [
+     {
+      "t": "My eyes",
+      "reply": "Good. Pick one small thing, and tell me what color or shape it is."
+     },
+     {
+      "t": "My ears",
+      "reply": "Good. What was the quietest sound? What was the loudest?"
+     },
+     {
+      "t": "My nose or my skin",
+      "reply": "Good. Nobody can argue with a smell. What did it remind you of?"
+     },
+     {
+      "t": "I’m stuck",
+      "reply": "Say this out loud: It was like. Now say the first thing that you think of, even if it’s silly. Then try one more."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-21-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-21-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-21-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-21-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-21-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-21-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-21-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-21-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-21-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-21-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-21-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-21-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-21-2-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-21-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one helps you the most?",
+    "opts": [
+     {
+      "t": "The dog was extremely wet.",
+      "ok": false,
+      "why": "Extremely doesn’t give me a picture. What was he doing to the rug?"
+     },
+     {
+      "t": "The dog was a dog, and he was wet.",
+      "ok": false,
+      "why": "It’s longer. Do you see anything new?"
+     },
+     {
+      "t": "The dog dripped on the rug, and he smelled like a pond.",
+      "ok": true,
+      "why": "You used a sound, a smell and a comparison. I’d like a towel now."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Moment 1, before and after",
+   "items": [
+    "I wrote the old way and the new way.",
+    "I added something you can see, hear, smell or feel.",
+    "I used like or as to compare two things."
+   ],
+   "next": "Next time, you’ll fix Moment 2, and you’ll make sure that your comparison fits.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "21.1",
+    "title": "My picture plan"
+   }
+  ],
+  "studio": {
+   "label": "Your story",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-21-2-ww-goal.mp3"
  }
 }

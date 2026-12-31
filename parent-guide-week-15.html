@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 15 Parent Guide · 5th Grade ELA · Optima Academy Online</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#0E1C42; --ink:#3A4A6B; --muted:#5E6C8C; --line:#E2E8F4;
+  --sky:#55C8E8; --sky-bg:#EAF8FD; --gold:#C7922C; --gold-bg:#FFF3DC;
+  --green:#34B76F; --green-bg:#E3F8ED; --plum:#8B6FC0; --plum-bg:#F1ECFA;
+  --paper:#FAFBFF; --cream:#FFF8F0;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:"Nunito",sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:880px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:"Lora",Georgia,serif;color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+
+/* header */
+.hero{background:var(--navy);color:#fff;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr;}
+.hero-text{padding:28px 28px 26px;}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#BFD0EE;margin-bottom:14px;}
+.brand img{width:38px;height:38px;border-radius:50%;background:#fff;}
+.hero h1{color:#fff;font-size:34px;line-height:1.2;margin-bottom:6px;}
+.hero .sub{font-size:19px;color:#DCE6F7;margin-bottom:16px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 13px;font-size:16px;font-weight:700;color:#fff;}
+.hero-art{background:#F5E6C8 center/cover no-repeat;min-height:240px;}
+
+/* cards */
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.card-head .ico{font-size:26px;line-height:1;}
+.card-head h2{font-size:24px;}
+.card-head .tag{margin-left:auto;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.glance .box{border-radius:12px;padding:14px 16px;}
+.box-label{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;}
+.b-sky{background:var(--sky-bg);} .b-sky .box-label{color:#1F8CB0;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:#9A6C14;}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#1F8452;}
+.b-plum{background:var(--plum-bg);} .b-plum .box-label{color:#6A4FA3;}
+.quote{font-family:"Lora",Georgia,serif;font-style:italic;font-size:20px;color:var(--navy);border-left:4px solid var(--gold);padding:4px 0 4px 16px;margin:16px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-size:15px;color:var(--muted);margin-top:4px;}
+
+/* day table */
+.days{width:100%;border-collapse:collapse;}
+.days th{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:2px solid var(--line);}
+.days td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+.days tr:last-child td{border-bottom:none;}
+.day-n{font-family:"Lora",Georgia,serif;font-weight:700;font-size:20px;color:var(--navy);white-space:nowrap;}
+.day-n span{display:block;font-family:"Nunito",sans-serif;font-size:15px;font-weight:700;color:var(--muted);}
+.ch{font-weight:800;color:var(--navy);}
+.small{font-size:16px;color:var(--muted);}
+.pill{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:2px 10px;margin:4px 4px 0 0;}
+.p-poem{background:var(--plum-bg);color:#6A4FA3;}
+.p-guide{background:var(--cream);color:#9A6C14;border:1px solid #F5E6C8;}
+.extra-row td{background:var(--paper);}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.word{border:1px solid var(--line);border-radius:12px;padding:12px 16px;}
+.word b{font-family:"Lora",Georgia,serif;font-size:21px;color:var(--navy);display:block;}
+.word span{font-size:17px;}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;}
+.skills .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.eg{display:block;margin-top:6px;font-weight:700;color:var(--navy);}
+
+/* poem */
+.poem-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;}
+.poem{font-family:"Lora",Georgia,serif;font-size:22px;line-height:1.9;color:var(--navy);background:var(--plum-bg);border-radius:12px;padding:16px 22px;}
+.poem small{display:block;font-family:"Nunito",sans-serif;font-size:15px;color:var(--muted);line-height:1.4;margin-top:6px;}
+
+/* ask */
+.ask{list-style:none;margin:0;padding:0;counter-reset:q;}
+.ask li{counter-increment:q;position:relative;padding:12px 0 12px 50px;border-bottom:1px dashed var(--line);}
+.ask li:last-child{border-bottom:none;}
+.ask li::before{content:counter(q);position:absolute;left:0;top:11px;width:34px;height:34px;border-radius:50%;background:var(--gold-bg);color:#9A6C14;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.ask .q{font-weight:800;color:var(--navy);display:block;}
+.ask .listen{font-size:16px;color:var(--muted);}
+
+/* checklist */
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 34px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--green);font-weight:900;font-size:19px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+
+.next{background:var(--navy);color:#DCE6F7;border:none;}
+.next h2{color:#fff;}
+.next strong{color:#fff;}
+.foot{text-align:center;font-size:15px;color:var(--muted);margin-top:26px;}
+
+.print-btn{display:inline-block;margin-top:16px;background:var(--gold);color:#fff;border:none;border-radius:999px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;}
+  .hero-art{min-height:180px;order:-1;}
+  .glance,.words,.skills,.poem-wrap,.two{grid-template-columns:1fr;}
+  .days thead{display:none;}
+  .days tr{display:block;border-bottom:1px solid var(--line);padding:8px 0;}
+  .days td{display:block;border:none;padding:4px 0;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card{break-inside:avoid;margin-top:12px;padding:14px 16px;}
+  .hero,.next{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+
+/* lesson mechanics */
+.howto{background:var(--cream);border:1px solid #F5E6C8;border-radius:16px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:21px;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+@media (max-width:760px){.howto ul{grid-template-columns:1fr;}}
+@media print{.howto{break-inside:avoid;}}
+.b-rose{background:#FDEEEE;border-radius:12px;padding:14px 16px;} .b-rose .box-label{color:#A8434A;}
+
+.p-museum{background:var(--sky-bg);color:#1F6F8C;}
+.p-extra{background:var(--green-bg);color:#1F8452;}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.extras .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.essay{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px;}
+.essay span{font-size:15px;font-weight:800;border-radius:999px;padding:4px 12px;background:var(--paper);border:1px solid var(--line);color:var(--muted);}
+.essay span.now{background:var(--gold-bg);border-color:#F5E6C8;color:#9A6C14;}
+.essay span.done{background:var(--green-bg);border-color:#CDEFDB;color:#1F8452;}
+@media (max-width:720px){.extras{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-text">
+      <div class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 5th Grade ELA</div>
+      <h1>Week 15: Read It Like a Writer</h1>
+      <div class="sub"><em>The Writer’s Bridge</em>, four short pieces of writing</div>
+      <div class="chips"><span class="chip">4 lessons</span><span class="chip">1 fluency recording</span><span class="chip">Check-In at week’s end</span></div>
+      <button class="print-btn" onclick="window.print()">🖨️ Print this guide</button>
+    </div>
+    <div class="hero-art" style="background-image:url('assets/art/bridge/vernet-harbor-fog.jpg');background-position:center 60%;" role="img" aria-label="A painting of a harbor in the morning fog, 1747"></div>
+  </header>
+
+  <section class="howto">
+    <h2>🧭 How the Lesson Pages Work</h2>
+    <ul>
+      <li><span>🗂️</span><strong>Four tabs, in order:</strong> Warm-Up → Word Study → Reading → Assignment. A button at the bottom of each tab moves to the next.</li>
+      <li><span>👣</span><strong>One step at a time.</strong> Each tab shows one activity at a time, and a Next button moves through it.</li>
+      <li><span>📝</span><strong>Five answers to type each day:</strong> one in Word Study, three about the reading and one piece of writing. The games and journal lines are practice.</li>
+      <li><span>💾</span><strong>Answers save as your student types</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses them.</li>
+      <li><span>📓</span><strong>Copy and paste to turn it in.</strong> Tap Copy my work at the bottom of the Assignment tab, then paste it into the assignment in Canvas and submit. A lesson isn’t turned in until that’s done.</li>
+      <li><span>🎙️</span><strong>Fluency is a separate page</strong> in the Canvas module. The page tells where to find the passage.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🧭</span><h2>This Week at a Glance</h2></div>
+    <p>There’s no new book for three weeks. Your student is the writer now! This week, they go back to a few pages of <em>Johnny Tremain</em> and look at how the author did it. Each day, they learn one thing and try it in a short piece of their own: a journal, a conversation, a piece in a form that they choose, and a letter. All of it is practice for the story that they’ll write in Week 17.</p>
+    <div class="box b-rose" style="margin-bottom:12px;"><div class="box-label">💛 A heads-up for families</div>It’s a calm week. On Day 4, your student rereads the page where Johnny is on trial and could be hanged. They’ve read it before, and it ends well. They also read two lines from a real letter that Abigail Adams wrote while she could hear a battle. <strong>Please keep <em>Johnny Tremain</em> nearby.</strong> They need it all week, and for the fluency page.</div>
+    <div class="glance">
+      <div class="box b-sky"><div class="box-label">Reading skill</div><strong>Seeing how it’s made.</strong> Your student looks for small details, listens to how people talk, and asks who a piece of writing is for.</div>
+      <div class="box b-green"><div class="box-label">Big idea</div><strong>If you want someone to believe in a place that’s gone, start with something small.</strong></div>
+    </div>
+    <p class="quote">“Boston slowly opened its eyes, stretched, and woke.”<small><em>Johnny Tremain</em>, Chapter I</small></p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">📅</span><h2>Day by Day</h2></div>
+    <table class="days">
+      <thead><tr><th>Lesson</th><th>Reading</th><th>Big question</th></tr></thead>
+      <tbody>
+        <tr>
+          <td class="day-n">15.1<span>Day 1</span></td>
+          <td><span class="ch">Johnny Tremain, Chapter I</span><br>The first pages again: gulls, roosters and sleepy boys.<br><span class="pill p-museum">A harbor in the fog, 1747</span></td>
+          <td>How do you make somebody believe in a place that’s gone?</td>
+        </tr>
+        <tr>
+          <td class="day-n">15.2<span>Day 2</span></td>
+          <td><span class="ch">Johnny Tremain, Chapter I</span><br>Johnny and Dove argue in the attic.<br><span class="pill p-poem">Poetry Corner</span><span class="pill p-museum">A blacksmith’s shop, 1771</span></td>
+          <td>What can you learn about a person just by listening?</td>
+        </tr>
+        <tr>
+          <td class="day-n">15.3<span>Day 3</span></td>
+          <td><span class="ch">Johnny Tremain, Chapter V</span><br>The print shop, and a line from a real 1773 newspaper.<br><span class="pill p-museum">A print shop, about 1770</span></td>
+          <td>Would a diary and a newspaper tell the same story?</td>
+        </tr>
+        <tr>
+          <td class="day-n">15.4<span>Day 4</span></td>
+          <td><span class="ch">Johnny Tremain, Chapter IV</span><br>Johnny in court, and a real letter from 1775.<br><span class="pill p-poem">Poetry Corner</span><span class="pill p-museum">A lady writing, about 1665</span></td>
+          <td>Why would someone write a letter on the scariest day of their life?</td>
+        </tr>
+        <tr class="extra-row"><td class="day-n">🎙️<span>Fluency</span></td><td colspan="2">Your student finds the first page of <em>Johnny Tremain</em> and practices it. Then your student <strong>records it and turns it in in Canvas.</strong></td></tr>
+        <tr class="extra-row"><td class="day-n">📋<span>Check-In</span></td><td colspan="2">13 questions for 14 points: dialogue, the roots scrib and script, long history words, two reading questions and two short writing questions.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🔤</span><h2>Words to Know</h2><span class="tag">Use them at home!</span></div>
+    <div class="words">
+      <div class="word"><b>wharves</b><span>places where ships tie up</span></div>
+      <div class="word"><b>feeble</b><span>weak</span></div>
+      <div class="word"><b>pleading</b><span>begging</span></div>
+      <div class="word"><b>subscribers</b><span>people who sign up to get a newspaper</span></div>
+      <div class="word"><b>taut</b><span>pulled tight</span></div>
+    </div>
+    <div class="skills">
+      <div class="box b-sky"><div class="box-label">Word parts</div><strong>scrib</strong> and <strong>script</strong> mean write.<span class="eg">describe · manuscript · postscript</span></div>
+      <div class="box b-gold"><div class="box-label">Spelling</div>Spell a long word <strong>one beat at a time</strong>.<span class="eg">ap • pren • tice</span></div>
+      <div class="box b-green"><div class="box-label">Grammar</div>Marks and a <strong>tag</strong> show who’s talking.<span class="eg">“I’m hungry,” said Mia.</span></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">✨</span><h2>On the Page This Week</h2></div>
+    <div class="extras">
+      <div class="box b-plum"><div class="box-label">📰 Set the Type</div>The word game. Each word your student spells right sets one metal letter in a printer’s tray. All 24 spell a headline.</div>
+      <div class="box b-gold"><div class="box-label">🏮 Virtue Watch: curiosity</div>Your student looks for people who want to know, and who look closer to find out.</div>
+      <div class="box b-sky"><div class="box-label">🎧 Mr. Johnson</div>Mr. Johnson is the guide. He has something short to say on each tab, and “Read the words instead” shows his words.</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">✍️</span><h2>Your Student’s Writing: Four Short Pieces</h2><span class="tag">Writer’s Workshop</span></div>
+    <div class="essay"><span class="now">Day 1 · A journal</span><span class="now">Day 2 · Two voices</span><span class="now">Day 3 · Pick your form</span><span class="now">Day 4 · A letter</span></div>
+    <p>Each piece takes one lesson, and each one is turned in that day. <strong>Save them.</strong> Your student may want to use the same character in the story that they’ll write in Week 17.</p>
+    <p>Writing from an earlier lesson only shows up on the same computer and browser. If it’s missing, your student can open it in Canvas.</p>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">💬</span><h2>Ask at Home</h2><span class="tag">Better than “How was school?”</span></div>
+    <ol class="ask">
+      <li><span class="q">Which detail from the first page do you remember best?</span><span class="listen">Listen for: Something small: the gulls, the cats, or the grasshopper on the roof.</span></li>
+      <li><span class="q">What did Dove really mean when he said that he was sorry?</span><span class="listen">Listen for: He wasn’t sorry. The word snickered gives him away.</span></li>
+      <li><span class="q">What’s one thing that you’d put in a diary and never in a newspaper?</span><span class="listen">Listen for: Something private, or how they felt.</span></li>
+      <li><span class="q">Who did you write your letter to?</span><span class="listen">Listen for: What that person would want to know first.</span></li>
+      <li><span class="q">What’s a P.S.?</span><span class="listen">Listen for: It’s a postscript, a note that you write after the end.</span></li>
+    </ol>
+  </section>
+
+  <div class="two">
+  <section class="card">
+    <div class="card-head"><span class="ico">📬</span><h2>What Gets Turned In</h2></div>
+      <ul class="check">
+        <li><strong>Each lesson:</strong> five typed answers, copied and pasted into Canvas</li>
+        <li><strong>Fluency:</strong> one recording</li>
+        <li><strong>Check-In:</strong> at the end of the week</li>
+      </ul>
+  </section>
+
+  <section class="card">
+    <div class="card-head"><span class="ico">🏡</span><h2>Try at Home</h2><span class="tag">5 minutes</span></div>
+      <ul class="check">
+        <li><strong>Write a real letter.</strong> Mail it to someone who’ll write back. Add a P.S.</li>
+        <li><strong>Listen for five minutes.</strong> Sit somewhere busy, and write down the best thing that you hear someone say.</li>
+        <li><strong>Look for the grasshopper.</strong> Search online for the weathervane on Faneuil Hall in Boston. It’s been up there since 1742.</li>
+      </ul>
+  </section>
+
+  </div>
+
+  <section class="card next">
+    <div class="card-head"><span class="ico">🔭</span><h2>Coming Up in Week 16</h2></div>
+    <p><strong>Real history.</strong> Your student will read about the Choctaw Nation, compare points of view, and learn the difference between a primary source and a secondary source.</p>
+  </section>
+
+  <p class="foot">Optima Academy Online · 5th Grade ELA · Week 15 Family Guide<br>Questions? Reach out to your student’s teacher anytime.</p>
+</div>
+</body>
+</html>

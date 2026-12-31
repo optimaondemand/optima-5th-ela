@@ -7,7 +7,7 @@ Western Movement" (the 1850 foreign miners' license tax, $20 a month, aimed at L
 Hangtown: three men hanged in 1849 without a real trial (accounts differ on the month); the camp incorporated as Placerville in 1854.
 Bethany's choices: trip points the picture (Ch. 10) + the tall tale (Ch. 12); hook "a whole town tells a hero story about you" (28.3);
 virtue honesty; wow = Hangtown was real (28.2 card); Words of the diggings card; Pan for Color (no gold word is on that day's page);
-calm and steady; diggings-life plates. Q4 audio is paused: Listen texts are Mason scripts, at or under 1,000 characters a lesson."""
+calm and steady; diggings-life plates. Q4 audio is paused: Listen texts are Mr. Johnson scripts, at or under 1,000 characters a lesson."""
 import json, re, sys, html, io
 LOOK = ("Each pan holds four words from the diggings. Two are color, the real gold. Two are slickens, the mud. "
         "Tap the slickens to wash them over the side. When only gold is left, the spangles slide into Jack's pouch.")
@@ -147,7 +147,7 @@ D[3] = {
  "virtue": {"name": "honesty", "kind": "meter", "title": "The honesty meter", "intro": "Think about one moment from Chapter 12.",
    "moment": "The miners say Praiseworthy knocked the outlaw nineteen feet uphill. First he tries to explain that Mr. Fletcher spread a grossly exaggerated account. When no one will listen, he winks at Jack and says it looked twenty-three feet at least.",
    "ask": "How honest is Praiseworthy here? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "He is this honest because…",
-   "take": "Mason's take: somewhere in the middle. He tries to tell the truth first, and he never lies about the punch itself. But then he plays along with a tall tale, and he winks while he does it. Fleischman makes it funny, and leaves you to decide where honesty ends and a good joke begins."},
+   "take": "Mr. Johnson's take: somewhere in the middle. He tries to tell the truth first, and he never lies about the punch itself. But then he plays along with a tall tale, and he winks while he does it. Fleischman makes it funny, and leaves you to decide where honesty ends and a good joke begins."},
 }
 D[4] = {
  "readnow": {"text": "No new chapter today. Keep Chapters 10 to 12 open in your book as you choose your theme.", "step": "Choose your theme"},

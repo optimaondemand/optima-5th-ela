@@ -1,0 +1,428 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Kit has a job. She’s a teacher now, and the children love her. So why do I feel nervous? Pick a reading lens, and watch how a good idea turns into a bad day, one small step at a time."
+  },
+  "words": {
+   "text": "Look at the word spectacular. Hiding in the middle, there’s a root that means look. A spectacular sunset is one you can’t stop looking at. When you see s, p, e, c, t in a long word, somebody is looking at something. Your job is to work out how."
+  },
+  "reading": {
+   "text": "Chapter 9 is a long one, and it has two parts. First there’s the school. Then there’s the meadow. If you need a break, take it when Kit runs out the door. Come back here for the Virtue Watch when you finish."
+  },
+  "assignment": {
+   "text": "The third question is about a flower, and it’s my favorite. Go back and read that part again before you answer. Then take a side. Was Kit right to try? Alex has a sister with crooked hair, and an opinion."
+  }
+ },
+ "hook": {
+  "q": "You think of a better way to do something, but nobody asked you. What do you do?",
+  "options": [
+   {
+    "t": "Try it and see",
+    "reply": "That’s what Kit does."
+   },
+   {
+    "t": "Ask first",
+    "reply": "Mercy wishes Kit had done that."
+   },
+   {
+    "t": "Keep it to myself",
+    "reply": "That’s safe. Kit has never been very good at it."
+   }
+  ],
+  "reveal": {
+   "line": "I was just trying out a new idea.",
+   "cite": "Kit, Chapter 9",
+   "then": "That’s what Kit tells two very angry men. Find out what the idea was."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "When you notice tension building, you can feel what the author is doing to you."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Three actions in a row need commas, and they need to match."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the three words.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "This root is in dozens of words you’ll read this year."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You need these words to picture Kit’s school."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both sentences out loud.",
+    "Tap Now check your thinking.",
+    "Tap your answer."
+   ],
+   "why": "Changing tense by accident is one of the most common mistakes in stories."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the two groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "You’ll use these words to describe people all week."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 9.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 9 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re finding what caused the trouble."
+  },
+  {
+   "match": "Writer’s Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Take a side in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "You have to know the story well to take a side."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "conflict",
+   "meaning": "a problem or a fight between people, or inside one person"
+  }
+ ],
+ "virtue": {
+  "name": "courage",
+  "kind": "sort",
+  "title": "Courage or not?",
+  "intro": "Courage means you do the right thing even though you’re scared. Read each moment from Chapter 9. Then tap your answer.",
+  "items": [
+   {
+    "t": "The visitors blame Mercy. Kit speaks up and says it was all her own fault.",
+    "ok": true,
+    "why": "She could have stayed quiet. She takes the blame so Mercy won’t have to."
+   },
+   {
+    "t": "Mercy starts to cry, and Kit runs out the door.",
+    "ok": false,
+    "why": "Kit can’t stand to see it. She’ll be brave later, but this isn’t it."
+   },
+   {
+    "t": "Kit thinks the old woman might be a witch. She still follows her home and eats with her.",
+    "ok": true,
+    "why": "She’s scared, and she decides to find out for herself."
+   },
+   {
+    "t": "Kit walks straight to Mr. Kimberley’s house and knocks on the door.",
+    "ok": true,
+    "why": "He’s the last person she wants to see. She goes anyway, to fix what happened."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "thatch",
+  "icon": "🏠",
+  "unit": [
+   "bundle",
+   "bundles"
+  ],
+  "allDone": "That’s all of today’s thatch.",
+  "aria": "A small house with a bare roof. Each right answer adds a bundle of thatch.",
+  "title": "Thatch the Roof",
+  "sub": "This week’s word game · 6 bundles today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Later this week, you’ll read about a roof that needs fixing. Thatch is long, dry grass, tied down in bundles to keep out the rain. Every word you spell right adds one bundle. It takes four days to cover the whole roof.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letter.",
+    "Tap the right spelling.",
+    "Tap Next bundle."
+   ],
+   "why": "You’re using the -ive rule with new words."
+  },
+  "ask": "Add -ive. Which spelling is right?",
+  "doneLine": "Come back tomorrow and climb up again.",
+  "items": [
+   {
+    "show": "support + ive",
+    "full": "supportive",
+    "opts": [
+     "supportive",
+     "supportative",
+     "supporteive"
+    ],
+    "a": 0,
+    "yes": "Support ends in t. Just add -ive.",
+    "no": {
+     "1": "That one grew an extra syllable. Say support, then add only i-v-e.",
+     "2": "Where did that extra e come from? Support ends in t."
+    }
+   },
+   {
+    "show": "narrate + ive",
+    "full": "narrative",
+    "opts": [
+     "narrateive",
+     "narrative",
+     "narritive"
+    ],
+    "a": 1,
+    "yes": "Drop the silent e. Then add -ive.",
+    "no": {
+     "0": "It still has its silent e. Does it need it?",
+     "2": "Look at the middle. Narrate has an a there."
+    }
+   },
+   {
+    "show": "mass + ive",
+    "full": "massive",
+    "opts": [
+     "massiv",
+     "massave",
+     "massive"
+    ],
+    "a": 2,
+    "yes": "Mass ends in s. Just add -ive.",
+    "no": {
+     "0": "A word like this never ends in v. What’s missing?",
+     "1": "The suffix is always spelled i-v-e."
+    }
+   },
+   {
+    "show": "response + ive",
+    "full": "responsive",
+    "opts": [
+     "responsive",
+     "responseive",
+     "responsve"
+    ],
+    "a": 0,
+    "yes": "Drop the silent e. Then add -ive.",
+    "no": {
+     "1": "Take the silent e off before you add the suffix.",
+     "2": "The suffix has an i in it."
+    }
+   },
+   {
+    "show": "collect + ive",
+    "full": "collective",
+    "opts": [
+     "collecktive",
+     "collective",
+     "colective"
+    ],
+    "a": 1,
+    "yes": "Collect ends in t. Just add -ive.",
+    "no": {
+     "0": "The base word is collect. It doesn’t have a k.",
+     "2": "Look at the base word again. How many l’s does it have?"
+    }
+   },
+   {
+    "show": "correct + ive",
+    "full": "corrective",
+    "opts": [
+     "correcktive",
+     "corective",
+     "corrective"
+    ],
+    "a": 2,
+    "yes": "Correct ends in t. Just add -ive.",
+    "no": {
+     "0": "There’s no k in correct.",
+     "1": "Look at the base word again. How many r’s does it have?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/webster-dames-school.jpg",
+  "title": "A Dame’s School",
+  "alt": "A painting of an old woman in a black cap sitting by a window, with a crowded room full of children reading, whispering and playing.",
+  "look": "Thomas Webster painted this English dame school in 1845. It’s newer than Kit’s school, but the idea is the same. One woman teaches everybody in one room of her house. Count how many children are really listening.",
+  "lookBtn": "Tap to learn about this school",
+  "creator": "Thomas Webster",
+  "date": "1845",
+  "license": "Public domain, via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Thomas_George_Webster_(1800-1886)_-_A_Dame%27s_School_-_N00427_-_National_Gallery.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex takes a side",
+   "doc": "My sister cut her own hair. Some people think it was a bad idea and some people think it was funny.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My question was, was my sister right to cut her own hair? This is my answer so far."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "This tells me what some people think. What do you think?",
+     "find": "Some people think"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I think she was right! My sister was right to cut her own hair.",
+     "find": "My sister cut her own hair. Some people think it was a bad idea and some people think it was funny.",
+     "text": "My sister was right to cut her own hair."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s a brave thing to say. Why was she right?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She’d asked for months, and nobody listened. It was her hair.",
+     "find": "her own hair.",
+     "text": " She had asked for months, and nobody listened."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "I know it came out crooked. But she smiled at every mirror for a week.",
+     "find": "nobody listened.",
+     "text": " It came out crooked, but she smiled at every mirror for a week."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You even told me the bad part, and I’m still on her side.",
+     "find": "It came out crooked"
+    }
+   ],
+   "end": "Now it’s your turn. Kit tried something new, and it blew up. Was she right to try?",
+   "ask": {
+    "who": "writer",
+    "q": "Which side are you on?",
+    "opts": [
+     {
+      "t": "Kit was right",
+      "reply": "Then find what was good about it. How did the children feel in her class?"
+     },
+     {
+      "t": "Kit was wrong",
+      "reply": "Then find what went wrong. Who got hurt by it, besides Kit?"
+     },
+     {
+      "t": "A little of both",
+      "reply": "That’s honest. Pick the side that’s a little stronger, and say that first."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at Mercy’s face at the end of the scene. Does that change your mind?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-3-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-3-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-3-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-3-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-3-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-3-1-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-3-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Was Jack right to climb the beanstalk?",
+    "opts": [
+     {
+      "t": "Jack climbed a very tall beanstalk.",
+      "ok": false,
+      "why": "That tells what happened. Was he right to do it?"
+     },
+     {
+      "t": "Jack was wrong to climb it, because he stole from someone who hadn’t hurt him.",
+      "ok": true,
+      "why": "You know which side it’s on, and you know why."
+     },
+     {
+      "t": "Maybe he was right and maybe he wasn’t.",
+      "ok": false,
+      "why": "That doesn’t choose. A reader wants to know what you think."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Was Kit right?",
+   "items": [
+    "My first sentence takes a side.",
+    "I used a detail from Chapter 9.",
+    "I told why it proves my side."
+   ],
+   "next": "Next time, you’ll write a scene that makes your reader worry.",
+   "min": 40
+  },
+  "carry": [
+   {
+    "lid": "2.4",
+    "title": "Two hopes"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-3-1-ww-goal.mp3"
+ }
+}

@@ -6,7 +6,7 @@
  "chapters": "Chapter 17",
  "title": "Walking Backwards",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. Isaac follows the river to find his family."
  },
  "journal": {
-  "kicker": "Mason’s word card",
+  "kicker": "Mr. Johnson’s word card",
   "h": "A phrase with no good-bye in it",
   "body": [
    "One phrase in Chapter 17 does not fit into English, so I wrote it on its own card:",
@@ -37,7 +37,7 @@
    "*Choctaws never say good-bye. There is no word for it.",
    "Isaac says it at the end of a short visit with his family. Today’s expedition: build that visit, from the council wagon to the river to his family."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Walk backwards</b>: Nani Humma’s joke. He means go back up the line of walkers and visit your family."
  },
  "mission": {
@@ -303,13 +303,13 @@
  },
  "playtestPara": "Chi pisa lachike means I will see you again, in the future. It fits because Isaac shares pashofa with his family and hugs Jumper, and he will never really leave them.",
  "scripts": {
-  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. In Chapter 17, Isaac and Joseph walk backwards. [laughs] Well, not really. They walk back up the line of walkers so Isaac can visit his family. Today you’ll build that path, from the council wagon, along the river, to his family. Then tell me what chi pisa lachike means.",
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. In Chapter 17, Isaac and Joseph walk backwards. [laughs] Well, not really. They walk back up the line of walkers so Isaac can visit his family. Today you’ll build that path, from the council wagon, along the river, to his family. Then tell me what chi pisa lachike means.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Each sentence about Chapter 17 is missing one word. Picture the moment in the book, then pick the word that makes it true. Then plan your 2 sentences about chi pisa lachike.",
   "saved": "[pleased] Video submitted! You built Isaac’s walk and explained a phrase that means I will see you again. Another river stone for your field notes. [softly] Chi pisa lachike."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."

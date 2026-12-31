@@ -1,0 +1,400 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "When I was little, I thought that grown-ups weren’t scared of anything. Then I got to be one. Ha! Nat finds that out today. He’s the captain, and there’s nobody left to ask. Fix a sentence, and then pick a lens."
+  },
+  "words": {
+   "text": "Yesterday, my uncle calls me and told me a joke. Did you hear it? Calls is now, and told is then. Yesterday, my uncle called me and told me a joke. All fixed. It was about a duck. It wasn’t very good, but at least it all happened on the same day."
+  },
+  "reading": {
+   "text": "Read Chapter 23. It’s long, so take a break after the typhoon. Then you’ll sit with Nat in the heat, waiting for pepper. He’s good at math, but this takes something else. When he slams that lid, ask yourself how wise it was. I held my breath."
+  },
+  "assignment": {
+   "text": "Take your time on question three. It’s his whole life! Then scroll down, and look at what’s in the box. It’s all there, from your hook to your sources. Read it out loud, all the way through. Give it a title. I’m so proud of you."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You can’t see the shape of a life until you’re near the end."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "One word sounds right, but it’s spelled for something else."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the words you know.",
+    "Find the root they share with the new one.",
+    "Tap what it means."
+   ],
+   "why": "If you know the family, you can meet a new word without being afraid."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These are words for a captain and a tired crew."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the sentence.",
+    "Find the one thing that’s wrong.",
+    "Tap how you’d fix it."
+   ],
+   "why": "Spell-check won’t catch these. You have to."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the four checks.",
+    "Type the whole word.",
+    "Tap Check My Work.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "It’s easier to find a mistake if you know what to look for."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 23.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 23 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, use 5 or 6 sentences."
+   ],
+   "why": "You’re turning a whole book into one paragraph."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Read the whole essay out loud, and fix it.",
+    "Tap the three check lines."
+   ],
+   "why": "This is the one that counts."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "conclusion",
+   "meaning": "the ending, where you tell what it all adds up to"
+  },
+  {
+   "word": "sources",
+   "meaning": "the books, pages or people that you got your facts from"
+  }
+ ],
+ "virtue": {
+  "name": "wisdom",
+  "kind": "meter",
+  "title": "How wise was it?",
+  "moment": "The dato raises the price at the last minute. Nat slams the lid on his money chest and says that he’ll buy pepper somewhere else. He sends Lupe away to call the boat. Now he’s alone in a crowd of angry men, and he doesn’t speak their language.",
+  "ask": "How wise was Nat? Slide the marker.",
+  "scale": ["Not wise", "A little wise", "Somewhat wise", "Wise", "Very wise"],
+  "line": "Tell why you put it there.",
+  "placeholder": "I put it there because...",
+  "take": "It worked, so it’s easy to say that it was wise. But I keep thinking about those five minutes. If one person had lost his temper, the Putnam wouldn’t have had a captain. I’d put it in the middle. I think that Nat would, too."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "fog",
+  "icon": "🌫️",
+  "unit": [
+   "cloud",
+   "clouds"
+  ],
+  "allDone": "That’s all of today’s clouds.",
+  "aria": "Salem Harbor at night, covered by thick white fog. Each right answer clears away one cloud. A lighthouse, a ship and a big white house are hiding behind it.",
+  "title": "Clear the Fog",
+  "sub": "This week’s word game · 6 more clouds",
+  "after": "Spelling",
+  "total": 24,
+  "look": "You’ve cleared half of the fog. There’s a shape in the harbor now. Keep going!",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next cloud."
+   ],
+   "why": "These words come from everything you’ve learned since Week 9."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and clear some more.",
+  "items": [
+   {
+    "show": "He plugged in the _ cord.",
+    "full": "electrical",
+    "opts": [
+     "electricle",
+     "electrical"
+    ],
+    "a": 1,
+    "yes": "electric + al.",
+    "no": {
+     "0": "The ending is -al, not -le. Which one do you see?"
+    }
+   },
+   {
+    "show": "Is that your _ hair color?",
+    "full": "natural",
+    "opts": [
+     "natural",
+     "natureal"
+    ],
+    "a": 0,
+    "yes": "Nature ends in a silent e, so the e drops.",
+    "no": {
+     "1": "Nature ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "What a _ idea!",
+    "full": "fantastic",
+    "opts": [
+     "fantastick",
+     "fantastic"
+    ],
+    "a": 1,
+    "yes": "The ick sound at the end is spelled ic.",
+    "no": {
+     "0": "How do you spell the ick sound at the end of a describing word?"
+    }
+   },
+   {
+    "show": "She sighed _ and fell onto the couch.",
+    "full": "dramatically",
+    "opts": [
+     "dramatically",
+     "dramaticly"
+    ],
+    "a": 0,
+    "yes": "dramatic + al + ly.",
+    "no": {
+     "1": "Dramatic ends in ic. What goes between ic and ly?"
+    }
+   },
+   {
+    "show": "We visited a _ house.",
+    "full": "historical",
+    "opts": [
+     "historicle",
+     "historical"
+    ],
+    "a": 1,
+    "yes": "historic + al.",
+    "no": {
+     "0": "The ending is -al, not -le. Which one do you see?"
+    }
+   },
+   {
+    "show": "Everyone loves the _ actor.",
+    "full": "comical",
+    "opts": [
+     "comical",
+     "comicall"
+    ],
+    "a": 0,
+    "yes": "comic + al, with one l.",
+    "no": {
+     "1": "How many l’s are in the ending -al?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/backhuysen-ships-in-distress.jpg",
+  "title": "Ships in Distress off a Rocky Coast",
+  "alt": "A painting of three wooden sailing ships in a huge storm. White waves crash against tall brown rocks. The clouds are black, but there’s a little gold light in the corner of the sky.",
+  "look": "Ludolf Backhuysen painted this in the Netherlands in 1667. To get it right, he used to go out in a small boat when a storm was coming and watch the waves. One ship is about to hit the rocks. In this chapter, the Putnam gets caught in a typhoon. If you were the captain, where would you look first? Can you find the hopeful part of the picture?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Ludolf Backhuysen",
+  "date": "1667",
+  "license": "Public domain (National Gallery of Art, Washington)",
+  "url": "https://commons.wikimedia.org/wiki/File:Ludolf_Backhuysen,_Ships_in_Distress_off_a_Rocky_Coast,_1667,_NGA_65898.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex reads it one last time",
+   "doc": "Then he had Folger draw the current on a map, so that every captain could use it.\n\nBut listening was only half of it. Franklin also tested what people told him.\n\nThe answer to the slow mail ships was there the whole time.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It’s all in one place! It looks like a real essay."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "It is a real essay. Read it to me from the top."
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "It’s good. But it feels like I fell off a step right here.",
+     "find": "The answer to the slow mail ships was there the whole time."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You wrote that part on a different day. What would help me get there?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Maybe just the word so. So the answer was there the whole time.",
+     "find": "The answer to the slow mail ships was there",
+     "text": "So the answer to the slow mail ships was there"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s all it needed. One word!",
+     "find": "So the answer"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "What about a title?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What’s your essay about, in four or five words?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Asking a sailor. Hey, that could be it!"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Ask a Sailor. I’d read that. Put it at the very top."
+    }
+   ],
+   "end": "Now it’s your turn. Your whole essay is in the box, with the ending you wrote this week.",
+   "ask": {
+    "who": "writer",
+    "q": "How do you feel about your essay?",
+    "opts": [
+     {
+      "t": "Proud",
+      "reply": "You should. You’ve worked on it for six weeks."
+     },
+     {
+      "t": "Tired of it",
+      "reply": "That happens to every writer. Put it down for an hour, and then read it one more time."
+     },
+     {
+      "t": "Nervous",
+      "reply": "That means you care about it. Read it to one person you trust."
+     },
+     {
+      "t": "Surprised that I did it",
+      "reply": "I was surprised by mine, too! Go back and look at your first claim in Week 9."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-14-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-14-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-14-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-14-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-14-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-14-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-14-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-14-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-14-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-14-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-14-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-14-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-14-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-14-3-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-14-3-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-14-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which title makes you want to read it?",
+    "opts": [
+     {
+      "t": "Swimming Toward Peace",
+      "ok": true,
+      "why": "It tells you what it’s about, and it makes you curious."
+     },
+     {
+      "t": "My Essay",
+      "ok": false,
+      "why": "It is one! But what’s it about?"
+     },
+     {
+      "t": "A Woman Swam",
+      "ok": false,
+      "why": "That’s a start. Does it tell you why it matters?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My final essay",
+   "items": [
+    "I read the whole essay out loud.",
+    "It has a title, and every part is in order.",
+    "My sources are at the end."
+   ],
+   "next": "You did it. Next time, you’ll plan how to share it.",
+   "min": 200
+  },
+  "carry": [
+   {
+    "lid": "13.4",
+    "title": "My essay"
+   },
+   {
+    "lid": "14.2",
+    "title": "Conclusion and sources"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-14-3-ww-goal.mp3"
+ }
+}

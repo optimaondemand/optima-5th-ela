@@ -1,0 +1,394 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Nine years are almost over! I thought Nat would be throwing his hat in the air. But he’s nervous, and I get it. When you’ve done the same thing for that long, what do you do next? Fix a sentence with me, and then we’ll go and find out."
+  },
+  "words": {
+   "text": "Rain ruined my drawing. The drawing took me a week. Ouch. I can put those two together and only say it once. My drawing, which took me a week, was ruined by the rain. Now it’s one sentence with two facts in it. It still hurts, but it’s shorter."
+  },
+  "reading": {
+   "text": "Read Chapter 11. There’s an argument about a newspaper near the beginning, and I think it’s still important today. Then things get busy. When you’re done, look at how Dr. Bentley talks to Nat when Nat is wrong. We’ll talk about that."
+  },
+  "assignment": {
+   "text": "You’ll write your first real body paragraph today. Don’t be nervous, because the hard part is done. You already picked your proof, and it’s sitting right above the box. Say it, prove it and explain it. Alex forgets to say it first."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You’re looking for what the hard work turned into."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "There’s a that and a who in it. Neither one needs a comma."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the roots.",
+    "Type the missing word.",
+    "Tap Check My Work."
+   ],
+   "why": "Two of these measure, and two of them look."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You’ll need venture for the next chapter, too."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Look at the noun before the gap.",
+    "Type the missing word.",
+    "Tap Check My Work."
+   ],
+   "why": "Longer sentences can make your essay sound smoother."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the parts.",
+    "Type the whole word.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You don’t have to memorize a word that you can build."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 11.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 11 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "Question 2 might be good proof for your essay."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your paragraph in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "If you explain your proof, your reader can’t miss the point."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "evidence",
+   "meaning": "facts and details that prove your point"
+  },
+  {
+   "word": "perseverance",
+   "meaning": "keeping on when something is hard"
+  }
+ ],
+ "virtue": {
+  "name": "patience",
+  "kind": "meter",
+  "title": "How much patience?",
+  "intro": "",
+  "moment": "Nat is angry. Ben has an article that says bad things about President Washington, and Nat wants it stopped. Dr. Bentley knows that Nat is wrong. He doesn’t scold him or laugh at him. He explains, he answers his questions, and then he waits for Nat to think it over.",
+  "ask": "How much patience does Dr. Bentley show here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as he can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I went all the way up. It’s easy to be patient with someone who agrees with you. Dr. Bentley lets Nat be wrong for a whole minute. Then he says, “Well, Nat?” and he waits. And Nat gets there by himself. That’s good teaching."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "cargo",
+  "icon": "📦",
+  "unit": [
+   "box",
+   "boxes"
+  ],
+  "allDone": "That’s all of today’s boxes.",
+  "aria": "A sailing ship tied up at a wharf in winter. Boxes are stacked on the wharf. Each right answer moves one box onto the ship.",
+  "title": "Load the Henry",
+  "sub": "This week’s word game · 6 boxes today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Twelve boxes are on board if you’ve played both days. One of these words has four parts.",
+  "how": {
+   "do": [
+    "Read the word.",
+    "Find the base word inside it.",
+    "Tap the one that’s cut in the right places.",
+    "Tap Next box."
+   ],
+   "why": "If you cut a word at its seams, every piece means something."
+  },
+  "ask": "Which one is cut in the right places?",
+  "doneLine": "There are only six boxes left on the wharf.",
+  "items": [
+   {
+    "show": "mistreatment",
+    "full": "mistreatment",
+    "opts": [
+     "mist·reat·ment",
+     "mis·treat·ment"
+    ],
+    "a": 1,
+    "yes": "The base word is treat. Mis- means badly.",
+    "no": {
+     "0": "Mist is a word. But is this word about fog?"
+    }
+   },
+   {
+    "show": "unselfishness",
+    "full": "unselfishness",
+    "opts": [
+     "un·self·ish·ness",
+     "uns·elf·ish·ness"
+    ],
+    "a": 0,
+    "yes": "The base word is self. There are four parts.",
+    "no": {
+     "1": "Elf is a word. But is this word about elves?"
+    }
+   },
+   {
+    "show": "disconnected",
+    "full": "disconnected",
+    "opts": [
+     "dis·connect·ed",
+     "disc·onnect·ed"
+    ],
+    "a": 0,
+    "yes": "The base word is connect.",
+    "no": {
+     "1": "Disc is a word. But what happens when a call gets cut off?"
+    }
+   },
+   {
+    "show": "renewable",
+    "full": "renewable",
+    "opts": [
+     "ren·ew·able",
+     "re·new·able"
+    ],
+    "a": 1,
+    "yes": "The base word is new. Renewable means you can make it new again.",
+    "no": {
+     "0": "Look for a tiny word that’s the opposite of old."
+    }
+   },
+   {
+    "show": "powerlessness",
+    "full": "powerlessness",
+    "opts": [
+     "power·less·ness",
+     "pow·erless·ness"
+    ],
+    "a": 0,
+    "yes": "The base word is power.",
+    "no": {
+     "1": "What’s the opposite of weakness? Look for it at the start."
+    }
+   },
+   {
+    "show": "overflowing",
+    "full": "overflowing",
+    "opts": [
+     "ov·erflow·ing",
+     "over·flow·ing"
+    ],
+    "a": 1,
+    "yes": "It has two words in it, over and flow.",
+    "no": {
+     "0": "What does water do in a river? Look for it in the middle."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/ropes-crowninshields-wharf.jpg",
+  "title": "Crowninshield’s Wharf",
+  "alt": "A long, narrow painting of a wharf in blue water under a sunset sky. Big sailing ships are tied up all along it, next to white and yellow warehouses.",
+  "look": "George Ropes painted this wharf in Salem in 1806. Every ship here could be going to a different part of the world. The buildings held cargo, such as pepper, coffee, tea and shoes. Count the ships. Now picture Nat walking along that wharf with a plan and 135 dollars.",
+  "lookBtn": "Tap to learn about this wharf",
+  "creator": "George Ropes Jr.",
+  "date": "1806",
+  "license": "Public domain (Peabody Essex Museum, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Crowninshield%27s_Wharf_no_frame_(edit).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes Body 1",
+   "doc": "In 1768, Franklin asked Captain Timothy Folger why the mail ships were so slow.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I started with my best proof."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s good proof. But what is it proving? Give me your point first.",
+     "find": "In 1768, Franklin asked"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The learning part. I’ll put it on top.",
+     "find": "In 1768, Franklin asked",
+     "text": "First, Franklin was willing to learn from people who knew more than he did. In 1768, he asked"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now I know what to look for. So what did Folger tell him?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "About the Gulf Stream! It was pushing the ships backward.",
+     "find": "why the mail ships were so slow.",
+     "text": " Folger told him about the Gulf Stream, a warm current that was pushing the ships back toward England."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You explained a hard word, and you did it with two commas. Now, so what?",
+     "find": "a warm current that was pushing the ships back toward England."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Franklin was famous. He could have acted like he knew it all. He didn’t.",
+     "find": "back toward England.",
+     "text": " Franklin was already famous, but he didn’t pretend to know the answer. He asked someone who did."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s you talking, and that’s the best part. Next time, we’ll give it an ending.",
+     "find": "He asked someone who did."
+    }
+   ],
+   "end": "Now it’s your turn. Your plan is above the box.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part of the paragraph is the hardest for you?",
+    "opts": [
+     {
+      "t": "Saying the point",
+      "reply": "Look at Body 1 in your plan. Turn it into a sentence."
+     },
+     {
+      "t": "Giving the proof",
+      "reply": "You’ve already picked it. Tell what happened, and name the chapter."
+     },
+     {
+      "t": "Explaining it",
+      "reply": "That’s true for a lot of writers. After your proof, write, This shows that... Then keep going."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Start with the easiest part. You can write the sentences in any order and then move them."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-11-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-11-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-11-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-11-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-11-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-11-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-11-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-11-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-11-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-11-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-11-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-11-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-11-3-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-11-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Point: Our bus driver cares about kids. Proof: She knows all 42 of our names. What’s the best next sentence?",
+    "opts": [
+     {
+      "t": "There are 42 kids on the bus.",
+      "ok": false,
+      "why": "We know that already. Why does it matter that she knows their names?"
+     },
+     {
+      "t": "The bus is yellow.",
+      "ok": false,
+      "why": "It’s true. Does it have anything to do with the point?"
+     },
+     {
+      "t": "She had to work at that, and she did it because she wants us to feel welcome.",
+      "ok": true,
+      "why": "It tells you what the proof means."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Body paragraph 1",
+   "items": [
+    "My first sentence tells my point.",
+    "I gave proof from a chapter or a source.",
+    "I explained what the proof shows."
+   ],
+   "next": "Next time, you’ll finish this paragraph and make it stronger.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "10.4",
+    "title": "My whole plan"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-11-3-ww-goal.mp3"
+ }
+}

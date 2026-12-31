@@ -105,12 +105,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Read the two real sources in the blue box.",
-    "Choose one line to use.",
-    "In the box, write your claim, a detail from the novel, the source line, and your reasoning."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your claim, two pieces of evidence and your reasoning in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A source comparison shows what a story and a real record each tell you.",
-   "use": "Tomorrow you will draft it."
+   "why": "A story and a real record can each tell you something that the other one can’t."
   },
   {
    "match": "Virtue Watch",
@@ -243,5 +244,159 @@
     "why": "Pointing a weapon at two children who just saved a life is not brave."
    }
   ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex sets two things side by side",
+   "doc": "Claim: The tea party was cool.\nNovel:\nReal source:\nReasoning:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m using Johnny Tremain and a real newspaper, the Boston Gazette."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good pair! This is your opinion, though. What do they both show?",
+     "find": "The tea party was cool."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "They dumped all the tea. But they were really careful about it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Careful? That’s a surprise. Say it."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "They were careful about everything except the tea.",
+     "find": "The tea party was cool.",
+     "text": "Both show that the men were careful about everything except the tea."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "In the novel, Johnny brushes the whole deck when they’re done.",
+     "find": "Novel:",
+     "text": " In Chapter VI, Johnny and the other boys brush the deck until it’s clean."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now you need the same kind of thing from the real newspaper."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Here. It’s right in the paper.",
+     "find": "Real source:",
+     "text": " The Boston Gazette said that it was done “without the least damage done to the ships or any other property.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those are the exact words, so you used quotation marks. What does it all mean?",
+     "find": "“without the least damage done to the ships or any other property.”"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "They wanted people to know that they weren’t robbers.",
+     "find": "Reasoning:",
+     "text": " They wanted everyone to see that it was a protest, not a robbery."
+    }
+   ],
+   "end": "Now it’s your turn. Find one thing in the book and one real line that belong together.",
+   "ask": {
+    "who": "writer",
+    "q": "Where will you start?",
+    "opts": [
+     {
+      "t": "With a line from a real source",
+      "reply": "Good. What does it make you think of in the book?"
+     },
+     {
+      "t": "With a scene from the book",
+      "reply": "Good. Which source talks about the same thing? Look for the same feeling, or the same event."
+     },
+     {
+      "t": "With my claim",
+      "reply": "Good. Now see if both of them agree with you."
+     },
+     {
+      "t": "I don’t know",
+      "reply": "Read Source B out loud. Who in this book could have said it?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-24-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-24-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-24-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-24-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-24-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-24-1-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-24-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which claim needs both of them?",
+    "opts": [
+     {
+      "t": "The story has a lighthouse in it.",
+      "ok": false,
+      "why": "It does. What does the logbook add?"
+     },
+     {
+      "t": "Both show that the job was lonely, and that she was proud of it.",
+      "ok": true,
+      "why": "You’d have to open the story and the logbook to prove it."
+     },
+     {
+      "t": "The logbook is very old.",
+      "ok": false,
+      "why": "That’s about one of them. What do they show together?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My source plan",
+   "items": [
+    "My claim is about both of them.",
+    "I have one detail from the novel and one line from a real source.",
+    "My reasoning tells how they prove my claim."
+   ],
+   "next": "Next time, you’ll write the paragraph.",
+   "min": 35
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-24-1-ww-goal.mp3"
  }
 }

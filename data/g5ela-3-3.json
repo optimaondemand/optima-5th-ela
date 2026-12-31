@@ -1,0 +1,397 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "These are two of the happiest chapters in the book, and I worried the whole way through. See if you do, too. Fix one sentence, pick a lens, and then watch for the moment when Kit has the most to lose."
+  },
+  "words": {
+   "text": "What if a story said, I ran home and slam the door? You’d stop and back up. Ran is over, and slam is happening now. Here’s how I check. I put yesterday in front. Yesterday, I ran home and slammed the door. If it sounds right with yesterday, keep it."
+  },
+  "reading": {
+   "text": "You have two chapters today, so give yourself some time. Chapter 11 is about a little girl who wants to read. Chapter 12 has a roof, a sailor and a bird. After both of them, come back for the Virtue Watch."
+  },
+  "assignment": {
+   "text": "Take your time with the second question. Nat says it’s about a bird, but is it? Then your scene is waiting in the Writer’s Workshop box. Find its scariest second and stay there. Alex is still trying to hide that lamp."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The more a character has to lose, the more you worry."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Weak and week sound the same, so your ear won’t catch it."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the word box.",
+    "Type the word that fits.",
+    "Tap Check My Work.",
+    "Explain one out loud."
+   ],
+   "why": "If you can use it, you know it."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read today’s words.",
+    "Type the word that fits.",
+    "Tap Check My Work."
+   ],
+   "why": "All four words are about Hannah’s house and why it matters."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read each sentence.",
+    "Type the action so it matches.",
+    "Tap Check My Work.",
+    "Write two in your journal."
+   ],
+   "why": "You’ll do this to your own scene today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the three rules.",
+    "Tap what happens first.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Now you’re the one building the words."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapters 11 and 12.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read both chapters first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re looking at how happy moments can build tension, too."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Slowing down is the hardest part of writing something scary."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "risk",
+   "meaning": "a chance that something bad will happen"
+  }
+ ],
+ "virtue": {
+  "name": "courage",
+  "kind": "meter",
+  "title": "How much courage?",
+  "intro": "",
+  "moment": "Prudence has heard that Hannah is a witch who will cut off her nose. Kit asks her to come and see for herself. Prudence’s hand is shaking, but she walks down the path beside Kit.",
+  "ask": "How much courage does Prudence show here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as she can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I’d push it all the way up. Kit isn’t scared of Hannah, so it’s easy for her. Prudence is terrified, and she goes anyway, because she trusts her friend. She’s small, and she might be the bravest person in this chapter."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "thatch",
+  "icon": "🏠",
+  "unit": [
+   "bundle",
+   "bundles"
+  ],
+  "allDone": "That’s all of today’s thatch.",
+  "aria": "A small house with a bare roof. Each right answer adds a bundle of thatch.",
+  "title": "Thatch the Roof",
+  "sub": "This week’s word game · 6 bundles today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "You’re past the middle of the roof. Today some of the base words change their endings before you add -ive.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Decide if its ending has to change.",
+    "Tap the right spelling.",
+    "Tap Next bundle."
+   ],
+   "why": "Think of the -ion word if you’re stuck. Decide, decision, decisive."
+  },
+  "ask": "Add -ive. Which spelling is right?",
+  "doneLine": "Three rows are on. There’s only the top left.",
+  "items": [
+   {
+    "show": "decide + ive",
+    "full": "decisive",
+    "opts": [
+     "decidive",
+     "decisive",
+     "decideive"
+    ],
+    "a": 1,
+    "yes": "Decide, decision, decisive. The d changes to s.",
+    "no": {
+     "0": "Think of the word decision. What happened to the d?",
+     "2": "The silent e is still there, and the d has to change."
+    }
+   },
+   {
+    "show": "conclude + ive",
+    "full": "conclusive",
+    "opts": [
+     "conclusive",
+     "concludive",
+     "concludeive"
+    ],
+    "a": 0,
+    "yes": "Conclude, conclusion, conclusive.",
+    "no": {
+     "1": "Think of the word conclusion. What happened to the d?",
+     "2": "The silent e is still there, and the d has to change."
+    }
+   },
+   {
+    "show": "permit + ive",
+    "full": "permissive",
+    "opts": [
+     "permitive",
+     "permisive",
+     "permissive"
+    ],
+    "a": 2,
+    "yes": "Permit, permission, permissive.",
+    "no": {
+     "0": "Think of the word permission. What happened to the t?",
+     "1": "Permission has two s’s. This one does, too."
+    }
+   },
+   {
+    "show": "offend + ive",
+    "full": "offensive",
+    "opts": [
+     "offendive",
+     "offensive",
+     "offencive"
+    ],
+    "a": 1,
+    "yes": "Offend, offense, offensive.",
+    "no": {
+     "0": "Think of the word offense. What happened to the d?",
+     "2": "Offense is spelled with an s."
+    }
+   },
+   {
+    "show": "extend + ive",
+    "full": "extensive",
+    "opts": [
+     "extensive",
+     "extendive",
+     "extencive"
+    ],
+    "a": 0,
+    "yes": "Extend, extension, extensive.",
+    "no": {
+     "1": "Think of the word extension. What happened to the d?",
+     "2": "Extension is spelled with an s."
+    }
+   },
+   {
+    "show": "describe + ive",
+    "full": "descriptive",
+    "opts": [
+     "describive",
+     "describtive",
+     "descriptive"
+    ],
+    "a": 2,
+    "yes": "Describe, description, descriptive.",
+    "no": {
+     "0": "Think of the word description. How does it change?",
+     "1": "You’re close. In description, is it a b or a p?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/audubon-marsh-blackbird.jpg",
+  "title": "Red-winged Starling, or Marsh Blackbird",
+  "alt": "A drawing of four birds on thin branches. One is black with a bright red-orange patch on each wing. The others are brown and striped.",
+  "look": "John James Audubon drew these red-winged blackbirds about 200 years ago. They like to live in wet, grassy places, and that’s how a pond like Hannah’s could get its name. In Chapter 12, Kit and Nat see a flash of red on black wings.",
+  "lookBtn": "Tap to learn about these birds",
+  "creator": "John James Audubon",
+  "date": "1827–1838",
+  "license": "Public domain, via Wikimedia Commons; cropped",
+  "url": "https://commons.wikimedia.org/wiki/File:67_Red-winged_Starling_or_Marsh_Blackbird.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex slows it down",
+   "doc": "I broke the lamp. The garage door started to rumble. I pushed the pieces under the couch, but one wouldn’t fit. Then I heard her keys.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I like this, but it goes by really fast."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like the keys. Where’s the scariest second?",
+     "find": "Then I heard her keys."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "When the one piece wouldn’t fit. My hands were shaking."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Then stay there longer. What did you try?",
+     "find": "but one wouldn’t fit"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I turned it sideways. I turned it back. It still stuck out.",
+     "find": "I pushed the pieces under the couch, but one wouldn’t fit.",
+     "text": "I pushed the pieces under the couch. One wouldn’t fit. I turned it sideways. I turned it back."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I can start with the sound, so you don’t know what broke yet.",
+     "find": "I broke the lamp.",
+     "text": "Something smashed."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Those short sentences are making me hold my breath. You didn’t add much. You just made me wait.",
+     "find": "I turned it sideways. I turned it back."
+    }
+   ],
+   "end": "Now it’s your turn. Find the scariest second in your scene, and stay there.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you do first?",
+    "opts": [
+     {
+      "t": "Find the scariest second",
+      "reply": "Good. Put your finger on it. What could happen right before it?"
+     },
+     {
+      "t": "Use shorter sentences",
+      "reply": "Yes. Short sentences make people stop. Try two in a row."
+     },
+     {
+      "t": "Check my tense",
+      "reply": "Smart. Look at every action. Are they all in the past?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it out loud, fast. Anywhere you wanted to slow down is the place to fix."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-3-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-3-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-3-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-3-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-3-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-3-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-3-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-3-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-3-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-3-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-3-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-3-3-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-3-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Red Riding Hood is at Grandma’s door. Which one makes you wait?",
+    "opts": [
+     {
+      "t": "She knocked. Nobody answered. The door swung open by itself.",
+      "ok": true,
+      "why": "Three short sentences, and each one is a little worse."
+     },
+     {
+      "t": "She went in and there was a wolf.",
+      "ok": false,
+      "why": "It gets there too fast. What happens before she sees him?"
+     },
+     {
+      "t": "It was a brown door with a round handle.",
+      "ok": false,
+      "why": "It’s slow, but nothing is getting worse."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "A tense scene, revised",
+   "items": [
+    "I added 2 short sentences at the scariest part.",
+    "Every action stays in the past.",
+    "I still stop before the end."
+   ],
+   "next": "Next time, you’ll show how Speare builds tension in this book.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "3.2",
+    "title": "A tense scene"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-3-3-ww-goal.mp3"
+ }
+}

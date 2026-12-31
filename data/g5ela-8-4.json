@@ -1,0 +1,404 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "This is the last chapter, and it’s the hardest one I’ve read with you. I’m glad we’re doing it together. Go slowly today. The poem is the end of one you started a few weeks ago. I saved it for now, because now you’ll know what it’s about."
+  },
+  "words": {
+   "text": "He was scared, so he went home. He was scared, but he went anyway. Both of them start with the same three words. Then one word changes the whole story, and it changes the kind of person he is. That’s how strong a tiny word can be."
+  },
+  "reading": {
+   "text": "Read Chapter 12. The yellow note tells you something sad, and I want you to know it before you start. It’s all right to cry. I did. Then stay until the very last page, because the ending belongs to Johnny, and he’s standing up straight."
+  },
+  "assignment": {
+   "text": "Your essay needs an ending, and it’s almost done. Say your claim one more time in a new way, and tell us why we should care. Then read the whole thing out loud. You started this three weeks ago with one sentence. I’m proud of you."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "You’ve followed one idea from the attic to the end."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "It has a little of everything you’ve practiced."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "You read the beginning of this one in Week 4."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Tap a word.",
+    "Tap what its parts mean.",
+    "Make up a sentence out loud."
+   ],
+   "why": "Three roots can unlock a lot of words."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These words show both sides of a battle."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the two sentences.",
+    "Tap the best answer.",
+    "Finish the sentence two ways."
+   ],
+   "why": "One connecting word can show what you really think."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the sentence.",
+    "Type the right word.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll look for these one last time in your essay."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 12.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 12 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Questions 2 and 3, look back at earlier chapters."
+   ],
+   "why": "You’re explaining an idea that runs through the whole book."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Add your ending in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Your last sentence is the one people remember."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "cause",
+   "meaning": "an idea that people work for together"
+  },
+  {
+   "word": "musket",
+   "meaning": "a long gun that soldiers used in the 1700s"
+  }
+ ],
+ "virtue": {
+  "name": "sacrifice",
+  "kind": "best",
+  "title": "Sacrifice this week",
+  "intro": "You’ve watched for sacrifice in four chapters. Here are three moments from Chapter 12. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Rab stands with the Lexington men, and he doesn’t leave when the soldiers tell them to go."
+   },
+   {
+    "t": "Doctor Warren has a bullet wound on his head. He hasn’t slept, and he keeps going from one hurt person to the next."
+   },
+   {
+    "t": "Rab gives Johnny his musket. It took him months to get it, and he never fired it once."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ride",
+  "icon": "🐎",
+  "unit": [
+   "house",
+   "houses"
+  ],
+  "allDone": "That’s all of today’s houses.",
+  "aria": "A dark countryside at night with rows of farmhouses along a road and a rider on a horse. Each right answer lights the windows of one house.",
+  "title": "Wake Up the Road",
+  "sub": "This week’s word game · the last 6 houses",
+  "after": "Spelling",
+  "total": 24,
+  "look": "Six houses are still dark. These are the last words of the week, and the last ones for this book.",
+  "how": {
+   "do": [
+    "Read the whole sentence.",
+    "Think about what the missing word means.",
+    "Tap the right word.",
+    "Tap Next house."
+   ],
+   "why": "You’re choosing between words that sound the same."
+  },
+  "ask": "Which word fits?",
+  "doneLine": "If you’ve done all four days, the whole road is awake.",
+  "items": [
+   {
+    "show": "Give me some good _.",
+    "full": "Give me some good advice.",
+    "opts": [
+     "advice",
+     "advise"
+    ],
+    "a": 0,
+    "yes": "Advice is a thing you give. Advise is what you do. They almost sound the same.",
+    "no": {
+     "1": "Which one is a thing? It ends like ice."
+    }
+   },
+   {
+    "show": "_ shoes are these?",
+    "full": "Whose shoes are these?",
+    "opts": [
+     "Who’s",
+     "Whose"
+    ],
+    "a": 1,
+    "yes": "Whose asks who it belongs to. Who’s means who is.",
+    "no": {
+     "0": "Say it the long way. Who is shoes are these? Does that work?"
+    }
+   },
+   {
+    "show": "Sit still and stay _.",
+    "full": "Sit still and stay stationary.",
+    "opts": [
+     "stationary",
+     "stationery"
+    ],
+    "a": 0,
+    "yes": "Stationary means not moving. Stationery is paper for letters.",
+    "no": {
+     "1": "One of these has an e, like envelope."
+    }
+   },
+   {
+    "show": "The skunk left a _.",
+    "full": "The skunk left a scent.",
+    "opts": [
+     "sent",
+     "scent"
+    ],
+    "a": 1,
+    "yes": "A scent is a smell. Sent is what you did with a letter.",
+    "no": {
+     "0": "Did the skunk mail something?"
+    }
+   },
+   {
+    "show": "Of _ you can come.",
+    "full": "Of course you can come.",
+    "opts": [
+     "course",
+     "coarse"
+    ],
+    "a": 0,
+    "yes": "Of course means yes. Coarse means rough, like sandpaper.",
+    "no": {
+     "1": "Is it about something rough?"
+    }
+   },
+   {
+    "show": "Don’t _ my fries.",
+    "full": "Don’t steal my fries.",
+    "opts": [
+     "steel",
+     "steal"
+    ],
+    "a": 1,
+    "yes": "To steal is to take what isn’t yours. Steel is a metal.",
+    "no": {
+     "0": "Would you take the fries, or would you build a bridge out of them?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/tremain/sandham-dawn-of-liberty.jpg",
+  "title": "The Dawn of Liberty",
+  "alt": "A black-and-white picture of farmers with muskets on a smoky village green, facing a long line of soldiers. One man shakes his fist in the air.",
+  "look": "Henry Sandham painted this in 1886, more than a hundred years after the battle. This is the moment at the end of Chapter 10. About 77 men stood on the Green that morning, and hundreds of soldiers were facing them. Look at how each man is standing. Choose one, and tell what you think he’s feeling.",
+  "lookBtn": "Tap to learn about this moment",
+  "creator": "Henry Sandham",
+  "date": "1886",
+  "license": "Public domain (Library of Congress, via Wikimedia Commons); cropped",
+  "url": "https://commons.wikimedia.org/wiki/File:The_dawn_of_liberty,_Lexington,_1775_-_Hy_Sandham._LCCN95521116.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes the ending",
+   "doc": "In conclusion, Mr. Lapham is a good master because he cares more about Johnny than about silver.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I copied my claim and put In conclusion in front. Done!"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’ve got the right idea. But I’ve read that sentence already. Can you say it in a new way?",
+     "find": "In conclusion, Mr. Lapham is a good master because he cares more about Johnny than about silver."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "How about this? He never finished an order on time, but he finished what mattered.",
+     "find": "In conclusion, Mr. Lapham is a good master because he cares more about Johnny than about silver.",
+     "text": "Mr. Lapham hardly ever finished an order on time, but he took care of what mattered most."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I like that a lot. Now, what about people who don’t live in 1773?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "We all have a boss or a teacher sometime.",
+     "find": "what mattered most.",
+     "text": " All of us will work for someone someday. The best boss isn’t always the one who makes the most."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And what’s the last thing you want in my head?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "That somebody believed in you as a person.",
+     "find": "who makes the most.",
+     "text": " It might be the one who wants you to be a good person first."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Stop right there. That’s the end, and it’s yours.",
+     "find": "to be a good person first."
+    }
+   ],
+   "end": "Now it’s your turn. Add your ending, and then check the whole thing.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you end it?",
+    "opts": [
+     {
+      "t": "With my claim, in new words",
+      "reply": "Good. Try saying it to a friend. Then write down what you said."
+     },
+     {
+      "t": "With why it matters",
+      "reply": "Good. Everybody has been proud of something. What should they remember?"
+     },
+     {
+      "t": "With how Johnny changed",
+      "reply": "Good. He’s different in Chapter 12. Does your claim still hold up?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Finish this: The next time you feel proud, remember ___. That could be your last line."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-8-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-8-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-8-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-8-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-8-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-8-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-8-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-8-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-8-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-8-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-8-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-8-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-8-4-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-8-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "The essay says that summer is the best season. Which ending is the strongest?",
+    "opts": [
+     {
+      "t": "In conclusion, that is why summer is the best season.",
+      "ok": false,
+      "why": "It’s clear, but we’ve heard it already. What should your reader remember?"
+     },
+     {
+      "t": "Summer doesn’t last long, and that’s why we should use every warm hour of it.",
+      "ok": true,
+      "why": "It says something new, and it gives you something to do."
+     },
+     {
+      "t": "I also like popcorn.",
+      "ok": false,
+      "why": "So do I! But is that what you want your reader to be thinking about?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished essay",
+   "items": [
+    "My conclusion says my claim in new words.",
+    "I told why it matters to people today.",
+    "I read it three times and fixed the mistakes."
+   ],
+   "next": "You planned, wrote, revised and finished a whole essay in three weeks. Read it to somebody you’re proud of. Next week, a new book begins.",
+   "min": 170
+  },
+  "carry": [
+   {
+    "lid": "8.3",
+    "title": "My whole essay, revised"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-8-4-ww-goal.mp3"
+ }
+}

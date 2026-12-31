@@ -88,13 +88,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step.",
-    "Write your theme claim in one sentence.",
-    "List two character choices that could prove it."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write one theme claim and two choices in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A literary response proves a theme with what characters choose to do."
+   "why": "A literary response proves a theme with what the characters choose to do."
   }
  ],
  "glossary": [
@@ -342,5 +344,157 @@
   "date": "1901",
   "license": "Public domain (Amon Carter Museum of American Art, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Remington_The_Old_Stage-Coach_of_the_Plains_1901.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex looks for choices",
+   "doc": "Theme claim: Love.\nChoice 1: The Beast is ugly.\nChoice 2:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m doing “Beauty and the Beast.” It’s about love."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It is. What does it say about love?",
+     "find": "Love."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "If you love someone, you care about them more than you care about yourself.",
+     "find": "Love.",
+     "text": "When you love someone, you care about what they need more than what you want."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a claim. Now, is this a choice? Did he pick it?",
+     "find": "The Beast is ugly."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "No. That’s just how he is."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So what does somebody in this story choose to do?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Beauty goes to live at the castle so that her father doesn’t have to.",
+     "find": "The Beast is ugly.",
+     "text": "Beauty goes to the castle in her father’s place."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "She could have said no. That’s strong proof. Is there another one?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "The Beast! He lets her go home, even though he’ll be all alone.",
+     "find": "Choice 2:",
+     "text": " The Beast lets Beauty go home to see her father, even though he’ll be alone."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "They both gave up something that they wanted. Your two choices belong together."
+    }
+   ],
+   "end": "Now it’s your turn. Look for a moment when somebody could have said no.",
+   "ask": {
+    "who": "writer",
+    "q": "What do you think this book is about?",
+    "opts": [
+     {
+      "t": "Courage",
+      "reply": "Good. Who’s afraid and does it anyway? What do they choose?"
+     },
+     {
+      "t": "Loyalty or friendship",
+      "reply": "Good. When could somebody have left, and didn’t?"
+     },
+     {
+      "t": "Being clever with what you have",
+      "reply": "Good. What did they use, and what else could they have done?"
+     },
+     {
+      "t": "Something else",
+      "reply": "Good. Say it in a whole sentence. Is it true for people who aren’t looking for gold?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-28-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-28-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-28-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-28-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-28-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-28-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-28-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-28-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-28-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-28-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-28-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-28-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-28-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-28-1-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-28-1-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-28-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is a choice that someone makes?",
+    "opts": [
+     {
+      "t": "The third pig is pink.",
+      "ok": false,
+      "why": "He can’t help that! What does he decide to do?"
+     },
+     {
+      "t": "The third pig keeps building while his brothers play.",
+      "ok": true,
+      "why": "He could have stopped and played. He didn’t, and that tells us about him."
+     },
+     {
+      "t": "The wolf is hungry.",
+      "ok": false,
+      "why": "That’s how he feels. What does he choose to do about it?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My response plan",
+   "items": [
+    "My claim is a whole sentence, and it’s an idea.",
+    "Both of my examples are choices.",
+    "I wrote the chapter numbers."
+   ],
+   "next": "Next time, you’ll turn this into sentences.",
+   "min": 25
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-28-1-ww-goal.mp3"
  }
 }

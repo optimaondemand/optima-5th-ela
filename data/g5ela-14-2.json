@@ -1,0 +1,415 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "I love a chapter with a surprise in it. This one’s got three. I won’t tell you what they are, but one of them made me stand up. The poem is only four lines, and it’s one of my favorites in the whole world. Read it slowly, two times."
+  },
+  "words": {
+   "text": "Commas are like the pauses when you tell a joke. My brother, who can’t cook, made a cake. It was flat, so we used it as a frisbee. By the end of the day, the dog had buried it. Every one of those has a comma, and each one has a different reason."
+  },
+  "reading": {
+   "text": "Read Chapter 22. Dr. Holyoke is the wisest person I’ve met in this book, so listen to him near the beginning. Then go to Harvard with Nat. He walks out feeling sad, and somebody calls his name. After that, look for the wisest moment."
+  },
+  "assignment": {
+   "text": "For question three, think about what those Salem sailors would say. Who’d they listen to? Then you’ll list your sources, so people can check on you. Alex wrote down a book and a website. I went looking for a book called A Book. No luck."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "An idea has to travel, and it doesn’t always have good wind."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "There’s a date in this one. Dates have their own comma."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "It’s only four lines, but they’re huge."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read about the port family.",
+    "Tap a word.",
+    "Tap the family that it belongs to."
+   ],
+   "why": "Look for the root first. Then think about the meaning."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Two of these come from Nat’s letter."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the checklist.",
+    "Tap where the comma goes.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You’ll do this to your whole essay next time."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the four checks.",
+    "Decide which one you need.",
+    "Tap the right spelling."
+   ],
+   "why": "You don’t have to remember every word. You only have to remember what to check."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 22.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 22 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re looking at how a new idea wins people over."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Fix a sentence, and add your sources.",
+    "Tap the three check lines."
+   ],
+   "why": "When you show where you got your facts, people trust you."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "sources",
+   "meaning": "the books, pages or people that you got your facts from"
+  },
+  {
+   "word": "conclusion",
+   "meaning": "the ending, where you tell what it all adds up to"
+  }
+ ],
+ "virtue": {
+  "name": "wisdom",
+  "kind": "log",
+  "title": "The wisest moment",
+  "intro": "Think back over Chapter 22. Which moment was the wisest? Tap it. Then tell why.",
+  "options": [
+   {
+    "t": "Dr. Holyoke explains that people believe what they grew up believing. He isn’t even angry about it."
+   },
+   {
+    "t": "Nat knows that sailors would trust a book more if a real sea captain wrote it."
+   },
+   {
+    "t": "Lem’s boat is in the dark, near the rocks. He heads straight out to sea, away from the shore."
+   }
+  ],
+  "line": "Why was it wise? Finish the sentence.",
+  "placeholder": "It was wise because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "fog",
+  "icon": "🌫️",
+  "unit": [
+   "cloud",
+   "clouds"
+  ],
+  "allDone": "That’s all of today’s clouds.",
+  "aria": "Salem Harbor at night, covered by thick white fog. Each right answer clears away one cloud. A lighthouse, a ship and a big white house are hiding behind it.",
+  "title": "Clear the Fog",
+  "sub": "This week’s word game · 6 more clouds",
+  "after": "Spelling",
+  "total": 24,
+  "look": "The clouds you cleared last time are gone for good. Can you see the light yet? Clear six more.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next cloud."
+   ],
+   "why": "These words come from everything you’ve learned since Week 9."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and clear some more.",
+  "items": [
+   {
+    "show": "The rabbit will _ into the hat.",
+    "full": "disappear",
+    "opts": [
+     "dissappear",
+     "disappear"
+    ],
+    "a": 1,
+    "yes": "dis + appear. There’s one s and two p’s.",
+    "no": {
+     "0": "Find the seam. How many s’s are in the prefix?"
+    }
+   },
+   {
+    "show": "Come here _!",
+    "full": "immediately",
+    "opts": [
+     "immediately",
+     "immediatly"
+    ],
+    "a": 0,
+    "yes": "immediate + ly. Keep the e.",
+    "no": {
+     "1": "The word before it is immediate. Did you keep all of it?"
+    }
+   },
+   {
+    "show": "She sings _.",
+    "full": "beautifully",
+    "opts": [
+     "beautifuly",
+     "beautifully"
+    ],
+    "a": 1,
+    "yes": "beautiful + ly. There’s an l on each side of the seam.",
+    "no": {
+     "0": "Beautiful ends in l, and ly starts with l. How many do you need?"
+    }
+   },
+   {
+    "show": "Purple is an _ color for a dog.",
+    "full": "unnatural",
+    "opts": [
+     "unnatural",
+     "unatural"
+    ],
+    "a": 0,
+    "yes": "un + natural. There’s an n on each side of the seam.",
+    "no": {
+     "1": "The prefix ends in n. What letter does natural start with?"
+    }
+   },
+   {
+    "show": "The last cookie was full of _.",
+    "full": "loneliness",
+    "opts": [
+     "lonelyness",
+     "loneliness"
+    ],
+    "a": 1,
+    "yes": "Lonely ends in y, so the y turned into an i.",
+    "no": {
+     "0": "Lonely ends in y. What does it turn into?"
+    }
+   },
+   {
+    "show": "I’m _ sorry about your sandwich.",
+    "full": "truly",
+    "opts": [
+     "truly",
+     "truely"
+    ],
+    "a": 0,
+    "yes": "It’s a rebel. True loses its e.",
+    "no": {
+     "1": "This word breaks the rule. The e goes away."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/harvard-college.jpg",
+  "title": "A Westerly View of the Colleges in Cambridge",
+  "alt": "A black-and-white print of three long brick buildings with rows of windows. One has a small tower on top. People walk, ride horses and drive a carriage on the open ground in front.",
+  "look": "This is what Harvard looked like in 1767. The view was engraved by Paul Revere, the same man who made the famous ride. This copy was printed from his work a long time later. These are the buildings that Nat walks past in this chapter. When he was a boy, he dreamed about going here. How do you think it feels to him?",
+  "lookBtn": "Tap to learn about this place",
+  "creator": "After Paul Revere",
+  "date": "1767 (this copy, 1916)",
+  "license": "Public domain (New York Public Library, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:A_westerly_view_of_the_colleges_in_Cambridge_New_England_(NYPL_Hades-118233-54180)_(cropped).tif"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex lists his sources",
+   "doc": "The answer to the slow mail ships was there the whole time. Somebody just had to ask a sailor, and then go and check. We can all do that.\n\nSources: a book, and a website",
+   "moves": [
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like your ending. But I can’t find a book called a book.",
+     "find": "a book, and a website"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Okay, okay. The website was the Library of Congress. It has the map."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What’s the page called? Put that first, in quotation marks."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s called Franklin-Folger Chart of the Gulf Stream.",
+     "find": "and a website",
+     "text": "and “Franklin-Folger Chart of the Gulf Stream.” Library of Congress, www.loc.gov."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I could find it in a minute. What about the book?",
+     "find": "a book,"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I have it right here. Do I put the author’s first name first?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Last name first. That way, a list of books can go in alphabetical order."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Then I’ll write it on its own line, with the publisher and the year. I have to look inside the cover for those.",
+     "find": "a book, and "
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s where they are. Now read me your ending again. Is there a sentence you could make stronger?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "This one’s kind of plain. I’ll make it about the reader.",
+     "find": "We can all do that.",
+     "text": "You don’t have to be famous to do that. You just have to be curious."
+    }
+   ],
+   "end": "Now it’s your turn. Your conclusion is already in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "Which part do you want to make stronger?",
+    "opts": [
+     {
+      "t": "The first sentence",
+      "reply": "Good. Does it take us back to your hook? Use a word from it."
+     },
+     {
+      "t": "The last sentence",
+      "reply": "Good. Read only that one out loud. Is it something you’d want someone to remember?"
+     },
+     {
+      "t": "The part in the middle",
+      "reply": "Good. Say why it matters to someone who’s alive today."
+     },
+     {
+      "t": "I like it the way it is",
+      "reply": "Then try one thing. Take out a word that you don’t need. If you miss it, put it back."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-14-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-14-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-14-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-14-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-14-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-14-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-14-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-14-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-14-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-14-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-14-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-14-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-14-2-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-14-2-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-14-2-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-14-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would help a reader find the book?",
+    "opts": [
+     {
+      "t": "Charlotte’s Web, the one with the pig",
+      "ok": false,
+      "why": "We know which one you mean! But who wrote it, and when?"
+     },
+     {
+      "t": "E. B. White wrote it, I think.",
+      "ok": false,
+      "why": "It has the author. What’s the title? And is the writer sure?"
+     },
+     {
+      "t": "White, E. B. Charlotte’s Web. Harper & Brothers, 1952.",
+      "ok": true,
+      "why": "Last name first, then the title, the publisher and the year."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Conclusion and sources",
+   "items": [
+    "I made one sentence stronger.",
+    "I listed our book.",
+    "I listed at least one more source."
+   ],
+   "next": "Next time, your whole essay comes together.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "14.1",
+    "title": "My conclusion"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-14-2-ww-goal.mp3"
+ }
+}

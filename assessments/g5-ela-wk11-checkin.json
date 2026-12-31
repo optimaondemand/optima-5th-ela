@@ -1,0 +1,174 @@
+{
+ "id": "g5-ela-wk11-checkin",
+ "title": "Week 11 Check-In · Carry On, Mr. Bowditch",
+ "chapters": "Ch. 9–12",
+ "description": "This week you read Chapters 9–12. You worked on big ideas, who, which and that, roots that measure and look, and taking long words apart. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 12",
+  "text": "Every evening, the sailors gathered around Nat to hear about the stars. He told them that every one of them could learn.\nIt wasn’t easy. Nat would explain something, and a man would just stare at him. Nat wanted to shout. Then he’d remember what Elizabeth had told him. His brain was fast, and he bumped into other people like a chair in the dark. So he took a breath, and he explained it again.\nAt last, the man’s eyes would light up. It was so simple! Nat would grin and agree with him.\nThen he’d go to his cabin and write down the words that had worked. After three weeks, he had a new kind of notebook. It wasn’t for himself. It was for the men.",
+  "cite": "Retold from Carry On, Mr. Bowditch by Jean Lee Latham, Chapter 12"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence uses the right word?",
+   "options": [
+    "The nurse which helped me was kind.",
+    "The nurse who helped me was kind.",
+    "The nurse what helped me was kind.",
+    "The nurse whose helped me was kind."
+   ],
+   "answer": 1,
+   "from": "11.1–11.2 Grammar",
+   "status": "changed (one clear skill)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Turn these two sentences into one. Use who, which or that.",
+   "excerpt": "I have a neighbor. She makes kites.",
+   "key": "I have a neighbor who makes kites. (or: The neighbor who makes kites is mine.) Who, because a neighbor is a person.",
+   "from": "11.2–11.3 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How are these two sentences different? What do the commas tell you?\nA. My brother who plays drums is loud.\nB. My brother, who plays drums, is loud.",
+   "key": "In A, the writer has more than one brother, and who plays drums tells which one. In B, the commas show that it’s extra, so there’s only one brother.",
+   "from": "11.4 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does the root scope mean? Use the meaning to explain the word microscope.",
+   "key": "Scope means look. A microscope helps you look at tiny things (micro means small).",
+   "from": "11.1–11.4 Morphology",
+   "status": "changed (one clear task)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does abandon mean?",
+   "excerpt": "The snow was so deep that we had to abandon the car and walk home.",
+   "options": [
+    "wash",
+    "leave behind",
+    "drive faster",
+    "sell"
+   ],
+   "answer": 1,
+   "from": "11.1 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word stench in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses stench to mean a terrible smell, with a clue. Ex.: The stench from the trash can made us hold our noses.",
+   "from": "11.4 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Take It Apart",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Break each word into its parts. Put a line or a dash between the parts.",
+   "key": "un-friend-ly, re-place-ment, care-less-ness",
+   "from": "11.1–11.4 Spelling and word game",
+   "status": "changed",
+   "excerpt": "unfriendly     replacement     carelessness"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Why does misspell have two s’s? Explain it in your own words.",
+   "key": "The prefix mis- ends in s, and the base word spell starts with s. You keep both of them.",
+   "from": "11.4 Spelling",
+   "status": "changed"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "disappointment",
+   "from": "11.4 Spelling",
+   "status": "changed",
+   "excerpt": "uncomfortable     dissapointment     really"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What helps Nat stay calm when a man doesn’t understand? Use one detail from the passage.",
+   "key": "He remembers what Elizabeth told him about his fast brain (the chair in the dark).",
+   "from": "11.4 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "The Big Idea",
+   "type": "essay_question",
+   "points": 2,
+   "text": "What does this passage say about teaching? Write the big idea as one whole sentence. Then give one detail that supports it.",
+   "key": "2 pts: a full-sentence big idea (Ex.: To teach someone, you have to be patient and find words that work for them) and a detail that fits. 1 pt: only a topic word with a detail, or an idea with no detail.",
+   "from": "11.1–11.4 Reading; What Good Readers Do",
+   "status": "changed (matches this week’s reading skill)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model makes a promise in the first sentence and keeps it in the second. Write two sentences of your own that work the same way.",
+   "key": "Two sentences. The first is a main idea, and the second is a detail that proves it.",
+   "from": "11.2–11.3 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "It seemed that every shoe in our house had lost its partner. I found six left boots and not a single right one."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Hook a Reader",
+   "type": "essay_question",
+   "points": 1,
+   "text": "You’re writing about a dog who found his way home from 200 miles away. Write a hook for it. Then tell which kind it is: a question, a surprising fact or a scene.",
+   "key": "A first sentence that makes a reader curious (not “This essay is about...”), with the right name for its kind.",
+   "from": "11.1–11.2 Writer’s Workshop",
+   "status": "changed (a new topic, so students can’t reuse their essay)"
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "readnow": {
+  "text": "Read in Johnny Tremain, Chapter IV. Start at “Johnny sat close to Mr. Quincy.” Stop when Rab and Cilla are in the doorway.",
+  "step": "Read the courtroom page in Chapter IV"
+ },
+ "listen": {
+  "warmup": {
+   "text": "I keep one letter in my kitchen drawer. My grandfather wrote it from a ship when he was nineteen, and the ink’s almost gone. He asks if the dog misses him. That’s the line I love. Fix a sentence, and pick your lens."
+  },
+  "words": {
+   "text": "Think of a comma as a door. The talking’s in one room, and the tag’s in the next. You need a door between them, or you’ll walk into the wall. Who’s there, comma, door, said the owl. Check every wall for a door."
+  },
+  "reading": {
+   "text": "It’s only one page, so read it slowly. Then read what Abigail Adams wrote while she listened to the cannons. She was a real person in a real house. Curiosity is how we find people like her. When you’re done, pick the most curious moment of the week."
+  },
+  "assignment": {
+   "text": "For question three, look back at what you’ve made this week. You’ve got a journal, a conversation and a news story! Now for the letter. Think about who’s going to open it. Alex’s Ned tells his mother that he’s eating. That’s always the first question."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A small detail can carry a very big feeling."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Someone asks a question, but you can’t see it."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "It’s about a night that you read about in Johnny Tremain."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Read the word parts.",
+    "Read the clue.",
+    "Tap the word.",
+    "Answer the question out loud."
+   ],
+   "why": "You can build a lot of words with one good root."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all four words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These words are good for a scary scene."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the conversation.",
+    "Find the mistake.",
+    "Tap how you’d fix it."
+   ],
+   "why": "You’ll check your own letter in the same way."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Clap the word.",
+    "Tap the right spelling.",
+    "Answer the last question out loud."
+   ],
+   "why": "You’ve learned a lot of history words this week."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the introduction below.",
+    "Open your book to Chapter IV.",
+    "Read the courtroom page slowly.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Craft Thinking",
+   "do": [
+    "Read the page first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 2, use the real letter."
+   ],
+   "why": "You’re getting ready to write a story of your own."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your letter in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A letter lets a big moment feel close."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "postscript",
+   "meaning": "a note at the end of a letter, after the name"
+  },
+  {
+   "word": "gallows",
+   "meaning": "where people were hanged long ago as a punishment"
+  }
+ ],
+ "virtue": {
+  "name": "curiosity",
+  "kind": "best",
+  "title": "Curiosity this week",
+  "intro": "You’ve watched for curiosity all week. Here are three moments. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Johnny looks out of the attic window every morning, just because he likes to see the ships. (Chapter I)"
+   },
+   {
+    "t": "Johnny walks into a print shop because he likes the little man on the sign. (Chapter III)"
+   },
+   {
+    "t": "Esther Forbes found out about a grasshopper on a roof in old Boston, and she put it in her book. (Chapter I)"
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "press",
+  "icon": "📰",
+  "unit": [
+   "letter",
+   "letters"
+  ],
+  "allDone": "That’s all of today’s letters.",
+  "aria": "An old printing press tray. Each right answer sets one metal letter in place. When all 24 are set, they spell a headline.",
+  "title": "Set the Type",
+  "sub": "This week’s word game · the last 6 letters",
+  "after": "Spelling",
+  "total": 24,
+  "look": "There are only six pieces of type left. Then the printer can pull the bar!",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next letter."
+   ],
+   "why": "You’ll use words like these in your own history writing."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "If you’ve done all four days, you can read the whole headline. Hot off the press!",
+  "items": [
+   {
+    "show": "A _ rode all night with the news.",
+    "full": "messenger",
+    "opts": [
+     "messenger",
+     "messanger"
+    ],
+    "a": 0,
+    "yes": "mes • sen • ger.",
+    "no": {
+     "1": "Clap it: mes, sen, ger. Which vowel is in the middle?"
+    }
+   },
+   {
+    "show": "The _ asked the man to stand up.",
+    "full": "judge",
+    "opts": [
+     "juge",
+     "judge"
+    ],
+    "a": 1,
+    "yes": "There’s a silent d before the ge, like bridge and fudge.",
+    "no": {
+     "0": "It rhymes with fudge. How do you spell the end of fudge?"
+    }
+   },
+   {
+    "show": "They signed the _ with a feather pen.",
+    "full": "declaration",
+    "opts": [
+     "declaration",
+     "decleration"
+    ],
+    "a": 0,
+    "yes": "dec • la • ra • tion. It comes from declare.",
+    "no": {
+     "1": "Think of the word declare. Which vowel comes after the l?"
+    }
+   },
+   {
+    "show": "Watch out for the _ on the ice!",
+    "full": "horseshoe",
+    "opts": [
+     "horseshoe",
+     "horshoe"
+    ],
+    "a": 0,
+    "yes": "horse + shoe. Keep every letter.",
+    "no": {
+     "1": "It’s two words. Did you keep the whole animal?"
+    }
+   },
+   {
+    "show": "Many _ sailed across the ocean to start over.",
+    "full": "immigrants",
+    "opts": [
+     "imigrants",
+     "immigrants"
+    ],
+    "a": 1,
+    "yes": "im + migrants. Keep both m’s.",
+    "no": {
+     "0": "It’s im + migrant. What happens where they meet?"
+    }
+   },
+   {
+    "show": "The _ of England was far away.",
+    "full": "Parliament",
+    "opts": [
+     "Parlament",
+     "Parliament"
+    ],
+    "a": 1,
+    "yes": "Par • lia • ment. There’s a silent i hiding in it.",
+    "no": {
+     "0": "There’s a letter in the middle that you can’t hear."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/vermeer-lady-writing.jpg",
+  "title": "A Lady Writing",
+  "alt": "A painting of a young woman in a yellow jacket with white fur trim. She sits at a table with a feather pen in her hand, and she looks up at you as if you just walked in.",
+  "look": "Johannes Vermeer painted this in the Netherlands around 1665. She’s in the middle of a letter, and she’s stopped to look up. We don’t know who she is or who she’s writing to. That was more than a hundred years before Abigail Adams wrote hers. What do you think her last sentence was?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Johannes Vermeer",
+  "date": "about 1665",
+  "license": "CC0 (National Gallery of Art, Washington)",
+  "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer,_A_Lady_Writing,_c._1665,_NGA_46437.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex writes home",
+   "doc": "Dear Mother,\nThe canal opened today. There were boats. There were cannons.\nLove, Ned",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Ned’s writing to his mother. She hasn’t seen him for six months."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Six months! What does she want to know first?",
+     "find": "The canal opened today."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "If he’s okay. And if he’s eating.",
+     "find": "The canal opened today.",
+     "text": "I am well, and I am eating, so please stop asking."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now I believe that she’s his mother. What’s the big moment?"
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "The cannons. But this is boring.",
+     "find": "There were boats. There were cannons."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Where was Ned standing? What did it feel like?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It shook the ground. He’d feel it in his teeth.",
+     "find": "There were boats. There were cannons.",
+     "text": "This morning they fired the cannon right beside us. I felt it in my teeth. “That’s history,” the captain said, and he took off his hat. I have never seen him do that."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That mean captain took off his hat. You showed me how big it was.",
+     "find": "he took off his hat"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Can I do a P.S.?",
+     "find": "Love, Ned",
+     "text": "\nP.S. Old Bess sends you her regards. She also ate my mitten."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "A postscript! His mother’s going to keep this letter forever."
+    }
+   ],
+   "end": "Now it’s your turn. Decide who’s writing, and to whom.",
+   "ask": {
+    "who": "writer",
+    "q": "Who’s going to open your letter?",
+    "opts": [
+     {
+      "t": "A parent",
+      "reply": "Good. Let your person say that they’re okay, even if they’re not so sure."
+     },
+     {
+      "t": "A brother or sister",
+      "reply": "Good. They can tell the truth. Put in a secret."
+     },
+     {
+      "t": "A best friend",
+      "reply": "Good. Put in a joke that only the two of them would get."
+     },
+     {
+      "t": "Someone who’s far away",
+      "reply": "Good. How long has it been? What have they missed?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-15-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-15-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-15-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-15-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-15-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-15-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-15-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-15-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-15-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-15-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-15-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-15-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-15-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-15-4-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-15-4-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-15-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one is written to a person?",
+    "opts": [
+     {
+      "t": "The city has many lights.",
+      "ok": false,
+      "why": "Who’s that for? It could be on a sign."
+     },
+     {
+      "t": "You wouldn’t believe the lights. I counted for you, and I got to two hundred.",
+      "ok": true,
+      "why": "She counted them for someone. You can feel that she misses them."
+     },
+     {
+      "t": "There were two hundred lights, according to officials.",
+      "ok": false,
+      "why": "That’s the newspaper again! Would you write that to your sister?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My letter",
+   "items": [
+    "It starts with Dear, and it ends with a name.",
+    "I used at least one of the five senses.",
+    "Someone talks, and I used quotation marks."
+   ],
+   "next": "Next week, you’ll read about real people who had to leave their home, and one of them wrote a letter.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "15.1",
+    "title": "My journal entry"
+   },
+   {
+    "lid": "15.3",
+    "title": "My form"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-15-4-ww-goal.mp3"
+ }
+}

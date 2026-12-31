@@ -1,0 +1,174 @@
+{
+ "id": "g5-ela-wk03-checkin",
+ "title": "Week 3 Check-In · The Witch of Blackbird Pond",
+ "chapters": "Ch. 9–13",
+ "description": "This week you read Chapters 9–13. You worked on how a writer builds tension, the root spect, the suffix -ive, and staying in one tense. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 13",
+  "text": "Judith was glowing. John had said he wanted to speak to her father, and she was sure she knew why. Kit knew the truth. She had talked to John that very day, and he had told her who he really loved. But everything was happening too fast.\nJudith asked her father to say yes. Uncle Matthew smiled and gave the two of them his blessing. All the color left John’s face. He opened his mouth, but the words didn’t come out.\nThen Mercy got up slowly from her place by the fire. She told them both how happy she was.",
+  "cite": "Retold from The Witch of Blackbird Pond by Elizabeth George Speare, Chapter 13"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence stays in one tense?",
+   "options": [
+    "The dog barked and runs to the gate.",
+    "Dad opens the door and yelled my name.",
+    "The rain stopped, and we ran outside.",
+    "She picked up the phone and says hello."
+   ],
+   "answer": 2,
+   "from": "3.1–3.2 Grammar",
+   "status": "changed (the old question tested dialogue, which is taught next week)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "This happened yesterday. Fix the sentence so every action is in the past.",
+   "excerpt": "The bell rang, and everybody runs outside.",
+   "key": "The bell rang, and everybody ran outside.",
+   "from": "3.2–3.3 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write one sentence that tells two things Kit did this week in the book. Keep both actions in the past.",
+   "key": "One complete sentence with two past-tense actions that really happen in Ch. 9–13. Ex.: Kit climbed the ladder and helped Nat fix the roof.",
+   "from": "3.1–3.4 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The prefix retro- means back. The root spect means look. What do you think retrospect means?",
+   "key": "Looking back at something that already happened.",
+   "from": "3.1–3.4 Morphology",
+   "status": "changed (new word)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does refuge mean?",
+   "excerpt": "When the storm hit, the hikers found refuge in a dry cave.",
+   "options": [
+    "a campfire",
+    "a wild animal",
+    "a map",
+    "a safe place"
+   ],
+   "answer": 3,
+   "from": "3.3 Vocabulary",
+   "status": "fixed (the old sentence was changed from the book’s)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word diligently in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses diligently to mean with careful, hard work, with a clue. Ex.: He worked diligently and checked every answer two times.",
+   "from": "3.2 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Build It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Add -ive to each base word. Write all three words.",
+   "key": "reflective, operative, intrusive",
+   "from": "3.1–3.4 Spelling and word game",
+   "status": "changed (the old question tested the schwa)",
+   "excerpt": "reflect     operate     intrude"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What do you do when a base word ends in a silent e and you want to add -ive? Give an example.",
+   "key": "Drop the e, then add -ive. Ex.: create, creative.",
+   "from": "3.1–3.2 Spelling",
+   "status": "changed"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "expensive",
+   "from": "3.1–3.2 Spelling and word game",
+   "status": "changed",
+   "excerpt": "attractive     expenseive     productive"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How can you tell that John is upset? Use one detail from the passage.",
+   "key": "The color leaves his face, or he opens his mouth and can’t speak.",
+   "from": "3.4 Reading",
+   "status": "changed (the old question was about the wrong chapter)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "How Tension Builds",
+   "type": "essay_question",
+   "points": 2,
+   "text": "How does the tension go up in this passage? Tell one thing that Kit knows and Judith doesn’t. Then tell one thing that makes it too late.",
+   "key": "2 pts: Kit knows that John loves someone else (Mercy) AND what makes it too late (Uncle Matthew gives his blessing in front of everyone, or John can’t get the words out). 1 pt: only one of these.",
+   "from": "3.4 Reading; What Good Readers Do",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model repeats one word to show that someone won’t change her mind. Write your own sentence that works the same way.",
+   "key": "One sentence that repeats a word to show a strong feeling. Ex.: Nowhere, nowhere in the house could he find the key.",
+   "from": "3.2 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "Never, never would she tell them where the letter was."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Study the Author",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Choose one tense moment from Chapters 9 to 13. Tell what the author shows you or hides from you, and what it makes you worry about. Write 2 or 3 sentences.",
+   "key": "Names a real moment, tells what is shown or hidden and says what a reader worries about.",
+   "from": "3.4 Writer’s Workshop",
+   "status": "changed (matches this week’s writing)"
+  }
+ ]
+}

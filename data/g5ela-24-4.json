@@ -49,7 +49,7 @@
    "match": "Vocabulary",
    "do": [
     "Read each word and its meaning.",
-    "Write one sentence for each word.",
+    "In your reading journal, write one sentence for each word.",
     "Make each sentence show the meaning."
    ],
    "why": "Using a word in your own sentence is the best proof you know it."
@@ -103,11 +103,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Write the final paragraph in the box.",
-    "Check: claim, evidence from the novel, evidence from a source, reasoning.",
-    "Add what this ghost story taught you about history."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Finish your paragraph in the box, and tell what this ghost story taught you about history.",
+    "Tap the three check lines."
    ],
-   "why": "Today you finish your comparison and turn it in."
+   "why": "Today, you finish your comparison and turn it in."
   },
   {
    "match": "Virtue Watch",
@@ -235,5 +237,155 @@
   ],
   "line": "Finish the sentence: This shows courage the most because…",
   "placeholder": "This shows courage the most because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex moves one sentence",
+   "doc": "Johnny Tremain and the Boston Gazette both show that the men were careful about everything except the tea. According to the novel, Johnny and the other boys brushed the deck until it was clean. Similarly, the Boston Gazette reported that the tea was destroyed “without the least damage done to the ships or any other property.” Together, these sources show that the men wanted a protest, not a robbery. The novel lets readers hold the broom, and the newspaper shows that the ships were really left unharmed. The Gazette counted 342 chests of tea.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I took out my notes at the bottom. But the end sounds funny."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Read me the last two sentences. Which one feels like the end?",
+     "find": "The Gazette counted 342 chests of tea."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Not this one. The one before it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So where does the tea belong?"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "With the rest of the newspaper part. I’ll take it out of here.",
+     "find": " The Gazette counted 342 chests of tea."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And I’ll put it up here.",
+     "find": "“without the least damage done to the ships or any other property.”",
+     "text": " It counted 342 chests of tea."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now it ends on your best sentence. You didn’t write anything new. You just moved it.",
+     "find": "The novel lets readers hold the broom"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "And then I have to say what a ghost taught me about history."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You do. I’m not going to help with that one. It’s yours."
+    }
+   ],
+   "end": "Now it’s your turn. End on your best sentence.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s your last sentence right now?",
+    "opts": [
+     {
+      "t": "What both sources show together",
+      "reply": "Good. That’s just where it should be."
+     },
+     {
+      "t": "One more fact",
+      "reply": "Move it up, next to the others from the same source."
+     },
+     {
+      "t": "My claim again",
+      "reply": "Say it in a new way. What do you know now that you didn’t know on Day 1?"
+     },
+     {
+      "t": "I don’t have one",
+      "reply": "Start with Together. Then finish it."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-24-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-24-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-24-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-24-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-24-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-24-4-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-24-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you end with?",
+    "opts": [
+     {
+      "t": "In conclusion, those are my two sources.",
+      "ok": false,
+      "why": "We’ve met them already. What do they show us?"
+     },
+     {
+      "t": "Together, they show a keeper who was afraid and lit the lamp anyway.",
+      "ok": true,
+      "why": "It needs both of them, and it says something new."
+     },
+     {
+      "t": "The lighthouse had 114 steps.",
+      "ok": false,
+      "why": "That’s a good fact for the middle. What’s the big idea?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished comparison",
+   "items": [
+    "It opens with my claim and closes with what both show.",
+    "Every fact has a source, and every name is spelled right.",
+    "I told what this ghost story taught me about history."
+   ],
+   "next": "You finished everything for this book! Next, you’ll go to sea, and you’ll plan an adventure of your own.",
+   "min": 100
+  },
+  "carry": [
+   {
+    "lid": "24.3",
+    "title": "My comparison: second draft"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-24-4-ww-goal.mp3"
  }
 }

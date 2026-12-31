@@ -45,7 +45,7 @@
    "match": "Vocabulary",
    "do": [
     "Read each word and its meaning.",
-    "Write one sentence for each word.",
+    "In your reading journal, write one sentence for each word.",
     "Make each sentence show the meaning."
    ],
    "why": "Using a word in your own sentence is the best proof you know it."
@@ -90,11 +90,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Write the full revised story, 5 to 7 sentences.",
-    "Include one detail you can sense and one comparison.",
-    "Add one sentence about what imagery adds."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your story with its new pictures in the box, and add one sentence about imagery.",
+    "Tap the three check lines."
    ],
-   "why": "Today you finish your revision and turn it in."
+   "why": "Today, you finish your story and turn it in."
   },
   {
    "match": "Virtue Watch",
@@ -241,5 +243,165 @@
   ],
   "line": "Finish the sentence: This shows courage the most because…",
   "placeholder": "This shows courage the most because…"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex takes some out",
+   "doc": "The gate squeaked every time the wind pushed it. The sky was as purple as a bruise. I called Biscuit’s name, and the thunder sounded like something huge, walking toward me. The rain fell like needles. My socks were like sponges. Then I saw a paw print in the mud, and it was filling up with rain. It pointed at the road, and I heard a truck.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I put in all my pictures. I even thought of two more!"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Read it to me. How many times do you compare something?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "One, two, three, four. Is that too many?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Which ones make you feel something?"
+    },
+    {
+     "who": "writer",
+     "act": "highlight",
+     "say": "This one. It’s the scariest.",
+     "find": "like something huge, walking toward me"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I agree. What about these?",
+     "find": "The rain fell like needles. My socks were like sponges."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "The socks are kind of funny. It’s not a funny part. I’ll take them both out.",
+     "find": " The rain fell like needles. My socks were like sponges."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now the thunder has room. And you left the truck just the way it was."
+    }
+   ],
+   "end": "Now it’s your turn. Put your best pictures in, and leave some space around them.",
+   "ask": {
+    "who": "writer",
+    "q": "How many comparisons does your story have now?",
+    "opts": [
+     {
+      "t": "One or two",
+      "reply": "Good. Read it out loud, and make sure they’re in the most important spots."
+     },
+     {
+      "t": "Three or more",
+      "reply": "Pick the two that make you feel the most. Then take the others out, and see if you miss them."
+     },
+     {
+      "t": "None yet",
+      "reply": "Look at your before and after. You already wrote some good ones."
+     },
+     {
+      "t": "I don’t know",
+      "reply": "Look for like and as. Those two words will show you."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-21-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-21-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-21-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-21-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-21-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-21-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-21-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-21-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-21-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-21-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-21-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-21-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-21-4-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-21-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you keep?",
+    "opts": [
+     {
+      "t": "The hall was like a zoo, and the kids were like monkeys, and I was like a mouse.",
+      "ok": false,
+      "why": "There are three animals, and I can’t find you. Which one is the most true?"
+     },
+     {
+      "t": "The hall was as loud as a train station. I found my name on the door, and I stood there.",
+      "ok": true,
+      "why": "There’s one big picture, and then it gets quiet. I feel new, too."
+     },
+     {
+      "t": "The hall was loud. I found the door.",
+      "ok": false,
+      "why": "It’s clear. Where could one picture go?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My story, with stronger pictures",
+   "items": [
+    "My story has a detail that you can sense.",
+    "I kept my best comparisons and took out the extras.",
+    "I wrote one sentence about what imagery adds."
+   ],
+   "next": "Next week, you’ll make a claim about this book, and you’ll prove it.",
+   "min": 70
+  },
+  "carry": [
+   {
+    "lid": "18.4",
+    "title": "My finished moment"
+   },
+   {
+    "lid": "19.4",
+    "title": "My finished scene"
+   },
+   {
+    "lid": "21.3",
+    "title": "Moments 1 and 2"
+   }
+  ],
+  "studio": {
+   "label": "Your story",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-21-4-ww-goal.mp3"
  }
 }

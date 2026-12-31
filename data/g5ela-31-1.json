@@ -105,13 +105,15 @@
    "why": "A good comparison starts with two books that disagree about something."
   },
   {
-   "match": "Comparison Project",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read the claim formula.",
-    "Write your claim and your two categories in the box.",
-    "Add one piece of evidence from each novel for each category."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your claim, two categories and four pieces of evidence in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Categories keep both books side by side, so your reader never has to remember one book for a whole page."
+   "why": "A comparison without a real difference is only two summaries."
   }
  ],
  "glossary": [
@@ -270,5 +272,157 @@
   "date": "1766",
   "license": "Public domain (Library of Congress, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Plan_of_the_Colony_of_Connecticut,_Moses_Park,_1766.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex puts two stories together",
+   "doc": "Claim: Both stories have animals in them.\nCategory 1:\nCategory 2:",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’m using “The Boy Who Cried Wolf” and “The Lion and the Mouse.” I know them really well now."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "They do have animals. What are they both about, though? Think about who helps, and who doesn’t.",
+     "find": "Both stories have animals in them."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Nobody helps the boy. And the mouse helps the lion."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Why?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Because of what they did before! He lied, and the lion was nice."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So what’s the same, and what’s different? Use however."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ve got it.",
+     "find": "Both stories have animals in them.",
+     "text": "Both stories show that what you do today decides who helps you tomorrow; however, the boy loses his help by lying, while the lion earns it by being kind."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s a claim that needs both stories. Now, what two things will you compare?",
+     "find": "however"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "What they do first. He tricks everybody, and the lion lets the mouse go.",
+     "find": "Category 1:",
+     "text": " What they do first. The boy tricks the village. The lion lets the mouse go."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "And who comes. Nobody, and the mouse.",
+     "find": "Category 2:",
+     "text": " Who comes to help. Nobody comes for the boy. The mouse chews through the net."
+    }
+   ],
+   "end": "Now it’s your turn. Find what’s the same, and then find what isn’t.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you compare in your two books?",
+    "opts": [
+     {
+      "t": "Who helps them",
+      "reply": "Good. Is it somebody they expected? What do they do to deserve it?"
+     },
+     {
+      "t": "What it costs them",
+      "reply": "Good. What does each person have to give up?"
+     },
+     {
+      "t": "How they change",
+      "reply": "Good. What can each one do at the end that they couldn’t do before?"
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Look at your answer to Planning Question 3. You’ve already named two."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-31-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-31-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-31-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-31-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-31-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-31-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-31-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-31-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-31-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-31-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-31-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-31-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-31-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-31-1-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-31-1-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-31-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which claim tells what’s the same and what’s different?",
+    "opts": [
+     {
+      "t": "Both reward patience; however, the pig needs it before the trouble, and the tortoise needs it the whole way.",
+      "ok": true,
+      "why": "I know what they share, and I know what makes each one different."
+     },
+     {
+      "t": "Both stories have animals.",
+      "ok": false,
+      "why": "So do most of them! What do they both say about people?"
+     },
+     {
+      "t": "The pig builds a house, and the tortoise runs a race.",
+      "ok": false,
+      "why": "That’s what’s different. What do they have in common?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My comparison plan",
+   "items": [
+    "My claim tells what’s the same and what’s different.",
+    "I have two categories.",
+    "I have four pieces of evidence, two from each book."
+   ],
+   "next": "Next time, you’ll write your first two paragraphs.",
+   "min": 60
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-31-1-ww-goal.mp3"
  }
 }

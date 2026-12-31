@@ -1,0 +1,435 @@
+{
+ "readnow": {
+  "text": "Go back to the first pages of Johnny Tremain, Chapter I. Start at “On rocky islands gulls woke.” Stop after “just so you’re up.”",
+  "step": "Read the first pages of Chapter I"
+ },
+ "listen": {
+  "warmup": {
+   "text": "Nat’s safe at home, and we don’t start a new book for three weeks. You know what that means? You’re the writer now! We’re going back to steal a few tricks from Johnny Tremain. It’s okay. Writers do it all the time. Pick your lens first."
+  },
+  "words": {
+   "text": "When you talk, I can hear when you stop. On paper, I can’t. So we use little fences. Say your sister says, that’s my sandwich. Put a fence on each side of her words. Then tell me who said it. Said my sister. Now nobody else gets blamed."
+  },
+  "reading": {
+   "text": "Read the first few pages of Chapter One. You know what happens, so go slowly and look around. This week’s virtue is curiosity. That means you want to know, so you look closer. Forbes looked closer at everything. I want you to find the cats."
+  },
+  "assignment": {
+   "text": "For question three, close your eyes and picture a city that stretches. Then you get to be someone else for a whole page. Think small. A cold floor. A bossy goose. Alex has a mule named Old Bess, and she’s in no hurry."
+  }
+ },
+ "hook": {
+  "q": "You step out of a time machine in 1773. What do you notice first?",
+  "options": [
+   {
+    "t": "The smell",
+    "reply": "Horses, smoke and fish. Boston had all three."
+   },
+   {
+    "t": "The quiet",
+    "reply": "There’d be no cars and no phones. You’d hear bells, and lots of roosters."
+   },
+   {
+    "t": "The clothes",
+    "reply": "You’d look pretty strange to them, too!"
+   }
+  ],
+  "reveal": {
+   "line": "Boston slowly opened its eyes, stretched, and woke.",
+   "cite": "Johnny Tremain, Chapter I",
+   "then": "Forbes takes you there with one small detail at a time. See how many you can catch."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Every writer learns by looking closely at other writers."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "One word has a letter that it doesn’t need."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the four words.",
+    "Tap See if you found it.",
+    "Tap what each word means.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "It’s a good root for three weeks of writing."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "These words help you picture an old city."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both sentences.",
+    "Tap Now check your thinking.",
+    "Tap the one with no mistakes."
+   ],
+   "why": "Someone is going to talk in your journal today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the two groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "You’ll need words like these when you write about history."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the introduction below.",
+    "Open your book to the first page of Chapter I.",
+    "Read about three pages.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Craft Thinking",
+   "do": [
+    "Read the pages first.",
+    "Answer each question in 2 or more sentences.",
+    "Use a few of the author’s own words."
+   ],
+   "why": "You’re finding out how it works, so you can do it, too."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your journal entry in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Small details make a reader believe you."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "apprentice",
+   "meaning": "a young person who lives with a master to learn a trade"
+  },
+  {
+   "word": "journal",
+   "meaning": "a book where you write about your own days"
+  }
+ ],
+ "virtue": {
+  "name": "curiosity",
+  "kind": "sort",
+  "title": "Curious or not?",
+  "intro": "Curiosity means wanting to know, and looking closer to find out. Read each one. Then tap your answer.",
+  "items": [
+   {
+    "t": "Johnny always stands at the attic window while he gets dressed. He likes to look down the wharf at the ships.",
+    "ok": true,
+    "why": "He sees them every day, and he still wants to look."
+   },
+   {
+    "t": "Dove hears his name, says that he’s coming, and turns over to sleep some more.",
+    "ok": false,
+    "why": "He doesn’t want to know anything except where his pillow is."
+   },
+   {
+    "t": "Esther Forbes tells us that Boston’s weathervanes were roosters and arrows, and that one was a copper grasshopper.",
+    "ok": true,
+    "why": "She found out something that small and that odd. It’s still up there today, on Faneuil Hall."
+   },
+   {
+    "t": "Mrs. Lapham wants the boys to get up, so she shakes the ladder.",
+    "ok": false,
+    "why": "She’s busy, and she wants breakfast to be on time. That’s not the same as wanting to know something."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "press",
+  "icon": "📰",
+  "unit": [
+   "letter",
+   "letters"
+  ],
+  "allDone": "That’s all of today’s letters.",
+  "aria": "An old printing press tray. Each right answer sets one metal letter in place. When all 24 are set, they spell a headline.",
+  "title": "Set the Type",
+  "sub": "This week’s word game · 6 letters today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "In 1773, a printer built every page by hand, one metal letter at a time. This tray is empty. Each word that you spell right sets one letter. It takes all 24 to read the headline.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next letter."
+   ],
+   "why": "You’ll use words like these in your own history writing."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and set some more.",
+  "items": [
+   {
+    "show": "The _ worked in the shop for seven years.",
+    "full": "apprentice",
+    "opts": [
+     "aprentis",
+     "apprentice"
+    ],
+    "a": 1,
+    "yes": "ap • pren • tice. There are two p’s, and it ends like notice.",
+    "no": {
+     "0": "Clap it: ap, pren, tice. The first two beats each need a p."
+    }
+   },
+   {
+    "show": "We walked past the _ in the dark.",
+    "full": "graveyard",
+    "opts": [
+     "graveyard",
+     "gravyard"
+    ],
+    "a": 0,
+    "yes": "grave + yard. Keep every letter.",
+    "no": {
+     "1": "It’s two words. A yard full of gravy would be something else!"
+    }
+   },
+   {
+    "show": "The king ruled thirteen _ in America.",
+    "full": "colonies",
+    "opts": [
+     "colonies",
+     "colonys"
+    ],
+    "a": 0,
+    "yes": "Colony ends in y, so the y changes to i before -es.",
+    "no": {
+     "1": "One colony, two… what happens to the y?"
+    }
+   },
+   {
+    "show": "She read the news in the _.",
+    "full": "newspaper",
+    "opts": [
+     "newpaper",
+     "newspaper"
+    ],
+    "a": 1,
+    "yes": "news + paper. Keep both s and p.",
+    "no": {
+     "0": "It’s a paper with the… what? Keep every letter."
+    }
+   },
+   {
+    "show": "He nailed a new shoe on the _.",
+    "full": "horse",
+    "opts": [
+     "hoarse",
+     "horse"
+    ],
+    "a": 1,
+    "yes": "Hoarse is how your voice sounds when you have a cold.",
+    "no": {
+     "0": "They sound the same. One of them is about a sore throat."
+    }
+   },
+   {
+    "show": "Every _ in the shop had a job.",
+    "full": "carpenter",
+    "opts": [
+     "carpenter",
+     "carpinter"
+    ],
+    "a": 0,
+    "yes": "car • pen • ter. There’s a pen in the middle.",
+    "no": {
+     "1": "Clap it: car, pen, ter. What do you write with?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/vernet-harbor-fog.jpg",
+  "title": "A Harbor in the Morning Fog",
+  "alt": "A painting of a harbor early in the morning. The low sun glows through gray and gold fog, and ships far away look like shadows. In front, a group of people push a wooden boat into the water.",
+  "look": "Claude-Joseph Vernet painted this in 1747. It’s a harbor in Italy, not Boston, but it’s from around Johnny’s time. Both harbors woke up early. Look at how the ships far away turn into shadows. Find the people who are pushing the boat. What do you hear in this painting? What do you smell?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "Claude-Joseph Vernet",
+  "date": "1747",
+  "license": "Public domain (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Italian_harbor_scene_in_fog,_with_fishermen_by_Claude-Joseph_Vernet,_1747.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex starts with something small",
+   "doc": "October 26, 1825\nToday the Erie Canal opened. It is very long and very important.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "My person drives mules along the Erie Canal, in New York. His name’s Ned, and he’s twelve."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I love that. But who wrote this sentence? Ned, or a textbook?",
+     "find": "It is very long and very important."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Okay, a textbook. What would Ned write?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "He walks all day behind two mules. What does he smell?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Mules! And mud. His boots are always wet.",
+     "find": "It is very long and very important.",
+     "text": "My boots are full of mud again, and I smell like a mule."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "There he is. Now what does he hear that he’d never hear on another day?",
+     "find": "I smell like a mule."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "They fired cannons, one after another, all along the canal. That really happened.",
+     "text": " Then a cannon went off, and Old Bess sat down in the path."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Ha! Did anybody say anything?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He’d talk to the mule.",
+     "text": " “Get up,” I told her. “It’s only a party.”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You told me that the canal opened, and I laughed. I’ll remember Old Bess."
+    }
+   ],
+   "end": "Now it’s your turn. Pick a small moment.",
+   "ask": {
+    "who": "writer",
+    "q": "Who’s writing your journal?",
+    "opts": [
+     {
+      "t": "A kid who works in a shop",
+      "reply": "Good. What’s the first thing they have to do in the morning? Start there."
+     },
+     {
+      "t": "A kid on a farm",
+      "reply": "Good. Which animal gives them the most trouble?"
+     },
+     {
+      "t": "A kid whose parent is a sailor",
+      "reply": "Good. What do they look for when they get to the window?"
+     },
+     {
+      "t": "I don’t know yet",
+      "reply": "Then think of your own morning. What would be different if there were no lights and no hot water?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-15-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-15-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-15-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-15-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-15-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-15-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-15-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-15-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-15-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-15-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-15-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-15-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-15-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-15-1-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-15-1-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-15-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one belongs in a journal?",
+    "opts": [
+     {
+      "t": "In 1773, houses did not have modern heating.",
+      "ok": false,
+      "why": "That’s true, but it’s from a textbook. Would a kid in 1773 know the word modern?"
+     },
+     {
+      "t": "My toes were so cold that I put on both pairs of stockings, and one of them is Father’s.",
+      "ok": true,
+      "why": "It’s a tiny detail, and nobody but this kid would know it."
+     },
+     {
+      "t": "It was cold.",
+      "ok": false,
+      "why": "It’s a start. What did the cold do to somebody?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My journal entry",
+   "items": [
+    "I used the word I, as if I were there.",
+    "I used at least two senses.",
+    "Somebody says something, and it has quotation marks."
+   ],
+   "next": "Next time, you’ll let two people do the talking.",
+   "min": 50
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-15-1-ww-goal.mp3"
+ }
+}

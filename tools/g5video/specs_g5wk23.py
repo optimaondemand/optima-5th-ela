@@ -1,6 +1,6 @@
-# G5 ELA Word Study films, week 23 (How I Became a Ghost Ch. 24-27), Mason. Reuses each lesson's listen-words clip.
+# G5 ELA Word Study films, week 23 (How I Became a Ghost Ch. 24-27), Mr. Johnson. Reuses each lesson's listen-words clip.
 # Fresh examples only (voice, making, microscope, hopping): checked against week 23's pages, DATA and check-in.
-# voc/voke and dict are named by the page and by Mason, so Day 1 shows them.
+# voc/voke and dict are named by the page and by Mr. Johnson, so Day 1 shows them.
 def LAB(t): return '<div class="lab">%s</div>' % t
 def ASK(t): return '<div class="ask">%s</div>' % t
 def SAY(t): return '<div class="say">%s</div>' % t

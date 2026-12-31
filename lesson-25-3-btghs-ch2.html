@@ -578,11 +578,13 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
    "use": "You will use it in reading question 1."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step and the checklist.",
-    "Check your plan one item at a time and fix what is missing.",
-    "Add one thing that isn't what it seems."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check your plan and add one surprise in the box.",
+    "Tap the three check lines."
    ],
    "why": "A good plan makes the draft next week much easier."
   }
@@ -691,9 +693,163 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   "intro": "Think about one moment from Chapter 2.",
   "moment": "Praiseworthy has the idea for the coal-dust trick. But he tells the captain, “Master Jack here has hit upon a scheme to expose the rascal.” Jack only got the pig dusty.",
   "ask": "How loyal is Praiseworthy to his partner here? Slide to show.",
+  "scale": ["Not loyal", "A little loyal", "Somewhat loyal", "Loyal", "Very loyal"],
   "line": "Tell why in one sentence.",
   "placeholder": "He shows this much because…",
-  "take": "Mason's take: very loyal. He shares the credit so his young partner can stand tall."
+  "take": "Mr. Johnson's take: very loyal. He shares the credit so his young partner can feel proud."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex hides a surprise",
+   "doc": "Dr. Fenn: He’s a scientist on the ship. He’s mean.\nNot what it seems: A monster comes out of the ice.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my surprise. Nobody will see it coming!"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s true, because it came out of nowhere. Is there someone in your story already who could surprise us?",
+     "find": "A monster comes out of the ice."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "There’s Dr. Fenn. He keeps saying that the blue arch is fake."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Why would he say that? What if he had a reason?",
+     "find": "He’s mean."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Maybe he’s seen it! And he promised not to tell.",
+     "find": "A monster comes out of the ice.",
+     "text": "Dr. Fenn says the arch is fake. The truth is that he saw it with Maya’s mother, and he’s trying to protect it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Now I want to go back and read everything that he said. How could we find a small clue early on?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He could have an old photo, and he turns it around when Maya walks in.",
+     "find": "and he’s trying to protect it.",
+     "text": " Clue: He turns a photo around when Maya walks in."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’d notice that. And then I’d forget it, until later.",
+     "find": "Clue:"
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "So he isn’t mean. I’m taking that out.",
+     "find": " He’s mean."
+    }
+   ],
+   "end": "Now it’s your turn. Check your plan, and then hide something in it.",
+   "ask": {
+    "who": "writer",
+    "q": "What could be different from the way it looks?",
+    "opts": [
+     {
+      "t": "A person",
+      "reply": "Good. What do they seem to want? What do they really want?"
+     },
+     {
+      "t": "A plan",
+      "reply": "Good. In Chapter 2, Praiseworthy’s plan wasn’t what it seemed. Who’s being fooled in yours?"
+     },
+     {
+      "t": "An object or a place",
+      "reply": "Good. Let your hero walk right past it the first time."
+     },
+     {
+      "t": "I don’t like surprises",
+      "reply": "Then make it a small one. Who’s kinder than they look?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-25-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-25-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-25-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-25-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-25-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-25-3-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-25-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which surprise makes you look back?",
+    "opts": [
+     {
+      "t": "The guard knows that the ice is too thin to walk on.",
+      "ok": true,
+      "why": "He wasn’t being mean. He was saving Leo’s life, and now it all makes sense."
+     },
+     {
+      "t": "The guard is really a robot from space.",
+      "ok": false,
+      "why": "I didn’t see that coming, and I still don’t see why. What’s already in the story?"
+     },
+     {
+      "t": "The guard is grumpy.",
+      "ok": false,
+      "why": "We knew that. Why is he grumpy?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My adventure plan, with a surprise",
+   "items": [
+    "I can say yes to all four questions.",
+    "I added one thing that isn’t what it seems.",
+    "I left a small clue."
+   ],
+   "next": "Next time, you’ll finish your plan and turn it in.",
+   "min": 65
+  },
+  "carry": [
+   {
+    "lid": "25.2",
+    "title": "My adventure plan, with a hard choice"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-25-3-ww-goal.mp3"
  }
 }</script>
 </head>
@@ -1043,28 +1199,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <div class="header-badge"><span class="header-badge-icon">🪙</span><span class="header-badge-text">Week 25 &middot; Day 3</span></div>
 </div>
 
-<div class="hero-banner">
-<svg viewBox="0 0 960 200" xmlns="http://www.w3.org/2000/svg">
-  <rect width="960" height="200" fill="#0A2040"/>
-  <circle cx="60" cy="20" r="1.5" fill="#fff" opacity=".8"/><circle cx="200" cy="14" r="1" fill="#fff" opacity=".6"/><circle cx="500" cy="10" r="2" fill="#C8A850" opacity=".9"/>
-  <!-- Tropical warm sun for Ch. 2 (they're in warmer latitudes) -->
-  <circle cx="820" cy="55" r="35" fill="rgba(245,200,66,.15)" opacity=".6"/>
-  <circle cx="820" cy="55" r="22" fill="#F5C842" opacity=".7"/>
-  <!-- Ocean with warmer tone -->
-  <rect x="0" y="145" width="960" height="55" fill="#0A3060"/>
-  <path d="M 0,145 Q 120,138 240,145 Q 360,152 480,145 Q 600,138 720,145 Q 840,152 960,145" fill="none" stroke="rgba(200,134,42,.20)" stroke-width="2"/>
-  <!-- Pig icon floating -->
-  <text x="110" y="140" font-size="32" opacity=".85">🐷</text>
-  <!-- Magnifying glass -->
-  <text x="200" y="100" font-size="28" opacity=".75">🔍</text>
-  <!-- Title box -->
-  <rect x="360" y="20" width="560" height="155" rx="14" fill="rgba(30,15,5,.90)" stroke="#C8862A" stroke-width="2.5"/>
-  <text x="640" y="58" text-anchor="middle" font-size="12" fill="#C8A850" font-family="Georgia,serif" letter-spacing="2">WEEK 25 · DAY 3</text>
-  <text x="640" y="92" text-anchor="middle" font-size="20" fill="#F5C842" font-family="Georgia,serif" font-weight="700">Chapter 2: How to Catch a Thief</text>
-  <text x="640" y="115" text-anchor="middle" font-size="13" fill="rgba(245,230,192,.8)" font-family="Georgia,serif">A black pig, a smarter plan, and one word: Humbug</text>
-  <text x="640" y="155" text-anchor="middle" font-size="24">🐷 🔍 ⛓️</text>
-</svg>
-</div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
@@ -1311,16 +1445,14 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
             <div class="socratic-label">⏸️ Pause: Before the Lamps Go Out</div>
             <p class="socratic-q">Stop when Praiseworthy says the sow will squeal if the thief touches her. Before you read on, guess: how could a pig really help catch a thief?</p>
           </div>
-          <textarea class="journal-box" id="pt1" placeholder="My guess is..." oninput="autoSave(this,'dot-pt1');" style="min-height:60px;margin-top:8px;"></textarea>
-          <div class="journal-label">📓 <span class="saved-dot" id="dot-pt1"></span></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p>
         </div>
         <div class="pause-col">
           <div class="socratic-box">
             <div class="socratic-label">⏸️ Pause: The Lamps Come Back On</div>
             <p class="socratic-q">Stop when the lamps are lit again and the sow never squealed. Was your guess right? Name the moment you figured out the trick, or say how the book fooled you.</p>
           </div>
-          <textarea class="journal-box" id="pt2" placeholder="I figured it out when..." oninput="autoSave(this,'dot-pt2');" style="min-height:60px;margin-top:8px;"></textarea>
-          <div class="journal-label">📓 <span class="saved-dot" id="dot-pt2"></span></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p>
         </div>
       </div>
 
@@ -1369,18 +1501,15 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="rwm-sentence">&ldquo;The boiler room was becoming distinctly overheated.&rdquo; <span style="font-size:13px;color:#5A6B8C;">(Chapter 2)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
       <div class="rwm-step-text">What does this sentence make you see or feel?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" data-label="Read Like a Writer: As a Reader" placeholder="This sentence makes me..." oninput="autoSave(this,'dot-journal-rwm-reader');gatherAnswers();"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-reader"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
       <div class="rwm-step-text">The setting is becoming a problem too. The hotter the boiler room gets, the more Jack and Praiseworthy need to catch the thief and win back their money. In an adventure, the setting can push the hero to act. How does this sentence add pressure?</div>
-      <textarea class="journal-box" id="journal-rwm-writer" data-label="Read Like a Writer: As a Writer" placeholder="I notice..." oninput="autoSave(this,'dot-journal-rwm-writer');gatherAnswers();"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-writer"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Look at your plan. Write one sentence where your setting makes your hero&rsquo;s problem harder.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" data-label="Read Like a Writer: Try It" placeholder="My sentence..." oninput="autoSave(this,'dot-journal-rwm-mimic');gatherAnswers();"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-mimic"></span></div>
+<div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div>
     </div>
   </div>
 
@@ -1392,33 +1521,37 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 <!-- ASSIGNMENT -->
 <div class="tab-panel" id="tab-assignment">
-  <div class="activity bl-gold" data-std="ELA.5.C.1.2" data-std-id="25.3-10" style="margin-bottom:20px;">
-    <div class="activity-head" style="background:#FFF8E8;border-bottom:1.5px solid #E2E8F4;">
-      <div class="activity-num" style="background:#C8862A;border-radius:10px;font-size:16px;">✍️</div>
-      <div style="flex:1;"><div class="activity-title">Writer&rsquo;s Workshop &middot; Week 25 &middot; PLAN &middot; Revise</div>
-      <div class="activity-sub">Your plan is nearly complete &mdash; one last ingredient</div></div>
-    </div>
+  <div class="activity bl-sage" data-std="ELA.5.C.1.2" data-std-id="25.3-10" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">Plan an adventure story of your own</div></div></div>
     <div class="activity-body">
-      <div class="workshop-progress">
-        <span class="wp-step active">⭐ Plan</span><span class="wp-step">Draft</span><span class="wp-step">Add Craft</span><span class="wp-step">Revise &amp; Edit</span><span class="wp-step">Publish</span>
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>check your plan, and add one thing that isn’t what it seems</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">There was a mean old lady on my street. She yelled at us to get off the grass. One day, I found out why. There were baby rabbits in it. She’d been standing guard for two weeks! She was the same lady, and I had her all wrong. A good surprise makes you look back.</p></div>
+        <p class="g5w-arc-k">Your adventure story: the plan</p><ol class="g5w-arc"><li class="done">Hero and problem</li><li class="done">A hard choice</li><li class="now">A surprise</li><li>The whole plan</li></ol>
       </div>
-      <div class="callout callout-info" style="margin-top:10px;"><span class="callout-icon">&#128204;</span><p><strong>Today&rsquo;s step: Revise using a checklist.</strong> Check your plan: (1) the hero wants one clear thing; (2) something stands in the way; (3) the setting makes it harder; (4) the stakes are clear. Fix anything missing, then add the surprise below.</p></div>
-      <div class="callout callout-tip"><span class="callout-icon">💡</span>
-        <p>Chapter 2 showed you something powerful: <strong>the plot twist.</strong> Praiseworthy&rsquo;s plan wasn&rsquo;t what it seemed. The pig was a fake-out. Good adventure stories often have moments where the apparent plan turns out to be cover for a deeper plan. Does your story have a moment like this? Could it?</p>
+      <h3 class="chapter-section-title g5w-h">Alex hides a surprise</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which surprise works?</h3>
+      <p class="g5w-ww-say">A grumpy guard won’t let Leo cross the river.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: check it, and add a surprise</h3>
+      <p class="g5w-ww-say">Your plan is already in the box. Check it first.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>Ask four questions, and fix your plan right in the box. Does your hero want one clear thing? Is something in the way? Does the setting make it harder? Do we know the stakes? Then add <strong>one thing that isn’t what it seems</strong>.</p>
+        <div class="textbox-prompt" style="background:#FFF8E8;color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">Give us a small clue, so that we can look back and say, I should have known.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My adventure plan, with a surprise" rows="8" placeholder="If your plan didn’t show up, paste it here. Then add:
+Not what it seems:" oninput="autoSave(this,'dot-writing');gatherAnswers();updateProgress();"></textarea>
       </div>
-      <div class="key-concept">
-        <div class="key-concept-label" style="color:#8B5E0A;">📋 Final Planning Touch: Add a Surprise</div>
-        <p style="font-size:14px;">Look at your plan. Add one more line: <strong>What is one moment in your story that isn&rsquo;t what it seems?</strong> It could be a character who turns out to be different than expected, a plan that has a hidden layer, or a setting detail that becomes important later.</p>
-      </div>
-      <div class="textbox-prompt">Continue or finalize your plan. Add the &ldquo;isn&rsquo;t what it seems&rdquo; element.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writer's Workshop: Week 25 PLAN — Revise (Day 3)" placeholder="Continuing my plan...&#10;&#10;The thing that isn't what it seems in my story:" oninput="autoSave(this,'dot-writing');gatherAnswers();updateProgress();"></textarea>
-      <div class="journal-label">📓 <span class="saved-dot" id="dot-writing"></span></div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
   </div>
 
   <div class="turn-in-card">
     <div class="turn-in-title">✅ Before You Finish</div>
-    <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div>I answered the Read Like a Writer box on the Reading tab.</div></div>
     <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div>I answered all three reading questions about Chapter 2.</div></div>
     <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div>I completed my Spelling Show What You Know: all four words in syllables with stress marked.</div></div>
     <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div>I added the &ldquo;isn&rsquo;t what it seems&rdquo; element to my story plan.</div></div>
@@ -2276,6 +2409,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-25-3-btghs-ch2.html", "lesson": "25.3", "week": 25, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.1", "ELA.5.R.1.4", "ELA.5.V.1.1", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.1.1", "ELA.5.C.3.1", "ELA.K12.EE.1.1", "ELA.5.F.1.3", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.5.C.1.2"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)"], "AR": ["5.RC.8.RL", "5.W.8.P", "5.RC.2.RF", "5.FR.1.PD", "5.V.7", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.RF.3.A.a", "5.R.1.B.a", "5.R.1.B.b", "5.W.2.C"], "AL": ["19", "39", "40", "23b", "1", "12e", "R2", "34"], "TN": ["5.RL.CS.5", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.1", "5.RI.KID.1", "5.FL.PWR.3", "5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3"], "PR": "pending"}, "blocks": [{"id": "25.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.3-02", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "25.3-03", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.1", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(7)(C)"], "AR": ["5.RC.8.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.5", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "25.3-04", "title": "🔠 Spelling: Geography Words — Use", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "25.3-05", "title": "🔬 Morphology: Roots aud + oral/or — Use", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "25.3-06", "title": "📚 Vocabulary: Match Game", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "25.3-07", "title": "✏️ Grammar: Prepositional Phrases — Use", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "25.3-08", "title": "Read: Chapter 2 — “How to Catch a Thief”", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.3-09", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.3-10", "title": "Writer’s Workshop · Week 25 · PLAN · Revise", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-25-3-btghs-ch2.html", "lesson": "25.3", "week": 25, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.1", "ELA.5.R.1.4", "ELA.5.V.1.1", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.1.1", "ELA.5.C.3.1", "ELA.K12.EE.1.1", "ELA.5.F.1.3", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.5.C.1.2"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)"], "AR": ["5.RC.8.RL", "5.W.8.P", "5.RC.2.RF", "5.FR.1.PD", "5.V.7", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.RF.3.A.a", "5.R.1.B.a", "5.R.1.B.b", "5.W.2.C"], "AL": ["19", "39", "40", "23b", "1", "12e", "R2", "34"], "TN": ["5.RL.CS.5", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.1", "5.RI.KID.1", "5.FL.PWR.3", "5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3"], "PR": "pending"}, "blocks": [{"id": "25.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.3-02", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "25.3-03", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.1", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)", "110.7(b)(7)(C)"], "AR": ["5.RC.8.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.5", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "25.3-04", "title": "🔠 Spelling: Geography Words — Use", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "25.3-05", "title": "🔬 Morphology: Roots aud + oral/or — Use", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "25.3-06", "title": "📚 Vocabulary: Match Game", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "25.3-07", "title": "✏️ Grammar: Prepositional Phrases — Use", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "25.3-08", "title": "Read: Chapter 2 — “How to Catch a Thief”", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.3-09", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.1"], "TX": ["110.7(b)(8)(C)", "110.7(b)(8)(D)"], "AR": ["5.RC.8.RL"], "MO": ["5.R.2.A.b"], "AL": ["19"], "TN": ["5.RL.CS.5"], "PR": "pending"}, {"id": "25.3-10", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.2"], "TX": ["110.7(b)(12)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C"], "AL": ["34"], "TN": ["5.W.TTP.3"], "PR": "pending"}]}</script>
 </body>
 </html>

@@ -7,8 +7,8 @@
  "clips": {
   "brief": {
    "file": "assets/audio/guide/mason/g5ela-28-vr-brief.mp3",
-   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mason. After fifteen thousand miles, Jack finally reaches the gold diggings. [amused] It is cold, it is muddy, and the coffee is terrible. But he gets a brand new name. Today you’ll build his first day in the diggings. Then tell me how it is different from what Jack expected.",
-   "transcript": "Welcome to your Story Expedition. I’m Mason. After fifteen thousand miles, Jack finally reaches the gold diggings. It is cold, it is muddy, and the coffee is terrible. But he gets a brand new name. Today you’ll build his first day in the diggings. Then tell me how it is different from what Jack expected."
+   "prompt": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. After fifteen thousand miles, Jack finally reaches the gold diggings. [amused] It is cold, it is muddy, and the coffee is terrible. But he gets a brand new name. Today you’ll build his first day in the diggings. Then tell me how it is different from what Jack expected.",
+   "transcript": "Welcome to your Story Expedition. I’m Mr. Johnson. After fifteen thousand miles, Jack finally reaches the gold diggings. It is cold, it is muddy, and the coffee is terrible. But he gets a brand new name. Today you’ll build his first day in the diggings. Then tell me how it is different from what Jack expected."
   },
   "alt": {
    "file": "assets/audio/guide/mason/g5ela-28-vr-alt.mp3",

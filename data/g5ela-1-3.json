@@ -1,0 +1,412 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Kit is about to knock on her aunt’s door, and nobody knows she’s coming. How would you feel? Warm up with one sentence, and choose a lens. Today, watch what each person looks at first. It might be a face. It might be a dress."
+  },
+  "words": {
+   "text": "Read this out loud with me. The dog barked the baby woke up. Did you run out of breath? That’s two sentences stuck together. Put a period after barked, and each one gets its own turn. Do that today. Read it out loud, and listen for the spot where you want to stop."
+  },
+  "reading": {
+   "text": "Read Chapter 3. You’ll meet four new people in one kitchen, so go slowly. Kit also tells how she paid for her trip, and it’s a hard part to read. When you finish, there’s a Virtue Watch at the end of this tab."
+  },
+  "assignment": {
+   "text": "You’ve got three questions about the Wood family. After that, your first impression from last time is already in the Writer’s Workshop box. Chapter 3 may have changed your mind. That’s fine. Change it, and keep the parts that still fit."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The first thing a person looks at tells you what matters to them."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ll need this comma to fix run-ons today."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Say each word out loud.",
+    "Type the whole word.",
+    "Tap Check My Work."
+   ],
+   "why": "If you can build a long word, you can spell it."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read today’s words.",
+    "Type the word that fits.",
+    "Tap Check My Work."
+   ],
+   "why": "These words help you picture Kit’s new home."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read each broken sentence.",
+    "Tap the best way to fix it.",
+    "Fix one in your journal."
+   ],
+   "why": "You’ll use these fixes when you revise today."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Tap where each word splits.",
+    "Look over the six kinds.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "Finding your own words shows that you know the kinds."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 3.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 3 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re learning about people by watching what they do."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "Real writers change their work more than once."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "react",
+   "in": "What Good Readers Do",
+   "meaning": "what a person does or feels because something happened"
+  }
+ ],
+ "virtue": {
+  "name": "compassion",
+  "kind": "meter",
+  "title": "How much compassion?",
+  "intro": "",
+  "moment": "Matthew is asking Kit hard questions. Rachel puts a hand on Kit’s arm. She’s timid with her husband, but she speaks up. She tells him that they’re the only family Kit has.",
+  "ask": "How much compassion does Rachel show here?",
+  "scale": [
+   "None",
+   "A little",
+   "Some",
+   "A lot",
+   "As much as she can"
+  ],
+  "line": "Why did you choose that? Finish the sentence.",
+  "placeholder": "I chose this because...",
+  "take": "I’d put it pretty high. Rachel is nervous around her husband, and she still speaks up for Kit. It’s harder to be kind when someone is frowning at you."
+ },
+ "game": {
+  "type": "haul",
+  "title": "Haul the Dolphin",
+  "sub": "This week’s word game · 6 pulls today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "You’ve got a long rope and a strong crew. Today you’ll mix consonant-le with open and closed syllables.",
+  "how": {
+   "do": [
+    "Say the word out loud.",
+    "Look at the gold syllable.",
+    "Tap what kind of syllable it is.",
+    "Tap Next pull."
+   ],
+   "why": "Mixing the kinds makes you look at every word closely."
+  },
+  "doneLine": "You can almost see the landing at Wethersfield.",
+  "items": [
+   {
+    "w": "kettle",
+    "parts": [
+     "ket",
+     "tle"
+    ],
+    "hot": 1,
+    "opts": [
+     "Open",
+     "Closed",
+     "Consonant-le"
+    ],
+    "a": 2,
+    "yes": "A t, then le, at the end of the word.",
+    "no": {
+     "0": "You can’t hear the e. Look at all three letters.",
+     "1": "It doesn’t end in a consonant. Look at all three letters."
+    }
+   },
+   {
+    "w": "music",
+    "parts": [
+     "mu",
+     "sic"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed",
+     "Consonant-le"
+    ],
+    "a": 0,
+    "yes": "Mu ends in u, and the u says its name.",
+    "no": {
+     "1": "What letter does mu end with? Is anything closing it?",
+     "2": "Consonant-le comes at the end of a word. This is the beginning."
+    }
+   },
+   {
+    "w": "sunset",
+    "parts": [
+     "sun",
+     "set"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed",
+     "Consonant-le"
+    ],
+    "a": 1,
+    "yes": "Sun ends in n, and the u is short.",
+    "no": {
+     "0": "Sun ends in n. Is n a vowel?",
+     "2": "There’s no le here. What letter does sun end with?"
+    }
+   },
+   {
+    "w": "puddle",
+    "parts": [
+     "pud",
+     "dle"
+    ],
+    "hot": 1,
+    "opts": [
+     "Open",
+     "Closed",
+     "Consonant-le"
+    ],
+    "a": 2,
+    "yes": "A d, then le, at the end of the word.",
+    "no": {
+     "0": "The e is quiet. Look at the last three letters.",
+     "1": "It ends in e, not a consonant. Look at the last three letters."
+    }
+   },
+   {
+    "w": "cradle",
+    "parts": [
+     "cra",
+     "dle"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed",
+     "Consonant-le"
+    ],
+    "a": 0,
+    "yes": "Cra ends in a, and the a says its name.",
+    "no": {
+     "1": "Cra stops on the a. Nothing closes it.",
+     "2": "The dle is the other part. Look at the gold part."
+    }
+   },
+   {
+    "w": "lantern",
+    "parts": [
+     "lan",
+     "tern"
+    ],
+    "hot": 0,
+    "opts": [
+     "Open",
+     "Closed",
+     "Consonant-le"
+    ],
+    "a": 1,
+    "yes": "Lan ends in n, and the a is short.",
+    "no": {
+     "0": "Listen to the a in lan. Does it say its name?",
+     "2": "Look at the last letter of lan. There’s no le."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/hobbema-avenue-middelharnis.jpg",
+  "title": "The Avenue at Middelharnis",
+  "alt": "A painting of a muddy dirt road with wheel tracks, running between tall thin trees toward a small village.",
+  "look": "Meindert Hobbema painted this village road in the Netherlands in 1689, two years after Kit’s story takes place. Look at the tracks in the dirt. Even a main road could look like this. Kit has to walk up one in wet shoes.",
+  "lookBtn": "Tap to learn about this road",
+  "creator": "Meindert Hobbema",
+  "date": "1689",
+  "license": "Public domain, via Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Meindert_Hobbema_001.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes a paragraph stronger",
+   "doc": "My first impression of my great-grandma’s school is that it was cold. In the photo, every kid is wearing a coat inside, and there’s one little stove. This shows that it was cold.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This is my paragraph from last time. I’m checking it one line at a time."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I like this part. I can see the coats and the stove.",
+     "find": "every kid is wearing a coat inside"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "But read me your first sentence. Now read me your last one.",
+     "find": "This shows that it was cold."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "Oh. I said cold two times. My last sentence doesn’t tell anything new.",
+     "find": " This shows that it was cold."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "What does the photo really show? That kids had to keep themselves warm just to go to school.",
+     "find": "one little stove.",
+     "text": " This shows that a hundred years ago, kids had to work just to stay warm at school."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "And I can make the stove clearer. One little stove, way in the back.",
+     "find": "one little stove",
+     "text": "one little stove, way in the back"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now your last sentence teaches me something about that time.",
+     "find": "a hundred years ago"
+    }
+   ],
+   "end": "Now it’s your turn. Your paragraph is waiting in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "What will you check first?",
+    "opts": [
+     {
+      "t": "My first impression",
+      "reply": "Good. Is it one clear idea? Could you say it in one sentence?"
+     },
+     {
+      "t": "My detail",
+      "reply": "Look at it again. Could a friend picture it? If not, add one more thing."
+     },
+     {
+      "t": "My “This shows” sentence",
+      "reply": "That was my problem, too. Make sure it tells something new."
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Read it out loud. Stop at the first spot that sounds plain. Start there."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-1-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-1-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-1-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-1-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-1-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-1-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-1-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-1-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-1-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-1-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-1-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-1-3-ww-demo-7.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-1-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "An old letter took three weeks to arrive. Which sentence tells what that shows?",
+    "opts": [
+     {
+      "t": "This shows that long ago, people waited weeks to hear from each other.",
+      "ok": true,
+      "why": "It takes one letter and tells you about life back then."
+     },
+     {
+      "t": "This shows that the letter took three weeks.",
+      "ok": false,
+      "why": "It says the same thing over again. What did waiting that long mean for people?"
+     },
+     {
+      "t": "This shows that I like letters.",
+      "ok": false,
+      "why": "That’s about you. The sentence should tell about life long ago."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My first impression, revised",
+   "items": [
+    "I changed at least one thing right in the box.",
+    "I added a detail from Chapter 3.",
+    "My “This shows” sentence tells something new."
+   ],
+   "next": "Next time, you’ll write about what surprised Kit most.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "1.2",
+    "title": "My first impression"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-1-3-ww-goal.mp3"
+ }
+}

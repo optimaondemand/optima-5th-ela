@@ -6,7 +6,7 @@
  "chapters": "Chapter 13",
  "title": "Two Secrets in the Circle",
  "guide": {
-  "name": "Mason",
+  "name": "Mr. Johnson",
   "initials": "M",
   "color": "#1F3F7A",
   "folder": "mason",
@@ -28,7 +28,7 @@
   "line": "Only Story Expedition travelers earn this one. It comes from the river world Isaac’s family left behind."
  },
  "journal": {
-  "kicker": "Mason’s riddle card",
+  "kicker": "Mr. Johnson’s riddle card",
   "h": "Who wakes Isaac in the night?",
   "body": [
    "Before you build, solve my riddle from the end of Chapter 13:",
@@ -38,7 +38,7 @@
    "Turn the card over: it is Joseph. He knows where Naomi is, and Isaac leaves camp with him.",
    "Today’s expedition: build the circle where two secrets were told."
   ],
-  "sign": "Mason",
+  "sign": "Mr. Johnson",
   "word": "<b>Nightfall</b>: the time when night begins. Chapter 13 starts at nightfall, when the snow stops and the air turns bitter and cold."
  },
  "mission": {
@@ -214,13 +214,13 @@
  },
  "playtestPara": "Gabe tells the secret that soldiers took his daughter Naomi, and Isaac says he will soon be a ghost. They are hard to tell because Gabe was afraid and Isaac did not want to upset his family.",
  "scripts": {
-  "brief": "[warmly] Welcome to your Story Expedition. I’m Mason. Chapter 13 happens in one cold night. Around a circle of blankets, two people share secrets they have kept for a long time. [curious] Then someone wakes Isaac in the moonlight. Today you’ll build that circle. Then tell me what the two secrets are, and why they are so hard to say.",
+  "brief": "[warmly] Welcome to your Story Expedition. I’m Mr. Johnson. Chapter 13 happens in one cold night. Around a circle of blankets, two people share secrets they have kept for a long time. [curious] Then someone wakes Isaac in the moonlight. Today you’ll build that circle. Then tell me what the two secrets are, and why they are so hard to say.",
   "alt": "[friendly] No headset today? That’s fine. Field Notes Day works just as well. Chapter 13 is full of talking, and the book does not always say who is speaking. Read each line and decide who said it. Think about what each person knows. Then plan your 2 sentences.",
   "saved": "[pleased] Video submitted! You built the circle and named both secrets. That takes careful reading. Another river stone for your field notes."
  },
  "labels": {
-  "brief": "Mason · today’s expedition",
-  "alt": "Mason · Field Notes Day",
+  "brief": "Mr. Johnson · today’s expedition",
+  "alt": "Mr. Johnson · Field Notes Day",
   "saved": "Video submitted!"
  },
  "credits": "Drawings made for this page. Short lines from How I Became a Ghost by Tim Tingle (2013) are quoted for teaching."

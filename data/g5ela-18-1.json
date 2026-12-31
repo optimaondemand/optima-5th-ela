@@ -107,12 +107,13 @@
   {
    "match": "Workshop",
    "do": [
-    "Think of times you felt fear, wonder, or loss.",
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
     "List 3 or 4 moments in the box.",
-    "One line for each moment is enough."
+    "Tap the three check lines."
    ],
-   "why": "This week you will write one moment from the inside, the way Isaac does. Today you only choose it.",
-   "use": "Tomorrow you will pick one moment from this list and draft it."
+   "why": "This week, you’ll write one moment from the inside, the way Isaac does. Today, you only choose."
   },
   {
    "match": "Virtue Watch",
@@ -303,5 +304,158 @@
     "why": "Wishing a hard thing away is normal, but it is not courage yet. Courage means facing it."
    }
   ]
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex makes a list",
+   "doc": "Moment 1: the pool\nMoment 2: when we moved\nMoment 3: my birthday",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I’ve got three. That was fast!"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "This is a place. What happened there?",
+     "find": "the pool"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I climbed up to the high dive, and then I couldn’t move.",
+     "find": "the pool",
+     "text": "I’m at the top of the high dive, and my feet won’t move. (fear)"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I’m up there with you. This one took weeks, though. Which minute do you remember best?",
+     "find": "when we moved"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I went back in to get my pillow, and my room was empty. It echoed.",
+     "find": "when we moved",
+     "text": "My room is empty, and my voice echoes in it. (loss)"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I can hear that. What about this one?",
+     "find": "my birthday"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It was fun. But when I think about it, I mostly just remember cake."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then try a different one. When did you say wow, and mean it?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "When the power went out! I went outside, and there were so many stars.",
+     "find": "my birthday",
+     "text": "The power is out, and the sky is full of stars. (wonder)"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You could write any one of these. Tell the one you can still feel."
+    }
+   ],
+   "end": "Now it’s your turn. Look for minutes, not whole days.",
+   "ask": {
+    "who": "writer",
+    "q": "Which feeling will you start with?",
+    "opts": [
+     {
+      "t": "Fear",
+      "reply": "Good. Where were you standing? What couldn’t you do?"
+     },
+     {
+      "t": "Wonder",
+      "reply": "Good. What did you see? Did anyone else see it?"
+     },
+     {
+      "t": "Loss",
+      "reply": "Good. Think of one small thing that isn’t there anymore. You only have to write what you want to share."
+     },
+     {
+      "t": "I can’t think of any",
+      "reply": "Think of a time when you were very quiet. What were you listening to?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-18-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-18-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-18-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-18-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-18-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-18-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-18-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-18-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-18-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-18-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-18-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-18-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-18-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-18-1-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-18-1-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-18-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one could you tell from the inside?",
+    "opts": [
+     {
+      "t": "Last summer was really fun.",
+      "ok": false,
+      "why": "That’s a whole summer. Which minute was the best one?"
+     },
+     {
+      "t": "The bus doors close, and my sister is still on the sidewalk.",
+      "ok": true,
+      "why": "It’s only a few seconds long, and I already want to know what you did."
+     },
+     {
+      "t": "My school has four hundred students.",
+      "ok": false,
+      "why": "That’s a fact. Where are you in it?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My moments",
+   "items": [
+    "I have at least three moments.",
+    "Each one is short, not a whole day.",
+    "I can still feel at least one of them."
+   ],
+   "next": "Next time, you’ll choose one moment and write it.",
+   "min": 20
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-18-1-ww-goal.mp3"
  }
 }

@@ -1,0 +1,437 @@
+{
+ "readnow": {
+  "text": "Read “The Choctaw Homeland.” It’s on this page.",
+  "step": "Read “The Choctaw Homeland”"
+ },
+ "listen": {
+  "warmup": {
+   "text": "This week is different. Everything you read is true. In two weeks, you’ll meet a Choctaw boy in a book, and I want you to know where he comes from. So we’re going to learn some history first. Take your time with it. Pick your lens."
+  },
+  "words": {
+   "text": "I like toast. I like jam. I like eggs. I like tea. Are you asleep yet? I nearly am. Now listen. In the morning, I like toast with too much jam, two eggs and a pot of tea. Then I nap. One long, one short. That’s how you keep people awake."
+  },
+  "reading": {
+   "text": "You don’t need your book today. The passage is right on this page. Read it slowly, and then read it again. This week’s virtue is integrity. It means that you tell the truth and keep your word, even when it costs you something."
+  },
+  "assignment": {
+   "text": "Question three asks how the passage is built. Try moving the last paragraph to the top in your mind. It feels different, doesn’t it? Then you’ll write a summary. Pretend that a friend was out sick, and tell them what they missed."
+  }
+ },
+ "hook": {
+  "q": "Your family has lived in one place for hundreds of years. What would you know about it that nobody else knows?",
+  "options": [
+   {
+    "t": "Where the best food grows",
+    "reply": "You’d know every tree and every field."
+   },
+   {
+    "t": "All the old stories",
+    "reply": "You could point to the place where each one happened."
+   },
+   {
+    "t": "When the river’s going to flood",
+    "reply": "Your great-great-grandparents would have passed that down."
+   }
+  ],
+  "reveal": {
+   "line": "One generation handed the homeland to the next.",
+   "cite": "From today’s passage",
+   "then": "That’s what this week is about. See what you’d want to protect."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "Facts are easier to remember when you know what they add up to."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "One word sounds right, but it’s the wrong one."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the four words.",
+    "Tap See if you found it.",
+    "Tap what each word means.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You’ll see this root in history books."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each sentence.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "You’ll see all five of these words in the passage."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both out loud.",
+    "Tap Now check your thinking.",
+    "Tap your answers."
+   ],
+   "why": "Your ear can tell when it’s boring."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Cover the re in each word.",
+    "Tap Now name the pattern.",
+    "Sort the eight words."
+   ],
+   "why": "It helps you read long words, too."
+  },
+  {
+   "match": "Today’s Passage",
+   "do": [
+    "Read the introduction.",
+    "Read the passage two times.",
+    "Answer the Pause & Think questions out loud.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Research Thinking",
+   "do": [
+    "Read the passage first.",
+    "Answer each question in 2 or more sentences.",
+    "Use your own words."
+   ],
+   "why": "You’re finding what the facts add up to."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your summary in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "If you can say it in three sentences, you understand it."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "treaty",
+   "meaning": "an agreement between nations"
+  },
+  {
+   "word": "homeland",
+   "meaning": "the place that a people comes from"
+  }
+ ],
+ "virtue": {
+  "name": "integrity",
+  "kind": "sort",
+  "title": "Integrity or not?",
+  "intro": "Integrity means that you tell the truth and keep your word, even when it’s hard. Read each one. Then tap your answer.",
+  "items": [
+   {
+    "t": "A leader listens to everyone at the meeting, and he tells his people what was really said.",
+    "ok": true,
+    "why": "It would be easier to tell them only the good parts. He tells them all of it."
+   },
+   {
+    "t": "One side signs an agreement. A few years later, it comes back and asks for more.",
+    "ok": false,
+    "why": "If you give your word, you’re supposed to keep it."
+   },
+   {
+    "t": "An elder says, “I don’t know that part of the story. Ask my sister.”",
+    "ok": true,
+    "why": "It’s honest to say what you don’t know. It takes a little courage, too."
+   },
+   {
+    "t": "A writer finds a fact that ruins his idea, so he leaves it out.",
+    "ok": false,
+    "why": "Nobody would ever know. But he would, and his readers trusted him."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "bridge",
+  "icon": "🪵",
+  "unit": [
+   "plank",
+   "planks"
+  ],
+  "allDone": "That’s all of today’s planks.",
+  "aria": "A rope bridge over a wide creek. Each right answer lays one plank. It takes 24 to get all the way across.",
+  "title": "Build the Bridge",
+  "sub": "This week’s word game · 6 planks today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "You’re crossing the Writer’s Bridge, from the books you’ve read to the story you’re going to write. The ropes are up, but there’s nothing to walk on. Each right word lays one plank.",
+  "how": {
+   "do": [
+    "Read the sentence.",
+    "Look at both spellings.",
+    "Tap the right one.",
+    "Tap Next plank."
+   ],
+   "why": "You’ll see re- in every book you read from now on."
+  },
+  "ask": "Which spelling is right?",
+  "doneLine": "Come back next lesson and lay some more.",
+  "items": [
+   {
+    "show": "Can I _ my water bottle?",
+    "full": "refill",
+    "opts": [
+     "refill",
+     "refil"
+    ],
+    "a": 0,
+    "yes": "re + fill. Fill keeps both l’s.",
+    "no": {
+     "1": "Start with the word fill. Did you keep all of it?"
+    }
+   },
+   {
+    "show": "We’ll _ the fort after the storm.",
+    "full": "rebuild",
+    "opts": [
+     "rebild",
+     "rebuild"
+    ],
+    "a": 1,
+    "yes": "re + build. There’s a silent u in build.",
+    "no": {
+     "0": "Start with the word build. There’s a letter in it that you can’t hear."
+    }
+   },
+   {
+    "show": "Please _ this to the library.",
+    "full": "return",
+    "opts": [
+     "return",
+     "reeturn"
+    ],
+    "a": 0,
+    "yes": "re + turn.",
+    "no": {
+     "1": "The word part has only one e."
+    }
+   },
+   {
+    "show": "Give me a _ why.",
+    "full": "reason",
+    "opts": [
+     "reson",
+     "reason"
+    ],
+    "a": 1,
+    "yes": "The long e sound is spelled ea here, like season.",
+    "no": {
+     "0": "It rhymes with season. How do you spell that?"
+    }
+   },
+   {
+    "show": "_ the page if you got lost.",
+    "full": "Reread",
+    "opts": [
+     "Reread",
+     "Reeread"
+    ],
+    "a": 0,
+    "yes": "re + read. Two r’s, but only one e in the word part.",
+    "no": {
+     "1": "It’s re + read. How many e’s are in re?"
+    }
+   },
+   {
+    "show": "I’m _ happy to see you.",
+    "full": "really",
+    "opts": [
+     "realy",
+     "really"
+    ],
+    "a": 1,
+    "yes": "real + ly. Keep both l’s.",
+    "no": {
+     "0": "It’s real + ly. How many l’s is that?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bridge/bernard-choctaw-village.jpg",
+  "title": "Choctaw Village near the Chefuncte",
+  "alt": "A painting of a Choctaw village at the edge of a pine forest. Women cook over a fire, and one carries a huge basket on her back. There are wooden houses, and children, chickens and a dog are nearby.",
+  "look": "François Bernard painted this in Louisiana in 1869. These are Choctaw families who stayed in the South after most of their nation had been forced to leave. Look at how many jobs are being done at the same time. Who’s working? Who’s watching? What could a child in this picture be learning?",
+  "lookBtn": "Tap to learn about this painting",
+  "creator": "François Bernard",
+  "date": "1869",
+  "license": "Public domain (Peabody Museum, Harvard University, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Choctaw_Village_by_Francois_Bernard.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex sums it up",
+   "doc": "The Erie Canal was 363 miles long. It was dug by hand. It was only four feet deep. There were mules. It opened in 1825. It had 83 locks.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read a page about the Erie Canal, and this is my summary."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I see lots of facts. What do they all add up to?",
+     "find": "363 miles long. It was dug by hand. It was only four feet deep."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "That it was a really hard job?"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Does the page keep coming back to that?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Yes! Almost every paragraph. So that’s my first sentence.",
+     "find": "The Erie Canal was 363 miles long. It was dug by hand.",
+     "text": "Building the Erie Canal was one of the hardest jobs that anyone in America had ever tried. Workers dug 363 miles with shovels and axes."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I know the big idea. Do I need this?",
+     "find": "It was only four feet deep."
+    },
+    {
+     "who": "writer",
+     "act": "strike",
+     "say": "No. It’s interesting, but it isn’t about how hard it was.",
+     "find": " It was only four feet deep. There were mules."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "What about these two?",
+     "find": "It opened in 1825. It had 83 locks."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It took eight years! That shows how hard it was.",
+     "find": "It opened in 1825. It had 83 locks.",
+     "text": "It took them eight years."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Three sentences, and every one belongs. That’s a summary."
+    }
+   ],
+   "end": "Now it’s your turn. Start with the big idea.",
+   "ask": {
+    "who": "writer",
+    "q": "How will you find the big idea?",
+    "opts": [
+     {
+      "t": "I’ll look at the title",
+      "reply": "Good. Then ask if every paragraph fits under it."
+     },
+     {
+      "t": "I’ll look for something that keeps coming back",
+      "reply": "Good. What word or idea do you see in almost every paragraph?"
+     },
+     {
+      "t": "I’ll read the last paragraph again",
+      "reply": "Good. Writers often tell you what it all means there."
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Finish this out loud: This passage wants me to know that ___."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-16-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-16-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-16-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-16-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-16-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-16-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-16-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-16-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-16-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-16-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-16-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-16-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-16-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-16-1-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-16-1-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-16-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "What’s the page mostly about?",
+    "opts": [
+     {
+      "t": "Bakers get up at two in the morning.",
+      "ok": false,
+      "why": "That’s one detail. What about the nurses?"
+     },
+     {
+      "t": "Some people keep a city going while everyone else is asleep.",
+      "ok": true,
+      "why": "It covers all three of them. That’s how you know it’s the big idea."
+     },
+     {
+      "t": "Cities are big.",
+      "ok": false,
+      "why": "It’s true. But is that what the page is telling us?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My summary",
+   "items": [
+    "My first sentence tells the big idea.",
+    "I used two details that fit it.",
+    "I used my own words."
+   ],
+   "next": "Next time, you’ll tell about one day from two sides.",
+   "min": 35
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-16-1-ww-goal.mp3"
+ }
+}

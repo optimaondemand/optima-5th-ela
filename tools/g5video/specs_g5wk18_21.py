@@ -1,4 +1,4 @@
-# G5 ELA Word Study films, weeks 18-21 (How I Became a Ghost), Mason. Reuses each lesson's listen-words clip.
+# G5 ELA Word Study films, weeks 18-21 (How I Became a Ghost), Mr. Johnson. Reuses each lesson's listen-words clip.
 # Rules and fresh examples only: every example word was checked against that week's pages, DATA and check-in.
 def LAB(t): return '<div class="lab">%s</div>' % t
 def ASK(t): return '<div class="ask">%s</div>' % t
@@ -24,7 +24,7 @@ V['g5ela-18-2-listen-words'] = dict(title='Word Study', sub='Match the word to i
  dict(at='In the river game', items=[(None, LAB('🪨 The river game')), ('say each word slowly', WD('<span>ro</span><span class="pt">bot</span>')), ('listen for where', ASK('Where does your voice stop?'))], dots='listen for where'),
 ])
 V['g5ela-18-3-listen-words'] = dict(title='Word Study', sub='Roots at work', scenes=[
- dict(at=None, items=[(None, LAB('✏️ Build appositives yourself')), ('build appositives', SAY('Mason, <u>a mapmaker from the coast</u>, packed his maps.'))]),
+ dict(at=None, items=[(None, LAB('✏️ Build appositives yourself')), ('build appositives', SAY('Owen, <u>a mapmaker from the coast</u>, packed his maps.'))]),
  dict(at='use your roots', items=[(None, WD('pre<span class="pt">script</span>ion')), ('words you have never seen', DEF('script', 'write → written ahead of time'))], hl=[('use your roots', '.pt')]),
  dict(at='The river game has root stones', items=[(None, LAB('🪨 Root stones')), ('Tap only the letters', WD('<span class="pt">mem</span>os'))], hl=[('letters of the root', '.pt')]),
 ])

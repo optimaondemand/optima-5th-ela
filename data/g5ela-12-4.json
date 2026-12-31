@@ -1,0 +1,419 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "I’ve got a poem for you today about a man who gets bored at a science talk. I’ve been that man! Read it, and then think about Nat. He’d have loved the talk. But he’s starting to look at the stars for another reason, and it isn’t math."
+  },
+  "words": {
+   "text": "While we were cooking Grandpa fell asleep. Uh oh! Who’s cooking Grandpa? Nobody, I hope. While we were cooking, Grandpa fell asleep. There. He’s safe on the couch. It’s one tiny comma, and it just saved my grandfather from the soup pot."
+  },
+  "reading": {
+   "text": "Read Chapter 16. Near the end, the ship has to squeeze past a lot of rocks. Go fast there, and feel it. Then Nat gets to the wharf, and it isn’t what he pictured. When you’re done, choose the fairest moment of the whole week. I have one in mind."
+  },
+  "assignment": {
+   "text": "There’s no wrong side for question three, as long as you can prove it. Then you’ll have both of your body paragraphs in the box. Find a person your reader hasn’t met, and tell us who they are. Alex adds two, and he only keeps one."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The author had a reason for every one of those words."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Somebody’s talking, and the sentence gets cut in the middle."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "There’s more than one way to love the stars."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Tap a word.",
+    "Tap what breaks.",
+    "Answer the question out loud."
+   ],
+   "why": "If you know the root, a hard word isn’t so scary."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These are the words for danger, and for something you can’t believe."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read both of them out loud.",
+    "Tap the best answer.",
+    "Listen for where the comma is."
+   ],
+   "why": "The comma tells you which words go together."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read about the new ending.",
+    "Read the sentence.",
+    "Tap the right spelling."
+   ],
+   "why": "You can’t hear the al, so you have to remember it."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 16.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 16 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Question 3, look back at an earlier chapter."
+   ],
+   "why": "You’re putting four chapters together."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "A stranger should be able to follow your essay."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "detail",
+   "meaning": "one small, exact piece of information"
+  }
+ ],
+ "virtue": {
+  "name": "fairness",
+  "kind": "best",
+  "title": "Fairness this week",
+  "intro": "You’ve watched for fairness in four chapters. Here are three moments from the week. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "Captain Prince gets shouted at, and he still tells Nat that he was right to look for mistakes. (Chapter 13)"
+   },
+   {
+    "t": "Nat offers to teach every man on the ship, even the one who’s sneering at him. (Chapter 15)"
+   },
+   {
+    "t": "Nat’s heart is sinking, but he shakes David Farrel’s hand, smiles and calls him by name. (Chapter 16)"
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "chart",
+  "icon": "🧭",
+  "unit": [
+   "mark",
+   "marks"
+  ],
+  "allDone": "That’s all of today’s marks.",
+  "aria": "An old sea chart. Each right answer adds one mark to a ship’s path from Salem, around Africa and across the Indian Ocean to Manila.",
+  "title": "Chart the Course",
+  "sub": "This week’s word game · the last 6 marks",
+  "after": "Spelling",
+  "total": 24,
+  "look": "The Astrea is almost there. These are the last six marks. They take her through Sunda Strait and up to Manila.",
+  "how": {
+   "do": [
+    "Read the first word.",
+    "Add the ending in your head.",
+    "Tap the right spelling.",
+    "Tap Next mark."
+   ],
+   "why": "Look at the end of the first word. That tells you what to do."
+  },
+  "ask": "How do you spell it with the ending?",
+  "doneLine": "If you’ve done all four days, she’s in Manila. That’s halfway around the world!",
+  "items": [
+   {
+    "show": "bury → ?",
+    "full": "burial",
+    "opts": [
+     "buryal",
+     "burial"
+    ],
+    "a": 1,
+    "yes": "The y turns into an i before -al.",
+    "no": {
+     "0": "Bury ends in y. What does a y often turn into?"
+    }
+   },
+   {
+    "show": "deny → ?",
+    "full": "denial",
+    "opts": [
+     "denial",
+     "denyal"
+    ],
+    "a": 0,
+    "yes": "The y turns into an i before -al.",
+    "no": {
+     "1": "Deny ends in y. What does a y often turn into?"
+    }
+   },
+   {
+    "show": "metal → ?",
+    "full": "metallic",
+    "opts": [
+     "metalic",
+     "metallic"
+    ],
+    "a": 1,
+    "yes": "Metal doubles its l before -ic. It’s a tricky one.",
+    "no": {
+     "0": "This one is sneaky. The last letter doubles."
+    }
+   },
+   {
+    "show": "tide → ?",
+    "full": "tidal",
+    "opts": [
+     "tidal",
+     "tideal"
+    ],
+    "a": 0,
+    "yes": "Tide ends in a silent e, so the e drops.",
+    "no": {
+     "1": "Tide ends in a silent e. What happens to it?"
+    }
+   },
+   {
+    "show": "tropics → ?",
+    "full": "tropical",
+    "opts": [
+     "tropicle",
+     "tropical"
+    ],
+    "a": 1,
+    "yes": "The s comes off, and you add al.",
+    "no": {
+     "0": "The ending is -al, not -le. Which one do you see?"
+    }
+   },
+   {
+    "show": "ocean → ?",
+    "full": "oceanic",
+    "opts": [
+     "oceanic",
+     "oceanick"
+    ],
+    "a": 0,
+    "yes": "Ocean plus ic. There’s no k at the end.",
+    "no": {
+     "1": "How do you spell the ick sound at the end of a describing word?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/lozano-guilalo.jpg",
+  "title": "A Sailboat of Cavite",
+  "alt": "A watercolor of a long, narrow boat with two tall curved sails. Long poles stick out from its sides over the water. More than thirty people are riding in it.",
+  "look": "José Honorato Lozano painted this in Manila in 1847. He was a Filipino artist who was famous for pictures of everyday life. This boat carried people across Manila Bay. It’s bigger than the one Nat sees, but it works the same way. Look for the long poles on the sides. When the wind pushes on those huge sails, the poles keep the boat from rolling over.",
+  "lookBtn": "Tap to learn about this boat",
+  "creator": "José Honorato Lozano",
+  "date": "1847",
+  "license": "Public domain (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Guilalo_o_Parao_de_Cavite_(1847).png"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex introduces someone",
+   "doc": "In 1768, he asked Captain Timothy Folger why the mail ships were so slow. Folger told him about the Gulf Stream. In the spring of 1775, he put a thermometer in the ocean again and again.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I have to find somebody my reader hasn’t met."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I see one. Who’s this?",
+     "find": "Captain Timothy Folger"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "He’s from Nantucket. That’s an island where they had a lot of whaling ships.",
+     "find": "Captain Timothy Folger why",
+     "text": "Captain Timothy Folger, who came from the island of Nantucket, why"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Good. And why does that matter?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Because sailors from there knew that part of the ocean better than anybody! I’ll say that instead.",
+     "find": "who came from the island of Nantucket,",
+     "text": "who knew that part of the ocean better than almost anyone,"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s much stronger. It tells me why Franklin asked him.",
+     "find": "who knew that part of the ocean better than almost anyone,"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "I’ll do another one! A thermometer, which is a tool that measures heat.",
+     "find": "a thermometer in",
+     "text": "a thermometer, which is a tool that measures heat, in"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Do your readers already know what a thermometer is?",
+     "find": "which is a tool that measures heat,"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Yeah. Everybody does. I’ll take it out.",
+     "find": "a thermometer, which is a tool that measures heat, in",
+     "text": "a thermometer in"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Only add it if it helps. That’s a good rule."
+    }
+   ],
+   "end": "Now it’s your turn. Both of your body paragraphs are in the box.",
+   "ask": {
+    "who": "writer",
+    "q": "Who or what does your reader need to know more about?",
+    "opts": [
+     {
+      "t": "Captain Prince",
+      "reply": "Good. He, who ___. What’s the one thing about him that matters most here?"
+     },
+     {
+      "t": "Moore’s book",
+      "reply": "Good. It’s a thing, so use which. Tell us who used it."
+     },
+     {
+      "t": "Elizabeth or Dr. Bentley",
+      "reply": "Good. Tell us what they did for Nat. We don’t need everything about them."
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Circle every name in your essay. Would a stranger know who each one is?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-12-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-12-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-12-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-12-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-12-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-12-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-12-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-12-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-12-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-12-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-12-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-12-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-12-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-12-4-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-12-4-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-12-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which detail would you add?",
+    "opts": [
+     {
+      "t": "Mr. Ortega, which is a man, found the lost dog.",
+      "ok": false,
+      "why": "We already know that. And which isn’t for people."
+     },
+     {
+      "t": "Mr. Ortega, who drives our school bus, found the lost dog.",
+      "ok": true,
+      "why": "Now we know who he is and how he might have found it."
+     },
+     {
+      "t": "Mr. Ortega, who has a middle name, found the lost dog.",
+      "ok": false,
+      "why": "It’s true, but does it help the story?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Body 1 and Body 2",
+   "items": [
+    "I added one detail to Body 1.",
+    "I added one detail to Body 2.",
+    "Each detail helps my reader."
+   ],
+   "next": "Next week, you’ll put your whole essay together and make it better.",
+   "min": 110
+  },
+  "carry": [
+   {
+    "lid": "11.4",
+    "title": "Body paragraph 1"
+   },
+   {
+    "lid": "12.3",
+    "title": "Body paragraph 2"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-12-4-ww-goal.mp3"
+ }
+}

@@ -3,7 +3,7 @@
 Every book line checked against planning docs/hbg_ocr.txt. Bethany's choices: hook "Where is the safest
 hiding place?" (on 22.3, Ch. 22), Light the Lanterns game, plates found by Claude (Inness, Barye, Fantin-Latour,
 Kyhn), virtue perseverance (the pages' own). Ch. 20 and 23 are hard: every line here is calm and plain.
-Listen texts are Mason scripts; Choctaw words are never in them. Each lesson's four Listen clips must stay
+Listen texts are Mr. Johnson scripts; Choctaw words are never in them. Each lesson's four Listen clips must stay
 at or under 1,000 characters (Bethany, Nov 21): the script asserts it."""
 import json, sys
 A = 'assets/art/hbg/'
@@ -159,7 +159,7 @@ D[3] = {
  "virtue": {"name": "perseverance", "kind": "meter", "title": "The perseverance meter", "intro": "Think about one moment from Chapter 22.",
    "moment": "Naomi lies in a secret space at the bottom of a trunk, under a blanket in the dark. The air is stuffy, and she can hear the wagon rattle, but she stays still and waits.",
    "ask": "How much perseverance did Naomi show? Slide to show.", "line": "Tell why in one sentence.", "placeholder": "She showed this much because…",
-   "take": "Mason's take: a lot. She was scared, and she stayed. Sometimes perseverance means holding still and waiting."},
+   "take": "Mr. Johnson's take: a lot. She was scared, and she stayed. Sometimes perseverance means holding still and waiting."},
 }
 D[4] = {
  "listen": {

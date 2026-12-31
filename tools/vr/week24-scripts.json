@@ -7,8 +7,8 @@
  "clips": {
   "brief": {
    "file": "assets/audio/guide/mason/g5ela-24-vr-brief.mp3",
-   "prompt": "[warmly] Welcome to your last Story Expedition for this book. I’m Mason. At the end, General Pushmataha tells four young Choctaw heroes that he walks with them now: Isaac, Joseph, Naomi and Nita. [thoughtfully] Today you’ll pick an object for each of them and build them side by side. Then tell me what one of your objects shows.",
-   "transcript": "Welcome to your last Story Expedition for this book. I’m Mason. At the end, General Pushmataha tells four young Choctaw heroes that he walks with them now: Isaac, Joseph, Naomi and Nita. Today you’ll pick an object for each of them and build them side by side. Then tell me what one of your objects shows."
+   "prompt": "[warmly] Welcome to your last Story Expedition for this book. I’m Mr. Johnson. At the end, General Pushmataha tells four young Choctaw heroes that he walks with them now: Isaac, Joseph, Naomi and Nita. [thoughtfully] Today you’ll pick an object for each of them and build them side by side. Then tell me what one of your objects shows.",
+   "transcript": "Welcome to your last Story Expedition for this book. I’m Mr. Johnson. At the end, General Pushmataha tells four young Choctaw heroes that he walks with them now: Isaac, Joseph, Naomi and Nita. Today you’ll pick an object for each of them and build them side by side. Then tell me what one of your objects shows."
   },
   "alt": {
    "file": "assets/audio/guide/mason/g5ela-24-vr-alt.mp3",

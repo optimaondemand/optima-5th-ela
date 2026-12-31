@@ -600,13 +600,15 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
    "use": "You will use it in reading question 2."
   },
   {
-   "match": "Writer",
+   "match": "Workshop",
    "do": [
-    "Read today's step and jot your four planning notes.",
-    "Read Alex's draft and what makes it work.",
-    "Start your scene in the middle of the action."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write four notes and the first 4 or 5 sentences in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Voice, dialogue and reaction make a reader feel they are inside the scene."
+   "why": "When a story starts in the middle of the action, readers want to catch up."
   }
  ],
  "glossary": [
@@ -758,6 +760,157 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   "date": "1837",
   "license": "Public domain (via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Jules_Marie_Vincent_de_Sinety_-_Ba%C3%ADa_do_Rio_de_Janeiro.JPG"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex starts with the water",
+   "doc": "Who: Maya and Dr. Fenn\nWhere: the storage room\nWhat goes wrong: a leak\nMy hero says: “There’s water down here!”\n\nMaya had been on the ship for two days. It was a big ship. She was hungry.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I made my four notes first. Then I started my scene."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Good notes. When does this scene start to get exciting?",
+     "find": "Maya had been on the ship for two days. It was a big ship."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "When she sees the water."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "So what if that’s the first thing that we see?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She wouldn’t see it. It’s dark. She’d feel it!",
+     "find": "Maya had been on the ship for two days. It was a big ship. She was hungry.",
+     "text": "Something cold ran into Maya’s shoe."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I just pulled my feet up. What does she do?",
+     "find": "Something cold ran into Maya’s shoe."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She reaches down, and it’s up to her ankle.",
+     "find": "Something cold ran into Maya’s shoe.",
+     "text": " She reached down in the dark. The water was already over her ankle."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "She’s been there for two days, and you never had to say it. We’ll find that out. Now let her talk."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "She yells. She forgets that she’s hiding.",
+     "text": "\n“There’s water down here!” she yelled."
+    }
+   ],
+   "end": "Now it’s your turn. Make your four notes, and then jump in.",
+   "ask": {
+    "who": "writer",
+    "q": "What’s happening in your first sentence?",
+    "opts": [
+     {
+      "t": "Something breaks, falls or leaks",
+      "reply": "Good. What does your hero hear or feel first?"
+     },
+     {
+      "t": "Somebody’s running or hiding",
+      "reply": "Good. From whom? How close are they?"
+     },
+     {
+      "t": "Somebody says something",
+      "reply": "Good. Pick a line that makes us ask, Why would you say that?"
+     },
+     {
+      "t": "My hero is waking up",
+      "reply": "What wakes your hero up? Start there."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-26-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-26-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-26-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-26-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-26-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-26-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-26-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-26-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-26-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-26-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-26-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-26-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-26-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-26-1-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-26-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which first sentence would you keep?",
+    "opts": [
+     {
+      "t": "Leo got up early and had some toast.",
+      "ok": false,
+      "why": "Toast is nice. When does he get to the bridge?"
+     },
+     {
+      "t": "This is a story about a bridge.",
+      "ok": false,
+      "why": "Don’t tell me about it. Where are his feet?"
+     },
+     {
+      "t": "The third board snapped under Leo’s boot.",
+      "ok": true,
+      "why": "We’re on the bridge, and it’s already going wrong."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My scene: the start",
+   "items": [
+    "I wrote my four notes.",
+    "Something is already happening in my first sentence.",
+    "My hero says something."
+   ],
+   "next": "Next time, somebody will answer your hero.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "25.4",
+    "title": "My finished adventure plan"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-26-1-ww-goal.mp3"
  }
 }</script>
 </head>
@@ -1106,23 +1259,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   <div class="header-badge"><span class="header-badge-icon">🚢</span><span class="header-badge-text">Week 26 · Day 1</span></div>
 </div>
 
-<div class="hero-banner"><svg viewBox="0 0 960 200" xmlns="http://www.w3.org/2000/svg">
-  <rect width="960" height="200" fill="#1A3A5C"/>
-  <circle cx="100" cy="18" r="1.5" fill="#fff" opacity=".8"/><circle cx="300" cy="12" r="1" fill="#fff" opacity=".6"/><circle cx="550" cy="8" r="2" fill="#C8A850" opacity=".9"/>
-  <!-- RIO de Janeiro landscape hint -->
-  <path d="M 0,145 Q 80,120 160,135 Q 220,148 280,160 Q 0,160 0,160 Z" fill="#4A7C1A" opacity=".7"/>
-  <circle cx="820" cy="55" r="28" fill="#F5C842" opacity=".7"/><!-- Sun -->
-  <rect x="0" y="152" width="960" height="48" fill="#0A1E35"/>
-  <path d="M 0,152 Q 160,144 320,152 Q 480,160 640,152 Q 800,144 960,152" fill="none" stroke="rgba(200,134,42,.18)" stroke-width="1.5"/>
-  <text x="90" y="145" font-size="32" opacity=".85">🐷</text>
-  <text x="180" y="125" font-size="24" opacity=".7">🍖</text>
-  <text x="240" y="138" font-size="20" opacity=".75">🏃</text>
-  <rect x="350" y="22" width="570" height="125" rx="14" fill="rgba(20,10,3,.90)" stroke="#C8862A" stroke-width="2.5"/>
-  <text x="635" y="58" text-anchor="middle" font-size="12" fill="#C8A850" font-family="Georgia,serif" letter-spacing="2">WEEK 26 · DAY 1</text>
-  <text x="635" y="88" text-anchor="middle" font-size="20" fill="#F5C842" font-family="Georgia,serif" font-weight="700">Chapter 4: The Pig Hunt</text>
-  <text x="635" y="112" text-anchor="middle" font-size="12" fill="rgba(245,230,192,.8)" font-family="Georgia,serif">A boy, a butler, a pig, and a very determined cook</text>
-  <text x="635" y="138" text-anchor="middle" font-size="22">🐷 🍳 🏃 ⛵</text>
-</svg></div>
 
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
@@ -1380,14 +1516,12 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
         <div>
           <div class="socratic-box"><div class="socratic-label">⏸️ Pause: The Captain&rsquo;s Cabin</div>
           <p class="socratic-q">Jack hides Good Luck inside the captain&rsquo;s own stateroom. What makes this scene so perfectly comic? What is at stake if they&rsquo;re discovered?</p></div>
-          <textarea class="journal-box standalone" id="pt1" placeholder="The scene is funny because..." oninput="autoSave(this,'dot-pt1');" style="min-height:60px;margin-top:8px;"></textarea>
-          <div class="journal-label">📓 <span class="saved-dot" id="dot-pt1"></span></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p>
         </div>
         <div>
           <div class="socratic-box"><div class="socratic-label">⏸️ Pause: Praiseworthy&rsquo;s Offer</div>
           <p class="socratic-q">At Rio de Janeiro, Praiseworthy tells Jack he can go home. Jack says: &ldquo;You said we were partners.&rdquo; What does Praiseworthy&rsquo;s response reveal about why he made the offer?</p></div>
-          <textarea class="journal-box standalone" id="pt2" placeholder="Praiseworthy offered because..." oninput="autoSave(this,'dot-pt2');" style="min-height:60px;margin-top:8px;"></textarea>
-          <div class="journal-label">📓 <span class="saved-dot" id="dot-pt2"></span></div>
+<p style="font-weight:700;margin:10px 0 0;">🗣️ Say your answer out loud, or write it in your reading journal.</p>
         </div>
       </div>
       <div class="swyk" style="margin-bottom:12px;">
@@ -1416,18 +1550,15 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
     <div class="rwm-sentence">&ldquo;Pig?&rdquo; said Praiseworthy. &ldquo;What pig?&rdquo; <span style="font-size:13px;color:#5A6B8C;">(Chapter 4)</span></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
       <div class="rwm-step-text">What do you hear in this character&rsquo;s voice? What does it make you see or feel?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" data-label="Read Like a Writer: As a Reader" placeholder="I hear..." oninput="autoSave(this,'dot-journal-rwm-reader');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-reader"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
       <div class="rwm-step-text">This is <strong>voice</strong>: the way a character sounds. The cook is shouting and waving a meat cleaver, and the pig is stuck in the porthole right behind Praiseworthy&rsquo;s umbrella. Praiseworthy answers with four calm words. The joke is the gap between what he says and what we know. Which word shows he is pretending?</div>
-      <textarea class="journal-box" id="journal-rwm-writer" data-label="Read Like a Writer: As a Writer" placeholder="I notice..." oninput="autoSave(this,'dot-journal-rwm-writer');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-writer"></span></div>
+
     </div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Write two lines of dialogue for your own adventure scene: one character asks a hard question, and your hero answers in a calm voice while hiding something.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" data-label="Read Like a Writer: Try It" placeholder="My sentences..." oninput="autoSave(this,'dot-journal-rwm-mimic');"></textarea>
-      <div class="journal-label">&#128211; <span class="saved-dot" id="dot-journal-rwm-mimic"></span></div>
+<div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div>
     </div>
   </div>
 
@@ -1435,39 +1566,41 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 </div>
 
 <!-- ASSIGNMENT -->
-<div class="tab-panel" id="tab-assignment"><div class="activity bl-gold" data-std="ELA.5.C.1.2 ELA.K12.EE.6.1" data-std-id="26.1-10" style="margin-bottom:20px;">
-  <div class="activity-head" style="background:#FFF8E8;border-bottom:1.5px solid #E2E8F4;">
-    <div class="activity-num" style="background:#F9A825;color:#0E1C42;">&#x270D;&#xFE0F;</div>
-    <div style="flex:1;"><div class="activity-title">Writer&rsquo;s Workshop &middot; Week 26 &middot; DRAFT &middot; Plan</div>
-    <div class="activity-sub">Write your scene now — start in the middle of the action</div></div>
+<div class="tab-panel" id="tab-assignment">  <div class="activity bl-sage" data-std="ELA.5.C.1.2 ELA.K12.EE.6.1" data-std-id="26.1-10" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">The first scene of your adventure story</div></div></div>
+    <div class="activity-body">
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>start your story in the middle of the action</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">I could tell you, I woke up. I brushed my teeth. I went to work. You’d be asleep before I got my shoes on. Or I could start here: The elevator doors opened, and there was a goat. You don’t need my toothbrush. Start with the goat, and tell us the rest later.</p></div>
+        <p class="g5w-arc-k">Your adventure story: the first scene</p><ol class="g5w-arc"><li class="now">Start in the action</li><li>Let them talk</li><li>Make it yours</li><li>One funny moment</li></ol>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Alex starts with the water</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which one starts with the goat?</h3>
+      <p class="g5w-ww-say">Leo’s scene is about a bridge.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: start your scene</h3>
+      <p class="g5w-ww-say">Your plan is right here.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <p>First, write <strong>four notes</strong> at the top: who’s in the scene, where it happens, what goes wrong, and one line that your hero says. Then write the <strong>first 4 or 5 sentences</strong>. Start in the middle of the action.</p>
+        <div class="textbox-prompt" style="background:#FFF8E8;color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">Pick one exciting part of your plan. It doesn’t have to be the beginning of the whole story.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="My scene: the start" rows="8" placeholder="Who:
+Where:
+What goes wrong:
+My hero says:
+
+(Now start your scene.)" oninput="autoSave(this,'dot-writing');gatherAnswers();updateProgress();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
+    </div>
   </div>
-  <div class="activity-body">
-    <div class="workshop-progress">
-      <span class="wp-step done">&#x2713; Plan</span>
-      <span class="wp-step active">&#x2605; Draft</span>
-      <span class="wp-step">Add Craft</span>
-      <span class="wp-step">Revise &amp; Edit</span>
-      <span class="wp-step">Publish</span>
-    </div>
-    <div class="callout callout-info" style="margin-top:10px;"><span class="callout-icon">&#128204;</span><p><strong>Today&rsquo;s step: Plan the scene.</strong> Before you write, jot four things at the top of your box: who is in the scene, where it happens, what goes wrong, and one line your hero says. Then start the scene in the middle of the action.</p></div>
-    <div class="callout callout-think"><span class="callout-icon">&#x1F4A1;</span>
-      <p><strong>This week you draft your adventure scene.</strong> You have a plan (hero, problem, setting, stakes). Now you write the actual scene &mdash; a moment of action or decision, told with dialogue, reaction, and specific detail. Fleischman&rsquo;s secret: make the reader hear the voice. Give your hero a way of talking that is all their own.</p>
-    </div>
-    <div class="key-concept">
-      <div class="key-concept-label">&#x1F440; Watch How &mdash; Alex&rsquo;s Draft Scene</div>
-      <p style="font-size:14px;margin-bottom:8px;">Alex is writing the scene where Maya is discovered on the research ship. Here is Alex&rsquo;s rough draft:</p>
-      <div style="background:#fff;border:1px solid #E2E8F4;border-radius:8px;padding:12px;font-style:italic;font-size:14px;line-height:1.7;">&ldquo;You,&rdquo; said Dr. Fenn, holding a flashlight at her face. &ldquo;You&rsquo;re not crew.&rdquo;<br>Maya didn&rsquo;t move. She had planned for this moment &mdash; seventeen different versions of it &mdash; and every single plan had evaporated the instant the light hit her eyes.<br>&ldquo;I know about the formation,&rdquo; she said. &ldquo;My mother&rsquo;s data. I can prove it&rsquo;s real.&rdquo;<br>Dr. Fenn stared at her for what felt like forever. Then, slowly, he lowered the flashlight.<br>&ldquo;You&rsquo;re Gwen&rsquo;s kid.&rdquo;</div>
-      <p style="font-size:13px;color:#7A88A8;margin-top:8px;"><strong>Notice:</strong> real speech, a pause that shows tension, one specific detail (seventeen plans), and Maya&rsquo;s own nervous voice.</p>
-    </div>
-    <div class="textbox-prompt">Write your draft scene. Start in the middle of the action. Use dialogue. Show your hero&rsquo;s voice.</div>
-    <textarea class="journal-box" id="journal-writing" data-label="Writer&apos;s Workshop: Week 26 DRAFT &mdash; adventure scene with voice and dialogue" placeholder="[Start in the middle of a moment. Let your hero speak.]" oninput="autoSave(this,&apos;dot-writing&apos;);"></textarea>
-    <div class="journal-label">&#x1F4D3; Draft in progress <span class="saved-dot" id="dot-writing"></span></div>
-  </div>
-</div>
   <div class="turn-in-card">
     <div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Before You Finish</div><div class="turn-in-header-title">Check Your Work</div></div></div>
-    <div class="turn-in-body"><div class="turn-in-checklist"><div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered the Read Like a Writer box on the Reading tab.</div></div>
-      <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three reading questions about Chapter 4.</div></div>
+    <div class="turn-in-body"><div class="turn-in-checklist">      <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three reading questions about Chapter 4.</div></div>
       <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Morphology Show What You Know: shared meaning of <em>rid/ris</em> and <em>lud/lus</em>.</div></div>
       <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I started or continued my Writer&rsquo;s Workshop draft scene.</div></div>
       <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Daily Oral Language fix in my reading journal.</div></div>
@@ -2315,6 +2448,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-26-1-btghs-ch4.html", "lesson": "26.1", "week": 26, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.3", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1", "ELA.K12.EE.6.1"], "lesson_tags": {"FL": ["ELA.5.R.1.3", "ELA.5.C.3.1", "ELA.K12.EE.1.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.2", "ELA.K12.EE.6.1"], "TX": ["110.7(b)(10)(E)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(C)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)", "110.7(b)(11)(A)"], "AR": ["5.RC.12.RL", "5.W.8.P", "5.RC.2.RF", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S"], "MO": ["5.R.2.A.c", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.C", "5.W.1.B.e"], "AL": ["19", "39", "40", "23b", "12e", "1", "R2", "34", "R6"], "TN": ["5.RL.CS.6", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.1", "5.RI.KID.1", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3", "5.W.PDW.4"], "PR": "pending"}, "blocks": [{"id": "26.1-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "26.1-02", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "26.1-03", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "26.1-04", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.3", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(10)(E)", "110.7(b)(7)(C)"], "AR": ["5.RC.12.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.c", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.6", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "26.1-05", "title": "🔬 Morphology: Roots rid/ris + lud/lus", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "26.1-06", "title": "📚 Vocabulary: Decode & Discover", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "26.1-07", "title": "✏️ Grammar: Dialogue Punctuation", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "26.1-08", "title": "🔠 Spelling: Dialogue Tags", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "26.1-09", "title": "Read: Chapter 4 — “The Pig Hunt”", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "26.1-10", "title": "Writer’s Workshop · Week 26 · DRAFT · Plan", "FL": ["ELA.5.C.1.2", "ELA.K12.EE.6.1"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C", "5.W.1.B.e"], "AL": ["34", "R6"], "TN": ["5.W.TTP.3", "5.W.PDW.4"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-26-1-btghs-ch4.html", "lesson": "26.1", "week": 26, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.3", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1", "ELA.K12.EE.6.1"], "lesson_tags": {"FL": ["ELA.5.R.1.3", "ELA.5.C.3.1", "ELA.K12.EE.1.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.5.C.1.2", "ELA.K12.EE.6.1"], "TX": ["110.7(b)(10)(E)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(7)(C)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(12)(A)", "110.7(b)(11)(A)"], "AR": ["5.RC.12.RL", "5.W.8.P", "5.RC.2.RF", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.W.3.S"], "MO": ["5.R.2.A.c", "5.L.1.A", "5.L.1.B", "5.R.1.A.a", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.W.2.C", "5.W.1.B.e"], "AL": ["19", "39", "40", "23b", "12e", "1", "R2", "34", "R6"], "TN": ["5.RL.CS.6", "5.FL.SC.6", "5.FL.WC.4a", "5.RL.KID.1", "5.RI.KID.1", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.W.TTP.3", "5.W.PDW.4"], "PR": "pending"}, "blocks": [{"id": "26.1-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "26.1-02", "title": "What Good Readers Do", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "26.1-03", "title": "Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "26.1-04", "title": "Read & Write — Your Reading Journal", "FL": ["ELA.5.R.1.3", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(10)(E)", "110.7(b)(7)(C)"], "AR": ["5.RC.12.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.c", "5.R.1.A.a"], "AL": ["19", "23b"], "TN": ["5.RL.CS.6", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "26.1-05", "title": "🔬 Morphology: Roots rid/ris + lud/lus", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "26.1-06", "title": "📚 Vocabulary: Decode & Discover", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "26.1-07", "title": "✏️ Grammar: Dialogue Punctuation", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "26.1-08", "title": "🔠 Spelling: Dialogue Tags", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "26.1-09", "title": "Read: Chapter 4 — “The Pig Hunt”", "FL": ["ELA.5.R.1.3"], "TX": ["110.7(b)(10)(E)"], "AR": ["5.RC.12.RL"], "MO": ["5.R.2.A.c"], "AL": ["19"], "TN": ["5.RL.CS.6"], "PR": "pending"}, {"id": "26.1-10", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.2", "ELA.K12.EE.6.1"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(A)"], "AR": ["5.W.3.S"], "MO": ["5.W.2.C", "5.W.1.B.e"], "AL": ["34", "R6"], "TN": ["5.W.TTP.3", "5.W.PDW.4"], "PR": "pending"}]}</script>
 </body>
 </html>

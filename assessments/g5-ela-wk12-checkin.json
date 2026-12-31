@@ -1,0 +1,174 @@
+{
+ "id": "g5-ela-wk12-checkin",
+ "title": "Week 12 Check-In · Carry On, Mr. Bowditch",
+ "chapters": "Ch. 13–16",
+ "description": "This week you read Chapters 13–16. You worked on sailing words, opening phrases, roots that break, and the endings -al and -ic. Show what you know.",
+ "passage": {
+  "before": 10,
+  "title": "Reading passage: a retelling from Chapter 15",
+  "text": "It was dark, and Johnny ran to get Nat. His teeth were chattering. “The ocean’s on fire,” he said.\nNat hurried up to the deck. Where the front of the ship cut through the water, white fire curled back. Everyone stood in quiet little groups and stared. The captain told Lem to pull up a bucket of it. When he held a lantern close, the fire went out. When he covered the lantern, it glowed again.\n“Phosphorescence,” the captain said, and he walked away.\nLem stayed behind. He shuffled his feet. What did the captain mean, he asked? Some of the men were scared, and he wanted to tell them something.\nNat asked if he’d ever seen a firefly. The sea was full of tiny animals, Nat said, and they glowed in the same way.\nLem let out a long breath. He could tell them that.",
+  "cite": "Retold from Carry On, Mr. Bowditch by Jean Lee Latham, Chapter 15"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "label": "Find It",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence has the comma in the right place?",
+   "options": [
+    "Behind the couch, I found my other sock.",
+    "Behind, the couch I found my other sock.",
+    "Behind the couch I found, my other sock.",
+    "Behind the couch I found my, other sock."
+   ],
+   "answer": 0,
+   "from": "12.1 Grammar",
+   "status": "changed (one clear skill)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "label": "Fix It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Move the phrase to the front of the sentence. Add a comma.",
+   "excerpt": "The baby laughed during the movie.",
+   "key": "During the movie, the baby laughed.",
+   "from": "12.2 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "label": "Write It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write two sentences about something you did this week. Start the second one with a phrase that connects it to the first one. You could use After that, As a result, or For example.",
+   "key": "Two sentences that go together. The second one opens with a connecting phrase and a comma.",
+   "from": "12.3 Grammar",
+   "status": "changed"
+  },
+  {
+   "n": 4,
+   "section": "Morphology & Vocabulary",
+   "label": "Word Parts",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does the root rupt mean? Use the meaning to explain the word interrupt.",
+   "key": "Rupt means break. When you interrupt, you break in between someone’s words (inter means between).",
+   "from": "12.1–12.4 Morphology",
+   "status": "changed (one clear task)"
+  },
+  {
+   "n": 5,
+   "section": "Morphology & Vocabulary",
+   "label": "Context Clues",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Read the sentence. What does tedious mean?",
+   "excerpt": "Sorting 2,000 buttons by color was so tedious that I almost fell asleep.",
+   "options": [
+    "exciting",
+    "slow and boring",
+    "very loud",
+    "easy to break"
+   ],
+   "answer": 1,
+   "from": "12.1 Vocabulary",
+   "status": "changed (new sentence)"
+  },
+  {
+   "n": 6,
+   "section": "Morphology & Vocabulary",
+   "label": "Use It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Use the word hesitated in a sentence. Put in a clue that shows what it means.",
+   "key": "Uses hesitated to mean paused because of being unsure, with a clue. Ex.: She hesitated at the edge of the pool because the water looked cold.",
+   "from": "12.3 Vocabulary",
+   "status": "changed"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "label": "Add the Ending",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Add -al or -ic to each word. Write the new word.",
+   "key": "artistic, survival, global",
+   "from": "12.1–12.4 Spelling and word game",
+   "status": "changed",
+   "excerpt": "artist     survive     globe"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "label": "Explain It",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Why isn’t there an e in the middle of cubic? Explain it in your own words.",
+   "key": "Cube ends in a silent e. You drop it before you add -ic.",
+   "from": "12.1–12.3 Spelling",
+   "status": "changed"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "label": "Spelling Fix",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is spelled wrong. Find it, and write it the right way.",
+   "key": "automatically",
+   "from": "12.4 Spelling",
+   "status": "changed",
+   "excerpt": "magnetic     automaticly     emotional"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "label": "Find a Detail",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How does the captain find out that the water isn’t really on fire? Use one detail from the passage.",
+   "key": "He has a bucket pulled up. The glow goes away near a lantern and comes back in the dark.",
+   "from": "12.3 Reading",
+   "status": "changed (new passage)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "label": "A Hard Word",
+   "type": "essay_question",
+   "points": 2,
+   "text": "The captain uses the word phosphorescence. Nat talks about fireflies. Which one helps Lem more? Why? Use the passage for proof.",
+   "key": "2 pts: says that Nat’s explanation helps because it compares the glow to something Lem knows, and uses a detail (Lem lets out a breath, or he can tell the others). 1 pt: a choice with no reason or no detail.",
+   "from": "12.1–12.4 Reading; What Good Readers Do",
+   "status": "changed (matches this week’s reading skill)"
+  },
+  {
+   "n": 12,
+   "section": "Writing",
+   "label": "Read Like a Writer",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The model uses a hard word, and then it explains it with or. Write a sentence of your own that works the same way.",
+   "key": "One sentence with a harder word, set off with commas and explained with or.",
+   "from": "12.2–12.3 Read Like a Writer",
+   "status": "changed (new model)",
+   "excerpt": "The entomologist, or insect scientist, let the beetle walk up her arm."
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "label": "Build a Bridge",
+   "type": "essay_question",
+   "points": 1,
+   "text": "You’re writing about sea otters. Body 1 told how they use rocks to open clams. Body 2 will tell how they hold hands when they sleep. Write the first sentence of Body 2. It has to connect to Body 1.",
+   "key": "A sentence that looks back at Body 1 and leads to Body 2. Ex.: Otters don’t only use their paws for eating.",
+   "from": "12.1 Writer’s Workshop",
+   "status": "changed (a new topic, so students can’t reuse their essay)"
+  }
+ ]
+}

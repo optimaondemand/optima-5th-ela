@@ -100,13 +100,15 @@
    "why": "Arguing the other side makes your own argument stronger."
   },
   {
-   "match": "Comparison Project",
+   "match": "Writer’s Workshop",
    "do": [
-    "Pick two revision targets.",
-    "Make the changes.",
-    "Paste the final essay, with the two changes noted at the top."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make two changes in your essay, and name them at the top of the box.",
+    "Tap the three check lines."
    ],
-   "why": "Two careful changes beat ten quick ones."
+   "why": "Today, you finish your comparison essay. It’s part one of your portfolio."
   }
  ],
  "glossary": [
@@ -268,5 +270,163 @@
   "date": "about 1769",
   "license": "CC0 (National Gallery of Art, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Jean_Honor%C3%A9_Fragonard,_Young_Girl_Reading,_c._1769,_NGA_46303.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex picks two",
+   "doc": "One change I made: I used fewer howevers.\n\nWhen the boy calls for help, nobody comes. In contrast, the lion doesn’t even have to ask. The mouse hears him roar and comes running.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read it like a reviewer. I picked my two changes already."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What’s the first one?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "This paragraph says that they’re different, but it never says why that matters."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Then tell us. Why does it matter that the lion doesn’t have to ask?"
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "Because he did one nice thing, and she never forgot it.",
+     "find": "comes running.",
+     "text": " This difference matters because it shows how long people remember. The village remembers a lie, and the mouse remembers a kindness."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "I’ll remember that sentence. What’s your second change?",
+     "find": "the mouse remembers a kindness"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Nobody comes is kind of plain. The people hear him. They just don’t move.",
+     "find": "nobody comes.",
+     "text": "the people hear him, and they go on working."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s so much worse for him. It’s one small detail, and it hurts."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Now I’ll fix my note at the top.",
+     "find": "One change I made: I used fewer howevers.",
+     "text": "My two changes: 1. I told why the difference matters. 2. I added a detail about the village."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You could stop right here, and you’d be proud of it. So stop right here."
+    }
+   ],
+   "end": "Now it’s your turn. Choose two, and do them well.",
+   "ask": {
+    "who": "writer",
+    "q": "What will your first change be?",
+    "opts": [
+     {
+      "t": "A stronger claim",
+      "reply": "Good. Read it to somebody. Can they tell you what’s the same and what’s different?"
+     },
+     {
+      "t": "A better detail",
+      "reply": "Good. Find your weakest piece of evidence. What did you leave out?"
+     },
+     {
+      "t": "Why it matters",
+      "reply": "Good. Start with, This difference matters because, and see where it takes you."
+     },
+     {
+      "t": "Spelling and transitions",
+      "reply": "Good. Pick one of the bigger ones for your second change."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-31-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-31-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-31-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-31-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-31-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-31-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-31-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-31-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-31-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-31-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-31-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-31-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-31-4-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-31-4-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-31-4-ww-demo-10.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-31-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one would you add?",
+    "opts": [
+     {
+      "t": "This matters because some hard things come once, and some hard things never stop.",
+      "ok": true,
+      "why": "You took the difference out of the stories and gave it to me."
+     },
+     {
+      "t": "This matters because they are different.",
+      "ok": false,
+      "why": "We know that they’re different. What does it teach us?"
+     },
+     {
+      "t": "The pig is faster than the tortoise.",
+      "ok": false,
+      "why": "He might be! What does the difference show about being patient?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My finished comparison essay",
+   "items": [
+    "I made at least two changes, and I named them at the top.",
+    "I told why the difference matters.",
+    "I read the whole essay out loud."
+   ],
+   "next": "Next week is the last week! You’ll write to somebody you’ve never met.",
+   "min": 220
+  },
+  "carry": [
+   {
+    "lid": "31.3",
+    "title": "My comparison essay: all five paragraphs"
+   }
+  ],
+  "fill": true,
+  "goalClip": "assets/audio/guide/ww/g5ela-31-4-ww-goal.mp3"
  }
 }

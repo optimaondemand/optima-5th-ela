@@ -119,13 +119,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read today's step.",
-    "Rewrite your paragraph, starting with the dialogue.",
-    "Use the frames if you get stuck."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write your paragraph again under the old one, and fix the talking first.",
+    "Tap the three check lines."
    ],
-   "why": "Voice, dialogue and description are what make an adventure sound like nobody else's."
+   "why": "When people in a story sound real, readers believe everything else, too."
   }
  ],
  "glossary": [
@@ -325,5 +327,161 @@
   "date": "1850s",
   "license": "Public domain (Huntington Library, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Charles_Christian_Nahl,_Auf_dem_Weg_zu_den_Minen.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex lets the cook talk",
+   "doc": "“I am sorry about the crackers,” she said. “I am very angry,” said the cook.\n\nNew: “I’m really, really sorry about the crackers,” she said. “I’m really mad!” yelled the cook.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I made them louder."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "They are louder. But is that how Maya would say it? She acts first and thinks later.",
+     "find": "“I’m really, really sorry about the crackers,”"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "She’d just blurt it out.",
+     "find": "“I’m really, really sorry about the crackers,” she said.",
+     "text": "“It was me,” said Maya. “All eleven boxes.”"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s Maya. She didn’t even say what she did, and he knows. Now, the cook. Why is he so upset?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "They blamed him. For days! And he didn’t do it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "What’s the worst part of that, for him?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "That his friends believed it.",
+     "find": "“I’m really mad!” yelled the cook.",
+     "text": "The cook didn’t turn around. “They said it was me,” he said. “My own captain.”"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "He never yelled, and I feel terrible. You found out what hurt him, and then you let him say it.",
+     "find": "“My own captain.”"
+    }
+   ],
+   "end": "Now it’s your turn. Leave your old paragraph where it is, and write the new one under it.",
+   "ask": {
+    "who": "writer",
+    "q": "How does your character talk?",
+    "opts": [
+     {
+      "t": "Fast, and too much",
+      "reply": "Good. Let one sentence run into the next one, and let somebody stop them."
+     },
+     {
+      "t": "In very few words",
+      "reply": "Good. Cut the line in half. Then cut it again."
+     },
+     {
+      "t": "Like somebody I know",
+      "reply": "Good. What’s one thing that person always says?"
+     },
+     {
+      "t": "Like me",
+      "reply": "Then give them one habit that isn’t yours."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-29-2-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-29-2-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-29-2-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-29-2-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-29-2-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-29-2-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-29-2-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-29-2-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-29-2-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-29-2-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-29-2-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-29-2-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-29-2-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-29-2-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which line would he say?",
+    "opts": [
+     {
+      "t": "“I am tired because I have been standing in the snow,” said the guard.",
+      "ok": false,
+      "why": "That’s what the writer wants us to know. How would a tired man say it?"
+     },
+     {
+      "t": "“Hello,” said the guard.",
+      "ok": false,
+      "why": "Anybody could say that. What’s different about him?"
+     },
+     {
+      "t": "“Bridge is closed,” said the guard. “So are my eyes, almost.”",
+      "ok": true,
+      "why": "He’s tired, he’s cold, and he’s a little bit funny. I believe he’s real."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My paragraph, rewritten",
+   "items": [
+    "My old paragraph is still at the top.",
+    "Each person sounds like themselves.",
+    "I listened to it, or I read it out loud."
+   ],
+   "next": "Next time, you’ll check five things.",
+   "min": 80
+  },
+  "carry": [
+   {
+    "lid": "29.1",
+    "title": "My revision plan"
+   }
+  ],
+  "fill": true,
+  "studio": {
+   "label": "Your paragraph",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-29-2-ww-goal.mp3"
  }
 }

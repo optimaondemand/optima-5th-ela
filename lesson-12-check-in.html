@@ -1,9 +1,11 @@
+<!-- Lesson 12 Check-In — Carry On, Mr. Bowditch -->
+<!-- Week 12, Chapters 13–16, Weekly Check-In (designed for Canvas quiz conversion) -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Optima Academy Online — Week 12 Check-In</title>
+<title>Optima Academy Online — Week 12 Check-In: Carry On, Mr. Bowditch</title>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E1C42;line-height:1.6;-webkit-font-smoothing:antialiased;}
@@ -11,16 +13,16 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 }
 
 /* ═══════════ HEADER ═══════════ */
-.header{background:linear-gradient(135deg,#0A2A4A 0%,#0E3A5C 60%,#14507A 100%);border-bottom:6px solid #C8962A;padding:20px 28px 18px;position:relative;overflow:hidden;}
-.header::after{content:'';position:absolute;bottom:6px;left:0;right:0;height:3px;background:linear-gradient(90deg,#C8962A,#F9A825,#C8962A);}
+.header{background:linear-gradient(135deg,#0E1C42 0%,#1A2D5A 60%,#243868 100%);border-bottom:6px solid #00695C;padding:20px 28px 18px;position:relative;overflow:hidden;}
+.header::after{content:'';position:absolute;bottom:6px;left:0;right:0;height:3px;background:linear-gradient(90deg,#00695C,#F9A825,#00695C);}
 .header-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
 .header-logo{width:52px;height:52px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,.15);}
 .header-logo svg{width:36px;height:36px;}
 .header-org{font-size:22px;color:#fff;font-weight:800;line-height:1.15;}
-.header-sub{font-size:11px;color:#C8962A;letter-spacing:.5px;}
+.header-sub{font-size:11px;color:#00897B;letter-spacing:.5px;}
 .header-title{font-family:Georgia,serif;font-size:28px;color:#fff;font-weight:700;line-height:1.2;margin-bottom:10px;}
 .header-title em{color:#F9A825;font-style:italic;}
-.header-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(200,150,42,.15);border:1.5px solid rgba(200,150,42,.4);border-radius:28px;padding:6px 16px;}
+.header-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,105,92,.2);border:1.5px solid rgba(0,137,123,.4);border-radius:28px;padding:6px 16px;}
 .header-badge-icon{font-size:22px;}
 .header-badge-text{font-size:18px;color:#fff;font-weight:800;}
 
@@ -51,10 +53,11 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 .section{margin-bottom:28px;}
 .section-head{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:10px;border-bottom:3px solid #E2E8F4;}
 .section-icon{width:42px;height:42px;border-radius:14px;color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.section-icon.grammar{background:#0E3A5C;}
 .section-icon.morph{background:#7B5EA7;}
+.section-icon.vocab{background:#3B5998;}
+.section-icon.grammar{background:#3B5998;}
 .section-icon.spelling{background:#00796B;}
-.section-icon.reading{background:#C8962A;}
+.section-icon.reading{background:#C7922C;}
 .section-icon.writing{background:#52B788;}
 .section-title{font-size:20px;color:#0E1C42;font-weight:800;}
 .section-pts{font-size:12px;color:#7A88A8;font-weight:700;}
@@ -79,27 +82,27 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 
 /* Response box */
 .response-box{width:100%;min-height:80px;border:2px solid #E2E8F4;border-radius:12px;padding:14px 16px;font-family:system-ui,sans-serif;font-size:16px;color:#0E1C42;line-height:1.6;resize:vertical;background:#FAFBFE;}
-.response-box:focus{outline:none;border-color:#C8962A;box-shadow:0 0 0 3px rgba(200,150,42,.15);}
+.response-box:focus{outline:none;border-color:#3B5998;box-shadow:0 0 0 3px rgba(59,89,152,.15);}
 .response-box.short{min-height:50px;}
 
 /* RWM model */
-.rwm-model{background:linear-gradient(135deg,#FFF8F0,#FFF3E0);border:2px solid #FFD0A0;border-radius:14px;padding:16px 20px;margin-bottom:12px;}
-.rwm-model-label{font-size:11px;color:#C8962A;text-transform:uppercase;letter-spacing:.8px;font-weight:800;margin-bottom:6px;}
+.rwm-model{background:linear-gradient(135deg,#E0F2F1,#F0FBF9);border:2px solid #B2DFDB;border-radius:14px;padding:16px 20px;margin-bottom:12px;}
+.rwm-model-label{font-size:11px;color:#00695C;text-transform:uppercase;letter-spacing:.8px;font-weight:800;margin-bottom:6px;}
 .rwm-model-text{font-family:Georgia,serif;font-size:17px;color:#0E1C42;line-height:1.7;font-style:italic;}
 
 /* Points chip */
-.pts{display:inline-flex;align-items:center;gap:4px;background:#EEF4FF;border:1.5px solid #C8D8F0;border-radius:20px;padding:3px 10px;font-size:12px;color:#C8962A;font-weight:800;margin-left:8px;}
+.pts{display:inline-flex;align-items:center;gap:4px;background:#E0F2F1;border:1.5px solid #B2DFDB;border-radius:20px;padding:3px 10px;font-size:12px;color:#00695C;font-weight:800;margin-left:8px;}
 
 /* Hint */
 .hint{font-size:14px;color:#7A88A8;font-style:italic;margin-top:8px;}
 
 /* ═══════════ TOTAL ═══════════ */
-.total-bar{background:linear-gradient(135deg,#0A2A4A,#0E3A5C);border-radius:18px;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;}
-.total-label{font-size:14px;color:#C8962A;text-transform:uppercase;letter-spacing:1px;font-weight:800;}
-.total-value{font-size:24px;color:#C8962A;font-weight:800;}
+.total-bar{background:linear-gradient(135deg,#0E1C42,#1A2D5A);border-radius:18px;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;}
+.total-label{font-size:14px;color:#00897B;text-transform:uppercase;letter-spacing:1px;font-weight:800;}
+.total-value{font-size:24px;color:#F9A825;font-weight:800;}
 
 /* ═══════════ FOOTER ═══════════ */
-.footer{background:#0A2A4A;border-top:4px solid #C8962A;padding:16px 28px;text-align:center;}
+.footer{background:#0E1C42;padding:16px 28px;text-align:center;}
 .footer p{font-size:12px;color:rgba(255,255,255,.4);margin:0;}
 
 @media(max-width:600px){
@@ -107,17 +110,59 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   .question{padding:16px;}
 }
 
-/* ═══════════ DOWNLOAD SECTION ═══════════ */
-.download-section{background:linear-gradient(135deg,#FFF8F0 0%,#FFF3DC 100%);border:2px solid #F5E6C8;border-radius:18px;padding:22px 24px;margin-top:28px;}
-.download-section-title{font-size:14px;color:#C8962A;text-transform:uppercase;letter-spacing:.8px;font-weight:800;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
-.download-section p{font-size:16px;color:#3A4A6B;line-height:1.65;margin-bottom:16px;}
-.download-actions{display:flex;gap:12px;flex-wrap:wrap;}
-.dl-btn{flex:1;min-width:200px;display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border:none;border-radius:14px;font-family:system-ui,sans-serif;font-size:15px;font-weight:800;cursor:pointer;transition:transform .2s,box-shadow .2s;}
-.dl-btn:hover{transform:translateY(-2px);}
-.dl-btn-copy{background:linear-gradient(135deg,#0E3A5C,#1A4A6C);color:#fff;box-shadow:0 4px 14px rgba(14,58,92,.25);}
-.dl-btn-pdf{background:linear-gradient(135deg,#C8962A,#D4A843);color:#fff;box-shadow:0 4px 14px rgba(200,150,42,.25);}
-.dl-copied{font-size:13px;color:#4CAF50;font-weight:700;margin-top:8px;display:none;}
-.dl-copied.show{display:block;}
+/* ─── GATHERED ANSWERS ─── */
+.gathered-card {
+  background:#fff; border:2px solid #E2E8F4; border-radius:18px;
+  overflow:hidden; box-shadow:0 2px 10px rgba(14,28,66,.04); margin-top:28px;
+}
+.gathered-header {
+  display:flex; align-items:center; gap:14px;
+  background:linear-gradient(135deg,#4A2C6E,#2D1A44);
+  padding:16px 22px; border-bottom:2px solid rgba(180,140,220,.3);
+}
+.gathered-header-icon { font-size:28px; line-height:1; }
+.gathered-header-label {
+  font-size:11px; color:#C8A8E8; font-weight:800;
+  text-transform:uppercase; letter-spacing:1px; margin-bottom:2px;
+}
+.gathered-header-title {
+  font-family:Georgia,serif; font-size:20px; color:#fff; font-weight:700;
+}
+.gathered-body { padding:18px 22px 20px; }
+.gathered-intro { font-size:15px; color:#3A4A6B; margin-bottom:14px; line-height:1.55; }
+.gathered-output {
+  width:100%; min-height:280px; padding:16px 18px;
+  border:2px solid #E2E8F4; border-radius:12px;
+  font-family:system-ui,sans-serif; font-size:14px; color:#0E1C42;
+  line-height:1.65; background:#FAFBFF; resize:vertical; white-space:pre-wrap;
+}
+.gathered-actions { display:flex; gap:12px; margin-top:14px; flex-wrap:wrap; }
+.gathered-btn {
+  flex:1; min-width:190px; display:flex; align-items:center;
+  justify-content:center; gap:8px; padding:14px 20px;
+  border:none; border-radius:14px; font-size:15px; font-weight:800;
+  cursor:pointer; transition:transform .2s,box-shadow .2s;
+}
+.gathered-btn:hover { transform:translateY(-2px); }
+.gathered-btn-copy {
+  background:linear-gradient(135deg,#C8A8E8,#A880D0); color:#2D1A44;
+  box-shadow:0 4px 14px rgba(180,140,220,.3);
+}
+.gathered-btn-pdf {
+  background:linear-gradient(135deg,#4A2C6E,#2D1A44); color:#fff;
+  border:2px solid #C8A8E8; box-shadow:0 4px 14px rgba(74,44,110,.25);
+}
+.gathered-copied {
+  text-align:center; font-size:14px; font-weight:700;
+  color:#34B76F; margin-top:8px; display:none;
+}
+.gathered-copied.show { display:block; }
+/* MC clickable options */
+.options li { cursor:pointer; transition:background .15s,border-color .15s; }
+.options li:hover { background:#F5EEFF; border-color:#C8A8E8; }
+.options li.selected { background:#EEE0FF; border-color:#9B6FC0; }
+.options li.selected .opt-letter { background:#4A2C6E; color:#fff; }
+
 /* ═══ VIDEO PLACEHOLDER ═══ */
 .video-placeholder-wrap {
   display: none;
@@ -353,14 +398,24 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 </div>
 <!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
 
+
+<!-- ═══════════ HEADER ═══════════ -->
 <div class="header">
   <div class="header-brand">
-    <div class="header-logo"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy"></div>
-    <div><div class="header-org">Optima Academy Online</div>
-    <div class="header-sub">An Education Experience Company</div></div>
+    <div class="header-logo">
+      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:40px;height:40px;border-radius:50%;object-fit:cover;" />
+    </div>
+
+    <div>
+      <div class="header-org">Optima Academy Online</div>
+      <div class="header-sub">5th Grade ELA</div>
+    </div>
   </div>
   <div class="header-title"><em>Carry On, Mr. Bowditch</em></div>
-  <div class="header-badge"><span class="header-badge-icon">&#x1F4CB;</span><span class="header-badge-text">Week 12 &middot; Check-In</span></div>
+  <div class="header-badge">
+    <span class="header-badge-icon">⛵</span>
+    <span class="header-badge-text">Week 12 · Check-In</span>
+  </div>
 </div>
 
 <div class="standards-toggle-bar" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open');">
@@ -370,7 +425,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.5.R.1.4</span> &middot; <span class="fl-code">ELA.5.C.1.4</span> &middot; <span class="fl-code">ELA.5.C.1.5</span> &middot; <span class="fl-code">ELA.5.C.3.1</span> &middot; <span class="fl-code">ELA.5.F.1.3</span> &middot; <span class="fl-code">ELA.5.F.1.4</span> &middot; <span class="fl-code">ELA.5.V.1.1</span> &middot; <span class="fl-code">ELA.5.V.1.2</span> &middot; <span class="fl-code">ELA.5.V.1.3</span></div>
     </div>
     <div class="standards-group">
@@ -380,125 +435,419 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F0F2F8;color:#0E
   </div>
 </div>
 
+<!-- ═══════════ CONTENT ═══════════ -->
 <div class="content">
-  <div class="intro"><p>This check-in covers Week 12 &mdash; this week&rsquo;s Grammar, Morphology, Spelling, and Writing skills, plus Reading from Chapters 13&ndash;16. Show your best thinking.</p></div>
-  <div class="total-bar"><div class="total-label">Total Points</div><div class="total-value">14 pts</div></div>
 
-  <div class="section">
-    <div class="section-head"><div class="section-icon grammar">&#x270F;&#xFE0F;</div><div><div class="section-title">Grammar: Prepositional Phrases</div><div class="section-pts">3 points</div></div></div>
-    <div class="question"><div class="q-label">Identify <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">1</span>How many prepositional phrases appear in this sentence? <em>&ldquo;During his first voyage, Nat found an error in a table from Moore&rsquo;s book.&rdquo;</em> List each one and what question it answers (where/when/how).</div>
-      <textarea class="response-box short" placeholder="Number of phrases: ___ They are: '___' (answers ___), '___' (answers ___), '___' (answers ___)"></textarea>
-    </div>
-    <div class="question"><div class="q-label">Apply <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">2</span>Add at least two prepositional phrases to this bare sentence: <em>&ldquo;Nat worked.&rdquo;</em> Write the expanded sentence.</div>
-      <textarea class="response-box short" placeholder="Expanded: Nat worked _____ and _____."></textarea>
-    </div>
-    <div class="question"><div class="q-label">Explain <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">3</span>In one sentence, explain why prepositional phrases are especially useful in expository writing.</div>
-      <textarea class="response-box short" placeholder="Prepositional phrases are useful in expository writing because..."></textarea>
-    </div>
+  <!-- Intro -->
+  <div class="intro">
+    <p>Show what you learned this week. Answer in complete sentences when you write.</p>
+  </div>
+
+  <!-- Total Points -->
+  <div class="total-bar">
+    <div class="total-label">Total Points</div>
+    <div class="total-value">14 points</div>
   </div>
 
   <div class="section">
-    <div class="section-head"><div class="section-icon morph">&#x1F331;</div><div><div class="section-title">Morphology: Suffixes -al / -ous</div><div class="section-pts">2 points</div></div></div>
-    <div class="question"><div class="q-label">Identify <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">4</span>Identify the suffix in each word (<em>-al</em> or <em>-ous</em>) and explain what the suffix contributes to the word&rsquo;s meaning: <strong>nautical</strong> &middot; <strong>hazardous</strong> &middot; <strong>practical</strong></div>
-      <textarea class="response-box short" placeholder="nautical: suffix ___, meaning '___'. hazardous: suffix ___, meaning '___'. practical: suffix ___, meaning '___'."></textarea>
+    <div class="section-head">
+      <div class="section-icon grammar">📝</div>
+      <div>
+        <div class="section-title">Grammar: Opening Phrases</div>
+        <div class="section-pts">3 points</div>
+      </div>
     </div>
-    <div class="question"><div class="q-label">Odd One Out <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">5</span>Three of these use the suffix <em>-ous</em> (full of). One uses <em>-al</em> (relating to). Circle the one that does NOT belong in the -ous group, and explain.</div>
-      <ul class="options">
-        <li><span class="opt-letter">A</span>hazardous</li>
-        <li><span class="opt-letter">B</span>erroneous</li>
-        <li><span class="opt-letter">C</span>mathematical</li>
-        <li><span class="opt-letter">D</span>courageous</li>
+
+    <div class="question" data-std="ELA.5.C.3.1" data-std-id="12.checkin-01">
+      <div class="q-label">Find It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">1</span>Which sentence has the comma in the right place?</div>
+      <ul class="options" data-qid="mcq1">
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">A</span>Behind the couch, I found my other sock.</li>
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">B</span>Behind, the couch I found my other sock.</li>
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">C</span>Behind the couch I found, my other sock.</li>
+        <li onclick="selectOption(this)" data-qid="mcq1"><span class="opt-letter">D</span>Behind the couch I found my, other sock.</li>
       </ul>
     </div>
+
+    <div class="question" data-std="ELA.5.C.3.1" data-std-id="12.checkin-02">
+      <div class="q-label">Fix It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">2</span>Move the phrase to the front of the sentence. Add a comma.</div>
+      <div class="excerpt">The baby laughed during the movie.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q2: Fix It" id="resp1" class="response-box short" placeholder="Write your answer here..."></textarea>
+    </div>
+
+    <div class="question" data-std="ELA.5.C.3.1" data-std-id="12.checkin-03">
+      <div class="q-label">Write It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">3</span>Write two sentences about something you did this week. Start the second one with a phrase that connects it to the first one. You could use After that, As a result, or For example.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q3: Write It" id="resp2" class="response-box" placeholder="Write your answer here..."></textarea>
+    </div>
+
   </div>
 
   <div class="section">
-    <div class="section-head"><div class="section-icon spelling">&#x1F524;</div><div><div class="section-title">Spelling: -ous, -ious, -eous Words</div><div class="section-pts">3 points</div></div></div>
-    <div class="question"><div class="q-label">Correct the Spelling <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">6</span>Correct the misspelled words (they may have the wrong -ous ending): <strong>couragous &middot; mystereous &middot; hazardious</strong></div>
-      <textarea class="response-box short" placeholder="Correct spellings: ___ | ___ | ___"></textarea>
+    <div class="section-head">
+      <div class="section-icon morph">🔬</div>
+      <div>
+        <div class="section-title">Word Parts &amp; Vocabulary</div>
+        <div class="section-pts">3 points</div>
+      </div>
     </div>
-    <div class="question"><div class="q-label">Explain the Pattern <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">7</span>Why does <em>courageous</em> keep the <em>e</em> from <em>courage</em> before adding <em>-ous</em>? Explain the spelling rule.</div>
-      <textarea class="response-box short" placeholder="The e is kept because..."></textarea>
-    </div>
-    <div class="question"><div class="q-label">Use It <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">8</span>Write a sentence using <em>erroneous</em> and <em>hazardous</em> together. Both words should make sense in context.</div>
-      <textarea class="response-box short" placeholder="Write your sentence here..."></textarea>
-    </div>
-  </div>
 
-  <div class="section">
-    <div class="section-head"><div class="section-icon reading">&#x1F4D6;</div><div><div class="section-title">Reading Comprehension: Chapters 13&ndash;16</div><div class="section-pts">4 points</div></div></div>
-    <div class="excerpt">&ldquo;Is there any man here who&rsquo;d like to be master of a ship some day?&rdquo; &hellip; &ldquo;Now, between here and Manila, we&rsquo;re going to have some spare time. Does anyone want to learn some navigation?&rdquo;<div class="excerpt-source">&mdash; <em>Carry On, Mr. Bowditch</em>, Chapter 15</div></div>
-    <div class="question"><div class="q-label">Comprehension <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">9</span>In this passage, Nat speaks to the crew of the Astrea. What is Nat offering the crew, and why does he offer it?</div>
-      <textarea class="response-box short" placeholder="Nat is offering... He offers it because..."></textarea>
+    <div class="question" data-std="ELA.5.V.1.2" data-std-id="12.checkin-04">
+      <div class="q-label">Word Parts <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">4</span>What does the root <strong>rupt</strong> mean? Use the meaning to explain the word <strong>interrupt</strong>.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q4: Word Parts" id="resp3" class="response-box short" placeholder="Write your answer here..."></textarea>
     </div>
-    <div class="question"><div class="q-label">Vocabulary in Context <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">10</span>In the passage, which vocabulary word best describes what Nat is trying to make navigation?</div>
-      <ul class="options">
-        <li><span class="opt-letter">A</span>lunar</li>
-        <li><span class="opt-letter">B</span>hazardous</li>
-        <li><span class="opt-letter">C</span>practical</li>
-        <li><span class="opt-letter">D</span>erroneous</li>
+
+    <div class="question" data-std="ELA.5.V.1.3" data-std-id="12.checkin-05">
+      <div class="q-label">Context Clues <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">5</span>Read the sentence. What does <strong>tedious</strong> mean?</div>
+      <div class="excerpt">Sorting 2,000 buttons by color was so tedious that I almost fell asleep.</div>
+      <ul class="options" data-qid="mcq2">
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">A</span>exciting</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">B</span>slow and boring</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">C</span>very loud</li>
+        <li onclick="selectOption(this)" data-qid="mcq2"><span class="opt-letter">D</span>easy to break</li>
       </ul>
     </div>
-    <div class="question"><div class="q-label">Conflict and Setting <span class="pts">2 pts</span></div>
-      <div class="q-text"><span class="q-number">11</span>Choose two chapters from Chs. 13&ndash;16. For each, explain how the <em>setting</em> and <em>conflict</em> of that chapter shape a specific decision Nat makes. Use evidence from both chapters.</div>
-      <textarea class="response-box" placeholder="Chapter ___: The setting is... The conflict is... Nat decides to... because...&#10;Chapter ___: The setting is... The conflict is... Nat decides to..."></textarea>
+
+    <div class="question" data-std="ELA.5.V.1.2" data-std-id="12.checkin-06">
+      <div class="q-label">Use It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">6</span>Use the word <strong>hesitated</strong> in a sentence. Put in a clue that shows what it means.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q6: Use It" id="resp4" class="response-box short" placeholder="Write your answer here..."></textarea>
     </div>
+
   </div>
 
   <div class="section">
-    <div class="section-head"><div class="section-icon writing">&#x270D;&#xFE0F;</div><div><div class="section-title">Writing: Expository Draft</div><div class="section-pts">2 points</div></div></div>
-    <div class="question"><div class="q-label">Varied Transition <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">12</span>Write a sentence that uses a varied transition to introduce a new piece of evidence in an expository piece about Nat Bowditch. Underline or label the transition.</div>
-      <textarea class="response-box short" placeholder="[Transition], Nat... [evidence]. This demonstrates..."></textarea>
+    <div class="section-head">
+      <div class="section-icon spelling">🔤</div>
+      <div>
+        <div class="section-title">Spelling: Endings -al and -ic</div>
+        <div class="section-pts">3 points</div>
+      </div>
     </div>
-    <div class="question"><div class="q-label">Body Section <span class="pts">1 pt</span></div>
-      <div class="q-text"><span class="q-number">13</span>Write 3&ndash;5 sentences from your second body section. Include a varied transition, a topic sentence, and one piece of elaborated evidence (Fact + Explanation + Significance) from Chs. 13&ndash;16.</div>
-      <textarea class="response-box" placeholder="[Varied transition], what made Nat extraordinary was also his... For example, in Chapter ___, he... This means... Consequently, this shows my claim because..."></textarea>
+
+    <div class="question" data-std="ELA.5.F.1.3 ELA.5.C.3.1" data-std-id="12.checkin-07">
+      <div class="q-label">Add the Ending <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">7</span>Add -al or -ic to each word. Write the new word.</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;"><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">artist</span><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">survive</span><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">globe</span></div>
+      <textarea oninput="gatherAnswers()" data-label="Q7: Add the Ending" id="resp5" class="response-box short" placeholder="Write your answer here..."></textarea>
+    </div>
+
+    <div class="question" data-std="ELA.5.F.1.3 ELA.5.C.3.1" data-std-id="12.checkin-08">
+      <div class="q-label">Explain It <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">8</span>Why isn’t there an e in the middle of <strong>cubic</strong>? Explain it in your own words.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q8: Explain It" id="resp6" class="response-box short" placeholder="Write your answer here..."></textarea>
+    </div>
+
+    <div class="question" data-std="ELA.5.F.1.3 ELA.5.C.3.1" data-std-id="12.checkin-09">
+      <div class="q-label">Spelling Fix <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">9</span>One of these words is spelled wrong. Find it, and write it the right way.</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;"><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">magnetic</span><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">automaticly</span><span style="display:inline-block;background:#E2E8F4;padding:6px 14px;border-radius:10px;font-size:17px;font-weight:700;">emotional</span></div>
+      <textarea oninput="gatherAnswers()" data-label="Q9: Spelling Fix" id="resp7" class="response-box short" placeholder="Write your answer here..."></textarea>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-head">
+      <div class="section-icon reading">📖</div>
+      <div>
+        <div class="section-title">Reading</div>
+        <div class="section-pts">3 points</div>
+      </div>
+    </div>
+
+    <div class="excerpt" style="font-style:normal;">
+      It was dark, and Johnny ran to get Nat. His teeth were chattering. “The ocean’s on fire,” he said.<br><br>Nat hurried up to the deck. Where the front of the ship cut through the water, white fire curled back. Everyone stood in quiet little groups and stared. The captain told Lem to pull up a bucket of it. When he held a lantern close, the fire went out. When he covered the lantern, it glowed again.<br><br>“Phosphorescence,” the captain said, and he walked away.<br><br>Lem stayed behind. He shuffled his feet. What did the captain mean, he asked? Some of the men were scared, and he wanted to tell them something.<br><br>Nat asked if he’d ever seen a firefly. The sea was full of tiny animals, Nat said, and they glowed in the same way.<br><br>Lem let out a long breath. He could tell them that.
+      <div class="excerpt-source">Retold from <em>Carry On, Mr. Bowditch</em>, Chapter 15</div>
+    </div>
+
+    <div class="question" data-std="ELA.5.V.1.1 ELA.5.V.1.3" data-std-id="12.checkin-10">
+      <div class="q-label">Find a Detail <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">10</span>How does the captain find out that the water isn’t really on fire? Use one detail from the passage.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q10: Find a Detail" id="resp8" class="response-box short" placeholder="Write your answer here..."></textarea>
+    </div>
+
+    <div class="question" data-std="ELA.5.V.1.1 ELA.5.V.1.3" data-std-id="12.checkin-11">
+      <div class="q-label">A Hard Word <span class="pts">2 pts</span></div>
+      <div class="q-text"><span class="q-number">11</span>The captain uses the word <strong>phosphorescence</strong>. Nat talks about fireflies. Which one helps Lem more? Why? Use the passage for proof.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q11: A Hard Word" id="resp9" class="response-box" placeholder="Write your answer here..."></textarea>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="section-head">
+      <div class="section-icon writing">✍️</div>
+      <div>
+        <div class="section-title">Writing</div>
+        <div class="section-pts">2 points</div>
+      </div>
+    </div>
+
+    <div class="question" data-std="ELA.5.C.1.4 ELA.5.C.1.5" data-std-id="12.checkin-12">
+      <div class="q-label">Read Like a Writer <span class="pts">1 pt</span></div>
+      <div class="rwm-model">
+        <div class="rwm-model-label">Model Sentence</div>
+        <div class="rwm-model-text">The entomologist, or insect scientist, let the beetle walk up her arm.</div>
+      </div>
+      <div class="q-text"><span class="q-number">12</span>The model uses a hard word, and then it explains it with or. Write a sentence of your own that works the same way.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q12: Read Like a Writer" id="resp10" class="response-box" placeholder="Write your answer here..."></textarea>
+    </div>
+
+    <div class="question" data-std="ELA.5.C.1.4 ELA.5.C.1.5" data-std-id="12.checkin-13">
+      <div class="q-label">Build a Bridge <span class="pts">1 pt</span></div>
+      <div class="q-text"><span class="q-number">13</span>You’re writing about sea otters. Body 1 told how they use rocks to open clams. Body 2 will tell how they hold hands when they sleep. Write the first sentence of Body 2. It has to connect to Body 1.</div>
+      <textarea oninput="gatherAnswers()" data-label="Q13: Build a Bridge" id="resp11" class="response-box" placeholder="Write your answer here..."></textarea>
+    </div>
+
+  </div>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+
+  <!-- Gathered Answers -->
+  <div class="gathered-card">
+    <div class="gathered-header">
+      <div class="gathered-header-icon">&#x1F4CB;</div>
+      <div>
+        <div class="gathered-header-label">Submit to Canvas</div>
+        <div class="gathered-header-title">Copy Your Answers</div>
+      </div>
+    </div>
+    <div class="gathered-body">
+      <p class="gathered-intro">Everything you typed is gathered here. Tap <strong>Copy to Clipboard</strong>. Go back to the Check-In in Canvas. Paste your work in the box, then tap Submit.</p>
+      <textarea class="gathered-output" id="gatheredOutput" readonly placeholder="Your answers will appear here as you type them above..."></textarea>
+      <div class="gathered-actions">
+        <button class="gathered-btn gathered-btn-copy" onclick="copyGathered()">&#x1F4CB; Copy to Clipboard</button>
+        <button class="gathered-btn gathered-btn-pdf" onclick="downloadPDF()">&#x1F4C4; Download as PDF</button>
+      </div>
+      <div class="gathered-copied" id="gatheredCopied">&#x2705; Copied to clipboard!</div>
     </div>
   </div>
 
-  <div class="download-section">
-    <div class="download-section-title">&#x1F4E5; Download Your Answers</div>
-    <p>When finished, download or copy your written responses. Multiple-choice answers go directly into Canvas.</p>
-    <div class="download-actions">
-      <button class="dl-btn dl-btn-copy" onclick="copyAnswers()">&#x1F4CB; Copy All Answers</button>
-      <button class="dl-btn dl-btn-pdf" onclick="downloadPDF()">&#x1F4C4; Download as PDF</button>
-    </div>
-    <div class="dl-copied" id="dlCopied">Copied!</div>
-  </div>
+<div class="footer">
+  <p>Optima Academy Online · 5th Grade ELA · Week 12 Check-In</p>
 </div>
-<div class="footer"><p>Optima Academy Online &middot; 5th Grade ELA &middot; Week 12 Check-In &middot; <em>Carry On, Mr. Bowditch</em></p></div>
+
 </div>
 <script>
-function gatherAll(){
-  var o='WEEK 12 CHECK-IN \u2014 CARRY ON, MR. BOWDITCH\nChapters 13\u201316 \u00b7 14 Points\n'+'='.repeat(44)+'\n\n';
-  document.querySelectorAll('.section').forEach(sec=>{
-    var h=sec.querySelector('.section-title');if(h)o+='\u2500\u2500 '+h.textContent.trim()+' \u2500\u2500\n';
-    sec.querySelectorAll('.question').forEach(q=>{
-      var lbl=q.querySelector('.q-label');var txt=q.querySelector('.q-text');var ta=q.querySelector('textarea');
-      if(lbl)o+='\n'+lbl.textContent.trim()+'\n';
-      if(txt)o+=txt.textContent.replace(/\s+/g,' ').trim()+'\n';
-      if(ta)o+='Response: '+(ta.value.trim()||'(blank)')+'\n';
-    });o+='\n';
-  });return o;
+function gatherAnswers() {
+  var ids = ["resp1", "resp2", "resp3", "resp4", "resp5", "resp6", "resp7", "resp8", "resp9", "resp10", "resp11"];
+  var mcGroups = [{"id": "mcq1", "label": "Q1: Find It"}, {"id": "mcq2", "label": "Q5: Context Clues"}];
+  var lines = ['Week 12 Check-In — Carry On, Mr. Bowditch (Ch. 13–16)', '================================================', ''];
+  lines.push('WRITTEN RESPONSES');
+  lines.push('--------------------------------');
+  ids.forEach(function(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var lbl = el.getAttribute('data-label') || id;
+    lines.push('');
+    lines.push(lbl + ':');
+    lines.push(el.value.trim() || '(no answer)');
+  });
+  lines.push('');
+  lines.push('MULTIPLE CHOICE');
+  lines.push('--------------------------------');
+  mcGroups.forEach(function(q) {
+    var sel = document.querySelector('[data-qid="' + q.id + '"].selected');
+    var letter = sel ? sel.querySelector('.opt-letter').textContent.trim() : '?';
+    lines.push('');
+    lines.push(q.label + ': ' + letter);
+  });
+  var el = document.getElementById('gatheredOutput');
+  if (el) el.value = lines.join('\n');
 }
-function copyAnswers(){var t=gatherAll();if(navigator.clipboard){navigator.clipboard.writeText(t).then(showCopied).catch(()=>fb(t));}else fb(t);}
-function fb(t){var ta=document.createElement('textarea');ta.value=t;ta.style.cssText='position:fixed;opacity:0;';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);showCopied();}
-function showCopied(){var e=document.getElementById('dlCopied');if(e){e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2500);}}
-function downloadPDF(){
-  var t=gatherAll();var win=window.open('','_blank');
-  if(win){win.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Week 12 Check-In</title><style>body{font-family:Georgia,serif;max-width:700px;margin:40px auto;padding:0 20px;line-height:1.7;}pre{white-space:pre-wrap;font-size:14px;}@media print{body{margin:20px;}}</style></head><body><pre>'+t.replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</pre></body></html>');win.document.close();setTimeout(()=>win.print(),400);}
-}</script>
+
+function selectOption(li) {
+  var ul = li.parentElement;
+  ul.querySelectorAll('li').forEach(function(x) { x.classList.remove('selected'); });
+  li.classList.add('selected');
+  gatherAnswers();
+}
+
+function copyGathered() {
+  var el = document.getElementById('gatheredOutput');
+  if (!el) return;
+  el.select();
+  try { document.execCommand('copy'); } catch(e) { navigator.clipboard.writeText(el.value); }
+  var note = document.getElementById('gatheredCopied');
+  if (note) { note.classList.add('show'); setTimeout(function() { note.classList.remove('show'); }, 2500); }
+}
+
+function downloadPDF() {
+  gatherAnswers();
+  var ids = ["resp1", "resp2", "resp3", "resp4", "resp5", "resp6", "resp7", "resp8", "resp9", "resp10", "resp11"];
+  var mcGroups = [{"id": "mcq1", "label": "Q1: Find It"}, {"id": "mcq2", "label": "Q5: Context Clues"}];
+  var css = 'body{font-family:Georgia,serif;max-width:680px;margin:36px auto;padding:0 24px;color:#111;line-height:1.75}';
+  css += 'h1{font-size:19px;border-bottom:3px solid #4A2C6E;padding-bottom:7px;margin-bottom:4px}';
+  css += 'h2{font-size:12px;color:#888;margin-bottom:20px;font-weight:normal}';
+  css += '.sec{margin-top:22px;padding-top:12px;border-top:2px solid #eee}';
+  css += '.sec-title{font-size:13px;font-weight:800;color:#4A2C6E;text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}';
+  css += '.item{margin-top:14px}';
+  css += '.item-label{font-size:11px;font-weight:700;color:#555;text-transform:uppercase;letter-spacing:.4px;margin-bottom:4px}';
+  css += '.item-ans{font-size:14px;padding:8px 12px;background:#f8f8f8;border-left:3px solid #4A2C6E;white-space:pre-wrap;min-height:24px}';
+  css += '.empty{color:#bbb;font-style:italic}';
+  css += '@media print{@page{margin:1.2cm}body{margin:0}}';
+  var body = '<h1>&#x1F4CB; Week 12 Check-In</h1>';
+  body += '<h2>Student: __________________________ &nbsp;&nbsp; Date: __________</h2>';
+  body += '<div class="sec"><div class="sec-title">Written Responses</div>';
+  ids.forEach(function(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var lbl = el.getAttribute('data-label') || id;
+    var val = el.value.trim();
+    body += '<div class="item"><div class="item-label">' + lbl + '</div>';
+    body += val
+      ? '<div class="item-ans">' + val.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;') + '</div>'
+      : '<div class="item-ans empty">(no answer written)</div>';
+    body += '</div>';
+  });
+  body += '</div><div class="sec"><div class="sec-title">Multiple Choice Selections</div>';
+  mcGroups.forEach(function(q) {
+    var sel = document.querySelector('[data-qid="' + q.id + '"].selected');
+    var letter = sel ? sel.querySelector('.opt-letter').textContent.trim() : null;
+    body += '<div class="item"><div class="item-label">' + q.label + '</div>';
+    body += letter
+      ? '<div class="item-ans">Selected: <strong>' + letter + '</strong></div>'
+      : '<div class="item-ans empty">(not selected)</div>';
+    body += '</div>';
+  });
+  body += '</div>';
+  var html = '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Week 12 Check-In</title><style>' + css + '</style></head><body>' + body + '</body></html>';
+  var win = window.open('', '_blank');
+  if (!win) { alert('Please allow pop-ups to download your PDF.'); return; }
+  win.document.write(html);
+  win.document.close();
+  setTimeout(function() { win.print(); }, 500);
+}
+
+/* ── Append ungraded practice to gathered output ── */
+;(function(){
+  if(typeof gatherAnswers !== 'function') return;
+  var _origGather = gatherAnswers;
+  gatherAnswers = function(){
+    _origGather.apply(this, arguments);
+    var g = document.getElementById('gatheredOutput') || document.getElementById('gathered-output');
+    if(!g) return;
+    var lines = [];
+
+    /* Sort games */
+    var cols = document.querySelectorAll('.sort-col-drop');
+    if(cols.length){
+      var any = false;
+      cols.forEach(function(col){
+        var chips = col.querySelectorAll('.sort-chip.correct, .sort-chip.placed');
+        if(chips.length){
+          if(!any){ lines.push('SPELLING / WORD SORT'); any = true; }
+          var t = col.querySelector('.sort-col-title');
+          var cn = t ? t.textContent.trim() : (col.getAttribute('data-col') || 'Column');
+          var w = []; chips.forEach(function(c){ w.push(c.textContent.trim()); });
+          lines.push(cn + ': ' + w.join(', '));
+        }
+      });
+      if(any) lines.push('');
+    }
+
+    /* Fill-in games */
+    var fins = document.querySelectorAll('.fillin-input');
+    if(fins.length){
+      var any2 = false;
+      fins.forEach(function(inp){
+        var v = inp.value.trim();
+        if(v){
+          if(!any2){ lines.push('FILL-IN ANSWERS'); any2 = true; }
+          var label = inp.getAttribute('data-label') || inp.getAttribute('placeholder') || inp.id || 'blank';
+          lines.push(label + ': ' + v + (inp.classList.contains('correct') ? ' (correct)' : ''));
+        }
+      });
+      if(any2) lines.push('');
+    }
+
+    /* Match games (all variants) */
+    var mgrids = document.querySelectorAll('[class*="match-game"], #matchGrid, #vocabGrid, [id*="atchGrid"]');
+    if(mgrids.length){
+      var any3 = false;
+      mgrids.forEach(function(grid){
+        var pairs = {};
+        grid.querySelectorAll('[data-match].matched').forEach(function(it){
+          var mk = it.getAttribute('data-match');
+          if(!pairs[mk]) pairs[mk] = [];
+          pairs[mk].push(it.textContent.trim());
+        });
+        var keys = Object.keys(pairs);
+        if(keys.length){
+          if(!any3){ lines.push('MATCHING'); any3 = true; }
+          keys.forEach(function(mk){ lines.push(pairs[mk].join(' = ')); });
+        }
+      });
+      if(any3) lines.push('');
+    }
+
+    /* Root-match games */
+    var rg = document.querySelector('.root-match-game, #rootMatchGrid');
+    if(rg){
+      var rpairs = {};
+      rg.querySelectorAll('[data-match].matched').forEach(function(it){
+        var mk = it.getAttribute('data-match');
+        if(!rpairs[mk]) rpairs[mk] = [];
+        rpairs[mk].push(it.textContent.trim());
+      });
+      var rk = Object.keys(rpairs);
+      if(rk.length){
+        lines.push('ROOT MATCHING');
+        rk.forEach(function(mk){ lines.push(rpairs[mk].join(' = ')); });
+        lines.push('');
+      }
+    }
+
+    /* Spotter games */
+    var sents = document.querySelectorAll('.spotter-sentence');
+    if(sents.length){
+      var any4 = false;
+      sents.forEach(function(s){
+        var res = s.querySelector('.spotter-result');
+        if(res && res.classList.contains('show')){
+          if(!any4){ lines.push('WORD SPOTTER'); any4 = true; }
+          lines.push(res.textContent.trim());
+        }
+      });
+      if(any4) lines.push('');
+    }
+
+    /* Comma games */
+    var cg = document.querySelector('.comma-game');
+    if(cg){
+      var cslots = cg.querySelectorAll('.comma-slot.inserted');
+      if(cslots.length){
+        lines.push('COMMA PRACTICE');
+        lines.push(cg.textContent.trim().substring(0, 200));
+        lines.push('');
+      }
+    }
+
+    /* Choice games */
+    var citems = document.querySelectorAll('.choice-item[data-done="true"]');
+    if(citems.length){
+      lines.push('CHOICE ANSWERS');
+      citems.forEach(function(ci){
+        var q = ci.querySelector('.choice-q');
+        var sel = ci.querySelector('.choice-option.selected, .choice-option.correct');
+        if(q && sel) lines.push(q.textContent.trim() + ' -> ' + sel.textContent.trim());
+      });
+      lines.push('');
+    }
+
+    if(lines.length > 0){
+      g.value += '\n\nUNGRADED PRACTICE (for review only)\n';
+      g.value += '========================================\n\n';
+      g.value += lines.join('\n') + '\n';
+    }
+  };
+})();
+
+</script>
 <!-- Video Manifest Loader -->
 <script>
 document.addEventListener('DOMContentLoaded', function() {
@@ -526,5 +875,149 @@ document.addEventListener('DOMContentLoaded', function() {
     .catch(function(err) { console.warn('Video manifest load failed:', err); });
 });
 </script>
+</div>
+<!-- OAO-GATHERED-FIX v1 -->
+<script>
+(function(){
+  if (window.__oaoGatheredFix) return; window.__oaoGatheredFix = true;
+
+  /* ---------- storage that actually works in the Canvas iframe ---------- */
+  function probe(s){ try{ s.setItem('__oao_t','1'); s.removeItem('__oao_t'); return true; }catch(e){ return false; } }
+  function safe(fn){ try{ return fn(); }catch(e){ return null; } }
+  var ls = safe(function(){ return window.localStorage; });
+  var ss = safe(function(){ return window.sessionStorage; });
+  var mem = {}, backend, store;
+  if (ls && probe(ls)) { store = ls; backend = 'local'; }
+  else if (ss && probe(ss)) { store = ss; backend = 'session'; }
+  else {
+    backend = 'memory';
+    store = { getItem:function(k){ return (k in mem) ? mem[k] : null; },
+              setItem:function(k,v){ mem[k] = String(v); },
+              removeItem:function(k){ delete mem[k]; } };
+  }
+  var keyBase = (typeof _lessonKey !== 'undefined' && _lessonKey)
+    ? _lessonKey
+    : (document.title || 'ss-lesson').replace(/[^a-zA-Z0-9]+/g,'-').toLowerCase();
+  function K(id){ return keyBase + '-' + id; }
+
+  function boxes(){
+    var out = [];
+    var all = document.querySelectorAll('textarea[id]');
+    for (var i = 0; i < all.length; i++){
+      var el = all[i];
+      if (el.id === 'gatheredOutput' || el.disabled) continue;
+      out.push(el);
+    }
+    return out;
+  }
+
+  function refreshGatheredSafe(){
+    try {
+      if (typeof window.gatherAnswers === 'function') window.gatherAnswers();
+      else if (typeof window.refreshGathered === 'function') window.refreshGathered();
+    } catch(e){}
+  }
+
+  /* ---------- save on every keystroke, to whichever store works ---------- */
+  var saveTimer = null;
+  document.addEventListener('input', function(e){
+    var el = e.target;
+    if (!el || el.tagName !== 'TEXTAREA' || !el.id || el.id === 'gatheredOutput') return;
+    try { store.setItem(K(el.id), el.value); } catch(err){}
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(refreshGatheredSafe, 200);
+  }, true);
+
+  setInterval(function(){
+    boxes().forEach(function(el){ try { store.setItem(K(el.id), el.value); } catch(e){} });
+  }, 5000);
+
+  /* ---------- restore anything the page's own restore missed ---------- */
+  function restore(){
+    boxes().forEach(function(el){
+      if (el.value && el.value.trim()) return;
+      var v = null;
+      try { v = store.getItem(K(el.id)); } catch(e){}
+      if (!v) return;
+      el.value = v;
+      var oi = el.getAttribute('oninput') || '';
+      var m = oi.match(/['"](dot-[^'"]+)['"]/);
+      if (m){ var d = document.getElementById(m[1]); if (d) d.classList.add('saved'); }
+    });
+    refreshGatheredSafe();
+  }
+
+  /* ---------- tell students when their browser is not saving ---------- */
+  function banner(){
+    if (backend === 'local') return;
+    if (document.getElementById('oaoStorageWarn')) return;
+    var host = document.querySelector('.gathered-card') || document.getElementById('gatheredOutput');
+    if (!host || !host.parentNode) return;
+    var d = document.createElement('div');
+    d.id = 'oaoStorageWarn';
+    d.style.cssText = 'margin:14px 0;padding:12px 16px;border-radius:10px;background:#FFF4D6;'
+      + 'border:1px solid #E8C97A;color:#6B4E00;font-family:system-ui,-apple-system,Segoe UI,sans-serif;'
+      + 'font-size:14px;font-weight:600;line-height:1.5;';
+    d.textContent = (backend === 'session')
+      ? '⚠️ Your browser will not let this page save your work between visits. Your answers stay while this tab is open, but they will be gone once you close it. Copy or download your answers before you leave.'
+      : '⚠️ Your browser is blocking saving on this page. Your answers are only kept while you stay here. Copy or download your answers before you leave.';
+    host.parentNode.insertBefore(d, host);
+  }
+
+  /* ---------- copy that reports failure instead of silently doing nothing ---------- */
+  function note(){ return document.getElementById('gatheredCopied') || document.getElementById('copiedMsg'); }
+  function flash(msg, ok){
+    var n = note();
+    if (!n){ if (!ok && msg) alert(msg); return; }
+    if (n.getAttribute('data-oao-orig') === null) n.setAttribute('data-oao-orig', n.textContent);
+    n.textContent = msg || n.getAttribute('data-oao-orig');
+    n.style.color = ok ? '' : '#A3312B';
+    n.classList.add('show');
+    n.style.display = 'block';
+    clearTimeout(n.__oaoT);
+    n.__oaoT = setTimeout(function(){
+      n.classList.remove('show');
+      n.style.display = '';
+      n.textContent = n.getAttribute('data-oao-orig');
+      n.style.color = '';
+    }, ok ? 2500 : 8000);
+  }
+  var MANUAL = 'Your browser blocked the copy. Click inside the box above, press Ctrl+A (⌘A on Mac), then Ctrl+C (⌘C).';
+
+  window.copyGathered = function(){
+    refreshGatheredSafe();
+    var out = document.getElementById('gatheredOutput');
+    if (!out) return;
+    var text = out.value || '';
+    if (!text.trim()){ flash('Nothing to copy yet — answer a question first.', false); return; }
+    var ok = false;
+    try {
+      var ro = out.readOnly;
+      out.readOnly = false;
+      out.focus();
+      out.select();
+      if (out.setSelectionRange) out.setSelectionRange(0, text.length);
+      ok = document.execCommand('copy');
+      out.readOnly = ro;
+    } catch(e){ ok = false; }
+    if (ok){ flash(null, true); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(
+        function(){ flash(null, true); },
+        function(){ flash(MANUAL, false); }
+      );
+    } else {
+      flash(MANUAL, false);
+    }
+  };
+
+  function init(){ restore(); banner(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+  window.addEventListener('load', function(){ setTimeout(init, 300); });
+})();
+</script>
+
+<script type="application/json" id="oao-standards">{"page": "lesson-12-check-in.html", "lesson": "12.checkin", "week": 12, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.4", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.4", "ELA.5.V.1.1", "ELA.5.V.1.2", "ELA.5.V.1.3"], "lesson_tags": {"FL": ["ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.5.F.1.3", "ELA.5.V.1.1", "ELA.5.C.1.4", "ELA.5.C.1.5"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(2)(A)", "110.7(b)(7)(F)", "110.7(b)(12)(B)", "110.7(b)(11)(C)"], "AR": ["5.W.8.P", "5.V.7", "5.V.2", "5.V.3", "5.V.4", "5.FR.1.PD", "5.RC.4.RF", "5.W.2.S", "5.W.7.P"], "MO": ["5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.R.1.B.b", "5.RF.3.A.a", "5.R.1.B.g", "5.W.2.B", "5.W.1.C"], "AL": ["39", "40", "12e", "R2", "1", "14", "35", "R4"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.FL.PWR.3", "5.FL.VA.7c", "5.W.TTP.2", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "12.checkin-01", "title": "Q1 (grammar)", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "12.checkin-02", "title": "Q2 (grammar)", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "12.checkin-03", "title": "Q3 (grammar)", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "12.checkin-04", "title": "Q4 (morph)", "FL": ["ELA.5.V.1.2"], "TX": ["110.7(b)(3)(C)"], "AR": ["5.V.7"], "MO": ["5.R.1.B.a"], "AL": ["12e"], "TN": ["5.FL.VA.7a.ii"], "PR": "pending"}, {"id": "12.checkin-05", "title": "Q5 (morph)", "FL": ["ELA.5.V.1.3"], "TX": ["110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.b"], "AL": ["R2"], "TN": ["5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "12.checkin-06", "title": "Q6 (morph)", "FL": ["ELA.5.V.1.2"], "TX": ["110.7(b)(3)(C)"], "AR": ["5.V.7"], "MO": ["5.R.1.B.a"], "AL": ["12e"], "TN": ["5.FL.VA.7a.ii"], "PR": "pending"}, {"id": "12.checkin-07", "title": "Q7 (spelling)", "FL": ["ELA.5.F.1.3", "ELA.5.C.3.1"], "TX": ["110.7(b)(2)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.FR.1.PD", "5.W.8.P"], "MO": ["5.RF.3.A.a", "5.L.1.A", "5.L.1.B"], "AL": ["1", "39", "40"], "TN": ["5.FL.PWR.3", "5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "12.checkin-08", "title": "Q8 (spelling)", "FL": ["ELA.5.F.1.3", "ELA.5.C.3.1"], "TX": ["110.7(b)(2)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.FR.1.PD", "5.W.8.P"], "MO": ["5.RF.3.A.a", "5.L.1.A", "5.L.1.B"], "AL": ["1", "39", "40"], "TN": ["5.FL.PWR.3", "5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "12.checkin-09", "title": "Q9 (spelling)", "FL": ["ELA.5.F.1.3", "ELA.5.C.3.1"], "TX": ["110.7(b)(2)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.FR.1.PD", "5.W.8.P"], "MO": ["5.RF.3.A.a", "5.L.1.A", "5.L.1.B"], "AL": ["1", "39", "40"], "TN": ["5.FL.PWR.3", "5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "12.checkin-10", "title": "Q10 (reading)", "FL": ["ELA.5.V.1.1", "ELA.5.V.1.3"], "TX": ["110.7(b)(7)(F)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.RC.4.RF", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.g", "5.R.1.B.b"], "AL": ["14", "R2"], "TN": ["5.FL.VA.7c", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "12.checkin-11", "title": "Q11 (reading)", "FL": ["ELA.5.V.1.1", "ELA.5.V.1.3"], "TX": ["110.7(b)(7)(F)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.RC.4.RF", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.g", "5.R.1.B.b"], "AL": ["14", "R2"], "TN": ["5.FL.VA.7c", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "12.checkin-12", "title": "Q12 (writing)", "FL": ["ELA.5.C.1.4", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(B)", "110.7(b)(11)(C)"], "AR": ["5.W.2.S", "5.W.7.P"], "MO": ["5.W.2.B", "5.W.1.C"], "AL": ["35", "R4"], "TN": ["5.W.TTP.2", "5.W.PDW.5"], "PR": "pending"}, {"id": "12.checkin-13", "title": "Q13 (writing)", "FL": ["ELA.5.C.1.4", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(B)", "110.7(b)(11)(C)"], "AR": ["5.W.2.S", "5.W.7.P"], "MO": ["5.W.2.B", "5.W.1.C"], "AL": ["35", "R4"], "TN": ["5.W.TTP.2", "5.W.PDW.5"], "PR": "pending"}]}</script>
 </body>
 </html>

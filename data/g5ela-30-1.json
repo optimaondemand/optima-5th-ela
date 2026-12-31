@@ -88,13 +88,15 @@
    "why": "The pause boxes are places to stop and think while you read."
   },
   {
-   "match": "Writer",
+   "match": "Writer’s Workshop",
    "do": [
-    "Read today's step.",
-    "Write your three notes in the box.",
-    "Don't write the ending yet."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write three notes about your ending in the box.",
+    "Tap the three check lines."
    ],
-   "why": "A strong ending ties together what happened, who your hero became and what the story means."
+   "why": "A strong ending ties together what happened, who your hero became, and what the story means."
   }
  ],
  "glossary": [
@@ -278,5 +280,161 @@
   "date": "April 16, 1849",
   "license": "Public domain (Huntington Library, via Wikimedia Commons)",
   "url": "https://commons.wikimedia.org/wiki/File:Sutter%27s_Saw_Mill_-_16_April_1849_-_William_Rich_Hutton.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex finds out how it ends",
+   "doc": "What happens at the end: They find the arch.\nWho my hero became: She’s older.\nWhat my story means: Never give up.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "So the thing that bumped the boat was ice. It’s the bottom of the arch. They were right under it!"
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I’ve been worried about that boat for weeks. They were already there?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Yes! And then the fog lifts.",
+     "find": "They find the arch.",
+     "text": "The fog lifts, and the blue arch is right above them."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "It’s so good. Now, is this the big change? She’s only one week older.",
+     "find": "She’s older."
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "No. She always acts first. But this time, she’s got the camera in her hand, and she stops."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "She stops? Maya? What is she thinking about?"
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "If everybody knows about it, they’ll all come, and it might break. That’s why Dr. Fenn kept it a secret.",
+     "find": "She’s older.",
+     "text": "She has the camera ready, and she stops to think first."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s her plate in the sink! So is this really what your story means?",
+     "find": "Never give up."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Not anymore. It’s more like this.",
+     "find": "Never give up.",
+     "text": "Being right isn’t enough. You have to think about what happens next."
+    }
+   ],
+   "end": "Now it’s your turn. Don’t write the ending yet. Just find out what it is.",
+   "ask": {
+    "who": "writer",
+    "q": "How is your hero different now?",
+    "opts": [
+     {
+      "t": "Braver",
+      "reply": "Good. What small thing can your hero do now that was too scary before?"
+     },
+     {
+      "t": "Kinder, or more careful",
+      "reply": "Good. Who notices?"
+     },
+     {
+      "t": "Sadder, but wiser",
+      "reply": "Good. What does your hero look at in a new way?"
+     },
+     {
+      "t": "The same",
+      "reply": "Then maybe somebody else changed. Who sees your hero in a new way?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-30-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-30-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-30-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-30-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-30-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-30-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-30-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-30-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-30-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-30-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-30-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-30-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-30-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-30-1-ww-demo-9.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-30-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which note would help you write the ending?",
+    "opts": [
+     {
+      "t": "Leo is a better person now.",
+      "ok": false,
+      "why": "I believe it. What does he do that shows it?"
+     },
+     {
+      "t": "Leo gets home.",
+      "ok": false,
+      "why": "I’m glad! Is he the same boy who left?"
+     },
+     {
+      "t": "Leo knocks on a stranger’s door and says, “I need you.”",
+      "ok": true,
+      "why": "He could never have said that on page one. I can see how he changed."
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My ending plan",
+   "items": [
+    "I know what happens at the end.",
+    "I know how my hero is different.",
+    "I can say what my story means in one sentence."
+   ],
+   "next": "Next time, you’ll write it.",
+   "min": 30
+  },
+  "carry": [
+   {
+    "lid": "26.4",
+    "title": "My finished scene"
+   },
+   {
+    "lid": "27.4",
+    "title": "My finished middle"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-30-1-ww-goal.mp3"
  }
 }

@@ -1,0 +1,471 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "There’s no storm in this chapter, and no ship. There’s a barn full of people, a big pile of corn and a man who’s trying very hard to look happy. I smiled the whole way. Fix one sentence, pick a lens, and come to the party."
+  },
+  "words": {
+   "text": "The soup is hot. I’m blowing on it. How do those go together? The soup is hot, so I’m blowing on it. That’s one way. I’m blowing on it because the soup is hot. That’s another. It’s the same bowl of soup. But so and because point in different directions."
+  },
+  "reading": {
+   "text": "Read Chapter 17. This week’s virtue is kindness. It’s doing something good because you care how a person feels. Nat isn’t always kind today, mostly because he’s hurt. Watch the people around him, too. One of them saves him a seat."
+  },
+  "assignment": {
+   "text": "Question three is about the author, not about Nat. She picked that barn for a reason. After that, your whole essay will be in one box, and you’ve got new tools to play with. Try the one that reads it back to you. It’s strange, and it works."
+  }
+ },
+ "hook": {
+  "q": "If somebody wrote a book about your life, what would they have to put in?",
+  "options": [
+   {
+    "t": "The time I won something",
+    "reply": "A lot of life stories do that. Would it tell us what you’re like?"
+   },
+   {
+    "t": "Something funny that happened at home",
+    "reply": "Good! That’s how a reader starts to like you."
+   },
+   {
+    "t": "A hard day",
+    "reply": "You’re brave. Readers remember those the most."
+   }
+  ],
+  "reveal": {
+   "line": "Figures do run out his ears, don’t they?",
+   "cite": "Polly, about Nat, Chapter 17",
+   "then": "Would that be in a history book? The author put it in anyway. See if you can figure out why."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "A life story isn’t the whole life. Somebody chose the parts."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "Find the word that joins the two parts."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Look at the two rows.",
+    "Tap See if you found it.",
+    "Tap the word that fits.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "You already know port, which means carry. Now you’ve got fer, too."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Read each line from the book.",
+    "Tap what the word means.",
+    "Match all five words."
+   ],
+   "why": "Some of these are for Mr. Blunt’s office. One of them is for the moon."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the three sentences.",
+    "Tap Now check your thinking.",
+    "Tap the kind of sentence."
+   ],
+   "why": "When you join ideas, you show how they fit together."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Look at the three groups.",
+    "Tap Now name the pattern.",
+    "Sort the eight meanings."
+   ],
+   "why": "If you know the prefix, you can guess a lot of words."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 17.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 17 first.",
+    "Answer each question in 2 or more sentences.",
+    "Use details from the book."
+   ],
+   "why": "You’re looking at what the author chose to show."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Make your changes right in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "If your reader gets stuck, they’ll stop reading."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "perspective",
+   "meaning": "the way one person sees and feels about things"
+  },
+  {
+   "word": "lunar",
+   "meaning": "a way to find your place at sea by measuring the moon"
+  }
+ ],
+ "virtue": {
+  "name": "kindness",
+  "kind": "sort",
+  "title": "Kind or not?",
+  "intro": "Kindness means doing something good for a person because you care how they feel. Read each moment from Chapter 17. Then tap your answer.",
+  "items": [
+   {
+    "t": "David Farrel sees Nat come into the barn. He calls out that they’ve saved him a place.",
+    "ok": true,
+    "why": "He doesn’t know how Nat feels. He just doesn’t want him to be alone."
+   },
+   {
+    "t": "Elizabeth asks if Nat can visit that evening. He says that he’ll be too busy for a week or two.",
+    "ok": false,
+    "why": "He’s hurt, so he makes an excuse. She doesn’t know what she did wrong."
+   },
+   {
+    "t": "Amanda is thrilled that Lem is a second mate. Her brother Zack makes fun of her.",
+    "ok": false,
+    "why": "She’s happy, and he tries to spoil it. Nat thinks that he’s jealous."
+   },
+   {
+    "t": "Amanda thanks Nat for Lem’s new job. Nat says that Lem did it for himself, because he worked so hard.",
+    "ok": true,
+    "why": "He could have taken the credit. He gives it to Lem."
+   }
+  ]
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ledger",
+  "icon": "🖋️",
+  "unit": [
+   "number",
+   "numbers"
+  ],
+  "allDone": "That’s all of today’s numbers.",
+  "aria": "A page from an old book of number tables. Some of the numbers are smudged and marked with a question mark. Each right answer fixes one number.",
+  "title": "Fix the Tables",
+  "sub": "This week’s word game · 6 numbers today",
+  "after": "Spelling",
+  "total": 24,
+  "look": "This is a page of tables, like the ones in Moore’s book. There are 24 bad numbers on it. Nat wants to check every one. Each time you choose the right prefix, one number gets fixed. The math on this page isn’t real, so don’t try to sail with it.",
+  "how": {
+   "do": [
+    "Read the clue.",
+    "Decide if it means across, under or between.",
+    "Tap the right prefix.",
+    "Tap Next number."
+   ],
+   "why": "You don’t have to know the word. The clue and the prefix will tell you."
+  },
+  "ask": "Which prefix goes in the gap?",
+  "doneLine": "Come back next lesson and fix some more.",
+  "items": [
+   {
+    "show": "_stage: a hidden space under the floor of a theater",
+    "full": "substage",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 1,
+    "yes": "Sub- means under. It’s under the stage.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_pacific: all the way across the Pacific Ocean",
+    "full": "transpacific",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 0,
+    "yes": "Trans- means across.",
+    "no": {
+     "1": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_lock: to hook your fingers between each other",
+    "full": "interlock",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 2,
+    "yes": "Inter- means between.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "1": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_basement: a room under the basement",
+    "full": "subbasement",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 1,
+    "yes": "Sub- means under. It has two b’s, because basement starts with one.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "2": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_planetary: a trip between the planets",
+    "full": "interplanetary",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 2,
+    "yes": "Inter- means between.",
+    "no": {
+     "0": "Look for the word under, across or between in the clue.",
+     "1": "Look for the word under, across or between in the clue."
+    }
+   },
+   {
+    "show": "_parent: so clear that light goes all the way across it",
+    "full": "transparent",
+    "opts": [
+     "trans",
+     "sub",
+     "inter"
+    ],
+    "a": 0,
+    "yes": "Trans- means across or through. You can see through it.",
+    "no": {
+     "1": "Where does the light go?",
+     "2": "Where does the light go?"
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/bowditch/johnson-husking-bee.jpg",
+  "title": "Husking Bee, Island of Nantucket",
+  "alt": "A wide painting of a farm in autumn. Dozens of people sit in two long rows on golden straw, pulling the husks off corn. Chickens walk around in front of them.",
+  "look": "Eastman Johnson painted this on the island of Nantucket in 1876. It’s outdoors, and it’s about 80 years after our story, but the party is the same. The whole town comes, and they work and talk at the same time. In this chapter, a red ear of corn changes Nat’s life. If you were there, who would you want to sit next to?",
+  "lookBtn": "Tap to learn about this party",
+  "creator": "Eastman Johnson",
+  "date": "1876",
+  "license": "Public domain (Art Institute of Chicago)",
+  "url": "https://commons.wikimedia.org/wiki/File:Eastman_Johnson_-_Husking_Bee,_Island_of_Nantucket_-_1922.444_-_Art_Institute_of_Chicago.jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex tries it on his sister",
+   "doc": "Folger told him about the Gulf Stream, a warm current that was pushing the ships back toward England.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I read my essay to my little sister. She’s seven. She stopped me right here."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Which word was it?",
+     "find": "a warm current"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Current. She thought that it was a kind of raisin."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "That’s a currant! It’s a good mistake, though. What did you tell her?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I said that it’s a river inside the ocean. Then she got it."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "You just wrote your fix. Put it in the way that you said it."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "A warm current, like a river inside the ocean.",
+     "find": "a warm current that was pushing the ships",
+     "text": "a warm current, like a river inside the ocean, that was pushing the ships"
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I can see it. Is the whole sentence still easy to read?",
+     "find": "like a river inside the ocean,"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It’s kind of long. I could make it two sentences."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "There. I put a period in the middle.",
+     "find": "a warm current, like a river inside the ocean, that was pushing the ships back toward England.",
+     "text": "a warm current that’s like a river inside the ocean. It was pushing the ships back toward England."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That’s clear, and nobody’s going to think about raisins.",
+     "find": "like a river inside the ocean."
+    }
+   ],
+   "end": "Now it’s your turn. Your whole essay is in the box, and you have some new writing tools.",
+   "ask": {
+    "who": "writer",
+    "q": "Which word in your essay might stop a reader?",
+    "opts": [
+     {
+      "t": "Lunar",
+      "reply": "Good one. What was Nat looking at, and what did it tell him?"
+     },
+     {
+      "t": "Chandlery",
+      "reply": "Good one. It’s a store. What did they sell there?"
+     },
+     {
+      "t": "Indentured",
+      "reply": "Good one. How long was it for, and could he leave?"
+     },
+     {
+      "t": "I don’t see one",
+      "reply": "Read it to somebody who hasn’t read the book. They’ll find it for you."
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-13-1-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-13-1-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-13-1-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-13-1-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-13-1-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-8.mp3",
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-9.mp3",
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-10.mp3",
+    "assets/audio/guide/ww/g5ela-13-1-ww-demo-11.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-13-1-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence would they understand?",
+    "opts": [
+     {
+      "t": "We had to tack.",
+      "ok": false,
+      "why": "Would someone who doesn’t sail know what that is?"
+     },
+     {
+      "t": "We had to tack, or zigzag, because the wind was blowing right at us.",
+      "ok": true,
+      "why": "It uses the real word, and it tells you what it means."
+     },
+     {
+      "t": "We had to do a sailing thing.",
+      "ok": false,
+      "why": "That doesn’t help anybody. What did they really do?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "My essay, version 2",
+   "items": [
+    "I explained two words or ideas.",
+    "I used words that a younger reader would know.",
+    "I listened to my essay or read it out loud."
+   ],
+   "next": "Next time, you’ll check that every paragraph has one job.",
+   "min": 150
+  },
+  "carry": [
+   {
+    "lid": "11.2",
+    "title": "My introduction"
+   },
+   {
+    "lid": "12.4",
+    "title": "Body 1 and Body 2"
+   }
+  ],
+  "fill": true,
+  "studio": {
+   "label": "Your essay",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-13-1-ww-goal.mp3"
+ }
+}

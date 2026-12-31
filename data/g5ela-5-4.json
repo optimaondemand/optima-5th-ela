@@ -1,0 +1,400 @@
+{
+ "listen": {
+  "warmup": {
+   "text": "Here we are at the last chapter. I’m always a little sad at the end of a book, even a happy one. Fix one more sentence, and then there’s a poem about hope that people have loved for more than a hundred years. Take your time with it."
+  },
+  "words": {
+   "text": "As soon as I stopped the car started. Hm. Did I stop the car? Or did I stop, and then the car started? Put a comma after stopped, and it’s clear. You already know the rule. That’s the reason for it. Your reader shouldn’t have to read it twice."
+  },
+  "reading": {
+   "text": "Read Chapter 21. When you get to the last page, look at the name that’s painted on the back of the ship. It’s the best joke in the book. Then choose the most honest moment of the week at the end of this tab."
+  },
+  "assignment": {
+   "text": "The third question covers the whole book, so flip back through it. Then write about Kit’s journey from the first page to the last. You know her very well by now. I’ve liked reading this one with you. Another book is waiting."
+  }
+ },
+ "how": [
+  {
+   "match": "What Good Readers Do",
+   "do": [
+    "Read the three lenses.",
+    "Tap the one you will use today.",
+    "Keep it in mind as you read. You will use it at the end."
+   ],
+   "why": "The ending is where the lesson comes together."
+  },
+  {
+   "match": "Daily Oral Language",
+   "do": [
+    "Tap each gold word.",
+    "Type the second sentence with every mistake fixed.",
+    "Tap Check My Work."
+   ],
+   "why": "This one has a few old mistakes in it, too."
+  },
+  {
+   "match": "Poetry Corner",
+   "do": [
+    "Read the poem two times.",
+    "Think about the question.",
+    "Say your answer out loud."
+   ],
+   "why": "The poem is about what keeps people going."
+  },
+  {
+   "match": "Morphology",
+   "do": [
+    "Tap a word.",
+    "Tap what its parts mean.",
+    "Say three more words out loud."
+   ],
+   "why": "These word parts will help you in every book you read."
+  },
+  {
+   "match": "Vocabulary",
+   "do": [
+    "Tap what each word means.",
+    "Match all five words.",
+    "Answer Show What You Know in the box."
+   ],
+   "why": "These words tell how things feel at the end of the book."
+  },
+  {
+   "match": "Grammar",
+   "do": [
+    "Read the sentence fast.",
+    "Tap the one that fixes it.",
+    "Make up a funny one out loud."
+   ],
+   "why": "One comma can change what a sentence means."
+  },
+  {
+   "match": "Spelling",
+   "do": [
+    "Read the sentence.",
+    "Type the whole word.",
+    "Tap Check My Work."
+   ],
+   "why": "You’ve practiced this all week."
+  },
+  {
+   "match": "Chapter Introduction",
+   "do": [
+    "Read the chapter introduction below.",
+    "Open your book and read Chapter 21.",
+    "Then do the Virtue Watch at the end of this tab."
+   ]
+  },
+  {
+   "match": "Chapter Thinking",
+   "do": [
+    "Read Chapter 21 first.",
+    "Answer each question in 2 or more sentences.",
+    "For Questions 1 and 3, look back at earlier chapters."
+   ],
+   "why": "Looking back shows you how far Kit has come."
+  },
+  {
+   "match": "Workshop",
+   "do": [
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Write about Kit’s journey in the box.",
+    "Tap the three check lines."
+   ],
+   "why": "You can only see a whole journey from the end."
+  }
+ ],
+ "glossary": [
+  {
+   "word": "theme",
+   "meaning": "a lesson that a whole story teaches"
+  }
+ ],
+ "virtue": {
+  "name": "honesty",
+  "kind": "best",
+  "title": "Honesty this week",
+  "intro": "You’ve watched for honesty in four chapters. Here are three moments from Chapter 21. Tap the one you’d put at the top.",
+  "options": [
+   {
+    "t": "John tells Dr. Bulkeley that he’ll study with him, but he’ll think for himself."
+   },
+   {
+    "t": "In the meadow, Kit stops pretending. She admits to herself that she’s in love with Nat."
+   },
+   {
+    "t": "Nat could ask Kit to marry him right there on the dock. He says that he wants to talk to her uncle first."
+   }
+  ],
+  "line": "What makes it stand out? Finish the sentence.",
+  "placeholder": "This one stands out because..."
+ },
+ "game": {
+  "type": "haul",
+  "scene": "ice",
+  "icon": "🧊",
+  "unit": [
+   "piece of ice",
+   "pieces of ice"
+  ],
+  "allDone": "That’s all of today’s ice.",
+  "aria": "A river covered with floating blocks of ice, and a small sailing ship waiting. Each right answer melts one block.",
+  "title": "Clear the River",
+  "sub": "This week’s word game · the last 6 pieces",
+  "after": "Spelling",
+  "total": 24,
+  "look": "There’s one row of ice left, and a ship is waiting to come up the river. These are the last words of the week.",
+  "how": {
+   "do": [
+    "Read the base word.",
+    "Look at its last letters.",
+    "Tap the right spelling.",
+    "Tap Next piece of ice."
+   ],
+   "why": "You’re using all three -ity rules with new words."
+  },
+  "ask": "Add -ity. Which spelling is right?",
+  "doneLine": "If you’ve done all four days, the river is open.",
+  "items": [
+   {
+    "show": "national → ?",
+    "full": "nationality",
+    "opts": [
+     "nationalty",
+     "nationality"
+    ],
+    "a": 1,
+    "yes": "National has no silent e, so you just add -ity.",
+    "no": {
+     "0": "Say it slowly. Are all three letters of -ity there?"
+    }
+   },
+   {
+    "show": "diverse → ?",
+    "full": "diversity",
+    "opts": [
+     "diversity",
+     "diverseity"
+    ],
+    "a": 0,
+    "yes": "Diverse means made of many kinds. Drop the silent e.",
+    "no": {
+     "1": "Look at the last letter of diverse."
+    }
+   },
+   {
+    "show": "reliable → ?",
+    "full": "reliability",
+    "opts": [
+     "reliablity",
+     "reliability"
+    ],
+    "a": 1,
+    "yes": "Reliable ends in ble, so it changes to bil.",
+    "no": {
+     "0": "Look at the last three letters of reliable."
+    }
+   },
+   {
+    "show": "festive → ?",
+    "full": "festivity",
+    "opts": [
+     "festivity",
+     "festiveity"
+    ],
+    "a": 0,
+    "yes": "Festive ends in a silent e. Drop it.",
+    "no": {
+     "1": "What happens to a silent e before -ity?"
+    }
+   },
+   {
+    "show": "public → ?",
+    "full": "publicity",
+    "opts": [
+     "publisity",
+     "publicity"
+    ],
+    "a": 1,
+    "yes": "You just add -ity. The c stays, even though it sounds like s.",
+    "no": {
+     "0": "The sound changed. Did the letter? Look at the end of public."
+    }
+   },
+   {
+    "show": "scarce → ?",
+    "full": "scarcity",
+    "opts": [
+     "scarcity",
+     "scarceity"
+    ],
+    "a": 0,
+    "yes": "If food is scarce, there isn’t much of it. Drop the silent e.",
+    "no": {
+     "1": "Look at the last letter of scarce."
+    }
+   }
+  ]
+ },
+ "art": {
+  "tab": "top",
+  "file": "assets/art/witch/cole-oxbow.jpg",
+  "title": "The Oxbow, one more time",
+  "alt": "A wide painting of a river that bends in a big loop through yellow fields. A storm is leaving on the left, and the sun is out on the right.",
+  "look": "You’ve seen this one before. It was in Week 1, when Kit first sailed up this river. Thomas Cole painted it in 1836. Look at it again, now that you know her story. The storm is leaving, and the sun is on the fields. What do you notice this time?",
+  "lookBtn": "Tap to look at this river again",
+  "creator": "Thomas Cole",
+  "date": "1836",
+  "license": "Public domain (The Metropolitan Museum of Art, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Oxbow_(The_Connecticut_River_near_Northampton_1836).jpg"
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex looks back",
+   "doc": "The Ugly Duckling is about being different. At the beginning, everyone laughs at him, and he runs away. At the end, he is a swan.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "I picked The Ugly Duckling, because he changes so much."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Does he change? Look at your last sentence again. What was he all along?",
+     "find": "At the end, he is a swan."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "Oh! He was always a swan. He just didn’t know it.",
+     "find": "At the end, he is a swan.",
+     "text": "At the end, he looks in the water and finds out that he was a swan the whole time."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "That gave me goosebumps. So is this line still right?",
+     "find": "The Ugly Duckling is about being different."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "It’s only a topic. I need the lesson.",
+     "find": "The Ugly Duckling is about being different.",
+     "text": "You might not be in the wrong body. You might be in the wrong pond."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "I’m going to remember that one. Now connect the two parts."
+    },
+    {
+     "who": "writer",
+     "act": "type",
+     "say": "He didn’t turn into someone else. He found where he belonged.",
+     "find": "the whole time.",
+     "text": " He never turned into somebody new. He found the place where he belonged."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You used the beginning and the end, and now they mean something together.",
+     "find": "He found the place where he belonged."
+    }
+   ],
+   "end": "Now it’s your turn. Think about who Kit was on page one.",
+   "ask": {
+    "who": "writer",
+    "q": "What changed the most about Kit?",
+    "opts": [
+     {
+      "t": "What she wants",
+      "reply": "Good. At first she wants pretty dresses and no work. What does she want at the end?"
+     },
+     {
+      "t": "Who her friends are",
+      "reply": "Good. Think about who was with her on the ship, and who’s with her now."
+     },
+     {
+      "t": "Where home is",
+      "reply": "Good. She used to think that home was one island. What does she think now?"
+     },
+     {
+      "t": "I’m not sure yet",
+      "reply": "Look at your first week’s writing about Kit. What would she say if she read it now?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-5-4-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-5-4-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-5-4-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-5-4-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-5-4-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-5-4-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-5-4-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-5-4-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-5-4-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-5-4-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-5-4-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-5-4-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-5-4-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-5-4-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which sentence shows how Cinderella’s whole story teaches something?",
+    "opts": [
+     {
+      "t": "She loses her shoe on the stairs.",
+      "ok": false,
+      "why": "That’s one moment. What about the start and the end?"
+     },
+     {
+      "t": "She starts out sweeping the hearth and ends up at the ball, and she’s kind in both places.",
+      "ok": true,
+      "why": "It has the beginning, the end and what stayed the same."
+     },
+     {
+      "t": "Cinderella is a very old story.",
+      "ok": false,
+      "why": "That’s about the book. What happens to her from start to finish?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Kit’s whole journey",
+   "items": [
+    "I used one early moment and one from Chapter 21.",
+    "I told what changed in Kit.",
+    "I told how her journey proves that Hannah is right."
+   ],
+   "next": "You finished a whole novel, and you wrote about it every day. Next week, you’ll meet a boy named Johnny.",
+   "min": 60
+  },
+  "carry": [
+   {
+    "lid": "5.3",
+    "title": "A theme paragraph, revised"
+   }
+  ],
+  "goalClip": "assets/audio/guide/ww/g5ela-5-4-ww-goal.mp3"
+ }
+}

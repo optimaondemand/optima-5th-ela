@@ -18,7 +18,7 @@
   }
  },
  "notes": {
-  "method": "Each FL benchmark is matched to the closest standard(s) in each state by reading both texts. Empty list = no close match in that state. Built week by week as G5 weeks are sparkled; week 19 codes first; week 20 added R.1.1 and C.1.3; week 21 added R.1.2 and C.1.5; week 22 added R.3.1; week 23 added R.3.2 and EE.3.1; week 24 added R.2.4 and R.3.3.",
+  "method": "Each FL benchmark is matched to the closest standard(s) in each state by reading both texts. Empty list = no close match in that state. Built week by week as G5 weeks are sparkled; week 19 codes first; week 20 added R.1.1 and C.1.3; week 21 added R.1.2 and C.1.5; week 22 added R.3.1; week 23 added R.3.2 and EE.3.1; week 24 added R.2.4 and R.3.3. Weeks 9-11 (Dec 29 2026) added R.2.1, R.2.2, R.2.3 and C.4.1.",
   "PR": "Pending. PR's English Program is a second-language framework and the database carries codes only (PRDE text withheld for rights).",
   "TX": "Codes are TAC citations; short form 110.7(b)(8)(A) = TEKS 5.8.A.",
   "AR R.1.4 / TN R.1.4": "No grade 5 AR or TN standard names figurative language in poems; the stanza/structure standard is the closest (same choice as grade 4).",
@@ -26,7 +26,9 @@
   "TN R.1.1": "No grade 5 TN standard names conflict and plot together; 5.RL.CS.5 (how chapters fit together into a structure) is the closest to how the conflict builds across chapters.",
   "R.3.1": "Figurative language contributing to meaning: TX 10(D) imagery and figurative language for a purpose; AR 5.V.6 and AL 12a interpret figurative language in context; MO 5.R.2.C.c impact of imagery and figurative language; TN 5.RL.CS.4 figurative language in literary text.",
   "R.2.4 / R.3.3": "R.2.4 (track an argument: claim, evidence, reasoning): TX 9(E) argumentative text, AR 5.RC.14.RI, AL 26d and TN 5.RI.IKI.8 reasons and evidence supporting points, MO 5.R.3.B.d and .f. R.3.3 (compare primary and secondary sources): TX 13(D) names primary and secondary sources; AR 5.RC.18.RI, MO 5.R.3.B.b and TN 5.RI.CS.6 compare multiple accounts of the same event; AL has no multiple-accounts standard, so 26c (apply information from multiple sources) is the closest.",
-  "EE.6.1": "Use appropriate voice and tone when writing (week 26 adventure scene with voice): AR 5.W.3.S narrative with strong voice; AL R6 language and tone fit the occasion + 34 narrative with dialogue and strong voice; TN 5.W.PDW.4 style appropriate to task, purpose and audience; MO 5.W.1.B.e writing for an appropriate audience and purpose; TX has no grade 5 writing-voice standard, so 11(A) (plan a draft for purpose and audience) is the closest. Codes checked in optima-standards Nov 23 2026."
+  "EE.6.1": "Use appropriate voice and tone when writing (week 26 adventure scene with voice): AR 5.W.3.S narrative with strong voice; AL R6 language and tone fit the occasion + 34 narrative with dialogue and strong voice; TN 5.W.PDW.4 style appropriate to task, purpose and audience; MO 5.W.1.B.e writing for an appropriate audience and purpose; TX has no grade 5 writing-voice standard, so 11(A) (plan a draft for purpose and audience) is the closest. Codes checked in optima-standards Nov 23 2026.",
+  "C.5.2": "Use digital writing tools to plan, draft and revise (week 13, the Studio tools): MO 5.W.1.D.a-b technology and keyboarding, AL R3 digital tools and TN 5.W.PDW.6 technology to produce writing fit; TX and AR have no grade 5 standard about digital writing tools. Codes checked in optima-standards Dec 29 2026.",
+  "EE.5.1": "Use the accepted rules for a specific format (week 14, source list and finished essay): TX 13(G) develop a bibliography, MO 5.W.3.A.i standard citation format and AL 38b list of sources match the source list; AR 5.W.8.P edit for publishing and TN 5.W.PDW.4 clear writing for the task are the closest. Codes checked in optima-standards Dec 29 2026."
  },
  "map": {
   "ELA.5.R.1.3": {
@@ -257,6 +259,24 @@
    ],
    "PR": "pending"
   },
+  "ELA.5.C.1.4": {
+   "TX": [
+    "110.7(b)(12)(B)"
+   ],
+   "AR": [
+    "5.W.2.S"
+   ],
+   "MO": [
+    "5.W.2.B"
+   ],
+   "AL": [
+    "35"
+   ],
+   "TN": [
+    "5.W.TTP.2"
+   ],
+   "PR": "pending"
+  },
   "ELA.5.R.1.2": {
    "TX": [
     "110.7(b)(8)(A)"
@@ -438,6 +458,114 @@
    ],
    "TN": [
     "5.SL.PKI.5"
+   ],
+   "PR": "pending"
+  },
+  "ELA.5.R.2.1": {
+   "TX": [
+    "110.7(b)(9)(D)",
+    "110.7(b)(10)(B)"
+   ],
+   "AR": [
+    "5.RC.16.RI"
+   ],
+   "MO": [
+    "5.R.3.C.c"
+   ],
+   "AL": [
+    "24"
+   ],
+   "TN": [
+    "5.RI.CS.5"
+   ],
+   "PR": "pending"
+  },
+  "ELA.5.R.2.2": {
+   "TX": [
+    "110.7(b)(9)(D)"
+   ],
+   "AR": [
+    "5.RC.3.RF",
+    "5.RC.14.RI"
+   ],
+   "MO": [
+    "5.R.1.A.a"
+   ],
+   "AL": [
+    "22"
+   ],
+   "TN": [
+    "5.RI.KID.2"
+   ],
+   "PR": "pending"
+  },
+  "ELA.5.R.2.3": {
+   "TX": [
+    "110.7(b)(10)(A)"
+   ],
+   "AR": [],
+   "MO": [
+    "5.R.3.B.a",
+    "5.R.3.C.b"
+   ],
+   "AL": [
+    "12d"
+   ],
+   "TN": [],
+   "PR": "pending"
+  },
+  "ELA.5.C.4.1": {
+   "TX": [
+    "110.7(b)(13)(B)",
+    "110.7(b)(13)(C)"
+   ],
+   "AR": [
+    "5.W.9.P",
+    "5.W.10.P"
+   ],
+   "MO": [
+    "5.W.3.A"
+   ],
+   "AL": [
+    "37",
+    "38a"
+   ],
+   "TN": [
+    "5.W.RBPK.7",
+    "5.W.RBPK.8"
+   ],
+   "PR": "pending"
+  },
+  "ELA.5.C.5.2": {
+   "TX": [],
+   "AR": [],
+   "MO": [
+    "5.W.1.D.a",
+    "5.W.1.D.b"
+   ],
+   "AL": [
+    "R3"
+   ],
+   "TN": [
+    "5.W.PDW.6"
+   ],
+   "PR": "pending"
+  },
+  "ELA.K12.EE.5.1": {
+   "TX": [
+    "110.7(b)(13)(G)"
+   ],
+   "AR": [
+    "5.W.8.P"
+   ],
+   "MO": [
+    "5.W.3.A.i"
+   ],
+   "AL": [
+    "38b"
+   ],
+   "TN": [
+    "5.W.PDW.4"
    ],
    "PR": "pending"
   }

@@ -2241,12 +2241,13 @@ body {
   {
    "match": "Workshop",
    "do": [
-    "Check Moment 1 with the checklist.",
-    "Revise Moment 2 with a comparison.",
-    "Make the comparison fit the feeling."
+    "Listen to today’s goal.",
+    "Play Alex’s demo and answer the question.",
+    "Try the practice question.",
+    "Check Moment 1, and add Moment 2 in the box.",
+    "Tap the three check lines."
    ],
-   "why": "Revising means making a moment stronger, not starting over.",
-   "use": "Next lesson you will write the final version."
+   "why": "A comparison brings a feeling with it. You choose which feeling."
   },
   {
    "match": "Virtue Watch",
@@ -2407,9 +2408,164 @@ body {
   "intro": "Think about one moment from Chapter 18.",
   "moment": "Isaac watches his family grieve. He wants to float back into his body and tell them he is all right. Then he remembers his father's words about the bloody footprints, and he does not go back.",
   "ask": "How much courage did Isaac show? Slide to show.",
+  "scale": ["None", "A little", "Some", "A lot", "A great deal"],
   "line": "Tell why in one sentence.",
   "placeholder": "He showed this much because…",
-  "take": "Mason's take: a lot. Going back would have felt easier. Isaac kept his eyes on where he was going, the way his father taught him in Chapter 10."
+  "take": "Mr. Johnson's take: a lot. Going back would have felt easier. Isaac kept his eyes on where he was going, the way his father taught him in Chapter 10."
+ },
+ "ww": {
+  "who": {
+   "guide": {
+    "name": "Mr. Johnson"
+   },
+   "writer": {
+    "name": "Alex"
+   }
+  },
+  "demo": {
+   "title": "Alex hears the wrong thunder",
+   "doc": "Before: All I heard was thunder.\nAfter: The thunder sounded like a bowling alley.",
+   "moves": [
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "It really does sound like bowling. I’m proud of this one."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "You’re right, it does! How do you feel at a bowling alley?",
+     "find": "a bowling alley"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Happy. They have nachos."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "And how did you feel out there on the street?"
+    },
+    {
+     "who": "writer",
+     "act": "none",
+     "say": "Really small. Like something huge was up there, and it was coming."
+    },
+    {
+     "who": "guide",
+     "act": "none",
+     "say": "Say that."
+    },
+    {
+     "who": "writer",
+     "act": "replace",
+     "say": "The thunder sounded like something huge, walking toward me.",
+     "find": "The thunder sounded like a bowling alley.",
+     "text": "The thunder sounded like something huge, walking toward me."
+    },
+    {
+     "who": "guide",
+     "act": "highlight",
+     "say": "Now I’m looking up, too. Save the bowling alley for a happy story.",
+     "find": "walking toward me"
+    }
+   ],
+   "end": "Now it’s your turn. Check your first moment, and then fix the second one.",
+   "ask": {
+    "who": "writer",
+    "q": "What feeling does your second moment have?",
+    "opts": [
+     {
+      "t": "Scary",
+      "reply": "Good. What else is scary in the same way? Is it big, or dark, or too quiet?"
+     },
+     {
+      "t": "Sad",
+      "reply": "Good. Think of something that’s empty, or something that’s been left behind."
+     },
+     {
+      "t": "Happy or exciting",
+      "reply": "Good. What’s bright, or loud, or hard to hold still?"
+     },
+     {
+      "t": "I’m not sure",
+      "reply": "Say the sentence, and look at your own face in a window. What’s it doing?"
+     }
+    ],
+    "clip": "assets/audio/guide/ww/g5ela-21-3-ww-ask.mp3",
+    "clips": [
+     "assets/audio/guide/ww/g5ela-21-3-ww-ask-reply-1.mp3",
+     "assets/audio/guide/ww/g5ela-21-3-ww-ask-reply-2.mp3",
+     "assets/audio/guide/ww/g5ela-21-3-ww-ask-reply-3.mp3",
+     "assets/audio/guide/ww/g5ela-21-3-ww-ask-reply-4.mp3"
+    ]
+   },
+   "clips": [
+    "assets/audio/guide/ww/g5ela-21-3-ww-demo-1.mp3",
+    "assets/audio/guide/ww/g5ela-21-3-ww-demo-2.mp3",
+    "assets/audio/guide/ww/g5ela-21-3-ww-demo-3.mp3",
+    "assets/audio/guide/ww/g5ela-21-3-ww-demo-4.mp3",
+    "assets/audio/guide/ww/g5ela-21-3-ww-demo-5.mp3",
+    "assets/audio/guide/ww/g5ela-21-3-ww-demo-6.mp3",
+    "assets/audio/guide/ww/g5ela-21-3-ww-demo-7.mp3",
+    "assets/audio/guide/ww/g5ela-21-3-ww-demo-8.mp3"
+   ],
+   "endClip": "assets/audio/guide/ww/g5ela-21-3-ww-demo-end.mp3"
+  },
+  "guess": [
+   {
+    "id": "ww",
+    "q": "Which one fits the feeling?",
+    "opts": [
+     {
+      "t": "The door closed like a mouth.",
+      "ok": true,
+      "why": "Now I feel like the house is alive, and I’m inside it."
+     },
+     {
+      "t": "The door closed like a birthday card.",
+      "ok": false,
+      "why": "Birthday cards are nice. Is this a nice moment?"
+     },
+     {
+      "t": "The door closed like a door.",
+      "ok": false,
+      "why": "It’s true! But what did it feel like?"
+     }
+    ]
+   }
+  ],
+  "check": {
+   "box": "journal-writing",
+   "title": "Moments 1 and 2",
+   "items": [
+    "I checked Moment 1.",
+    "I added Moment 2, before and after.",
+    "My comparison fits the feeling."
+   ],
+   "next": "Next time, you’ll put it all back into your story.",
+   "min": 50
+  },
+  "carry": [
+   {
+    "lid": "21.2",
+    "title": "Moment 1, before and after"
+   }
+  ],
+  "fill": true,
+  "studio": {
+   "label": "Your story",
+   "glasses": [
+    "capital",
+    "endmark",
+    "long",
+    "repeat",
+    "samestart"
+   ],
+   "stronger": true
+  },
+  "goalClip": "assets/audio/guide/ww/g5ela-21-3-ww-goal.mp3"
  }
 }</script>
 </head>
@@ -3014,15 +3170,13 @@ body {
     <div class="rwm-header">&#128214; Read Like a Writer &mdash; Read &bull; Notice &bull; Try</div>
     <div class="rwm-sentence">&ldquo;For the first time I realized what a burden I would be for my family.&rdquo;</div>
     <div class="rwm-step"><div class="rwm-step-label">&#128214; As a Reader</div>
-      <div class="rwm-step-text">Isaac is watching his family set out to carry his body. Back in Chapter 13 he told his family he would soon be a ghost. What does he understand now that he did not understand then?</div>
-      <textarea class="journal-box" id="journal-rwm-reader" placeholder="This sentence makes me..." oninput="autoSave(this,'dot-rwm-reader');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">Isaac is watching his family set out to carry his body. Back in Chapter 13 he told his family he would soon be a ghost. What does he understand now that he did not understand then?</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#9999;&#65039; As a Writer</div>
-      <div class="rwm-step-text">This is a theme sentence, and it works by reaching backwards. <em>For the first time</em> tells you there was a before &mdash; the chapter where he announced it and did not yet grasp it. A theme cannot be explained out of one moment. Tingle builds this one out of two moments far apart, and lets the phrase <em>for the first time</em> do the connecting.</div>
-      <textarea class="journal-box" id="journal-rwm-writer" placeholder="The author used..." oninput="autoSave(this,'dot-rwm-writer');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text">This is a theme sentence, and it works by reaching backwards. <em>For the first time</em> tells you there was a before &mdash; the chapter where he announced it and did not yet grasp it. A theme cannot be explained out of one moment. Tingle builds this one out of two moments far apart, and lets the phrase <em>for the first time</em> do the connecting.</div></div>
     <div class="rwm-step"><div class="rwm-step-label">&#128394;&#65039; Try It</div>
       <div class="rwm-step-text">Write one sentence about Chapter 18 that uses a phrase like <em>for the first time</em> or <em>now I understood</em> to connect this chapter to something from earlier in the book.</div>
       <div class="rwm-frame">For the first time ___.</div>
-      <textarea class="journal-box" id="journal-rwm-mimic" placeholder="My sentence..." oninput="autoSave(this,'dot-rwm-mimic');gatherAnswers();"></textarea></div>
+      <div class="rwm-step-text" style="font-weight:700;margin-top:10px;">📓 Write it in your reading journal.</div></div>
   </div>
   <div class="tab-next-wrap">
     <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to &#128236; Assignment &rarr;</button>
@@ -3053,21 +3207,35 @@ body {
     </div>
   </div>
 
-  <div class="activity bl-gold" data-std="ELA.5.C.1.2 ELA.5.C.1.5" data-std-id="21.3-11" id="writers-workshop">
-    <div class="activity-head" style="background:linear-gradient(135deg,#FFFCF0,#FBF5E6);border-bottom-color:#E5D5B0;">
-      <div class="activity-num" style="background:#8B3A20;">&#9997;&#65039;</div>
-      <div><div class="activity-title">Writer&rsquo;s Workshop: Week 21 &middot; REVISE</div>
-      <div class="activity-sub">Narrative Revision: Imagery &amp; Description</div></div>
-    </div>
+  <div class="activity bl-sage" data-std="ELA.5.C.1.2 ELA.5.C.1.5" data-std-id="21.3-11" id="writers-workshop">
+    <div class="activity-head"><div class="activity-num">✍️</div><div style="flex:1;"><div class="activity-title">Writer’s Workshop</div><div class="activity-sub">Stronger pictures in a story you wrote</div></div></div>
     <div class="activity-body">
-      <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px;">
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Plan</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Draft with Support</span>
-        <span style="background:#8B3A20;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">&#9733; Revise</span>
-        <span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">&#9675; Submit</span>
+      <div class="g5w-goal">
+        <p class="g5w-ww-today">Today: <strong>choose a comparison that fits the feeling</strong></p>
+        <div class="g5w-eg"><button type="button" class="g5w-hear-eg" aria-label="Hear the example">🔊</button><p class="g5w-eg-t">I wrote, The hospital hallway was as white as a snowman. It’s true. It’s also wrong, because now you’re thinking about a carrot nose, and I was scared. So I changed it: The hallway was as white as an empty page. A comparison brings its own feeling with it, so check what it’s bringing.</p></div>
+        <p class="g5w-arc-k">Stronger pictures</p><ol class="g5w-arc"><li class="done">Pick three moments</li><li class="done">Fix the first</li><li class="now">Fix the second</li><li>Finish it</li></ol>
       </div>
-      <div class="textbox-prompt">Today is the <strong>Revise</strong> stage. Check Moment 1: Did you add a sensory detail? Did you add a comparison? Does it fit the feeling? Then revise Moment 2 from your plan. This time focus on a comparison: something the moment is <em>like</em>. Tingle does this in Chapter 18: the panther&rsquo;s black coat goes away &ldquo;like dark grass fading into the ground.&rdquo; Your comparison should fit the feeling of the moment.</div>
-      <textarea class="journal-box" id="journal-writing" data-label="Writer's Workshop: Narrative Revision — Revise" placeholder="Original: ... Revised with comparison: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      <h3 class="chapter-section-title g5w-h">Alex hears the wrong thunder</h3>
+      <p class="g5w-ww-say">Tap <b>Play</b>. Then answer Alex’s question.</p>
+      <div class="g5w-demo-host"></div>
+      <h3 class="chapter-section-title g5w-h">Try it together: which comparison fits?</h3>
+      <p class="g5w-ww-say">Someone is alone in an old house at night. The door closes.</p>
+      <div class="g5w-guess-host" data-guess="ww"></div>
+      <h3 class="chapter-section-title g5w-h">Your turn: fix Moment 2</h3>
+      <p class="g5w-ww-say">Moment 1 is already in the box. Check it first.</p>
+      <div class="g5w-box">
+        <div class="g5w-carry-host"></div>
+        <ul class="g5w-moves"><li>Tap <strong>Hear your writing</strong> to listen to it.</li><li>Tap <strong>Stronger words</strong> to find words that are tired.</li></ul>
+        <p>Does Moment 1 have a detail and a comparison? Does the comparison fit the feeling? Fix it if you need to. Then add <strong>Moment 2</strong> under it, before and after, with a comparison that fits.</p>
+        <div class="textbox-prompt" style="color:#0E1C42;font-size:17px;line-height:1.55;font-weight:600;">When the panther changes back into Joseph, his black coat goes away “like dark grass fading into the ground.” It’s quiet and a little sad, and so is that moment.</div>
+        <textarea class="journal-box" id="journal-writing" data-label="Moments 1 and 2" rows="8" placeholder="If Moment 1 didn’t show up, paste it here.
+Moment 2
+Before:
+After:" oninput="autoSave(this,'dot-writing');gatherAnswers();"></textarea>
+      </div>
+      <h3 class="chapter-section-title g5w-h">Check your work</h3>
+      <p class="g5w-ww-say">Tap each line that is true. Three taps save this page to your notebook.</p>
+      <div class="g5w-wwcheck-host"></div>
     </div>
   </div>
 
@@ -3092,7 +3260,6 @@ body {
       <div class="turn-in-checklist">
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all 3 chapter questions with evidence from the book.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Word Study Grammar response.</div></div>
-        <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Read Like a Writer answers on the Reading tab.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Writer&rsquo;s Workshop piece.</div></div>
         <div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied or downloaded my work and submitted it to Canvas.</div></div>
       </div>
@@ -3142,7 +3309,6 @@ function gatherAnswers() {
   var sections = [
     { title: '📖 CH. 18 — CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: 'GRAMMAR SWYK', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -3522,11 +3688,11 @@ function spotterPick(word, sentenceId) {
 
   if (isCorrect) {
     word.classList.add('correct-reveal');
-    result.textContent = '✅ That\'s it! "' + word.textContent.replace(/[,!.]/g,'').trim() + '" is correct.';
+    result.textContent = '✅ That\'s it! "' + (/\s/.test(word.textContent.trim()) ? word.textContent.trim() : word.textContent.replace(/[,!.]/g,'').trim()) + '" is correct.';
     result.className = 'spotter-result show win';
   } else {
     word.classList.add('wrong-reveal');
-    result.textContent = '🤔 Not quite &mdash; try again!';
+    result.textContent = '🤔 Not quite — try again!';
     result.className = 'spotter-result show miss';
     setTimeout(function() {
       word.classList.remove('wrong-reveal');
@@ -3637,7 +3803,6 @@ function downloadJournal() {
   var sections = [
     { title: '📖 CHAPTER THINKING', ids: ['journal-q1','journal-q2','journal-q3'] },
     { title: '🔤 WORD STUDY CONNECTION (GRAMMAR)', ids: ['journal-grammar'] },
-    { title: '📖 RWM SENTENCE STUDY', ids: ['journal-rwm-reader','journal-rwm-writer','journal-rwm-mimic'] },
     { title: '✍️ WRITER\'S WORKSHOP', ids: ['journal-writing'] }
   ];
 
@@ -4495,6 +4660,6 @@ document.addEventListener('DOMContentLoaded', function() {
 <link rel="stylesheet" href="g5-sparkle.css">
 <script src="g5-sparkle.js" defer></script>
 <!-- ═════════ END OAO G5 SPARKLE ═════════ -->
-<script type="application/json" id="oao-standards">{"page": "lesson-21-3-hbg-ch18.html", "lesson": "21.3", "week": 21, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.2", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.1.2", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.K12.EE.1.1", "ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(8)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(7)(C)", "110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.RC.9.RL", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.2.RF", "5.W.3.S", "5.W.7.P"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.1.A.a", "5.W.2.C", "5.W.1.C"], "AL": ["23", "39", "40", "12e", "1", "R2", "23b", "34", "R4"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "21.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "21.3-02", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "21.3-03", "title": "🌱 Morphology: Roots vis/vid + spect", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "21.3-04", "title": "🔤 Vocabulary: Use It", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "21.3-05", "title": "✏️ Grammar: Compound & Complex Sentence Variety", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "21.3-06", "title": "🔠 Spelling: Homophones & Confusable Academic Words", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "21.3-07", "title": "✅ Virtue Watch: COURAGE", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "21.3-08", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "21.3-09", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "21.3-10", "title": "📖 Chapter Thinking: Ch. 18", "FL": ["ELA.5.R.1.2", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(8)(A)", "110.7(b)(7)(C)"], "AR": ["5.RC.9.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["23", "23b"], "TN": ["5.RL.KID.2", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "21.3-11", "title": "Writer’s Workshop: Week 21 · REVISE", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}]}</script>
+<script type="application/json" id="oao-standards">{"page": "lesson-21-3-hbg-ch18.html", "lesson": "21.3", "week": 21, "grade": 5, "crosswalk": "standards/crosswalk-g5.json", "standards_bar": ["ELA.5.C.1.2", "ELA.5.C.1.5", "ELA.5.C.3.1", "ELA.5.F.1.3", "ELA.5.F.1.4", "ELA.5.R.1.2", "ELA.5.R.1.4", "ELA.5.V.1.2", "ELA.5.V.1.3", "ELA.K12.EE.1.1"], "lesson_tags": {"FL": ["ELA.5.R.1.2", "ELA.5.C.3.1", "ELA.5.V.1.2", "ELA.5.F.1.3", "ELA.5.V.1.3", "ELA.K12.EE.1.1", "ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(8)(A)", "110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(3)(C)", "110.7(b)(2)(A)", "110.7(b)(3)(B)", "110.7(b)(3)(A)", "110.7(b)(7)(C)", "110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.RC.9.RL", "5.W.8.P", "5.V.7", "5.FR.1.PD", "5.V.2", "5.V.3", "5.V.4", "5.RC.2.RF", "5.W.3.S", "5.W.7.P"], "MO": ["5.R.2.A.b", "5.L.1.A", "5.L.1.B", "5.R.1.B.a", "5.RF.3.A.a", "5.R.1.B.b", "5.R.1.A.a", "5.W.2.C", "5.W.1.C"], "AL": ["23", "39", "40", "12e", "1", "R2", "23b", "34", "R4"], "TN": ["5.RL.KID.2", "5.FL.SC.6", "5.FL.WC.4a", "5.FL.VA.7a.ii", "5.FL.PWR.3", "5.FL.VA.7a.i", "5.FL.VA.7a.iii", "5.RL.KID.1", "5.RI.KID.1", "5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}, "blocks": [{"id": "21.3-01", "title": "Big Question / Today's Wonder", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "21.3-02", "title": "✏️ Daily Oral Language", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "21.3-03", "title": "🌱 Morphology: Roots vis/vid + spect", "FL": ["ELA.5.V.1.2", "ELA.5.F.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(2)(A)"], "AR": ["5.V.7", "5.FR.1.PD"], "MO": ["5.R.1.B.a", "5.RF.3.A.a"], "AL": ["12e", "1"], "TN": ["5.FL.VA.7a.ii", "5.FL.PWR.3"], "PR": "pending"}, {"id": "21.3-04", "title": "🔤 Vocabulary: Use It", "FL": ["ELA.5.V.1.2", "ELA.5.V.1.3"], "TX": ["110.7(b)(3)(C)", "110.7(b)(3)(B)", "110.7(b)(3)(A)"], "AR": ["5.V.7", "5.V.2", "5.V.3", "5.V.4"], "MO": ["5.R.1.B.a", "5.R.1.B.b"], "AL": ["12e", "R2"], "TN": ["5.FL.VA.7a.ii", "5.FL.VA.7a.i", "5.FL.VA.7a.iii"], "PR": "pending"}, {"id": "21.3-05", "title": "✏️ Grammar: Compound & Complex Sentence Variety", "FL": ["ELA.5.C.3.1"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)"], "AR": ["5.W.8.P"], "MO": ["5.L.1.A", "5.L.1.B"], "AL": ["39", "40"], "TN": ["5.FL.SC.6", "5.FL.WC.4a"], "PR": "pending"}, {"id": "21.3-06", "title": "🔠 Spelling: Homophones & Confusable Academic Words", "FL": ["ELA.5.C.3.1", "ELA.5.F.1.3"], "TX": ["110.7(b)(11)(D)", "110.7(b)(2)(B)", "110.7(b)(2)(A)"], "AR": ["5.W.8.P", "5.FR.1.PD"], "MO": ["5.L.1.A", "5.L.1.B", "5.RF.3.A.a"], "AL": ["39", "40", "1"], "TN": ["5.FL.SC.6", "5.FL.WC.4a", "5.FL.PWR.3"], "PR": "pending"}, {"id": "21.3-07", "title": "✅ Virtue Watch: COURAGE", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "21.3-08", "title": "📔 Reading · Chapter Introduction", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "21.3-09", "title": "📚 What Good Readers Do", "FL": ["ELA.5.R.1.2"], "TX": ["110.7(b)(8)(A)"], "AR": ["5.RC.9.RL"], "MO": ["5.R.2.A.b"], "AL": ["23"], "TN": ["5.RL.KID.2"], "PR": "pending"}, {"id": "21.3-10", "title": "📖 Chapter Thinking: Ch. 18", "FL": ["ELA.5.R.1.2", "ELA.K12.EE.1.1"], "TX": ["110.7(b)(8)(A)", "110.7(b)(7)(C)"], "AR": ["5.RC.9.RL", "5.RC.2.RF"], "MO": ["5.R.2.A.b", "5.R.1.A.a"], "AL": ["23", "23b"], "TN": ["5.RL.KID.2", "5.RL.KID.1", "5.RI.KID.1"], "PR": "pending"}, {"id": "21.3-11", "title": "Writer’s Workshop", "FL": ["ELA.5.C.1.2", "ELA.5.C.1.5"], "TX": ["110.7(b)(12)(A)", "110.7(b)(11)(C)"], "AR": ["5.W.3.S", "5.W.7.P"], "MO": ["5.W.2.C", "5.W.1.C"], "AL": ["34", "R4"], "TN": ["5.W.TTP.3", "5.W.PDW.5"], "PR": "pending"}]}</script>
 </body>
 </html>
